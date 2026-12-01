@@ -76,6 +76,10 @@ From **Delegation**, delegate your decisions to an internal account during your 
 - The delegation starts and ends at the planned time. You can revoke it at any time.
 - You can't delegate to yourself, to another Management member, or to an external account.
 
+## Document series
+
+The **Series** register (Administration > Series, read-only) lists the group's document series and number prefixes, with their confidentiality level (public, client, internal or restricted) and the next number of the year.
+
 ## Audit log
 
 The **Audit log** traces every sensitive action: role changes, decisions, Cash corrections, HR file openings, exports.

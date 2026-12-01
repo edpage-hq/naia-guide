@@ -29,7 +29,8 @@ The **Administration** section gathers:
 - **Legal templates**: the independent sales agent contract, referrer agreement, influence partner charter, product agreements. A published version is never edited: publish a new one, with a reason. The signatories concerned then sign it again;
 - **Pole submissions**: see below;
 - **Exchanges with the products**: the messages exchanged with ERA, ELEIS, Kura and SEDVER. A failed or pending message can be resent from here;
-- **WHMCS products**: the mapping between WHMCS products and the grid's offers. An unknown product waits to be sorted here.
+- **WHMCS products**: the mapping between WHMCS products and the grid's offers. An unknown product waits to be sorted here;
+- **Series**: the read-only register of document series and number prefixes (CCI, CAA, FAC, ANT…). For each: what it stands for, an example, whether Naia manages it or it is only a reference card, its confidentiality level (public, client, internal or restricted) and the next number of the year, shown without being used up. The Direction can open it too. Documents from before 2026 carry an earlier reference `ANT-AAAA-NNN`.
 
 ## Billing
 
