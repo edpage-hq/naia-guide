@@ -23,7 +23,18 @@ Vous pouvez établir vous-même une proposition depuis une piste. Une piste que 
 
 **Séances** (menu Commercial) liste les séances de présentation par marque (ERA, ELEIS, NEXTBOXX). Pour en créer une, **Nouvelle séance** : marque, titre, date, heure, lieu et nombre de places (25 par défaut). Vous pouvez la modifier à tout moment (chaque changement est journalisé), la passer à « Tenue » ou « Annulée », et fermer l'envoi de fiches terrain avec **Accepte les fiches terrain**.
 
-Une séance ne reçoit des fiches que si elle est **prévue**, **à venir**, ouverte aux fiches et si sa marque a une grille d'évaluation (ERA aujourd'hui). Chaque fiche envoyée par vos commerciaux, ou par vous-même depuis **Fiche terrain**, ajoute l'école à la liste de la séance et crée ou met à jour sa piste. Si l'école est déjà suivie par un autre commercial, la fiche est enregistrée sans toucher à la piste et vous êtes **notifié** du conflit. Les décisions d'invitation, la confirmation et la présence viendront dans une prochaine version.
+Une séance ne reçoit des fiches que si elle est **prévue**, **à venir**, ouverte aux fiches et si sa marque a une grille d'évaluation (ERA aujourd'hui). Chaque fiche envoyée par vos commerciaux, ou par vous-même depuis **Fiche terrain**, ajoute l'école à la liste de la séance et crée ou met à jour sa piste. Si l'école est déjà suivie par un autre commercial, la fiche est enregistrée sans toucher à la piste et vous êtes **notifié** du conflit.
+
+### Décider des invitations
+
+Touchez le nom d'une séance (ou **Ouvrir**) : la page liste les écoles évaluées, **la meilleure note d'abord**, avec le commercial, le score, la **décision proposée** par la grille et l'étape (repérée, évaluée, invitée, confirmée, présente, liste d'attente, non retenue). L'en-tête compte les places, les invitées, les confirmées, les présentes, la liste d'attente et les écoles sans décision. Trois filtres : décision, étape, commercial.
+
+- **Décision.** Pour chaque école, choisissez **Invitée**, **Attente** ou **Non retenue**, et ajoutez une **note** si besoin. Vous pouvez la corriger ensuite : chaque décision est journalisée (qui, quand, avant, après). Si vous invitez plus d'écoles que de places, Naia vous prévient sans vous bloquer.
+- **Appliquer la décision proposée** donne en une fois à toutes les écoles sans décision celle que propose la grille. Une fiche incomplète n'a pas de proposition : elle reste sans décision.
+- **Confirmée** et **Présente** : cochez la confirmation de l'école invitée, puis sa présence le jour J. Ces cases n'existent que pour une école invitée ; recochez pour annuler. Le commercial qui suit l'école peut aussi confirmer depuis **Mes fiches**.
+- **Exporter les invitées** télécharge un fichier Excel des seules écoles invitées : école, ville, pôle, niveaux, élèves, décideur, fonction, WhatsApp, e-mail, commercial, score, décision, confirmée, présente.
+
+La séance ne change jamais le statut d'une piste : la démo, le devis et la signature suivent leur parcours normal.
 
 ## Codes et vidéos
 

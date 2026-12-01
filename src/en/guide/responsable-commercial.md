@@ -24,7 +24,18 @@ You can draw up a proposal yourself from a lead. A lead you follow needs no terr
 
 **Sessions** (Commercial menu) lists the presentation sessions by brand (ERA, ELEIS, NEXTBOXX). To create one, **New session**: brand, title, date, time, place and number of seats (25 by default). You can change it at any time (every change is logged), set it to "Held" or "Cancelled", and stop taking field sheets with **Accepts field sheets**.
 
-A session only takes sheets if it is **planned**, **upcoming**, open to sheets and its brand has an assessment grid (ERA today). Each sheet sent by your agents, or by you from **Field sheet**, adds the school to the session's list and creates or updates its lead. If the school is already followed by another agent, the sheet is saved without touching the lead and you are **notified** of the conflict. Invitation decisions, confirmation and attendance come in a later release.
+A session only takes sheets if it is **planned**, **upcoming**, open to sheets and its brand has an assessment grid (ERA today). Each sheet sent by your agents, or by you from **Field sheet**, adds the school to the session's list and creates or updates its lead. If the school is already followed by another agent, the sheet is saved without touching the lead and you are **notified** of the conflict.
+
+### Deciding the invitations
+
+Tap a session's name (or **Open**): the page lists the assessed schools, **best score first**, with the agent, the score, the **decision the grid proposes** and the stage (spotted, assessed, invited, confirmed, attended, waiting list, not retained). The header counts seats, invited, confirmed, attended, waiting list and undecided schools. Three filters: decision, stage, agent.
+
+- **Decision.** For each school, choose **Invited**, **Waiting** or **Not retained**, and add a **note** if needed. You can correct it later: every decision is logged (who, when, before, after). If you invite more schools than there are seats, Naia warns you without blocking you.
+- **Apply the proposed decision** gives every undecided school the one the grid proposes, in one go. An incomplete sheet has no proposal: it stays undecided.
+- **Confirmed** and **Attended**: tick the invited school's confirmation, then its attendance on the day. These boxes only exist for an invited school; tick again to undo. The agent who follows the school can also confirm from **My sheets**.
+- **Export the invited schools** downloads an Excel file of the invited schools only: school, city, pole, levels, students, decision maker, function, WhatsApp, e-mail, agent, score, decision, confirmed, attended.
+
+A session never changes a lead's status: the demo, the quote and the signature follow their normal course.
 
 ## Codes and videos
 

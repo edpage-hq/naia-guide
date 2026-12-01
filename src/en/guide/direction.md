@@ -28,6 +28,10 @@ Managing accounts, roles and back-office settings stays with the administrator.
 
 Whoever prepared or validated an operation can't validate it again at your level, even if they also hold the Management role.
 
+## Sessions
+
+The **Direction** decides the invitations to presentation sessions like the sales manager (Commercial menu, **Sessions**). Each session lists the schools assessed in the field, best score first, with the decision the grid proposes: you choose **Invited**, **Waiting** or **Not retained**, with a note, or **Apply the proposed decision** in one go. Every decision is in the audit log (who, when, before, after), and Naia warns when the invitations exceed the seats. **Export the invited schools** gives the Excel list of the invited schools. See [the sales manager's guide](./responsable-commercial.md#sessions).
+
 ## Indicators
 
 **Indicators** shows, month by month:

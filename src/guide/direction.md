@@ -28,6 +28,10 @@ La gestion des comptes, des rôles et des paramètres du back-office reste rése
 
 Celui qui a préparé ou validé une opération ne peut pas la valider à nouveau à votre niveau, même s'il a aussi le rôle Direction.
 
+## Séances
+
+La **Direction** décide des invitations aux séances de présentation comme le responsable commercial (menu Commercial, **Séances**). Chaque séance liste les écoles évaluées sur le terrain, la meilleure note d'abord, avec la décision proposée par la grille : vous choisissez **Invitée**, **Attente** ou **Non retenue**, avec une note, ou **Appliquer la décision proposée** en une fois. Chaque décision est au journal d'audit (qui, quand, avant, après), et Naia prévient si les invitées dépassent les places. **Exporter les invitées** donne la liste Excel des écoles invitées. Voir [le guide du responsable commercial](./responsable-commercial.md#séances).
+
 ## Indicateurs
 
 **Indicateurs** présente, mois par mois :
