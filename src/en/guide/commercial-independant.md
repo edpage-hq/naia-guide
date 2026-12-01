@@ -80,7 +80,22 @@ What the score means: six notes (size up to 2, need up to 3, equipment 1, influe
 
 If the school is **already followed by another member**, no second lead is created: the sheet is passed on to the sales manager and you see it on sending, without access to the lead.
 
-This version of the sheet works **online**; entering sheets without a network comes next.
+### Installing the sheet on your phone
+
+Open **Field sheet** once **with a network**, signed in: the page and its files are then kept on the phone. To get it back like an app:
+
+- **Android (Chrome)**: ⋮ menu then **Add to Home screen** (or **Install app**);
+- **iPhone (Safari)**: the share button then **Add to Home Screen**.
+
+Do it once, before leaving for your visits, then check that the page opens with the network turned off.
+
+### Without a network
+
+- The sheet opens and can be filled in **without a network**. **Send the sheet** stores it on the phone: the screen shows "*n* sheets waiting" and the time of the last try. Nothing is lost if you close the page.
+- As soon as the network is back (when the page opens, when the phone reconnects, then every 30 seconds while the page is open), the sheets leave on their own, in order. A sheet sent again never creates a duplicate: it updates the lead.
+- The **Sheets on this phone** list shows the state of each one: **Waiting**, **Received** or **Refused**. A refused sheet (a field to correct, a closed session) stays in the list: tap **Correct and send again**, correct it and send it once more.
+- If your session has expired, the sheets stay on the phone and a red banner says "Sign in again to send *n* sheets". Tap **Sign in**: after signing in, they leave.
+- As a last resort, **Copy the summary** puts the sheet's text on the clipboard to send it to the sales manager by WhatsApp.
 
 ## Proposals
 
