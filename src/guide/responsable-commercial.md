@@ -19,6 +19,12 @@ Dans **Pistes**, vous voyez et travaillez toutes les pistes, de tous les produit
 
 Vous pouvez établir vous-même une proposition depuis une piste. Une piste que vous suivez n'attend aucun accord de territoire.
 
+## Séances
+
+**Séances** (menu Commercial) liste les séances de présentation par marque (ERA, ELEIS, NEXTBOXX). Pour en créer une, **Nouvelle séance** : marque, titre, date, heure, lieu et nombre de places (25 par défaut). Vous pouvez la modifier à tout moment (chaque changement est journalisé), la passer à « Tenue » ou « Annulée », et fermer l'envoi de fiches terrain avec **Accepte les fiches terrain**.
+
+Une séance ne reçoit des fiches que si elle est **prévue**, **à venir**, ouverte aux fiches et si sa marque a une grille d'évaluation (ERA aujourd'hui). Chaque fiche envoyée par vos commerciaux, ou par vous-même depuis **Fiche terrain**, ajoute l'école à la liste de la séance et crée ou met à jour sa piste. Si l'école est déjà suivie par un autre commercial, la fiche est enregistrée sans toucher à la piste et vous êtes **notifié** du conflit. Les décisions d'invitation, la confirmation et la présence viendront dans une prochaine version.
+
 ## Codes et vidéos
 
 - **Codes** : activez à la main le code d'un acteur dont la formation est validée, suspendez-le ou réactivez-le, chaque fois avec un motif.
