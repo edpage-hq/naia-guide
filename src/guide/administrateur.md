@@ -29,7 +29,8 @@ La rubrique **Administration** regroupe :
 - **Modèles juridiques** : contrat du commercial indépendant, convention d'apport, charte du partenaire d'influence, conventions des produits. Une version publiée ne se modifie jamais : publiez-en une nouvelle, avec un motif. Les signataires concernés la signent alors de nouveau ;
 - **Soumissions des pôles** : voir ci-dessous ;
 - **Échanges avec les produits** : les messages échangés avec ERA, ELEIS, Kura et SEDVER. Un message en échec ou en attente se renvoie d'ici ;
-- **Produits WHMCS** : la correspondance entre les produits WHMCS et les offres de la grille. Un produit inconnu attend d'être classé ici.
+- **Produits WHMCS** : la correspondance entre les produits WHMCS et les offres de la grille. Un produit inconnu attend d'être classé ici ;
+- **Séries** : le registre des séries de documents et des préfixes de numéros (CCI, CAA, FAC, ANT…), en lecture seule. Pour chacun : ce qu'il désigne, un exemple, s'il est géré dans Naia ou seulement une fiche de référence, son niveau de confidentialité (public, client, interne ou restreint) et le prochain numéro de l'année, affiché sans être consommé. La Direction y a aussi accès. Les pièces hors 2026 portent une référence antérieure `ANT-AAAA-NNN`.
 
 ## Facturation
 

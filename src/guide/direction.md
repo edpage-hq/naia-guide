@@ -76,6 +76,10 @@ Depuis **Suppléance**, déléguez vos décisions à un compte interne pendant v
 - La délégation démarre et se termine à l'heure prévue. Vous pouvez la révoquer à tout moment.
 - Vous ne pouvez déléguer ni à vous-même, ni à un autre membre de la Direction, ni à un compte externe.
 
+## Séries de documents
+
+Le registre **Séries** (Administration > Séries, en lecture seule) liste les séries de documents et les préfixes de numéros du groupe, avec leur niveau de confidentialité (public, client, interne ou restreint) et le prochain numéro de l'année.
+
 ## Journal d'audit
 
 Le **Journal d'audit** retrace chaque action sensible : changements de rôle, décisions, corrections en Caisse, ouvertures de dossiers RH, exports.
