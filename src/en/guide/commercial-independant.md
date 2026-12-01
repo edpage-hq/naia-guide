@@ -68,6 +68,20 @@ Naia monitors these deadlines (default values) and alerts you, and the sales man
 
 The leads list flags overdue ones and can be filtered on them.
 
+## Field sheet
+
+When a presentation session is planned (for example the ERA session of 30 January 2027), you assess each school you visit with the **field sheet**, from your phone. It appears in your menu as soon as a product is entrusted to you.
+
+1. Open **Field sheet** and go through the screens, one per question: the visit (session, date, visit, call or WhatsApp), the school (name, pole, levels, city), the decision maker (name, function, WhatsApp number, e-mail), then size, need, equipment, influence, attendance at the session, follow-up, and the four mandatory criteria. **Next** stays blocked while a required answer is missing. Your draft is kept on the phone.
+2. The last screen shows the **score out of 10** and the proposed decision. Tap **Send the sheet**. You can also **Copy the summary** to send it by WhatsApp, **Edit the sheet** or start a **New sheet**.
+3. Sending creates or updates the school's lead in your leads, with a contact in the journal. Sending the same sheet again updates it without creating a duplicate. The sheets you sent are in **My sheets**.
+
+What the score means: six notes (size up to 2, need up to 3, equipment 1, influence 1, attendance at the session up to 2, follow-up 1). At **7 or more**, the school is proposed for an invitation; at **5 or 6**, for the waiting list; below that, it is not invited to this session. A single mandatory criterion at "No" (teaching establishment, active, decision maker identified, WhatsApp number verified) is enough not to invite it, whatever the score. The score and the decision are a **proposal**: the sales manager decides the invitations.
+
+If the school is **already followed by another member**, no second lead is created: the sheet is passed on to the sales manager and you see it on sending, without access to the lead.
+
+This version of the sheet works **online**; entering sheets without a network comes next.
+
 ## Proposals
 
 From an ERA or ELEIS lead's sheet, draw up a **proposal**:

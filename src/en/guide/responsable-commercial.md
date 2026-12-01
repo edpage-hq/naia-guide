@@ -20,6 +20,12 @@ In **Leads**, you see and work all leads, for every product.
 
 You can draw up a proposal yourself from a lead. A lead you follow needs no territory approval.
 
+## Sessions
+
+**Sessions** (Commercial menu) lists the presentation sessions by brand (ERA, ELEIS, NEXTBOXX). To create one, **New session**: brand, title, date, time, place and number of seats (25 by default). You can change it at any time (every change is logged), set it to "Held" or "Cancelled", and stop taking field sheets with **Accepts field sheets**.
+
+A session only takes sheets if it is **planned**, **upcoming**, open to sheets and its brand has an assessment grid (ERA today). Each sheet sent by your agents, or by you from **Field sheet**, adds the school to the session's list and creates or updates its lead. If the school is already followed by another agent, the sheet is saved without touching the lead and you are **notified** of the conflict. Invitation decisions, confirmation and attendance come in a later release.
+
 ## Codes and videos
 
 - **Codes**: manually activate the code of an actor whose training is validated, suspend or reactivate it, each time with a reason.

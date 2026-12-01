@@ -68,6 +68,20 @@ Naia surveille ces délais (valeurs par défaut) et vous alerte, ainsi que le re
 
 La liste des pistes signale celles en retard et peut se filtrer sur elles.
 
+## Fiche terrain
+
+Quand une séance de présentation est prévue (par exemple la séance ERA du 30 janvier 2027), vous évaluez chaque école visitée avec la **fiche terrain**, depuis votre téléphone. Elle apparaît dans votre menu dès qu'un produit vous est confié.
+
+1. Ouvrez **Fiche terrain** et suivez les écrans, un par question : la visite (séance, date, visite, appel ou WhatsApp), l'école (nom, pôle, niveaux, ville), le décideur (nom, fonction, numéro WhatsApp, e-mail), puis la taille, le besoin, l'équipement, l'influence, la présence à la séance, le suivi, et les quatre critères obligatoires. **Suivant** reste bloqué tant qu'une réponse demandée manque. Votre brouillon est gardé sur le téléphone.
+2. Le dernier écran montre le **score sur 10** et la décision proposée. Touchez **Envoyer la fiche**. Vous pouvez aussi **Copier le résumé** pour l'envoyer par WhatsApp, **Modifier la fiche** ou commencer une **Nouvelle fiche**.
+3. L'envoi crée ou met à jour la piste de l'école dans vos pistes, avec un contact au journal. Renvoyer la même fiche la met à jour sans créer de doublon. Vos fiches envoyées sont dans **Mes fiches**.
+
+Ce que signifie le score : six notes (taille jusqu'à 2, besoin jusqu'à 3, équipement 1, influence 1, présence à la séance jusqu'à 2, suivi 1). À **7 ou plus**, l'école est proposée pour une invitation ; à **5 ou 6**, pour la liste d'attente ; en dessous, elle n'est pas invitée à cette séance. Un seul critère obligatoire à « Non » (établissement d'enseignement, en activité, décideur identifié, numéro WhatsApp vérifié) suffit pour ne pas l'inviter, quel que soit le score. Le score et la décision sont une **proposition** : c'est le responsable commercial qui décide des invitations.
+
+Si l'école est **déjà suivie par un autre membre**, aucune seconde piste n'est créée : la fiche est transmise au responsable commercial et vous le voyez à l'envoi, sans accès à la piste.
+
+Cette version de la fiche s'utilise **en ligne** ; la saisie sans réseau viendra ensuite.
+
 ## Propositions
 
 Depuis la fiche d'une piste ERA ou ELEIS, établissez une **proposition** :
