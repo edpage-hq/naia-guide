@@ -12,7 +12,7 @@ This guide is for the **approved reseller**: a company established **outside Tog
 
 You work in **My reseller area**. Your menu contains:
 
-- **My reseller area**: your code, your brands and formulas, and where your entry stands;
+- **My reseller area**: your code, your brands and formulas, where your entry stands, your activation orders and your installations;
 - **My documents**: the documents edPage group sends you, to sign or signed.
 
 You see nothing of other resellers, nor of the network's sales agents, referrers or partners. You earn no commission: you buy at the reseller price and sell at the price you set.
@@ -38,8 +38,20 @@ For each brand, three steps are needed before approval. Your area shows where yo
 2. **Pay the entry fee**, due for each country covered: 1,000,000 FCFA for the standard formula, 1,500,000 FCFA for white label (excluding tax). It is collected in one payment at edPage group's Caisse, which sends you a numbered **receipt**;
 3. **Follow and pass the technical training** (offline installation and set-up), validated by edPage group.
 
-When the three steps are done, the Direction or the administrator **approves** you for the brand. Activation orders open afterwards (next step of the roll-out).
+When the three steps are done, the Direction or the administrator **approves** you for the brand. You can then order activations (next section).
 
 ::: warning No order without the three steps
 Without a signed contract, a collected entry fee or a validated training, an order is refused. A brand without a published reseller offer cannot be opened either: Naia shows "[Brand] has no published reseller offer yet".
 :::
+
+## Ordering the activation of an institution
+
+An activation order, or **order form (BCA)**, concerns **one institution only**. In **My reseller area**, section **Activation orders**:
+
+1. **New order**: choose the brand, the **pole** (school, higher education with Structure & admissions, or without), name the institution (name, country, contact) and attach, if needed, your **adaptation quotes** (PDF, Word, Excel or image, 10 MB at most). The price shown is the one of the reseller offer for your formula on the day of the order: it is **kept on the order**, even if the price list changes afterwards. The order starts as a **draft**: you can attach more quotes or cancel it;
+2. **Send for payment**: the form carries a number `BCA-YYYY-NNN`. You pay **the full amount** at edPage group's Caisse (no less, no more): you receive a **receipt** and the order becomes "paid". A paid order can no longer be cancelled;
+3. **Activation**: edPage group activates the order **within 5 working days** of the payment. Naia then creates a unique **licence key**, shown on the order and in your **installations**, and the institution is entered in the register of installations with its date of entry into service.
+
+Each installation shows its key, version, date of entry into service and the state of its maintenance: **included the first year**, then at your charge every year (next step of the roll-out). When the institution's server declares its key, Naia keeps its fingerprint; the **same key used on two servers** raises an alert at edPage group.
+
+To order, the brand must be open for you (see above): otherwise the order button does not appear and your area gives the reason. A sale you make earns nobody a commission.

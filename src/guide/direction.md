@@ -87,6 +87,8 @@ Depuis **Suppléance**, déléguez vos décisions à un compte interne pendant v
 
 Le code d'un revendeur n'est visible que sur sa fiche : il n'apparaît pas dans la liste des codes. Une vente faite par un revendeur ne donne **aucune commission** ni remise à personne.
 
+**Commandes d'activation.** Sur la fiche du revendeur, **Commandes d'activation** liste ses bons de commande (BCA) ; vous pouvez en créer, envoyer pour paiement, annuler (avant paiement) et, une fois la commande **payée** à la Caisse (montant complet), **Activer et créer la clé** : Naia crée la clé de licence et inscrit l'établissement au registre **Commercial > Installations** (maintenance incluse un an). L'activation est attendue sous 5 jours ouvrés (réglage dans **Paramètres > Revendeurs**) : au-delà, vous et l'administrateur êtes alertés. Une alerte vous prévient aussi quand une même clé est déclarée par un second serveur ; la première empreinte reste.
+
 Les prix revendeur se tiennent dans **Administration > Barèmes revendeurs** : un changement crée une nouvelle ligne datée, l'ancienne est close à cette date et reste visible.
 
 ## Séries de documents

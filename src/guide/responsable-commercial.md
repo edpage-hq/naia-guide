@@ -43,7 +43,7 @@ La séance ne change jamais le statut d'une piste : la démo, le devis et la sig
 
 ## Revendeurs
 
-**Réseau > Revendeurs** (menu Commercial) se lit : la liste des revendeurs agréés hors du Togo et leur fiche (marques, formules, état de l'entrée). La création, le contrat, l'agrément et les barèmes sont tenus par l'administrateur et la Direction. Le code `EDR-` d'un revendeur n'est jamais dans la liste des **Codes**, et une vente d'un revendeur ne donne aucune commission à un commercial, un apporteur ou un partenaire d'influence, même si l'établissement leur était rattaché.
+**Réseau > Revendeurs** (menu Commercial) se lit : la liste des revendeurs agréés hors du Togo et leur fiche (marques, formules, état de l'entrée). La création, le contrat, l'agrément et les barèmes sont tenus par l'administrateur et la Direction. Le registre **Installations** (même menu) liste les établissements équipés par les revendeurs, sans leurs clés de licence. Le code `EDR-` d'un revendeur n'est jamais dans la liste des **Codes**, et une vente d'un revendeur ne donne aucune commission à un commercial, un apporteur ou un partenaire d'influence, même si l'établissement leur était rattaché.
 
 ## Remises à valider
 

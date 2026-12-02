@@ -12,7 +12,7 @@ Ce guide concerne le **revendeur agréé** : une entreprise établie **hors du T
 
 Vous travaillez dans **Mon espace revendeur**. Votre menu contient :
 
-- **Mon espace revendeur** : votre code, vos marques et formules, et l'état de votre entrée ;
+- **Mon espace revendeur** : votre code, vos marques et formules, l'état de votre entrée, vos commandes d'activation et vos installations ;
 - **Mes documents** : les documents qu'edPage group vous adresse, à signer ou signés.
 
 Vous ne voyez rien des autres revendeurs, ni des commerciaux, apporteurs ou partenaires du réseau. Vous ne touchez aucune commission : vous achetez au prix revendeur et vous vendez au prix que vous fixez.
@@ -38,8 +38,20 @@ Pour chaque marque, trois étapes sont nécessaires avant l'agrément. Votre esp
 2. **Payer le droit d'entrée**, dû pour chaque pays couvert : 1 000 000 FCFA en formule standard, 1 500 000 FCFA en marque blanche (hors taxes). Il est encaissé en une fois à la Caisse d'edPage group, qui vous envoie un **reçu** numéroté ;
 3. **Suivre et réussir la formation technique** (installation hors ligne et paramétrage), validée par edPage group.
 
-Quand les trois étapes sont faites, la Direction ou l'administrateur vous **agrée** pour la marque. Les commandes d'activation s'ouvrent ensuite (étape suivante du déploiement).
+Quand les trois étapes sont faites, la Direction ou l'administrateur vous **agrée** pour la marque. Vous pouvez ensuite commander des activations (section suivante).
 
 ::: warning Aucune commande sans les trois étapes
 Sans contrat signé, sans droit d'entrée encaissé ou sans formation validée, une commande est refusée. Une marque sans offre revendeur publiée ne peut pas non plus être ouverte : Naia affiche « [Marque] n'a pas encore d'offre revendeur publiée ».
 :::
+
+## Commander l'activation d'un établissement
+
+Une commande d'activation, ou **bon de commande (BCA)**, concerne **un seul établissement**. Dans **Mon espace revendeur**, section **Commandes d'activation** :
+
+1. **Nouvelle commande** : choisissez la marque, le **pôle** (scolaire, supérieur avec Structure & admissions, ou supérieur sans), nommez l'établissement (nom, pays, contact) et joignez, si besoin, vos **devis d'adaptation** (PDF, Word, Excel ou image, 10 Mo au plus). Le prix affiché est celui de l'offre revendeur de votre formule le jour de la commande : il est **gardé sur la commande**, même si le barème change ensuite. La commande est d'abord un **brouillon** : vous pouvez joindre d'autres devis ou l'annuler ;
+2. **Envoyer pour paiement** : le bon porte un numéro `BCA-AAAA-NNN`. Vous réglez **le montant complet** à la Caisse d'edPage group (ni moins, ni plus) : vous recevez un **reçu** et la commande passe à « payée ». Une commande payée ne s'annule plus ;
+3. **Activation** : edPage group active la commande **sous 5 jours ouvrés** après le paiement. Naia crée alors une **clé de licence** unique, visible sur la commande et dans vos **installations**, et l'établissement est inscrit au registre des installations avec sa date de mise en service.
+
+Chaque installation affiche sa clé, sa version, sa date de mise en service et l'état de sa maintenance : **incluse la première année**, puis à votre charge chaque année (étape suivante du déploiement). Quand le serveur de l'établissement déclare sa clé, Naia en retient l'empreinte ; une **même clé utilisée sur deux serveurs** déclenche une alerte chez edPage group.
+
+Pour pouvoir commander, il faut que la marque soit ouverte pour vous (voir ci-dessus) : sinon le bouton de commande n'apparaît pas et votre espace en donne la raison. Une vente que vous faites ne donne aucune commission à personne.

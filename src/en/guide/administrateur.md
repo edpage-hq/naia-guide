@@ -61,7 +61,7 @@ You see and work all **Leads**, assign them with a reason, manage **Codes** (act
 
 ## Approved resellers
 
-You keep **Network > Resellers** and **Administration > Reseller price lists** like the Direction (see [the Management guide](./direction.md#approved-resellers)): creating a reseller (outside Togo), authorizing a brand, sending contract RV-02, approving. You also validate the reseller's **technical training** on its file. The "Approved reseller" role cannot be given from **Users**: it only exists by creating a reseller.
+You keep **Network > Resellers** and **Administration > Reseller price lists** like the Direction (see [the Management guide](./direction.md#approved-resellers)): creating a reseller (outside Togo), authorizing a brand, sending contract RV-02, approving. You also validate the reseller's **technical training** on its file. You also activate the **paid activation orders** (reseller's file, **Activate and create the key**), follow the **Commercial > Installations** register and receive the alerts for late activations and for a key on two servers. The "Approved reseller" role cannot be given from **Users**: it only exists by creating a reseller.
 
 ## Pole submissions
 

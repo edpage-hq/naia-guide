@@ -61,7 +61,7 @@ Vous voyez et travaillez toutes les **Pistes**, attribuez-les avec un motif, gé
 
 ## Revendeurs agréés
 
-Vous tenez **Réseau > Revendeurs** et **Administration > Barèmes revendeurs** comme la Direction (voir [le guide de la Direction](./direction.md#revendeurs-agréés)) : création d'un revendeur (hors Togo), autorisation d'une marque, envoi du contrat RV-02, agrément. Vous validez aussi la **formation technique** du revendeur sur sa fiche. Le rôle « Revendeur agréé » ne se donne pas depuis **Utilisateurs** : il n'existe que par la création d'un revendeur.
+Vous tenez **Réseau > Revendeurs** et **Administration > Barèmes revendeurs** comme la Direction (voir [le guide de la Direction](./direction.md#revendeurs-agréés)) : création d'un revendeur (hors Togo), autorisation d'une marque, envoi du contrat RV-02, agrément. Vous validez aussi la **formation technique** du revendeur sur sa fiche. Vous activez aussi les **commandes d'activation payées** (fiche du revendeur, **Activer et créer la clé**), suivez le registre **Commercial > Installations** et recevez les alertes d'activation en retard et de clé sur deux serveurs. Le rôle « Revendeur agréé » ne se donne pas depuis **Utilisateurs** : il n'existe que par la création d'un revendeur.
 
 ## Soumissions des pôles
 
