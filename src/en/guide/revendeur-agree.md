@@ -56,4 +56,12 @@ Each installation shows its key, version, date of entry into service and the sta
 
 To order, the brand must be open for you (see above): otherwise the order button does not appear and your area gives the reason. A sale you make earns nobody a commission.
 
-**Institution already followed.** You cannot order for an institution that a member of the network already follows for the same product (open lead, declared less than a year ago and not released after 60 days without contact): the order is refused with a message. The first declarant keeps the institution; you can order once its lead is released or closed.
+**Institution already followed.** You cannot order for an institution that a lead of a member or of another reseller already follows for the same product (open lead, declared less than a year ago and not released after 60 days without contact): the order is refused with a message. Your **own** lead does not block you. The first declarant keeps the institution; you can order once the other lead is released or closed.
+
+## Declaring your leads
+
+**My leads** (menu of your space) lists the institutions you declared. **Declare a lead**: choose the product, enter the contact and the institution, then your next action if you wish. You are only offered the products of the brands you are approved for.
+
+- **Same registry as the members of the network.** The first declarant keeps the institution for the product. If another lead (a contractor's or another reseller's) already follows it, your declaration is refused with a message: there is no request to take part for a reseller, who earns no commission. Conversely, a contractor cannot declare an institution you follow: they get "already followed by an approved reseller", with neither your code nor your name.
+- **Following the lead.** On its page, **Add a contact** records each exchange and **Next action** keeps your reminder. With no contact recorded for **60 days**, the lead is released and another member may declare the institution; the page shows the expected date. You only see your own leads.
+- **Your code stays private.** The lead is tied to your reseller code, which proves your declaration; it is shown neither to contractors nor to managers. Their list of leads only says "Approved reseller" and your company name.

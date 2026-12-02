@@ -56,4 +56,12 @@ Chaque installation affiche sa clé, sa version, sa date de mise en service et l
 
 Pour pouvoir commander, il faut que la marque soit ouverte pour vous (voir ci-dessus) : sinon le bouton de commande n'apparaît pas et votre espace en donne la raison. Une vente que vous faites ne donne aucune commission à personne.
 
-**Établissement déjà suivi.** Vous ne pouvez pas commander pour un établissement qu'un membre du réseau suit déjà pour le même produit (piste ouverte, déclarée il y a moins d'un an et pas libérée après 60 jours sans contact) : le bon est refusé avec un message. Le premier déclarant garde l'établissement ; vous pourrez commander quand sa piste sera libérée ou close.
+**Établissement déjà suivi.** Vous ne pouvez pas commander pour un établissement qu'une piste d'un membre ou d'un autre revendeur suit déjà pour le même produit (piste ouverte, déclarée il y a moins d'un an et pas libérée après 60 jours sans contact) : le bon est refusé avec un message. Votre **propre** piste ne vous bloque pas. Le premier déclarant garde l'établissement ; vous pourrez commander quand l'autre piste sera libérée ou close.
+
+## Déclarer vos pistes
+
+**Mes pistes** (menu de votre espace) liste les établissements que vous avez déclarés. **Déclarer une piste** : choisissez le produit, saisissez le contact et l'établissement, puis éventuellement votre prochaine action. Vous ne proposez que les produits des marques pour lesquelles vous êtes agréé.
+
+- **Même registre que les membres du réseau.** Le premier déclarant garde l'établissement pour le produit. Si une autre piste (d'un commercial ou d'un autre revendeur) le suit déjà, votre déclaration est refusée et un message vous l'indique : il n'y a pas de demande de participation pour un revendeur, qui ne perçoit pas de commission. Inversement, un commercial ne peut pas déclarer un établissement que vous suivez : il reçoit « déjà suivi par un revendeur agréé », sans votre code ni votre nom.
+- **Suivre la piste.** Sur sa fiche, **Ajouter un contact** enregistre chaque échange et **Prochaine action** garde votre rappel. Sans contact enregistré pendant **60 jours**, la piste est libérée et un autre membre peut déclarer l'établissement ; la fiche affiche la date prévue. Vous ne voyez que vos pistes.
+- **Votre code reste privé.** La piste est rattachée à votre code revendeur, qui prouve votre déclaration ; il ne s'affiche ni aux commerciaux ni aux responsables. Leur liste de pistes indique seulement « Revendeur agréé » et votre raison sociale.
