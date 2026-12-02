@@ -55,3 +55,5 @@ An activation order, or **order form (BCA)**, concerns **one institution only**.
 Each installation shows its key, version, date of entry into service and the state of its maintenance: **included the first year**, then at your charge every year (next step of the roll-out). When the institution's server declares its key, Naia keeps its fingerprint; the **same key used on two servers** raises an alert at edPage group.
 
 To order, the brand must be open for you (see above): otherwise the order button does not appear and your area gives the reason. A sale you make earns nobody a commission.
+
+**Institution already followed.** You cannot order for an institution that a member of the network already follows for the same product (open lead, declared less than a year ago and not released after 60 days without contact): the order is refused with a message. The first declarant keeps the institution; you can order once its lead is released or closed.

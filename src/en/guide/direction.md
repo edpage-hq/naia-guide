@@ -87,6 +87,8 @@ From **Delegation**, delegate your decisions to an internal account during your 
 
 A reseller's code is only visible on its file: it does not appear in the list of codes. A sale made by a reseller earns **no commission** or discount for anyone.
 
+**First declarant.** A reseller cannot order for an institution that a member's protected lead follows (same register, same rules). A lead protects its institution while it is open and held, for **`commercial.lead_protection_days`** days at most (365 by default, set in **Settings > Commercial**) after its declaration.
+
 **Activation orders.** On the reseller's file, **Activation orders** lists its order forms (BCA); you can create them, send them for payment, cancel them (before payment) and, once the order is **paid** at the Caisse (full amount), **Activate and create the key**: Naia creates the licence key and enters the institution in the **Commercial > Installations** register (maintenance included for one year). Activation is expected within 5 working days (setting in **Settings > Resellers**): beyond it, you and the administrator are alerted. An alert also warns you when the same key is declared by a second server; the first fingerprint stays.
 
 Reseller prices are kept in **Administration > Reseller price lists**: a change creates a new dated line, the old one is closed on that date and stays visible.

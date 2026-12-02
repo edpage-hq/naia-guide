@@ -52,6 +52,7 @@ Une piste suit un client sur un produit. Chaque produit a ses étapes :
 « Perdu » ferme une piste, avec sa raison ; une piste perdue peut se rouvrir.
 
 - **Créer une piste** : pour vos prospects directs, sur vos produits. Naia vous signale, à titre d'information, un client existant de même nom, téléphone ou e-mail. Indiquez le pays du client (Togo par défaut).
+- **Premier déclarant** : pour un établissement et un produit, le **premier code enregistré** garde la piste, au plus un an après sa déclaration et tant qu'elle n'est pas libérée (60 jours sans contact). Si l'établissement est déjà suivi par un autre membre pour ce produit, Naia refuse la nouvelle piste et vous propose **Demander à participer** : le responsable commercial accepte ou refuse. Participer ne change ni le titulaire de la piste ni les commissions, qui suivent le code. Les revendeurs agréés suivent la même règle.
 - **Fiche de suivi** : qualification, découverte, démonstration, objections et prochaine action. Changez l'étape depuis l'en-tête de la fiche.
 - **Journal des contacts** : enregistrez chaque appel, message, e-mail, rendez-vous ou visite. Un contact ne se modifie ni ne se supprime.
 - **Démo** : une démo dure 60 jours à partir du passage à « démo faite ». La fiche montre sa date de fin, et vous êtes prévenu 7 jours avant.

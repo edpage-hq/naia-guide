@@ -16,6 +16,7 @@ Dans **Pistes**, vous voyez et travaillez toutes les pistes, de tous les produit
 - **Pistes rattachées à un apporteur ou à un partenaire d'influence** : elles ne vont jamais à un commercial indépendant. Elles restent dans votre vivier : c'est edPage group qui vend, et la commission va au titulaire du code.
 - **Pistes qui vous reviennent** : une piste ouverte sans contact pendant 60 jours, et les pistes d'un commercial dont le produit est retiré ou le contrat terminé.
 - **Délais** : vous êtes alerté de chaque délai dépassé par un commercial (premier contact, proposition, relance). La liste se filtre sur les pistes en retard.
+- **Demandes de participation** : quand un membre déclare un établissement déjà suivi pour le même produit, il peut demander à participer ; vous êtes prévenu (à défaut la Direction). Sur la fiche de la piste, section **Participants**, **Accepter** ou **Refuser** (une seule fois, tracé). Le premier déclarant reste titulaire : ni le code ni les commissions ne changent.
 
 Vous pouvez établir vous-même une proposition depuis une piste. Une piste que vous suivez n'attend aucun accord de territoire.
 

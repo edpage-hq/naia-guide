@@ -16,6 +16,7 @@ In **Leads**, you see and work all leads, for every product.
 - **Leads linked to a referrer or influence partner**: they never go to an independent sales agent. They stay in your pool: edPage group sells, and the commission goes to the code's holder.
 - **Notify a member**: on the contract page, the **Documents** section lists the member's documents and their status. **Notify** prepares a draft (trial review, notice, formal notice, immediate termination, product or country withdrawal, suspension of an influence partner's code) from a signed document; the Direction sends it. It has no automatic effect on the contract.
 - **Leads that come back to you**: an open lead with no contact for 60 days, and the leads of a sales agent whose product is withdrawn or whose contract has ended.
+- **Requests to take part**: when a member declares an institution already followed for the same product, they may ask to take part; you are told (the Direction if none is designated). On the lead's page, **Participants** section, **Accept** or **Refuse** (once, traced). The first declarant stays the holder: neither the code nor the commissions change.
 - **Deadlines**: you're alerted of each deadline passed by a sales agent (first contact, proposal, follow-up). The list can be filtered on overdue leads.
 
 You can draw up a proposal yourself from a lead. A lead you follow needs no territory approval.
