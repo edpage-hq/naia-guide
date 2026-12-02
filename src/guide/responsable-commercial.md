@@ -49,7 +49,7 @@ La séance ne change jamais le statut d'une piste : la démo, le devis et la sig
 
 ## Demandes des sites des marques
 
-Une demande de devis ou de contact envoyée depuis le site d'une marque devient une piste (source « Demande du site d'une marque »), attribuée au représentant que le visiteur a choisi ; sans choix, elle reste **non attribuée** et vous l'attribuez comme les autres. Une candidature envoyée depuis un site arrive dans **Candidatures** avec le rôle demandé. Pour un revendeur, le bouton « Créer un revendeur » ouvre Réseau > Revendeurs ; vous pouvez aussi la décliner.
+Une demande de devis ou de contact envoyée depuis le site d'une marque devient une piste (source « Demande du site d'une marque »), attribuée au représentant que le visiteur a choisi ; sans choix, elle reste **non attribuée** et vous l'attribuez comme les autres. Une candidature envoyée depuis un site arrive dans **Candidatures** avec le rôle demandé. Pour un revendeur, le bouton « Créer un revendeur » ouvre Réseau > Revendeurs ; la candidature passe à « Revendeur créé » avec un lien vers la fiche ; vous pouvez aussi la décliner.
 
 ## Remises à valider
 

@@ -129,7 +129,7 @@ You can be shown on a brand's website (the "Find a representative" page) under t
 
 This needs your written agreement: in **Settings > Profile**, section "Publication on the brands' websites", enter the phone number to publish, tick the box and choose "Give my agreement". The date and the version of the text are kept. You can **withdraw your agreement** in the same place: you are then no longer published. Without it, you are not published at all. You only appear for the brands whose product is entrusted to you, while your code is active.
 
-A visitor of the site can choose you: their quotation or contact request then arrives in your leads.
+A visitor of the site can choose you: their quotation or contact request then arrives in your leads, and **your code is tied to that customer as if they had entered it** (so your commission), unless they already have a code: the first code stays final.
 
 ## Commissions
 

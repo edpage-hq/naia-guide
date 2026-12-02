@@ -129,7 +129,7 @@ Vous pouvez être présenté sur le site d'une marque (page « Trouver un repré
 
 Cela demande votre accord écrit : dans **Paramètres > Profil**, section « Publication sur les sites des marques », saisissez le téléphone à publier, cochez la case puis « Donner mon accord ». La date et la version du texte sont conservées. Vous pouvez **retirer votre accord** au même endroit : vous n'êtes alors plus publié. Sans accord, vous n'êtes pas publié du tout. Vous n'apparaissez que pour les marques dont le produit vous est confié, tant que votre code est actif.
 
-Un visiteur du site peut vous choisir : sa demande de devis ou de contact arrive alors dans vos pistes.
+Un visiteur du site peut vous choisir : sa demande de devis ou de contact arrive alors dans vos pistes, et **votre code est rattaché à ce client comme s'il l'avait saisi** (donc votre commission), sauf s'il a déjà un code : le premier code reste définitif.
 
 ## Commissions
 

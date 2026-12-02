@@ -50,7 +50,7 @@ A session never changes a lead's status: the demo, the quote and the signature f
 
 ## Requests from the brands' websites
 
-A quotation or contact request sent from a brand's website becomes a lead (source "Brand website request"), attributed to the representative the visitor chose; with no choice it stays **unassigned** and you assign it like the others. An application sent from a website arrives in **Applications** with the role asked for. For a reseller, "Create a reseller" opens Network > Resellers; you can also decline it.
+A quotation or contact request sent from a brand's website becomes a lead (source "Brand website request"), attributed to the representative the visitor chose; with no choice it stays **unassigned** and you assign it like the others. An application sent from a website arrives in **Applications** with the role asked for. For a reseller, "Create a reseller" opens Network > Resellers; the application moves to "Reseller created" with a link to the file; you can also decline it.
 
 ## Discounts to decide
 
