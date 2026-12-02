@@ -54,6 +54,20 @@ Une commande d'activation, ou **bon de commande (BCA)**, concerne **un seul éta
 
 Chaque installation affiche sa clé, sa version, sa date de mise en service et l'état de sa maintenance : **incluse la première année**, puis à votre charge chaque année (étape suivante du déploiement). Quand le serveur de l'établissement déclare sa clé, Naia en retient l'empreinte ; une **même clé utilisée sur deux serveurs** déclenche une alerte chez edPage group.
 
+## Maintenance annuelle
+
+À la date d'échéance de chaque installation (un an après sa mise en service, puis chaque année), Naia crée une **échéance de maintenance** à votre nom, au prix du barème en vigueur ce jour-là pour votre formule et le pôle de l'établissement. Elle figure dans **Échéancier de maintenance** de votre espace. Naia ne vous écrit qu'à vous : jamais à l'établissement.
+
+- **Relances** : vous êtes prévenu **30 jours** puis **7 jours** avant l'échéance.
+- **Paiement** : à la Caisse, en une fois et pour le montant exact, avec un reçu. La prochaine échéance tombe alors un an plus tard.
+- **Coupure** : si l'échéance reste impayée **15 jours** après sa date, la maintenance de l'établissement est coupée (mises à jour, synchronisation, alertes, support de niveau 2). L'établissement garde sa version installée. Le paiement la rétablit aussitôt.
+
+## Votre volume et votre exclusivité
+
+Votre espace affiche, pour chaque marque, les **activations payées sur 12 mois**, par pôle. En **marque blanche**, un volume inférieur à **5** à la date anniversaire de votre agrément est signalé à la Direction, qui peut vous repasser en formule **standard pour vos nouvelles ventes** ; vos établissements déjà activés gardent leur marque.
+
+Une **exclusivité** (avenant RV-03, numéro `AEX-AAAA-NNN`) vous réserve un pays, une marque et des pôles : vous la signez dans Naia. Elle s'obtient par un objectif (10 activations payées sur 12 mois en standard, 15 en marque blanche, renouvelé chaque année) ou par un achat d'avance (3 ou 5). Pendant l'exclusivité, edPage ne crée aucun commercial ni apporteur pour ce périmètre ; l'autre pôle reste ouvert. Si l'objectif n'est pas atteint au terme, la Direction peut lever l'exclusivité.
+
 Pour pouvoir commander, il faut que la marque soit ouverte pour vous (voir ci-dessus) : sinon le bouton de commande n'apparaît pas et votre espace en donne la raison. Une vente que vous faites ne donne aucune commission à personne.
 
 **Établissement déjà suivi.** Vous ne pouvez pas commander pour un établissement qu'une piste d'un membre ou d'un autre revendeur suit déjà pour le même produit (piste ouverte, déclarée il y a moins d'un an et pas libérée après 60 jours sans contact) : le bon est refusé avec un message. Votre **propre** piste ne vous bloque pas. Le premier déclarant garde l'établissement ; vous pourrez commander quand l'autre piste sera libérée ou close.

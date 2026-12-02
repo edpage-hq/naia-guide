@@ -54,6 +54,20 @@ An activation order, or **order form (BCA)**, concerns **one institution only**.
 
 Each installation shows its key, version, date of entry into service and the state of its maintenance: **included the first year**, then at your charge every year (next step of the roll-out). When the institution's server declares its key, Naia keeps its fingerprint; the **same key used on two servers** raises an alert at edPage group.
 
+## Yearly maintenance
+
+On the due date of each installation (one year after it went into service, then every year), Naia creates a **maintenance due** in your name, at the price list in force that day for your formula and the institution's pole. It appears in **Maintenance schedule** in your area. Naia writes to you only: never to the institution.
+
+- **Reminders**: you are told **30 days** then **7 days** before the due date.
+- **Payment**: at the Caisse, in one payment and for the exact amount, with a receipt. The next due then falls a year later.
+- **Cut-off**: if the due stays unpaid **15 days** after its date, the institution's maintenance is cut off (updates, synchronisation, alerts, level-2 support). The institution keeps its installed version. The payment restores it at once.
+
+## Your volume and your exclusivity
+
+Your area shows, for each brand, the **activations paid over 12 months**, by pole. In **white label**, a volume under **5** on the anniversary of your approval is reported to the Direction, which may move you back to the **standard** formula **for your new sales**; institutions already activated keep their brand.
+
+An **exclusivity** (amendment RV-03, number `AEX-YYYY-NNN`) reserves a country, a brand and some poles for you: you sign it in Naia. It is obtained by an objective (10 activations paid over 12 months in standard, 15 in white label, renewed every year) or by a prepaid purchase (3 or 5). During the exclusivity, edPage creates no commercial or referrer for that perimeter; the other pole stays open. If the objective is missed at the term, the Direction may lift the exclusivity.
+
 To order, the brand must be open for you (see above): otherwise the order button does not appear and your area gives the reason. A sale you make earns nobody a commission.
 
 **Institution already followed.** You cannot order for an institution that a lead of a member or of another reseller already follows for the same product (open lead, declared less than a year ago and not released after 60 days without contact): the order is refused with a message. Your **own** lead does not block you. The first declarant keeps the institution; you can order once the other lead is released or closed.

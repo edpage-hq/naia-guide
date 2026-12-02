@@ -22,7 +22,7 @@ Vous ne voyez que vos propres pistes. Toute autre page vous ramène à votre esp
 
 ## Rejoindre le réseau
 
-1. Déposez votre candidature depuis le lien **Déposer une candidature** de la page de connexion (« Envie de rejoindre le réseau edPage ? »), en choisissant « Commercial indépendant ».
+1. Déposez votre candidature depuis le lien **Déposer une candidature** de la page de connexion (« Envie de rejoindre le réseau edPage ? »), en choisissant « Commercial indépendant ». L'équipe commerciale la valide en fixant vos produits, votre pays et vos **pôles visés** ; si un revendeur agréé détient l'exclusivité de ce pays, de cette marque et de ces pôles, la candidature ne peut pas être validée pour eux.
 2. Si elle est acceptée, vous recevez par e-mail un lien personnel, valable 7 jours. Vous y vérifiez votre adresse par un code, lisez votre contrat jusqu'en bas, saisissez vos informations (vous devez avoir au moins 18 ans) et signez avec un second code. Vous pouvez y changer le nom de votre code.
 3. Une fois le contrat contre-signé par edPage group, vous créez votre compte. Votre code existe mais il est **inactif**, et aucun produit n'est encore ouvert.
 4. Suivez vos formations depuis **Ma formation** et réussissez leur quiz (80 % de bonnes réponses), dans les **10 jours** qui suivent la création de votre compte. Votre code devient alors actif et vos produits s'ouvrent.

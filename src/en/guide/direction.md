@@ -93,6 +93,11 @@ A reseller's code is only visible on its file: it does not appear in the list of
 
 Reseller prices are kept in **Administration > Reseller price lists**: a change creates a new dated line, the old one is closed on that date and stays visible.
 
+**Maintenance, volume and exclusivity.** The reseller's file shows the **maintenance schedule** (due date, amount, paid or cut off), the **volume over 12 months** by pole and its **exclusivities**. Maintenance is billed to the reseller every year from the 2nd; unpaid 15 days after the due date, it is cut off and resumes when collected (delays in **Settings > Resellers**).
+
+- **White label under the minimum**: on the anniversary of the approval, if the reseller has fewer than 5 activations paid over 12 months, you are alerted. **Move to standard for new sales** is a decision reserved for you; existing installations keep their brand.
+- **Exclusivity**: **Record an exclusivity** (country, brand, poles, "objective" or "prepaid purchase" route, dates) sends the reseller amendment RV-03 (`AEX-YYYY-NNN`, "draft" version), which takes effect once signed. At its term, a reached objective renews it for a year; otherwise you are alerted and **Lift the exclusivity** is yours. During an exclusivity, validating an application or creating a commercial or a referrer is refused for that country, brand and poles; the other pole stays open and influence partners are not concerned.
+
 ## Document series
 
 The **Series** register (Administration > Series, read-only) lists the group's document series and number prefixes, with their confidentiality level (public, client, internal or restricted) and the next number of the year.

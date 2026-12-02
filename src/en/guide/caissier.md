@@ -23,6 +23,7 @@ From a cash desk's page, **Collect** a payment: amount, method, date, reference 
 - an open project invoice: it switches to "paid" once settled. A payment never exceeds what's left to pay;
 - a sent proposal;
 - a **reseller's entry fee** (purpose "Reseller entry fee", then the reseller's brand): it is paid in one payment, in full, at the amount of the price list in force for its formula, and ticks the matching step of its approval;
+- a **reseller's maintenance due** (purpose "Reseller maintenance", then the institution and its date): it is paid in one payment and for the **exact amount**; the payment restores the maintenance if it was cut off;
 - a **reseller's activation order** (purpose "Activation order", then the `BCA-…` form sent for payment): it is paid in one payment and for the **exact amount** of the form; the receipt turns the order to "paid" and starts the 5-working-day activation delay;
 - another income (licence, subscription, maintenance, hosting, services, NEXTBOXX instalment, SEDVER order…), with the payer's name.
 
