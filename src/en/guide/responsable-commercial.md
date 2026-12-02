@@ -44,7 +44,7 @@ A session never changes a lead's status: the demo, the quote and the signature f
 
 ## Resellers
 
-**Network > Resellers** (Sales menu) is read-only for you: the list of approved resellers outside Togo and their file (brands, formulas, where the entry stands). Creating them, the contract, the approval and the price lists are kept by the administrator and the Direction. A reseller's `EDR-` code is never in the **Codes** list, and a reseller's sale earns no commission for a sales agent, a referrer or an influence partner, even if the school was attached to them.
+**Network > Resellers** (Sales menu) is read-only for you: the list of approved resellers outside Togo and their file (brands, formulas, where the entry stands). Creating them, the contract, the approval and the price lists are kept by the administrator and the Direction. The **Installations** register (same menu) lists the institutions equipped by the resellers, without their licence keys. A reseller's `EDR-` code is never in the **Codes** list, and a reseller's sale earns no commission for a sales agent, a referrer or an influence partner, even if the school was attached to them.
 
 ## Discounts to decide
 
