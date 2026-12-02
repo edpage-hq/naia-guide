@@ -23,6 +23,7 @@ Depuis la fiche d'une caisse, **Encaisser** un paiement : montant, mode, date, r
 - une facture de projet ouverte : elle passe « payée » une fois soldée. Un paiement ne dépasse jamais ce qui reste dû ;
 - une proposition envoyée ;
 - le **droit d'entrée d'un revendeur** (objet « Droit d'entrée revendeur », puis la marque du revendeur) : il se paie en une fois et en entier, au montant du barème en vigueur pour sa formule, et coche l'étape correspondante de son agrément ;
+- l'**échéance de maintenance d'un revendeur** (objet « Maintenance du revendeur », puis l'établissement et sa date) : elle se paie en une fois et pour le **montant exact** ; l'encaissement rétablit la maintenance si elle était coupée ;
 - la **commande d'activation d'un revendeur** (objet « Commande d'activation », puis le bon `BCA-…` envoyé pour paiement) : elle se paie en une fois et **pour le montant exact** du bon ; le reçu passe la commande à « payée » et lance le délai d'activation de 5 jours ouvrés ;
 - une autre recette (licence, abonnement, maintenance, hébergement, services, tranche NEXTBOXX, commande SEDVER…), avec le nom du payeur.
 

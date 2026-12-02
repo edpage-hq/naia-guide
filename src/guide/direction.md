@@ -93,6 +93,11 @@ Le code d'un revendeur n'est visible que sur sa fiche : il n'apparaît pas dans 
 
 Les prix revendeur se tiennent dans **Administration > Barèmes revendeurs** : un changement crée une nouvelle ligne datée, l'ancienne est close à cette date et reste visible.
 
+**Maintenance, volume et exclusivité.** La fiche du revendeur montre l'**échéancier de maintenance** (échéance, montant, payée ou coupée), le **volume sur 12 mois** par pôle et ses **exclusivités**. La maintenance est facturée au revendeur chaque année à partir de la 2e ; impayée 15 jours après l'échéance, elle est coupée et reprend à l'encaissement (délais dans **Paramètres > Revendeurs**).
+
+- **Marque blanche sous le minimum** : à la date anniversaire de l'agrément, si le revendeur a moins de 5 activations payées sur 12 mois, vous êtes alerté. **Passer en standard pour les nouvelles ventes** est une décision qui vous est réservée ; les installations existantes gardent leur marque.
+- **Exclusivité** : **Enregistrer une exclusivité** (pays, marque, pôles, voie « objectif » ou « achat d'avance », dates) envoie au revendeur l'avenant RV-03 (`AEX-AAAA-NNN`, version « projet »), qui vaut dès sa signature. À son terme, l'objectif atteint la renouvelle d'un an ; sinon vous êtes alerté et **Lever l'exclusivité** vous revient. Pendant une exclusivité, la validation d'une candidature ou la création d'un commercial ou d'un apporteur est refusée pour ce pays, cette marque et ces pôles ; l'autre pôle reste ouvert et les partenaires d'influence ne sont pas concernés.
+
 ## Séries de documents
 
 Le registre **Séries** (Administration > Séries, en lecture seule) liste les séries de documents et les préfixes de numéros du groupe, avec leur niveau de confidentialité (public, client, interne ou restreint) et le prochain numéro de l'année.

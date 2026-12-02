@@ -22,7 +22,7 @@ You only see your own leads. Any other page takes you back to your space.
 
 ## Joining the network
 
-1. Apply from the **Apply** link on the sign-in page ("Want to join the edPage network?"), choosing "Independent sales agent".
+1. Apply from the **Apply** link on the sign-in page ("Want to join the edPage network?"), choosing "Independent sales agent". The sales team validates it by setting your products, your country and your **target poles**; if an approved reseller holds the exclusivity for that country, brand and poles, the application cannot be validated for them.
 2. If your application is accepted, you receive a personal link by e-mail, valid for 7 days. There you confirm your address with a code, read your contract to the end, enter your details (you must be at least 18) and sign with a second code. You can change your code's name there.
 3. Once edPage group has countersigned the contract, you create your account. Your code exists but it's **not active**, and no product is open yet.
 4. Take your trainings from **My training** and pass their quiz (80% correct answers), within **10 days** of your account's creation. Your code then becomes active and your products open.
