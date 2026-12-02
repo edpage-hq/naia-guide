@@ -32,6 +32,10 @@ La validation a des effets ailleurs dans Naia :
 - un commercial indépendant hors Togo ne peut déclarer une installation hors ligne qu'après avoir validé un cours marqué **Habilitation : installation hors ligne** (réglage du cours) ;
 - un partenaire ne peut rejoindre un premier projet qu'après avoir validé une formation « Partenaires et experts ».
 
+## Formation technique des revendeurs
+
+Sur la fiche d'un revendeur agréé (**Réseau > Revendeurs**), vous validez, pour chaque marque, la **formation technique** (installation hors ligne et paramétrage, CI-07) : un bouton **Valider la formation** la date et la met au journal d'audit. C'est la troisième étape de l'agrément, avec le contrat signé et le droit d'entrée encaissé.
+
 ## Nouvelle version d'une formation
 
 Quand un produit change beaucoup, passez la formation à une nouvelle version : ceux qui l'avaient validée sont réinscrits.

@@ -90,6 +90,7 @@ function sidebarGuide(): SidebarItemType[] {
         { text: 'Commercial indépendant', link: 'commercial-independant' },
         { text: "Apporteur d'affaires", link: 'apporteur-affaires' },
         { text: "Partenaire d'influence", link: 'partenaire-influence' },
+        { text: 'Revendeur agréé', link: 'revendeur-agree' },
         { text: 'Contributeur externe', link: 'contributeur-externe' },
         { text: 'Chef de projet & Collaborateurs', link: 'chef-projet-collaborateurs' },
         { text: 'Responsable commercial', link: 'responsable-commercial' },

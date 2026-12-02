@@ -65,6 +65,7 @@ function sidebarGuide(): SidebarItemType[] {
         { text: 'Independent sales agent', link: 'commercial-independant' },
         { text: 'Referrer', link: 'apporteur-affaires' },
         { text: 'Influence partner', link: 'partenaire-influence' },
+        { text: 'Approved reseller', link: 'revendeur-agree' },
         { text: 'External contributor', link: 'contributeur-externe' },
         { text: 'Project manager & Collaborators', link: 'chef-projet-collaborateurs' },
         { text: 'Sales manager', link: 'responsable-commercial' },
