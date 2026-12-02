@@ -22,6 +22,7 @@ Depuis la fiche d'une caisse, **Encaisser** un paiement : montant, mode, date, r
 
 - une facture de projet ouverte : elle passe « payée » une fois soldée. Un paiement ne dépasse jamais ce qui reste dû ;
 - une proposition envoyée ;
+- le **droit d'entrée d'un revendeur** (objet « Droit d'entrée revendeur », puis la marque du revendeur) : il se paie en une fois et en entier, au montant du barème en vigueur pour sa formule, et coche l'étape correspondante de son agrément ;
 - une autre recette (licence, abonnement, maintenance, hébergement, services, tranche NEXTBOXX, commande SEDVER…), avec le nom du payeur.
 
 Chaque paiement identifié reçoit son **reçu** (`REC-AAAA-XXX`), envoyé en PDF au payeur dont l'adresse est connue. Il se renvoie depuis le journal. Un reçu dont la ligne est corrigée s'imprime « annulé ».

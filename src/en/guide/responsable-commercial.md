@@ -42,6 +42,10 @@ A session never changes a lead's status: the demo, the quote and the signature f
 - **Codes**: manually activate the code of an actor whose training is validated, suspend or reactivate it, each time with a reason.
 - **Partner videos**: follow, month by month, each influence partner's number of videos and late proofs. A shortfall raises an alert; suspending the code remains your decision.
 
+## Resellers
+
+**Network > Resellers** (Sales menu) is read-only for you: the list of approved resellers outside Togo and their file (brands, formulas, where the entry stands). Creating them, the contract, the approval and the price lists are kept by the administrator and the Direction. A reseller's `EDR-` code is never in the **Codes** list, and a reseller's sale earns no commission for a sales agent, a referrer or an influence partner, even if the school was attached to them.
+
 ## Discounts to decide
 
 Sales agents request their discounts in Naia; you decide, from **Discounts to decide**. You're told of each request, and you have **24 h** to answer.

@@ -41,6 +41,10 @@ La séance ne change jamais le statut d'une piste : la démo, le devis et la sig
 - **Codes** : activez à la main le code d'un acteur dont la formation est validée, suspendez-le ou réactivez-le, chaque fois avec un motif.
 - **Vidéos des partenaires** : suivez, mois par mois, le nombre de vidéos et de preuves en retard de chaque partenaire d'influence. Un manque lève une alerte ; suspendre le code reste votre décision.
 
+## Revendeurs
+
+**Réseau > Revendeurs** (menu Commercial) se lit : la liste des revendeurs agréés hors du Togo et leur fiche (marques, formules, état de l'entrée). La création, le contrat, l'agrément et les barèmes sont tenus par l'administrateur et la Direction. Le code `EDR-` d'un revendeur n'est jamais dans la liste des **Codes**, et une vente d'un revendeur ne donne aucune commission à un commercial, un apporteur ou un partenaire d'influence, même si l'établissement leur était rattaché.
+
 ## Remises à valider
 
 Les commerciaux demandent leurs remises dans Naia ; c'est vous qui décidez, depuis **Remises à valider**. Vous êtes prévenu de chaque demande, et vous avez **24 h** pour répondre.

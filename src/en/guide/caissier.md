@@ -22,6 +22,7 @@ From a cash desk's page, **Collect** a payment: amount, method, date, reference 
 
 - an open project invoice: it switches to "paid" once settled. A payment never exceeds what's left to pay;
 - a sent proposal;
+- a **reseller's entry fee** (purpose "Reseller entry fee", then the reseller's brand): it is paid in one payment, in full, at the amount of the price list in force for its formula, and ticks the matching step of its approval;
 - another income (licence, subscription, maintenance, hosting, services, NEXTBOXX instalment, SEDVER order…), with the payer's name.
 
 Each identified payment gets its **receipt** (`REC-AAAA-XXX`), sent as a PDF to the payer whose address is known. It can be resent from the journal. A receipt whose line is corrected prints as "cancelled".

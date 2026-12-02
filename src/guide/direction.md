@@ -76,6 +76,19 @@ Depuis **Suppléance**, déléguez vos décisions à un compte interne pendant v
 - La délégation démarre et se termine à l'heure prévue. Vous pouvez la révoquer à tout moment.
 - Vous ne pouvez déléguer ni à vous-même, ni à un autre membre de la Direction, ni à un compte externe.
 
+## Revendeurs agréés
+
+**Réseau > Revendeurs** (menu Commercial) liste les revendeurs agréés, hors du Togo, par pays, marque et statut. Vous créez un revendeur (**Nouveau revendeur** : raison sociale, pays, signataire ; le Togo est refusé), puis, sur sa fiche :
+
+1. **Autorisez une marque** avec sa formule (standard ou marque blanche). Une marque sans offre revendeur publiée est refusée, avec le message « n'a pas encore d'offre revendeur publiée » ;
+2. **Envoyez le contrat RV-02** : le revendeur le signe dans Naia (numéro `CRV-AAAA-NNN`, version « projet » en attendant le conseil juridique) ;
+3. suivez le **droit d'entrée**, encaissé par le caissier (reçu `REC`), et la **formation technique**, validée par l'administrateur ou le gestionnaire formation ;
+4. **Agréez** le revendeur pour la marque : le bouton n'est actif que si les trois étapes sont faites. Le code `EDR-` du revendeur devient alors actif.
+
+Le code d'un revendeur n'est visible que sur sa fiche : il n'apparaît pas dans la liste des codes. Une vente faite par un revendeur ne donne **aucune commission** ni remise à personne.
+
+Les prix revendeur se tiennent dans **Administration > Barèmes revendeurs** : un changement crée une nouvelle ligne datée, l'ancienne est close à cette date et reste visible.
+
 ## Séries de documents
 
 Le registre **Séries** (Administration > Séries, en lecture seule) liste les séries de documents et les préfixes de numéros du groupe, avec leur niveau de confidentialité (public, client, interne ou restreint) et le prochain numéro de l'année.

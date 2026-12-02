@@ -59,6 +59,10 @@ Celui qui valide une opération ne la paie pas : Naia l'empêche.
 
 Vous voyez et travaillez toutes les **Pistes**, attribuez-les avec un motif, gérez les **Codes** (activation, suspension, réactivation, chaque fois avec un motif), tenez la **Grille de prix** (offres et prix publics) et suivez les **Vidéos des partenaires**, les **Candidatures**, les **Contrats commerciaux** et les **Commissions ventes**. Les **Remises à valider** se lisent, mais ce sont les responsables commerciaux qui décident.
 
+## Revendeurs agréés
+
+Vous tenez **Réseau > Revendeurs** et **Administration > Barèmes revendeurs** comme la Direction (voir [le guide de la Direction](./direction.md#revendeurs-agréés)) : création d'un revendeur (hors Togo), autorisation d'une marque, envoi du contrat RV-02, agrément. Vous validez aussi la **formation technique** du revendeur sur sa fiche. Le rôle « Revendeur agréé » ne se donne pas depuis **Utilisateurs** : il n'existe que par la création d'un revendeur.
+
 ## Soumissions des pôles
 
 La page **Soumissions des pôles** rassemble ce que les contributeurs externes envoient et qui attend votre intervention :

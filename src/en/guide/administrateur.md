@@ -59,6 +59,10 @@ Whoever validates an operation doesn't pay it: Naia prevents it.
 
 You see and work all **Leads**, assign them with a reason, manage **Codes** (activation, suspension, reactivation, each time with a reason), keep the **Price grid** (offers and public prices) and follow **Partner videos**, **Applications**, **Commercial contracts** and **Sales commissions**. **Discounts to decide** are readable, but the sales managers decide.
 
+## Approved resellers
+
+You keep **Network > Resellers** and **Administration > Reseller price lists** like the Direction (see [the Management guide](./direction.md#approved-resellers)): creating a reseller (outside Togo), authorizing a brand, sending contract RV-02, approving. You also validate the reseller's **technical training** on its file. The "Approved reseller" role cannot be given from **Users**: it only exists by creating a reseller.
+
 ## Pole submissions
 
 The **Pole submissions** page gathers what external contributors send that needs your intervention:

@@ -76,6 +76,19 @@ From **Delegation**, delegate your decisions to an internal account during your 
 - The delegation starts and ends at the planned time. You can revoke it at any time.
 - You can't delegate to yourself, to another Management member, or to an external account.
 
+## Approved resellers
+
+**Network > Resellers** (Sales menu) lists the approved resellers, outside Togo, by country, brand and status. You create a reseller (**New reseller**: company name, country, signatory; Togo is refused), then, on its file:
+
+1. **Authorize a brand** with its formula (standard or white label). A brand with no published reseller offer is refused, with the message "has no published reseller offer yet";
+2. **Send contract RV-02**: the reseller signs it in Naia (number `CRV-YYYY-NNN`, "draft" version until the legal counsel validates it);
+3. follow the **entry fee**, collected by the cashier (receipt `REC`), and the **technical training**, validated by the administrator or the training manager;
+4. **Approve** the reseller for the brand: the button is only active when the three steps are done. The reseller's `EDR-` code then becomes active.
+
+A reseller's code is only visible on its file: it does not appear in the list of codes. A sale made by a reseller earns **no commission** or discount for anyone.
+
+Reseller prices are kept in **Administration > Reseller price lists**: a change creates a new dated line, the old one is closed on that date and stays visible.
+
 ## Document series
 
 The **Series** register (Administration > Series, read-only) lists the group's document series and number prefixes, with their confidentiality level (public, client, internal or restricted) and the next number of the year.

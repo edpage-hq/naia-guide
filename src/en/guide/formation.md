@@ -32,6 +32,10 @@ Validation has effects elsewhere in Naia:
 - an independent sales agent outside Togo can only declare an offline installation after passing a course marked **Habilitation: offline installation** (course setting);
 - a partner can only join a first project after passing a "Partners and experts" training.
 
+## Resellers' technical training
+
+On an approved reseller's file (**Network > Resellers**), you validate, for each brand, the **technical training** (offline installation and set-up, CI-07): a **Validate the training** button dates it and writes it to the audit log. It is the third step of the approval, with the contract signed and the entry fee collected.
+
 ## New version of a training
 
 When a product changes a lot, move the training to a new version: those who had passed it are enrolled again.
