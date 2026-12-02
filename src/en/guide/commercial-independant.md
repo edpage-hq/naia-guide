@@ -52,6 +52,7 @@ A lead follows a client on a product. Each product has its own steps:
 "Lost" closes a lead, with its reason; a lost lead can be reopened.
 
 - **Create a lead**: for your direct prospects, on your products. Naia tells you, for information, about an existing client with the same name, phone or e-mail. Enter the client's country (Togo by default).
+- **First declarant**: for an institution and a product, the **first code registered** keeps the lead, for one year at most after its declaration and as long as it has not been released (60 days without contact). If the institution is already followed by another member for that product, Naia refuses the new lead and offers **Ask to take part**: the sales manager accepts or refuses. Taking part changes neither the lead's holder nor the commissions, which follow the code. Approved resellers follow the same rule.
 - **Follow-up sheet**: qualification, discovery, demo, objections and next action. Change the step from the sheet's header.
 - **Contact journal**: record each call, message, e-mail, meeting or visit. A contact is never edited or deleted.
 - **Demo**: a demo lasts 60 days from the switch to "demo done". The sheet shows its end date, and you're warned 7 days before.

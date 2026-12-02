@@ -55,3 +55,5 @@ Une commande d'activation, ou **bon de commande (BCA)**, concerne **un seul éta
 Chaque installation affiche sa clé, sa version, sa date de mise en service et l'état de sa maintenance : **incluse la première année**, puis à votre charge chaque année (étape suivante du déploiement). Quand le serveur de l'établissement déclare sa clé, Naia en retient l'empreinte ; une **même clé utilisée sur deux serveurs** déclenche une alerte chez edPage group.
 
 Pour pouvoir commander, il faut que la marque soit ouverte pour vous (voir ci-dessus) : sinon le bouton de commande n'apparaît pas et votre espace en donne la raison. Une vente que vous faites ne donne aucune commission à personne.
+
+**Établissement déjà suivi.** Vous ne pouvez pas commander pour un établissement qu'un membre du réseau suit déjà pour le même produit (piste ouverte, déclarée il y a moins d'un an et pas libérée après 60 jours sans contact) : le bon est refusé avec un message. Le premier déclarant garde l'établissement ; vous pourrez commander quand sa piste sera libérée ou close.
