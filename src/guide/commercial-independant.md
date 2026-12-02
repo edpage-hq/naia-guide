@@ -123,6 +123,14 @@ Vous n'accordez jamais seul une remise. Depuis le brouillon, demandez-la avec un
 - une seule demande ouverte par proposition, et aucune sur une proposition qui porte déjà la remise d'un code partenaire ;
 - le responsable commercial répond sous 24 h. Tant qu'il n'a pas décidé, la proposition ne peut pas partir. Vous pouvez retirer votre demande.
 
+## Publication sur les sites des marques
+
+Vous pouvez être présenté sur le site d'une marque (page « Trouver un représentant »), sous le titre **« Commercial indépendant edPage »**, avec votre nom et votre téléphone, jamais votre code ni votre numéro d'ordre.
+
+Cela demande votre accord écrit : dans **Paramètres > Profil**, section « Publication sur les sites des marques », saisissez le téléphone à publier, cochez la case puis « Donner mon accord ». La date et la version du texte sont conservées. Vous pouvez **retirer votre accord** au même endroit : vous n'êtes alors plus publié. Sans accord, vous n'êtes pas publié du tout. Vous n'apparaissez que pour les marques dont le produit vous est confié, tant que votre code est actif.
+
+Un visiteur du site peut vous choisir : sa demande de devis ou de contact arrive alors dans vos pistes.
+
 ## Commissions
 
 - Vous touchez une commission sur ce que vos clients ont réellement payé, ligne par ligne, à chaque encaissement : par défaut 25 % sur les licences ERA et ELEIS, 15 % sur l'abonnement cloud ELEIS, et sur chaque tranche NEXTBOXX selon le barème. Rien sur la maintenance ni les options.

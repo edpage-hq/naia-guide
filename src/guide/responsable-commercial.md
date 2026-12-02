@@ -47,6 +47,10 @@ La séance ne change jamais le statut d'une piste : la démo, le devis et la sig
 
 **Réseau > Revendeurs** (menu Commercial) se lit : l'échéancier de maintenance, le volume sur 12 mois et les exclusivités figurent sur la fiche ; la liste des revendeurs agréés hors du Togo et leur fiche (marques, formules, état de l'entrée, échéancier de maintenance, volume sur 12 mois et exclusivités). Quand un revendeur détient l'exclusivité d'un pays, d'une marque et d'un pôle, la validation d'une candidature qui les vise est refusée ; l'autre pôle reste ouvert. La création, le contrat, l'agrément et les barèmes sont tenus par l'administrateur et la Direction. Le registre **Installations** (même menu) liste les établissements équipés par les revendeurs, sans leurs clés de licence. Le code `EDR-` d'un revendeur n'est jamais dans la liste des **Codes**, et une vente d'un revendeur ne donne aucune commission à un commercial, un apporteur ou un partenaire d'influence, même si l'établissement leur était rattaché.
 
+## Demandes des sites des marques
+
+Une demande de devis ou de contact envoyée depuis le site d'une marque devient une piste (source « Demande du site d'une marque »), attribuée au représentant que le visiteur a choisi ; sans choix, elle reste **non attribuée** et vous l'attribuez comme les autres. Une candidature envoyée depuis un site arrive dans **Candidatures** avec le rôle demandé. Pour un revendeur, le bouton « Créer un revendeur » ouvre Réseau > Revendeurs ; vous pouvez aussi la décliner.
+
 ## Remises à valider
 
 Les commerciaux demandent leurs remises dans Naia ; c'est vous qui décidez, depuis **Remises à valider**. Vous êtes prévenu de chaque demande, et vous avez **24 h** pour répondre.

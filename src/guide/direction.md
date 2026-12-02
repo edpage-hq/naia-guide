@@ -98,6 +98,12 @@ Les prix revendeur se tiennent dans **Administration > Barèmes revendeurs** : u
 - **Marque blanche sous le minimum** : à la date anniversaire de l'agrément, si le revendeur a moins de 5 activations payées sur 12 mois, vous êtes alerté. **Passer en standard pour les nouvelles ventes** est une décision qui vous est réservée ; les installations existantes gardent leur marque.
 - **Exclusivité** : **Enregistrer une exclusivité** (pays, marque, pôles, voie « objectif » ou « achat d'avance », dates) envoie au revendeur l'avenant RV-03 (`AEX-AAAA-NNN`, version « projet »), qui vaut dès sa signature. À son terme, l'objectif atteint la renouvelle d'un an ; sinon vous êtes alerté et **Lever l'exclusivité** vous revient. Pendant une exclusivité, la validation d'une candidature ou la création d'un commercial ou d'un apporteur est refusée pour ce pays, cette marque et ces pôles ; l'autre pôle reste ouvert et les partenaires d'influence ne sont pas concernés.
 
+## Publication du réseau
+
+**Direction > Publication du réseau** montre, marque par marque, ce que les sites publient : les revendeurs agréés en formule standard (avec la mention « Revendeur exclusif ERA » le cas échéant) et les commerciaux indépendants qui ont donné leur accord écrit. C'est exactement la liste que lisent les sites, sans code, sans numéro d'ordre, sans revendeur en marque blanche ni commercial sans accord. « Exporter en CSV » en donne une copie. Dessous, les accords des commerciaux (date, version du texte, retrait) et s'ils sont publiés pour la marque choisie.
+
+Les demandes envoyées depuis les sites arrivent dans les pistes (source « Demande du site d'une marque ») et dans les candidatures.
+
 ## Séries de documents
 
 Le registre **Séries** (Administration > Séries, en lecture seule) liste les séries de documents et les préfixes de numéros du groupe, avec leur niveau de confidentialité (public, client, interne ou restreint) et le prochain numéro de l'année.

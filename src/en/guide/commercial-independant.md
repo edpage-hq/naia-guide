@@ -123,6 +123,14 @@ You never grant a discount alone. From the draft, request it with a justificatio
 - only one open request per proposal, and none on a proposal that already carries a partner code discount;
 - the sales manager answers within 24 h. Until they decide, the proposal can't be sent. You can withdraw your request.
 
+## Publication on the brands' websites
+
+You can be shown on a brand's website (the "Find a representative" page) under the title **"Independent edPage sales representative"**, with your name and phone number, never your code or your entry number.
+
+This needs your written agreement: in **Settings > Profile**, section "Publication on the brands' websites", enter the phone number to publish, tick the box and choose "Give my agreement". The date and the version of the text are kept. You can **withdraw your agreement** in the same place: you are then no longer published. Without it, you are not published at all. You only appear for the brands whose product is entrusted to you, while your code is active.
+
+A visitor of the site can choose you: their quotation or contact request then arrives in your leads.
+
 ## Commissions
 
 - You earn a commission on what your clients actually paid, line by line, at each payment: by default 25% on ERA and ELEIS licences, 15% on the ELEIS cloud subscription, and on each NEXTBOXX instalment according to the scale. Nothing on maintenance or options.

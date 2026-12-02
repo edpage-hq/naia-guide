@@ -48,6 +48,10 @@ A session never changes a lead's status: the demo, the quote and the signature f
 
 **Network > Resellers** (Sales menu) is read-only for you: the list of approved resellers outside Togo and their file (brands, formulas, where the entry stands, maintenance schedule, volume over 12 months and exclusivities). When a reseller holds an exclusivity for a country, brand and pole, validating an application aimed at them is refused; the other pole stays open. Creating them, the contract, the approval and the price lists are kept by the administrator and the Direction. The **Installations** register (same menu) lists the institutions equipped by the resellers, without their licence keys. A reseller's `EDR-` code is never in the **Codes** list, and a reseller's sale earns no commission for a sales agent, a referrer or an influence partner, even if the school was attached to them.
 
+## Requests from the brands' websites
+
+A quotation or contact request sent from a brand's website becomes a lead (source "Brand website request"), attributed to the representative the visitor chose; with no choice it stays **unassigned** and you assign it like the others. An application sent from a website arrives in **Applications** with the role asked for. For a reseller, "Create a reseller" opens Network > Resellers; you can also decline it.
+
 ## Discounts to decide
 
 Sales agents request their discounts in Naia; you decide, from **Discounts to decide**. You're told of each request, and you have **24 h** to answer.
