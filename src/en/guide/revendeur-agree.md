@@ -87,7 +87,7 @@ To move from the standard formula to **white label**, edPage group collects the 
 
 ## Dedicated lines
 
-Setting up in the name of an institution and SMS or WhatsApp packs under your brand are done on quote. Once the quote is accepted, the line appears in **Dedicated lines**, attached to the institution.
+Setting up in the name of an institution and SMS or WhatsApp packs under your brand are done on quote. Once the quote is accepted, the line appears in **Dedicated lines**, attached to the institution. To put an institution already activated in standard under your brand, ask for a **switch to your brand** quote: once accepted, it moves to white label.
 
 ## N2 support
 
@@ -100,7 +100,7 @@ Setting up in the name of an institution and SMS or WhatsApp packs under your br
 | P3 Minor | anomaly with a simple workaround | 1 working day | next monthly fix |
 | P4 Request | question, evolution, adaptation | 2 working days | answer or quote |
 
-If an institution's maintenance has been unpaid for more than 15 days, N2 support is suspended for it: the ticket is refused and the reason is shown. It resumes as soon as the payment is collected. For a white label institution, the answers are written without any mention of edPage or the brand: you can forward them as they are.
+If an institution's maintenance has been unpaid for more than 15 days, N2 support is suspended for it: the ticket is refused and the reason is shown. It resumes as soon as the payment is collected. Working hours run from 8:00 to 18:00 (Lomé time), excluding weekends and public holidays; a working day counts 10 hours. For a white label institution, the answers are written without any mention of edPage or the brand: you can forward them as they are.
 
 ## Publication on the brand's website
 
