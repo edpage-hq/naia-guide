@@ -44,6 +44,9 @@ When a partner uploads their invoice in the **Partner payments** tab, check it a
 ### Reports, signatures and partner contracts
 
 - In the **Reports** tab, create a report from one of the 12 templates (RA-01 to RA-04, RP-01 to RP-08): the sections are pre-filled, you complete them, then send it for signature. The client and edPage sign with a code; each document gets a number (RAI for an RA, RAP for an RP).
+- In the **Project documents** tab, write the edPage-ICO documents from a template: framing note, functional specification, technical specification, content proposal, mock-ups, developer guide, test plan, operations file. A draft has no number, and neither does the **PDF preview**. **Issue** gives the number (NDC, CDC, STE, PCN, MQE, GDV, CRT, DEX) and freezes the text; a **new version** keeps the number (1.1, 1.2…).
+- The client validates the framing note, the functional specification, the content proposal and the mock-ups by signing with a code. The other documents are validated in Naia (**Validate** button) by you or the administrator. The technical specification and the developer guide are internal by default: the client does not see them unless you open them when issuing.
+- On an issued test plan, **Create the test report from this plan** prepares the RP-02 report with the test cases.
 - Project documents are numbered PF (pro forma), AVT (amendment), ATT (certificate, created when the project closes); new projects are PRJ-YYYY-NNN. Numbers already issued are kept.
 - Before adding a partner to a project, they must have signed the **framework contract (CT-01)** and the **confidentiality agreement (CT-02)**: the **Team** tab offers to send them. To give them tasks, send their **mission sheet (CT-03)** (scope, dates, expenses, conditions) and wait for their signature. The refusal message always names the missing document.
 
