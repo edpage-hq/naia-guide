@@ -13,6 +13,7 @@ Ce guide concerne le **revendeur agréé** : une entreprise établie **hors du T
 Vous travaillez dans **Mon espace revendeur**. Votre menu contient :
 
 - **Mon espace revendeur** : votre code, vos marques et formules, l'état de votre entrée, vos commandes d'activation et vos installations ;
+- **Support N2** : vos tickets de support de niveau 2 ;
 - **Mes documents** : les documents qu'edPage group vous adresse, à signer ou signés.
 
 Vous ne voyez rien des autres revendeurs, ni des commerciaux, apporteurs ou partenaires du réseau. Vous ne touchez aucune commission : vous achetez au prix revendeur et vous vendez au prix que vous fixez.
@@ -79,6 +80,27 @@ Pour pouvoir commander, il faut que la marque soit ouverte pour vous (voir ci-de
 - **Même registre que les membres du réseau.** Le premier déclarant garde l'établissement pour le produit. Si une autre piste (d'un commercial ou d'un autre revendeur) le suit déjà, votre déclaration est refusée et un message vous l'indique : il n'y a pas de demande de participation pour un revendeur, qui ne perçoit pas de commission. Inversement, un commercial ne peut pas déclarer un établissement que vous suivez : il reçoit « déjà suivi par un revendeur agréé », sans votre code ni votre nom.
 - **Suivre la piste.** Sur sa fiche, **Ajouter un contact** enregistre chaque échange et **Prochaine action** garde votre rappel. Sans contact enregistré pendant **60 jours**, la piste est libérée et un autre membre peut déclarer l'établissement ; la fiche affiche la date prévue. Vous ne voyez que vos pistes.
 - **Votre code reste privé.** La piste est rattachée à votre code revendeur, qui prouve votre déclaration ; il ne s'affiche ni aux commerciaux ni aux responsables. Leur liste de pistes indique seulement « Revendeur agréé » et votre raison sociale.
+
+## Marque blanche
+
+Pour passer de la formule standard à la **marque blanche**, edPage group encaisse la différence du droit d'entrée (ERA : 500 000 FCFA) puis valide le passage : il vaut pour vos **nouvelles** commandes, vos établissements déjà activés restent en standard. Dans **Mon espace revendeur**, la marque indique ensuite combien d'éléments de marque nous avons reçus (nom, logo, couleurs, documents, expéditeur des alertes, domaine, numéro WhatsApp Business, nom d'expéditeur SMS), la version fabriquée pour vous et la **recette**. Tant que la recette n'est pas faite, vous ne pouvez pas commander en marque blanche.
+
+## Lignes dédiées
+
+La mise au nom d'un établissement et les packs SMS ou WhatsApp à votre marque se font sur devis. Une fois le devis accepté, la ligne apparaît dans **Lignes dédiées**, rattachée à l'établissement. Pour mettre à votre marque un établissement déjà activé en standard, demandez un devis de **mise à la marque** : une fois accepté, il passe en marque blanche.
+
+## Support N2
+
+**Support N2** (menu) ouvre vos tickets de niveau 2. Vous restez l'interlocuteur de l'établissement (niveau 1) ; edPage ne le contacte jamais. **Nouveau ticket** : choisissez l'établissement et la priorité, puis donnez la description, les étapes pour reproduire, les vérifications de niveau 1 déjà faites et l'impact.
+
+| Priorité | Exemple | Prise en charge | Solution |
+|---|---|---|---|
+| P1 Bloquant | logiciel à l'arrêt, perte de données, faille | 2 h ouvrées | 1 jour ouvré |
+| P2 Majeur | bulletins, paiements, synchronisation ou alertes dégradés | 4 h ouvrées | 2 jours ouvrés |
+| P3 Mineur | anomalie avec contournement simple | 1 jour ouvré | prochain correctif mensuel |
+| P4 Demande | question, évolution, adaptation | 2 jours ouvrés | réponse ou devis |
+
+Si la maintenance d'un établissement est impayée depuis plus de 15 jours, le support N2 est suspendu pour lui : le ticket est refusé et le motif s'affiche. Il reprend dès l'encaissement. Les heures ouvrées vont de 8 h à 18 h (heure de Lomé), hors week-ends et jours fériés ; un jour ouvré compte 10 h. Pour un établissement en marque blanche, les réponses sont rédigées sans mention d'edPage ni de la marque : vous pouvez les transmettre telles quelles.
 
 ## Publication sur le site de la marque
 

@@ -13,6 +13,7 @@ This guide is for the **approved reseller**: a company established **outside Tog
 You work in **My reseller area**. Your menu contains:
 
 - **My reseller area**: your code, your brands and formulas, where your entry stands, your activation orders and your installations;
+- **N2 support**: your level 2 support tickets;
 - **My documents**: the documents edPage group sends you, to sign or signed.
 
 You see nothing of other resellers, nor of the network's sales agents, referrers or partners. You earn no commission: you buy at the reseller price and sell at the price you set.
@@ -79,6 +80,27 @@ To order, the brand must be open for you (see above): otherwise the order button
 - **Same registry as the members of the network.** The first declarant keeps the institution for the product. If another lead (a contractor's or another reseller's) already follows it, your declaration is refused with a message: there is no request to take part for a reseller, who earns no commission. Conversely, a contractor cannot declare an institution you follow: they get "already followed by an approved reseller", with neither your code nor your name.
 - **Following the lead.** On its page, **Add a contact** records each exchange and **Next action** keeps your reminder. With no contact recorded for **60 days**, the lead is released and another member may declare the institution; the page shows the expected date. You only see your own leads.
 - **Your code stays private.** The lead is tied to your reseller code, which proves your declaration; it is shown neither to contractors nor to managers. Their list of leads only says "Approved reseller" and your company name.
+
+## White label
+
+To move from the standard formula to **white label**, edPage group collects the difference of the entry fee (ERA: 500,000 FCFA) then confirms the switch: it applies to your **new** orders, your institutions already activated stay in standard. In **My reseller area**, the brand then shows how many brand elements we received (name, logo, colours, documents, sender of the alerts, domain, WhatsApp Business number, SMS sender name), the version built for you and the **acceptance test**. Until the acceptance test is done, you cannot order in white label.
+
+## Dedicated lines
+
+Setting up in the name of an institution and SMS or WhatsApp packs under your brand are done on quote. Once the quote is accepted, the line appears in **Dedicated lines**, attached to the institution. To put an institution already activated in standard under your brand, ask for a **switch to your brand** quote: once accepted, it moves to white label.
+
+## N2 support
+
+**N2 support** (menu) opens your level 2 tickets. You remain the institution's contact (level 1); edPage never contacts it. **New ticket**: choose the institution and the priority, then give the description, the steps to reproduce, the level 1 checks already done and the impact.
+
+| Priority | Example | Taken in charge | Solution |
+|---|---|---|---|
+| P1 Blocking | software down, data lost, security flaw | 2 working hours | 1 working day |
+| P2 Major | report cards, payments, synchronisation or alerts degraded | 4 working hours | 2 working days |
+| P3 Minor | anomaly with a simple workaround | 1 working day | next monthly fix |
+| P4 Request | question, evolution, adaptation | 2 working days | answer or quote |
+
+If an institution's maintenance has been unpaid for more than 15 days, N2 support is suspended for it: the ticket is refused and the reason is shown. It resumes as soon as the payment is collected. Working hours run from 8:00 to 18:00 (Lomé time), excluding weekends and public holidays; a working day counts 10 hours. For a white label institution, the answers are written without any mention of edPage or the brand: you can forward them as they are.
 
 ## Publication on the brand's website
 
