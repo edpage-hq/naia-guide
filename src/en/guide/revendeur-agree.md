@@ -79,3 +79,7 @@ To order, the brand must be open for you (see above): otherwise the order button
 - **Same registry as the members of the network.** The first declarant keeps the institution for the product. If another lead (a contractor's or another reseller's) already follows it, your declaration is refused with a message: there is no request to take part for a reseller, who earns no commission. Conversely, a contractor cannot declare an institution you follow: they get "already followed by an approved reseller", with neither your code nor your name.
 - **Following the lead.** On its page, **Add a contact** records each exchange and **Next action** keeps your reminder. With no contact recorded for **60 days**, the lead is released and another member may declare the institution; the page shows the expected date. You only see your own leads.
 - **Your code stays private.** The lead is tied to your reseller code, which proves your declaration; it is shown neither to contractors nor to managers. Their list of leads only says "Approved reseller" and your company name.
+
+## Publication on the brand's website
+
+While you are approved in the **standard formula** for a brand, your company name and country appear on the "Find a representative" page of that brand's website, with the "Exclusive reseller" mention if you hold an exclusivity in force. A **white-label** reseller is never published. Your code is never published. A quotation or contact request where a visitor chooses you arrives in "My leads".

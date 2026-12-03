@@ -98,6 +98,12 @@ Reseller prices are kept in **Administration > Reseller price lists**: a change 
 - **White label under the minimum**: on the anniversary of the approval, if the reseller has fewer than 5 activations paid over 12 months, you are alerted. **Move to standard for new sales** is a decision reserved for you; existing installations keep their brand.
 - **Exclusivity**: **Record an exclusivity** (country, brand, poles, "objective" or "prepaid purchase" route, dates) sends the reseller amendment RV-03 (`AEX-YYYY-NNN`, "draft" version), which takes effect once signed. At its term, a reached objective renews it for a year; otherwise you are alerted and **Lift the exclusivity** is yours. During an exclusivity, validating an application or creating a commercial or a referrer is refused for that country, brand and poles; the other pole stays open and influence partners are not concerned.
 
+## Network publication
+
+**Management > Network publication** shows, brand by brand, what the websites publish: the approved resellers in the standard formula (with the "Exclusive ERA reseller" mention where it applies) and the independent sales representatives who gave their written agreement. It is exactly the list the websites read, with no code, no entry number, no white-label reseller and no representative without an agreement. "Export as CSV" gives a copy. Below, the representatives' agreements (date, text version, withdrawal) and whether they are published for the chosen brand.
+
+The requests sent from the websites arrive in the leads (source "Brand website request") and in the applications.
+
 ## Document series
 
 The **Series** register (Administration > Series, read-only) lists the group's document series and number prefixes, with their confidentiality level (public, client, internal or restricted) and the next number of the year.
