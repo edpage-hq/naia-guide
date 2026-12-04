@@ -123,6 +123,22 @@ Les demandes envoyées depuis les sites arrivent dans les pistes (source « Dema
 
 Les compteurs repartent après le dernier numéro importé : le projet suivant sera `PRJ-2026-018`, la facture suivante `FAC-2026-008`.
 
+## Déposer, classer et diffuser un document
+
+Menu **Documents** : **Déposer**, puis **À classer**. Le principe : *Naia propose, une personne valide, puis Naia range.* Rien n'est rangé sans validation, et le fichier d'origine n'est jamais modifié.
+
+1. **Déposer.** Glissez un fichier ou un lot (50 au plus, 25 Mo chacun ; PDF, Word, Excel, PowerPoint, OpenDocument, PNG, JPG). Un fichier déjà reçu (même contenu) est refusé comme doublon, avec un renvoi vers l'existant.
+2. **Lire la proposition.** Dans **À classer**, ouvrez le document : l'aperçu (PDF, images), ce que Naia y a lu (référence du modèle, numéro de projet, numéro d'émission, version, date) et sa proposition : série, numéro d'émission, client, projet, dossier, confidentialité. Le numéro proposé est le prochain numéro libre ; il n'est pris qu'à la validation.
+3. **Corriger si besoin.** Changez la série, le projet, le client, le dossier ou la confidentialité. Toute correction est enregistrée au journal (qui, quand, avant, après).
+4. **Valider** (un clic si la proposition convient) ou **Rejeter** (avec un motif). Le document est rangé chez le client et le projet ; le fichier d'origine reste tel quel.
+5. **Diffuser au client.** Un document de niveau **client** ou **public** n'apparaît dans l'espace du client qu'une fois diffusé par la Direction ou l'administrateur : le client reçoit un e-mail avec un lien vers Naia, jamais le fichier en pièce jointe.
+
+Cas particuliers : sans référence, Naia propose une série d'après le nom et le texte (confiance basse) ; une **nouvelle version** (même référence, même projet) remplace la précédente, qui reste en historique ; une version **plus ancienne** est signalée par une alerte, et ne se valide qu'après confirmation explicite (tracée) ; un document sans projet est rangé sur le client seul.
+
+Niveaux : **public** et **client** (visibles du client une fois diffusés), **interne** (le personnel edPage, selon ses droits sur le projet), **restreint** (administrateur, Direction et déposant : pièces d'identité, statuts, commissions, codes). Un document interne n'est jamais diffusé au client.
+
+La **Direction** (comme l'administrateur) est la seule à cliquer **Diffuser au client** sur la fiche d'un document rangé.
+
 ## Séries de documents
 
 Le registre **Séries** (Administration > Séries, en lecture seule) liste les séries de documents et les préfixes de numéros du groupe, avec leur niveau de confidentialité (public, client, interne ou restreint) et le prochain numéro de l'année.

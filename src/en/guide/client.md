@@ -35,6 +35,8 @@ From your project's **Documents** tab:
 - upload your own documents (specifications, administrative papers, feedback);
 - approve a deliverable or leave a comment from its page. The project team is told of your decision.
 
+You only see what edPage group has **shared** with you (you get an e-mail with a link to Naia when a document is added) and the documents you deposited yourself. Internal documents (working notes, technical specifications, commissions, identity papers…) are never visible to a client, nor downloadable.
+
 ## Signatures
 
 Some documents need your signature, from the **Signatures** tab:

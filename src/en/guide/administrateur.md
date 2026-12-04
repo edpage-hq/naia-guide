@@ -86,6 +86,22 @@ The **Pole submissions** page gathers what external contributors send that needs
 
 The counters restart after the last number imported: the next project will be `PRJ-2026-018`, the next invoice `FAC-2026-008`.
 
+## Deposit and classify a document
+
+Menu **Documents**: **Deposit**, then **To classify**. The principle: *Naia proposes, a person validates, then Naia files.* Nothing is filed without validation, and the original file is never changed.
+
+1. **Deposit.** Drop a file or a batch (up to 50, 25 MB each; PDF, Word, Excel, PowerPoint, OpenDocument, PNG, JPG). A file already received (same content) is refused as a duplicate, with a link to the existing one.
+2. **Read the proposal.** In **To classify**, open the document: the preview (PDF, images), what Naia read in it (model reference, project number, issue number, version, date) and its proposal: series, issue number, client, project, folder, confidentiality. The proposed number is the next free one; it is only taken at the validation.
+3. **Correct if needed.** Change the series, the project, the client, the folder or the confidentiality. Every correction is recorded in the log (who, when, before, after).
+4. **Validate** (one click if the proposal fits) or **Reject** (with a reason). The document is filed under the client and the project; the original file stays as it was.
+5. **Share with the client.** A **client** or **public** document only appears in the client's space once the Direction or the administrator shares it: the client gets an e-mail with a link to Naia, never the file as an attachment.
+
+Special cases: with no reference, Naia proposes a series from the name and the text (low confidence); a **new version** (same reference, same project) replaces the previous one, which stays in the history; an **older** version raises an alert and is only validated after an explicit, traced confirmation; a document with no project is filed on the client alone.
+
+Levels: **public** and **client** (visible to the client once shared), **internal** (edPage staff, according to their rights on the project), **restricted** (administrator, Direction and the depositor: identity papers, statutes, commissions, codes). An internal document is never shared with the client.
+
+You see and validate every document received, and you can share with the client like the Direction.
+
 ## Blocking for non-payment and security
 
 - When the Billing pole reports an **overdue** payment, you're alerted, like Management. From the project's page, decide to **Block the project** or **Don't block**. Once the payment is back up to date, **unblock the project**.

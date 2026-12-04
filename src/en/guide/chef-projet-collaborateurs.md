@@ -50,6 +50,10 @@ When a partner uploads their invoice in the **Partner payments** tab, check it a
 - Project documents are numbered PF (pro forma), AVT (amendment), ATT (certificate, created when the project closes); new projects are PRJ-YYYY-NNN. Numbers already issued are kept.
 - Before adding a partner to a project, they must have signed the **framework contract (CT-01)** and the **confidentiality agreement (CT-02)**: the **Team** tab offers to send them. To give them tasks, send their **mission sheet (CT-03)** (scope, dates, expenses, conditions) and wait for their signature. The refusal message always names the missing document.
 
+### Deposit and classify a document
+
+The **Documents** menu (Deposit, To classify) files the documents received: Naia reads the file and proposes the project, the series, the issue number, the folder and the confidentiality; you correct and **validate**. You see what you deposited and what is proposed or filed on your projects, and you only file on your own projects. A version older than the one already filed needs an explicit confirmation. **Sharing with the client** is done by the Direction or the administrator: until a document is shared, the client does not see it (your project's **Documents** page says "Not shared yet"). Documents deposited from the project page stay in your hands: a deliverable or a report is visible to the client so they can approve it, the other types are internal.
+
 ### Amendments and closing
 
 - Request an amendment from the **Amendments** tab if the project's scope, timeline or budget must change. The administrator prepares the document, which the client signs; the budget impact only applies once the amendment is signed.
