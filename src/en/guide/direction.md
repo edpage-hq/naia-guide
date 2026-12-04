@@ -143,7 +143,7 @@ Documents from before 2026: Naia reads the document date (you can correct it in 
 
 ### Off-Naia documents
 
-Menu **Documents > Off-Naia**: the reference sheets of the documents Naia does not store (communication, competitions, sessions, events). A sheet gives the **code** (e.g. edPage-ADC-SE-12), **title**, **version**, **series** (COM, CO, SE, EV), the document's **location** and its **confidentiality**; it holds no file. Search by code or title, create a sheet (the code must be unique and of the chosen series) or open one to edit it: at the bottom of the sheet, the **history** shows who changed what, and when.
+Menu **Documents > Off-Naia**: the reference sheets of the documents Naia does not store (guides, trainings, references, communication, competitions, sessions, events). A sheet gives the **code** (e.g. edPage-ADC-SE-12), **title**, **version**, **series** (COM, CO, SE, EV, CI, AA, PI, JUR, INT, REF), the document's **location** and its **confidentiality**; it holds no file. Search by code or title, create a sheet (the code must be unique and of the chosen series) or open one to edit it: at the bottom of the sheet, the **history** shows who changed what, and when.
 
 The **Direction** (like the administrator) is the only one to click **Share with the client** on the page of a filed document.
 
