@@ -100,6 +100,14 @@ Special cases: with no reference, Naia proposes a series from the name and the t
 
 Levels: **public** and **client** (visible to the client once shared), **internal** (edPage staff, according to their rights on the project), **restricted** (administrator, Direction and the depositor: identity papers, statutes, commissions, codes). An internal document is never shared with the client.
 
+Warnings: when reading a file, Naia flags (never blocking) a document of the **COM** series that contains "edPage group", the RCCM or the NIF, and an **internal** or **restricted** document without the word "Confidentiel". The orange box shows at the top of the page, before the validation: fix the document, or validate if the warning does not apply. Nothing is checked in an image.
+
+Documents from before 2026: Naia reads the document date (you can correct it in the **Document date** field). Before 2026, the document gets an **ANT-YYYY-NNN** number at the validation (one counter per year, e.g. ANT-2024-001) instead of an issue number; the number it carried is kept (in the reference if empty, otherwise in the log).
+
+### Off-Naia documents
+
+Menu **Documents > Off-Naia**: the reference sheets of the documents Naia does not store (communication, competitions, sessions, events). A sheet gives the **code** (e.g. edPage-ADC-SE-12), **title**, **version**, **series** (COM, CO, SE, EV), the document's **location** and its **confidentiality**; it holds no file. Search by code or title, create a sheet (the code must be unique and of the chosen series) or open one to edit it: at the bottom of the sheet, the **history** shows who changed what, and when.
+
 You see and validate every document received, and you can share with the client like the Direction.
 
 ## Blocking for non-payment and security

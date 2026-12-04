@@ -54,6 +54,8 @@ Quand un partenaire dépose sa facture dans l'onglet **Paiements partenaires**, 
 
 Le menu **Documents** (Déposer, À classer) sert à ranger les fichiers reçus : Naia lit le fichier, propose le projet, la série, le numéro d'émission, le dossier et la confidentialité ; vous corrigez et **validez**. Vous voyez ce que vous avez déposé et ce qui est proposé ou rangé sur vos projets, et vous ne rangez que sur vos projets. Une version plus ancienne que celle déjà rangée demande une confirmation explicite. La **diffusion au client** est faite par la Direction ou l'administrateur : tant qu'un document n'est pas diffusé, le client ne le voit pas (la page **Documents** de votre projet indique « Pas encore diffusé »). Les documents déposés depuis la page du projet restent à votre main : un livrable ou un rapport est visible du client pour qu'il le valide, les autres types sont internes.
 
+Le menu **Documents** a aussi **Hors Naia**, la liste des fiches de référence des documents que Naia ne stocke pas (communication, concours, séances, événements) : recherche par code, création et modification (tracées). À la lecture, Naia vous **avertit** (sans bloquer) si un document de communication contient « edPage group », le RCCM ou le NIF, ou si un document interne ne porte pas la mention « Confidentiel ». Un document daté d'avant 2026 reçoit un numéro **ANT-AAAA-NNN** à la validation ; vérifiez la **Date du document** que Naia a lue.
+
 ### Avenants et clôture
 
 - Demandez un avenant depuis l'onglet **Avenants** si le périmètre, le délai ou le budget du projet doit changer. L'administrateur prépare le document, que le client signe ; l'impact budgétaire ne s'applique qu'une fois l'avenant signé.
