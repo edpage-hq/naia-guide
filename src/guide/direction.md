@@ -110,6 +110,19 @@ Les prix revendeur se tiennent dans **Administration > Barèmes revendeurs** : u
 
 Les demandes envoyées depuis les sites arrivent dans les pistes (source « Demande du site d'une marque ») et dans les candidatures.
 
+## Importer des clients
+
+**Direction > Importer des clients** reprend ce qui précède Naia, en trois étapes dans l'ordre : les **clients**, puis les **projets**, puis les **factures**, chacune depuis son fichier CSV (point-virgule, UTF-8, 2 Mo au plus). Une étape reste fermée tant que la précédente n'a pas été importée.
+
+- **Simuler** fait le même traitement que **Importer**, puis l'annule : le rapport dit, ligne par ligne, ce qui serait créé, mis à jour, laissé inchangé, écarté (avec le motif) ou refusé (avec le motif). Cochez « Erreurs seulement » pour ne voir que les lignes à corriger, et **Télécharger le rapport (CSV)** pour le garder.
+- Un fichier peut être relancé : rien n'est créé en double. Une ligne en erreur n'arrête pas les autres. Un fichier auquel il manque une colonne est refusé en entier.
+- **Clients** : les noms sont retenus tels quels. Le client supprimé (Renafat) n'est jamais créé. Pour écarter un autre client, écrivez son nom dans « Clients à écarter » (un par ligne) ; faites d'abord une simulation pour voir toutes les lignes.
+- **Projets** : choisissez le **chef de projet** (un compte actif autorisé à gérer des projets) qui sera inscrit sur tous les projets repris. Ils gardent leur numéro (`PRJ-2026-001`…), sont **terminés**, sans phase ni jalon ; la liste des projets a un filtre **Origine** (Naia, repris). Le projet repris porte un bandeau « Projet repris (antérieur à Naia) » et la liste de ses factures d'avant Naia.
+- **Factures** : conservées telles quelles (`FAC-2026-001`… et `ANT-AAAA-NNN`), jamais modifiées, sans relance ni commission. Seule `FAC-2026-007` est connue comme payée.
+- La fiche d'un client repris montre ce qui reste « À compléter », sa relation et ses domaines.
+
+Les compteurs repartent après le dernier numéro importé : le projet suivant sera `PRJ-2026-018`, la facture suivante `FAC-2026-008`.
+
 ## Séries de documents
 
 Le registre **Séries** (Administration > Séries, en lecture seule) liste les séries de documents et les préfixes de numéros du groupe, avec leur niveau de confidentialité (public, client, interne ou restreint) et le prochain numéro de l'année.

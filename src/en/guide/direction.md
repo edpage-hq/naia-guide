@@ -110,6 +110,19 @@ Reseller prices are kept in **Administration > Reseller price lists**: a change 
 
 The requests sent from the websites arrive in the leads (source "Brand website request") and in the applications.
 
+## Import clients
+
+**Management > Import clients** brings in what predates Naia, in three steps in order: the **clients**, then the **projects**, then the **invoices**, each from its own CSV file (semicolon, UTF-8, 2 MB at most). A step stays closed until the previous one has been imported.
+
+- **Simulate** runs the same processing as **Import**, then undoes it: the report says, row by row, what would be created, updated, left unchanged, skipped (with the reason) or refused (with the reason). Tick "Errors only" to see just the rows to fix, and **Download the report (CSV)** to keep it.
+- A file can be run again: nothing is created twice. A faulty row does not stop the others. A file missing a column is refused as a whole.
+- **Clients**: names are kept as they are. The deleted client (Renafat) is never created. To leave another client out, write its name in "Clients to leave out" (one per line); run a simulation first to see every row.
+- **Projects**: choose the **project manager** (an active account allowed to manage projects) who will be entered on all the reprised projects. They keep their number (`PRJ-2026-001`…), are **completed**, with no phase or milestone; the project list has an **Origin** filter (Naia, reprised). A reprised project shows a "Reprised project (before Naia)" banner and the list of its invoices from before Naia.
+- **Invoices**: kept as they are (`FAC-2026-001`… and `ANT-YYYY-NNN`), never modified, with no reminder or commission. Only `FAC-2026-007` is known to be paid.
+- A reprised client's record shows what is left "To complete", its relation and its domains.
+
+The counters restart after the last number imported: the next project will be `PRJ-2026-018`, the next invoice `FAC-2026-008`.
+
 ## Document series
 
 The **Series** register (Administration > Series, read-only) lists the group's document series and number prefixes, with their confidentiality level (public, client, internal or restricted) and the next number of the year.

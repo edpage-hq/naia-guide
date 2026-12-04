@@ -73,6 +73,19 @@ La page **Soumissions des pôles** rassemble ce que les contributeurs externes e
 - **Besoins de développement à trier** (pôles Support et Commercial) : un besoin envoyé sans projet connu attend ici que vous choisissiez le projet. **Créer la tâche** l'ajoute au projet, avec un badge qui indique son origine.
 - **Écarter** retire une soumission invalide ; le journal d'audit en garde la trace.
 
+## Importer des clients
+
+**Direction > Importer des clients** reprend ce qui précède Naia, en trois étapes dans l'ordre : les **clients**, puis les **projets**, puis les **factures**, chacune depuis son fichier CSV (point-virgule, UTF-8, 2 Mo au plus). Une étape reste fermée tant que la précédente n'a pas été importée.
+
+- **Simuler** fait le même traitement que **Importer**, puis l'annule : le rapport dit, ligne par ligne, ce qui serait créé, mis à jour, laissé inchangé, écarté (avec le motif) ou refusé (avec le motif). Cochez « Erreurs seulement » pour ne voir que les lignes à corriger, et **Télécharger le rapport (CSV)** pour le garder.
+- Un fichier peut être relancé : rien n'est créé en double. Une ligne en erreur n'arrête pas les autres. Un fichier auquel il manque une colonne est refusé en entier.
+- **Clients** : les noms sont retenus tels quels. Le client supprimé (Renafat) n'est jamais créé. Pour écarter un autre client, écrivez son nom dans « Clients à écarter » (un par ligne) ; faites d'abord une simulation pour voir toutes les lignes.
+- **Projets** : choisissez le **chef de projet** (un compte actif autorisé à gérer des projets) qui sera inscrit sur tous les projets repris. Ils gardent leur numéro (`PRJ-2026-001`…), sont **terminés**, sans phase ni jalon ; la liste des projets a un filtre **Origine** (Naia, repris). Le projet repris porte un bandeau « Projet repris (antérieur à Naia) » et la liste de ses factures d'avant Naia.
+- **Factures** : conservées telles quelles (`FAC-2026-001`… et `ANT-AAAA-NNN`), jamais modifiées, sans relance ni commission. Seule `FAC-2026-007` est connue comme payée.
+- La fiche d'un client repris montre ce qui reste « À compléter », sa relation et ses domaines.
+
+Les compteurs repartent après le dernier numéro importé : le projet suivant sera `PRJ-2026-018`, la facture suivante `FAC-2026-008`.
+
 ## Blocage pour impayé et sécurité
 
 - Quand le pôle Facturation signale un paiement **en retard**, vous êtes alerté, comme la Direction. Depuis la fiche du projet, décidez de **Bloquer le projet** ou de **Ne pas bloquer**. Quand le paiement est revenu à jour, **débloquez le projet**.
