@@ -50,6 +50,10 @@ Quand un partenaire dépose sa facture dans l'onglet **Paiements partenaires**, 
 - Les documents de projet sont numérotés PF (pro forma), AVT (avenant), ATT (attestation, créée à la clôture du projet) ; les nouveaux projets sont PRJ-AAAA-NNN. Les numéros déjà émis sont conservés.
 - Avant d'ajouter un partenaire à un projet, il doit avoir signé le **contrat-cadre (CT-01)** et la **convention de confidentialité (CT-02)** : l'onglet **Équipe** propose de les envoyer. Pour lui confier des tâches, envoyez-lui sa **fiche de mission (CT-03)** (périmètre, dates, frais, conditions) et attendez sa signature. Le message de refus nomme toujours le document manquant.
 
+### Déposer et classer un document
+
+Le menu **Documents** (Déposer, À classer) sert à ranger les fichiers reçus : Naia lit le fichier, propose le projet, la série, le numéro d'émission, le dossier et la confidentialité ; vous corrigez et **validez**. Vous voyez ce que vous avez déposé et ce qui est proposé ou rangé sur vos projets, et vous ne rangez que sur vos projets. Une version plus ancienne que celle déjà rangée demande une confirmation explicite. La **diffusion au client** est faite par la Direction ou l'administrateur : tant qu'un document n'est pas diffusé, le client ne le voit pas (la page **Documents** de votre projet indique « Pas encore diffusé »). Les documents déposés depuis la page du projet restent à votre main : un livrable ou un rapport est visible du client pour qu'il le valide, les autres types sont internes.
+
 ### Avenants et clôture
 
 - Demandez un avenant depuis l'onglet **Avenants** si le périmètre, le délai ou le budget du projet doit changer. L'administrateur prépare le document, que le client signe ; l'impact budgétaire ne s'applique qu'une fois l'avenant signé.

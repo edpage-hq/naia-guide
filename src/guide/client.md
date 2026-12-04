@@ -35,6 +35,8 @@ Depuis l'onglet **Documents** de votre projet :
 - déposez vos propres documents (cahier des charges, pièces administratives, retours) ;
 - validez un livrable ou laissez un commentaire depuis sa fiche. L'équipe projet est prévenue de votre décision.
 
+Vous ne voyez que ce qu'edPage group a **diffusé** à votre intention (vous recevez un e-mail avec un lien vers Naia quand un document est ajouté), et les documents que vous avez vous-même déposés. Les documents internes (notes de travail, spécifications techniques, commissions, pièces d'identité…) ne sont jamais visibles ni téléchargeables par un client.
+
 ## Signatures
 
 Certains documents demandent votre signature, depuis l'onglet **Signatures** :
