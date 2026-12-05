@@ -112,16 +112,19 @@ The requests sent from the websites arrive in the leads (source "Brand website r
 
 ## Import clients
 
-**Management > Import clients** brings in what predates Naia, in three steps in order: the **clients**, then the **projects**, then the **invoices**, each from its own CSV file (semicolon, UTF-8, 2 MB at most). A step stays closed until the previous one has been imported.
+**Management > Import clients** brings in what predates Naia, in four steps: the **clients**, then the **projects**, then the **invoices** and the **documents**, each from its own CSV file (semicolon, UTF-8, 2 MB at most). A step stays closed until the previous one has been imported.
 
 - **Simulate** runs the same processing as **Import**, then undoes it: the report says, row by row, what would be created, updated, left unchanged, skipped (with the reason) or refused (with the reason). Tick "Errors only" to see just the rows to fix, and **Download the report (CSV)** to keep it.
 - A file can be run again: nothing is created twice. A faulty row does not stop the others. A file missing a column is refused as a whole.
 - **Clients**: names are kept as they are. The deleted client (Renafat) is never created. To leave another client out, write its name in "Clients to leave out" (one per line); run a simulation first to see every row.
 - **Projects**: choose the **project manager** (an active account allowed to manage projects) who will be entered on all the reprised projects. They keep their number (`PRJ-2026-001`…), are **completed**, with no phase or milestone; the project list has an **Origin** filter (Naia, reprised). A reprised project shows a "Reprised project (before Naia)" banner and the list of its invoices from before Naia.
 - **Invoices**: kept as they are (`FAC-2026-001`… and `ANT-YYYY-NNN`), never modified, with no reminder or commission. Only `FAC-2026-007` is known to be paid.
+- **Documents** (fourth step, after the projects): the documents of the archive, from `05_documents.csv`, an optional `06_documents_emis.csv` and the **archive folder on the server** (a path: the folder is placed on the server, outside the public folder, before the import; the form does not upload it). Each « Retenu » row is filed on its project as an **internal** document: nothing is shared with the client. « Écarté » rows are reported with their reason, a missing file is a row error. Issued documents get their number (`CDC-2026-003`…) and the level « Client », but are left for the Direction to **share**. Running it again creates nothing twice (same content, same project). The import is recorded under your name: it is the Direction's validation.
 - A reprised client's record shows what is left "To complete", its relation and its domains.
 
 The counters restart after the last number imported: the next project will be `PRJ-2026-018`, the next invoice `FAC-2026-008`.
+
+The edPage-ICO documents issued in Naia (specifications, scoping note…) also appear among the **project documents**, with their number and model (an « edPage-ICO » mention), with no second file: the client already received them at the emission. A file filed under the number of such a document joins it instead of creating a second one.
 
 ## Deposit, classify and share a document
 

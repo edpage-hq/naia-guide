@@ -75,16 +75,19 @@ La page **Soumissions des pôles** rassemble ce que les contributeurs externes e
 
 ## Importer des clients
 
-**Direction > Importer des clients** reprend ce qui précède Naia, en trois étapes dans l'ordre : les **clients**, puis les **projets**, puis les **factures**, chacune depuis son fichier CSV (point-virgule, UTF-8, 2 Mo au plus). Une étape reste fermée tant que la précédente n'a pas été importée.
+**Direction > Importer des clients** reprend ce qui précède Naia, en quatre étapes : les **clients**, puis les **projets**, puis les **factures** et les **documents**, chacune depuis son fichier CSV (point-virgule, UTF-8, 2 Mo au plus). Une étape reste fermée tant que la précédente n'a pas été importée.
 
 - **Simuler** fait le même traitement que **Importer**, puis l'annule : le rapport dit, ligne par ligne, ce qui serait créé, mis à jour, laissé inchangé, écarté (avec le motif) ou refusé (avec le motif). Cochez « Erreurs seulement » pour ne voir que les lignes à corriger, et **Télécharger le rapport (CSV)** pour le garder.
 - Un fichier peut être relancé : rien n'est créé en double. Une ligne en erreur n'arrête pas les autres. Un fichier auquel il manque une colonne est refusé en entier.
 - **Clients** : les noms sont retenus tels quels. Le client supprimé (Renafat) n'est jamais créé. Pour écarter un autre client, écrivez son nom dans « Clients à écarter » (un par ligne) ; faites d'abord une simulation pour voir toutes les lignes.
 - **Projets** : choisissez le **chef de projet** (un compte actif autorisé à gérer des projets) qui sera inscrit sur tous les projets repris. Ils gardent leur numéro (`PRJ-2026-001`…), sont **terminés**, sans phase ni jalon ; la liste des projets a un filtre **Origine** (Naia, repris). Le projet repris porte un bandeau « Projet repris (antérieur à Naia) » et la liste de ses factures d'avant Naia.
 - **Factures** : conservées telles quelles (`FAC-2026-001`… et `ANT-AAAA-NNN`), jamais modifiées, sans relance ni commission. Seule `FAC-2026-007` est connue comme payée.
+- **Documents** (quatrième étape, après les projets) : les documents de l'archive, depuis `05_documents.csv`, un fichier facultatif `06_documents_emis.csv` et le **dossier des archives sur le serveur** (un chemin : le dossier est déposé sur le serveur, hors du dossier public, avant l'import ; il n'est pas envoyé par le formulaire). Chaque ligne « Retenu » est rangée sur son projet comme document **interne** : rien n'est diffusé au client. Les lignes « Écarté » sont rapportées avec leur motif, un fichier introuvable est une erreur de ligne. Les documents émis reçoivent leur numéro (`CDC-2026-003`…) et le niveau « Client », mais restent à **diffuser** par la Direction. Relancer ne crée rien en double (même contenu, même projet). L'import est enregistré à votre nom : c'est la validation de la Direction.
 - La fiche d'un client repris montre ce qui reste « À compléter », sa relation et ses domaines.
 
 Les compteurs repartent après le dernier numéro importé : le projet suivant sera `PRJ-2026-018`, la facture suivante `FAC-2026-008`.
+
+Les documents edPage-ICO émis dans Naia (cahier des charges, note de cadrage…) apparaissent aussi parmi les **documents du projet**, avec leur numéro et leur modèle (mention « edPage-ICO »), sans second fichier : le client les a déjà reçus à l'émission. Un fichier rangé sous le numéro d'un tel document s'y rattache au lieu d'en créer un second.
 
 ## Déposer et classer un document
 
