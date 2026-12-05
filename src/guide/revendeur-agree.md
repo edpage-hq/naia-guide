@@ -31,12 +31,14 @@ Pour chaque marque, vous avez une formule :
 
 Les prix de chaque formule sont ceux de l'offre revendeur de la marque (pour ERA, l'offre `edPage-ADC-RV-01`), versionnés : un changement de prix ne touche que ce qui est commandé après sa date.
 
+Votre prix n'est pas saisi, il est **calculé** : le prix normal de chaque licence du catalogue, moins une remise de **25 %** sur un pôle complet ou de **15 %** sur une licence à l'unité. Pour ERA, le pôle scolaire complet vaut 2 025 000 FCFA au prix normal, soit **1 518 750 FCFA** pour vous ; la maintenance annuelle (à partir de la 2e année) est de 20 % du prix catalogue du pôle, soit 340 000 FCFA. Votre espace affiche la grille complète dans **Prix revendeur calculés**.
+
 ## Entrer dans le réseau
 
 Pour chaque marque, trois étapes sont nécessaires avant l'agrément. Votre espace montre où vous en êtes.
 
 1. **Signer le contrat de revendeur agréé (RV-02).** edPage group vous l'envoie : un e-mail vous invite à l'ouvrir dans **Mes documents**, à le lire jusqu'en bas et à le signer avec un code reçu par e-mail. Il porte un numéro `CRV-AAAA-NNN`. Tant que le conseil juridique ne l'a pas validé, il est publié en version « projet » ;
-2. **Payer le droit d'entrée**, dû pour chaque pays couvert : 1 000 000 FCFA en formule standard, 1 500 000 FCFA en marque blanche (hors taxes). Il est encaissé en une fois à la Caisse d'edPage group, qui vous envoie un **reçu** numéroté ;
+2. **Payer le droit d'entrée**, dû pour chaque pays couvert : 750 000 FCFA en formule standard, 1 000 000 FCFA en marque blanche (hors taxes). Il est encaissé en une fois à la Caisse d'edPage group, qui vous envoie un **reçu** numéroté ;
 3. **Suivre et réussir la formation technique** (installation hors ligne et paramétrage), validée par edPage group.
 
 Quand les trois étapes sont faites, la Direction ou l'administrateur vous **agrée** pour la marque. Vous pouvez ensuite commander des activations (section suivante).
@@ -67,7 +69,7 @@ Chaque installation affiche sa clé, sa version, sa date de mise en service et l
 
 Votre espace affiche, pour chaque marque, les **activations payées sur 12 mois**, par pôle. En **marque blanche**, un volume inférieur à **5** à la date anniversaire de votre agrément est signalé à la Direction, qui peut vous repasser en formule **standard pour vos nouvelles ventes** ; vos établissements déjà activés gardent leur marque.
 
-Une **exclusivité** (avenant RV-03, numéro `AEX-AAAA-NNN`) vous réserve un pays, une marque et des pôles : vous la signez dans Naia. Elle s'obtient par un objectif (10 activations payées sur 12 mois en standard, 15 en marque blanche, renouvelé chaque année) ou par un achat d'avance (3 ou 5). Pendant l'exclusivité, edPage ne crée aucun commercial ni apporteur pour ce périmètre ; l'autre pôle reste ouvert. Si l'objectif n'est pas atteint au terme, la Direction peut lever l'exclusivité.
+Une **exclusivité** (avenant RV-03, numéro `AEX-AAAA-NNN`) vous réserve un pays, une marque et des pôles : vous la signez dans Naia. Elle s'obtient par un objectif (7 activations payées sur 12 mois en standard, 10 en marque blanche, renouvelé chaque année) ou par un achat d'avance (3 ou 5). Pendant l'exclusivité, edPage ne crée aucun commercial ni apporteur pour ce périmètre ; l'autre pôle reste ouvert. Si l'objectif n'est pas atteint au terme, la Direction peut lever l'exclusivité.
 
 Pour pouvoir commander, il faut que la marque soit ouverte pour vous (voir ci-dessus) : sinon le bouton de commande n'apparaît pas et votre espace en donne la raison. Une vente que vous faites ne donne aucune commission à personne.
 
@@ -83,7 +85,7 @@ Pour pouvoir commander, il faut que la marque soit ouverte pour vous (voir ci-de
 
 ## Marque blanche
 
-Pour passer de la formule standard à la **marque blanche**, edPage group encaisse la différence du droit d'entrée (ERA : 500 000 FCFA) puis valide le passage : il vaut pour vos **nouvelles** commandes, vos établissements déjà activés restent en standard. Dans **Mon espace revendeur**, la marque indique ensuite combien d'éléments de marque nous avons reçus (nom, logo, couleurs, documents, expéditeur des alertes, domaine, numéro WhatsApp Business, nom d'expéditeur SMS), la version fabriquée pour vous et la **recette**. Tant que la recette n'est pas faite, vous ne pouvez pas commander en marque blanche.
+Pour passer de la formule standard à la **marque blanche**, edPage group encaisse la différence du droit d'entrée (ERA : 250 000 FCFA) puis valide le passage : il vaut pour vos **nouvelles** commandes, vos établissements déjà activés restent en standard. Dans **Mon espace revendeur**, la marque indique ensuite combien d'éléments de marque nous avons reçus (nom, logo, couleurs, documents, expéditeur des alertes, domaine, numéro WhatsApp Business, nom d'expéditeur SMS), la version fabriquée pour vous et la **recette**. Tant que la recette n'est pas faite, vous ne pouvez pas commander en marque blanche.
 
 ## Lignes dédiées
 
@@ -93,12 +95,12 @@ La mise au nom d'un établissement et les packs SMS ou WhatsApp à votre marque 
 
 **Support N2** (menu) ouvre vos tickets de niveau 2. Vous restez l'interlocuteur de l'établissement (niveau 1) ; edPage ne le contacte jamais. **Nouveau ticket** : choisissez l'établissement et la priorité, puis donnez la description, les étapes pour reproduire, les vérifications de niveau 1 déjà faites et l'impact.
 
-| Priorité | Exemple | Prise en charge | Solution |
-|---|---|---|---|
-| P1 Bloquant | logiciel à l'arrêt, perte de données, faille | 2 h ouvrées | 1 jour ouvré |
-| P2 Majeur | bulletins, paiements, synchronisation ou alertes dégradés | 4 h ouvrées | 2 jours ouvrés |
-| P3 Mineur | anomalie avec contournement simple | 1 jour ouvré | prochain correctif mensuel |
-| P4 Demande | question, évolution, adaptation | 2 jours ouvrés | réponse ou devis |
+| Priorité    | Exemple                                                   | Prise en charge | Solution                   |
+| ----------- | --------------------------------------------------------- | --------------- | -------------------------- |
+| P1 Bloquant | logiciel à l'arrêt, perte de données, faille              | 2 h ouvrées     | 1 jour ouvré               |
+| P2 Majeur   | bulletins, paiements, synchronisation ou alertes dégradés | 4 h ouvrées     | 2 jours ouvrés             |
+| P3 Mineur   | anomalie avec contournement simple                        | 1 jour ouvré    | prochain correctif mensuel |
+| P4 Demande  | question, évolution, adaptation                           | 2 jours ouvrés  | réponse ou devis           |
 
 Si la maintenance d'un établissement est impayée depuis plus de 15 jours, le support N2 est suspendu pour lui : le ticket est refusé et le motif s'affiche. Il reprend dès l'encaissement. Les heures ouvrées vont de 8 h à 18 h (heure de Lomé), hors week-ends et jours fériés ; un jour ouvré compte 10 h. Pour un établissement en marque blanche, les réponses sont rédigées sans mention d'edPage ni de la marque : vous pouvez les transmettre telles quelles.
 

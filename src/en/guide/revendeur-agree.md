@@ -31,12 +31,14 @@ For each brand you have a formula:
 
 The prices of each formula are those of the brand's reseller offer (for ERA, offer `edPage-ADC-RV-01`), versioned: a price change only affects what is ordered after its date.
 
+Your price is not typed, it is **computed**: the normal price of each licence in the catalogue, minus a **25 %** discount on a complete pole or **15 %** on a single licence. For ERA, the complete school pole is worth 2,025,000 FCFA at the normal price, i.e. **1,518,750 FCFA** for you; the yearly maintenance (from the 2nd year) is 20 % of the pole's catalogue price, i.e. 340,000 FCFA. Your area shows the full table under **Computed reseller prices**.
+
 ## Joining the network
 
 For each brand, three steps are needed before approval. Your area shows where you stand.
 
 1. **Sign the approved reseller contract (RV-02).** edPage group sends it to you: an e-mail invites you to open it in **My documents**, read it to the end and sign it with a code received by e-mail. It carries a number `CRV-YYYY-NNN`. Until the legal counsel has validated it, it is published as a "draft" version;
-2. **Pay the entry fee**, due for each country covered: 1,000,000 FCFA for the standard formula, 1,500,000 FCFA for white label (excluding tax). It is collected in one payment at edPage group's Caisse, which sends you a numbered **receipt**;
+2. **Pay the entry fee**, due for each country covered: 750,000 FCFA for the standard formula, 1,000,000 FCFA for white label (excluding tax). It is collected in one payment at edPage group's Caisse, which sends you a numbered **receipt**;
 3. **Follow and pass the technical training** (offline installation and set-up), validated by edPage group.
 
 When the three steps are done, the Direction or the administrator **approves** you for the brand. You can then order activations (next section).
@@ -67,7 +69,7 @@ On the due date of each installation (one year after it went into service, then 
 
 Your area shows, for each brand, the **activations paid over 12 months**, by pole. In **white label**, a volume under **5** on the anniversary of your approval is reported to the Direction, which may move you back to the **standard** formula **for your new sales**; institutions already activated keep their brand.
 
-An **exclusivity** (amendment RV-03, number `AEX-YYYY-NNN`) reserves a country, a brand and some poles for you: you sign it in Naia. It is obtained by an objective (10 activations paid over 12 months in standard, 15 in white label, renewed every year) or by a prepaid purchase (3 or 5). During the exclusivity, edPage creates no commercial or referrer for that perimeter; the other pole stays open. If the objective is missed at the term, the Direction may lift the exclusivity.
+An **exclusivity** (amendment RV-03, number `AEX-YYYY-NNN`) reserves a country, a brand and some poles for you: you sign it in Naia. It is obtained by an objective (7 activations paid over 12 months in standard, 10 in white label, renewed every year) or by a prepaid purchase (3 or 5). During the exclusivity, edPage creates no commercial or referrer for that perimeter; the other pole stays open. If the objective is missed at the term, the Direction may lift the exclusivity.
 
 To order, the brand must be open for you (see above): otherwise the order button does not appear and your area gives the reason. A sale you make earns nobody a commission.
 
@@ -83,7 +85,7 @@ To order, the brand must be open for you (see above): otherwise the order button
 
 ## White label
 
-To move from the standard formula to **white label**, edPage group collects the difference of the entry fee (ERA: 500,000 FCFA) then confirms the switch: it applies to your **new** orders, your institutions already activated stay in standard. In **My reseller area**, the brand then shows how many brand elements we received (name, logo, colours, documents, sender of the alerts, domain, WhatsApp Business number, SMS sender name), the version built for you and the **acceptance test**. Until the acceptance test is done, you cannot order in white label.
+To move from the standard formula to **white label**, edPage group collects the difference of the entry fee (ERA: 250,000 FCFA) then confirms the switch: it applies to your **new** orders, your institutions already activated stay in standard. In **My reseller area**, the brand then shows how many brand elements we received (name, logo, colours, documents, sender of the alerts, domain, WhatsApp Business number, SMS sender name), the version built for you and the **acceptance test**. Until the acceptance test is done, you cannot order in white label.
 
 ## Dedicated lines
 
@@ -93,12 +95,12 @@ Setting up in the name of an institution and SMS or WhatsApp packs under your br
 
 **N2 support** (menu) opens your level 2 tickets. You remain the institution's contact (level 1); edPage never contacts it. **New ticket**: choose the institution and the priority, then give the description, the steps to reproduce, the level 1 checks already done and the impact.
 
-| Priority | Example | Taken in charge | Solution |
-|---|---|---|---|
-| P1 Blocking | software down, data lost, security flaw | 2 working hours | 1 working day |
-| P2 Major | report cards, payments, synchronisation or alerts degraded | 4 working hours | 2 working days |
-| P3 Minor | anomaly with a simple workaround | 1 working day | next monthly fix |
-| P4 Request | question, evolution, adaptation | 2 working days | answer or quote |
+| Priority    | Example                                                    | Taken in charge | Solution         |
+| ----------- | ---------------------------------------------------------- | --------------- | ---------------- |
+| P1 Blocking | software down, data lost, security flaw                    | 2 working hours | 1 working day    |
+| P2 Major    | report cards, payments, synchronisation or alerts degraded | 4 working hours | 2 working days   |
+| P3 Minor    | anomaly with a simple workaround                           | 1 working day   | next monthly fix |
+| P4 Request  | question, evolution, adaptation                            | 2 working days  | answer or quote  |
 
 If an institution's maintenance has been unpaid for more than 15 days, N2 support is suspended for it: the ticket is refused and the reason is shown. It resumes as soon as the payment is collected. Working hours run from 8:00 to 18:00 (Lomé time), excluding weekends and public holidays; a working day counts 10 hours. For a white label institution, the answers are written without any mention of edPage or the brand: you can forward them as they are.
 
