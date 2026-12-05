@@ -127,6 +127,9 @@ The requests sent from the websites arrive in the leads (source "Brand website r
 - **Validate and send** (you alone, not the administrator): review the PDF, then validate. The invoice gets its number and goes to the client with its PDF. **No invoice goes out without your validation.**
 - Then, while it is unpaid: reminders at one month, two weeks (e-mail and WhatsApp), three days and on the renewal date, when the hosting moves to "Cut off" and the administrator is told to cut it off by hand in SEDVER. A payment stops the reminders and moves the renewal date a year on. WhatsApp is not connected yet: the attempt is noted "not sent" and the e-mail goes.
 - **SEDVER messages**: you edit the texts (subject and body, with variables such as `{domaine}` or `{date_renouvellement}`) and the **account in charge of the "Hébergement SEDVER" projects**, to set before the first preparation.
+- **Invoice not validated**: if it is still not validated one month, two weeks and three days before the renewal date, you get an alert (one per date). Until it is validated, nothing goes to the client.
+- **Payment details**: on the Messages screen, enter the details (bank, IBAN, Mobile Money): they are printed on the renewal invoice, under "Payment terms". Empty, nothing is printed.
+- The **neutral** texts (white label reseller) are marked "Written by Naia, to be reviewed by the Direction" until you have saved them.
 - For a reseller's establishment, everything goes to the **reseller alone**; in white label, the text is neutral and the invoice attached.
 
 ## Import clients
