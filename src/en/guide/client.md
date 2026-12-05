@@ -67,6 +67,10 @@ If a payment stays overdue, Management or the administrator can block your proje
 
 Talk with the project team through the built-in messaging. You're notified at key steps: milestone reached, deliverable submitted, delay reported, payment due.
 
+## SEDVER renewal invoice
+
+If your site or hosting is with SEDVER, you receive the renewal invoice by e-mail (PDF attached), then in your space: an **"Hébergement SEDVER"** project appears, and its **Billing** tab shows the invoice (type "Renewal"), its PDF and online payment or the declaration of a transfer. It is due by the renewal date at the latest. Without payment, we write to you one month, two weeks and three days before, then the service may be cut off; it is restored when the payment is received.
+
 ## Product clients
 
 If you bought ERA, ELEIS or a SEDVER service, you don't necessarily have a Naia account:

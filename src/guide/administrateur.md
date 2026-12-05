@@ -81,7 +81,16 @@ La page **Soumissions des pôles** rassemble ce que les contributeurs externes e
 - **Corriger** une donnée reçue : la correction est enregistrée au journal (qui, quand, avant, après). La source et la date de réception restent celles du dernier message reçu.
 - **Saisir un hébergement** : pour un hébergement que SEDVER n'a pas envoyé (source « Saisie à la main »). Un client ne peut pas avoir deux fois le même domaine ; une ligne peut porter plusieurs domaines, tels que le client est facturé.
 - La **fiche du client** (Administration > Organisations) liste ses hébergements et leur échéance. Un client qui a des hébergements ne peut pas être supprimé.
-- Les hébergements nouveaux n'arrivent pas encore tout seuls : WHMCS n'envoie ni domaine ni échéance, il faut un flux côté SEDVER (voir l'API). D'ici là, saisissez-les à la main. Les alertes d'échéance et la facture de renouvellement viennent ensuite.
+- Les hébergements nouveaux n'arrivent pas encore tout seuls : WHMCS n'envoie ni domaine ni échéance, il faut un flux côté SEDVER (voir l'API). D'ici là, saisissez-les à la main. Le cycle de renouvellement part de l'échéance : voir **Renouvellements SEDVER** ci-dessous.
+
+## Renouvellements SEDVER
+
+**Plateformes > SEDVER > Renouvellements** (lecture pour l'administrateur et la Direction) montre, par échéance, chaque renouvellement : l'hébergement, qui est facturé, l'état (facture à valider, facture envoyée, payé, coupé), la facture et son PDF, et les huit étapes des messages, faites (avec leur date) ou à venir. Chaque jour à 8 h, Naia crée le renouvellement trois mois avant l'échéance, prépare la facture et prévient la Direction ; **elle ne part au client qu'après la validation de la Direction**.
+
+- **Réglages et textes** : **Plateformes > SEDVER > Messages** (modifiés par la Direction seule, lus par vous) donne les textes des messages et le compte responsable des projets « Hébergement SEDVER ». Tant que ce compte n'est pas désigné, aucune facture n'est préparée et la Direction est prévenue.
+- **Coupure** : le jour de l'échéance, une facture impayée passe le renouvellement et l'hébergement à « Coupé » et **vous êtes notifié** (ainsi que l'adresse de l'équipe SEDVER, si elle est réglée) : la coupure technique reste à faire à la main dans SEDVER. Au paiement, l'hébergement redevient actif et vous êtes prévenu de rétablir le service.
+- Un établissement d'un revendeur est facturé et relancé **via le revendeur seul** ; en marque blanche, les messages sont neutres.
+- Ces factures n'ont **pas** les relances génériques des impayés : seules les relances du renouvellement partent.
 
 ## Importer des clients
 
