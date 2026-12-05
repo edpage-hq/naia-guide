@@ -132,6 +132,29 @@ The requests sent from the websites arrive in the leads (source "Brand website r
 - The **neutral** texts (white label reseller) are marked "Written by Naia, to be reviewed by the Direction" until you have saved them.
 - For a reseller's establishment, everything goes to the **reseller alone**; in white label, the text is neutral and the invoice attached.
 
+## Brands
+
+**Management > Brands** (you only) shows, for ERA, ELEIS and NEXTBOXX, the brand's network, sales, subscriptions and licences. The three cards at the top sum up each brand; click one to read its four tables. **Every total is the sum of the rows of its table** (the "Total" line at the bottom).
+
+- **Filters**: a month, a country, a sales channel (direct, contractor, referrer, influence partner, standard reseller, white-label reseller). "Reset" shows everything again.
+- **Brand network**: the independent contractors who carry the product and the resellers approved for the brand, as they stand today (the month filter does not touch them).
+- **Sales**: one row per paid proposal, at its first payment, with its country and channel; the amount counts only what is sold (an option the customer declined is not in it). For NEXTBOXX, one row per learner's file, with the installments read in Kura for the month, net of refunds.
+- **Subscriptions**: paid proposals with a monthly or yearly line, as long as their recurrences are not stopped; the monthly and yearly totals stay apart. NEXTBOXX is paid in installments, with no subscription.
+- **Licences**: the resellers' installations and the licences sold on proposals, including the CREOPSE content licence when the customer accepted it.
+
+## Kura and Sève
+
+**Platforms > Kura and Sève** (administrator and Management) shows what Kura sends Naia about NEXTBOXX. Sève, which runs the learning, sends nothing: only Kura is read.
+
+- **Installments received**: learner, rank, amount, payment date, state (paid, refunded, cancelled), **source** ("Read from Kura" or the cashier's "Manual entry") and the **date Naia received it**. Filter by source or state.
+- **Decisions received**: admission, refusal, **withdrawal**, cancellation, refund, most recent first, with the decision date when Kura gives it and the date of reception.
+- A withdrawal is recorded and shown here. **Naia does not take the resulting commission back yet** (it is handled separately): it stays on the commission sheet as it was.
+
+## CREOPSE option and physical infrastructure
+
+- **CREOPSE content licence**: an offer of the ERA and ELEIS grid, proposed as an **option** on a proposal. It is marked "not included in the total". The customer ticks it or not on their payment link, **before paying**: ticked, it is added to their order and schedule; not ticked, no line is kept. Until they choose, neither they nor the Cash desk can pay the proposal. The apps' starters are an internal tool: they appear on no proposal.
+- **Physical infrastructure** installed at the customer's (server, network…): an offer of the ERA and ELEIS grid, **billed on a line of its own** on the proposal. It is in neither the commission base, nor the benefits of a contractor outside Togo, nor the turnkey hosting.
+
 ## Import clients
 
 **Management > Import clients** brings in what predates Naia, in five steps: the **clients**, then the **projects**, the **invoices**, the **SEDVER renewals** and the **documents**, each from its own CSV file (semicolon, UTF-8, 2 MB at most). A step stays closed until the previous one has been imported (the renewals only need the clients).
