@@ -148,7 +148,7 @@ The requests sent from the websites arrive in the leads (source "Brand website r
 
 - **Installments received**: learner, rank, amount, payment date, state (paid, refunded, cancelled), **source** ("Read from Kura" or the cashier's "Manual entry") and the **date Naia received it**. Filter by source or state.
 - **Decisions received**: admission, refusal, **withdrawal**, cancellation, refund, most recent first, with the decision date when Kura gives it and the date of reception.
-- A withdrawal is recorded and shown here. **Naia does not take the resulting commission back yet** (it is handled separately): it stays on the commission sheet as it was.
+- A withdrawal is recorded and shown here. Naia then **takes the commission back** on the installments already collected: a reversal line is deducted from the next commission sheet, without changing the sheets already issued. The withdrawal period (15 days after admission by default) is set in **Administration > Settings**; the first installment's commission stays "pending" until it ends.
 
 ## CREOPSE option and physical infrastructure
 
