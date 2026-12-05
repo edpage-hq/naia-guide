@@ -137,6 +137,14 @@ Cas particuliers : sans référence, Naia propose une série d'après le nom et 
 
 Niveaux : **public** et **client** (visibles du client une fois diffusés), **interne** (le personnel edPage, selon ses droits sur le projet), **restreint** (administrateur, Direction et déposant : pièces d'identité, statuts, commissions, codes). Un document interne n'est jamais diffusé au client.
 
+Avertissements : à la lecture, Naia signale (sans jamais bloquer) un document de la série **COM** qui contient « edPage group », le RCCM ou le NIF, et un document **interne** ou **restreint** qui ne porte pas la mention « Confidentiel ». L'encadré orange s'affiche en haut de la fiche, avant la validation : corrigez le document, ou validez si l'avertissement est sans objet. Rien n'est contrôlé dans une image.
+
+Documents d'avant 2026 : Naia lit la date du document (vous pouvez la corriger dans le champ **Date du document**). Avant 2026, le document reçoit à la validation un numéro **ANT-AAAA-NNN** (un compteur par année, ex. ANT-2024-001) à la place d'un numéro d'émission ; le numéro qu'il portait est gardé (dans la référence si elle est vide, sinon au journal).
+
+### Documents hors Naia
+
+Menu **Documents > Hors Naia** : les fiches de référence des documents que Naia ne stocke pas (guides, formations, références, communication, concours, séances, événements). Une fiche donne le **code** (ex. edPage-ADC-SE-12), le **titre**, la **version**, la **série** (COM, CO, SE, EV, CI, AA, PI, JUR, INT, REF), l'**emplacement** du document et sa **confidentialité** ; elle ne contient aucun fichier. Cherchez par code ou titre, créez une fiche (le code doit être unique et de la série choisie) ou ouvrez-en une pour la modifier : en bas de la fiche, l'**historique** montre qui a changé quoi, et quand.
+
 La **Direction** (comme l'administrateur) est la seule à cliquer **Diffuser au client** sur la fiche d'un document rangé.
 
 ## Séries de documents

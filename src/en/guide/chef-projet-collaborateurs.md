@@ -54,6 +54,8 @@ When a partner uploads their invoice in the **Partner payments** tab, check it a
 
 The **Documents** menu (Deposit, To classify) files the documents received: Naia reads the file and proposes the project, the series, the issue number, the folder and the confidentiality; you correct and **validate**. You see what you deposited and what is proposed or filed on your projects, and you only file on your own projects. A version older than the one already filed needs an explicit confirmation. **Sharing with the client** is done by the Direction or the administrator: until a document is shared, the client does not see it (your project's **Documents** page says "Not shared yet"). Documents deposited from the project page stay in your hands: a deliverable or a report is visible to the client so they can approve it, the other types are internal.
 
+The **Documents** menu also has **Off-Naia**, the list of reference sheets of the documents Naia does not store (communication, competitions, sessions, events): search by code, create and edit (traced). When reading a file, Naia **warns** you (without blocking) if a communication document contains "edPage group", the RCCM or the NIF, or if an internal document lacks the word "Confidentiel". A document dated before 2026 gets an **ANT-YYYY-NNN** number at the validation; check the **Document date** Naia read.
+
 ### Amendments and closing
 
 - Request an amendment from the **Amendments** tab if the project's scope, timeline or budget must change. The administrator prepares the document, which the client signs; the budget impact only applies once the amendment is signed.
