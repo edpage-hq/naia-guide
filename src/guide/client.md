@@ -76,7 +76,7 @@ Si votre site ou votre hébergement est chez SEDVER, vous recevez la facture de 
 Si vous avez acheté ERA, ELEIS ou un service SEDVER, vous n'avez pas forcément de compte Naia :
 
 - **Proposition commerciale** : vous la recevez avec un lien personnel. Ce lien vous permet de lire la proposition et son échéancier, de télécharger son PDF, de signer la convention ou l'abonnement quand il y en a un, et de payer en ligne ou de déclarer un virement. Le produit est activé une fois le premier paiement reçu (et le document signé, s'il y en a un).
-- **Option sur la proposition** : quand la proposition contient une option (la licence de contenus CREOPSE), elle est indiquée « non comprise dans le total ». Sur votre lien, cochez-la si vous l'acceptez, puis confirmez votre choix : vous ne pouvez payer qu'après. Cochée, elle s'ajoute à votre commande ; sinon, elle n'est pas retenue. L'infrastructure physique installée chez vous figure sur une ligne à part.
+- **Infrastructure physique** : l'infrastructure installée chez vous (serveur, réseau…) figure sur une ligne à part de la proposition.
 - **Espace client** : l'équipe support vous envoie un lien personnel vers votre espace client edPage. Vous y créez et suivez vos demandes, donnez ou retirez votre accord pour une intervention à distance, retrouvez vos propositions, leur lien de paiement et vos reçus, et notez une demande résolue.
 - **Support** : écrivez à <support@edpage.net>. Chaque e-mail devient un ticket, et votre réponse à un e-mail du support complète le même ticket.
 - **Formation de mise en service** : depuis votre espace client, inscrivez vos participants aux sessions prévues pour votre établissement, dans la limite des places.

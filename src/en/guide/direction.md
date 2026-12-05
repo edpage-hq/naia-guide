@@ -138,9 +138,9 @@ The requests sent from the websites arrive in the leads (source "Brand website r
 
 - **Filters**: a month, a country, a sales channel (direct, contractor, referrer, influence partner, standard reseller, white-label reseller). "Reset" shows everything again.
 - **Brand network**: the independent contractors who carry the product and the resellers approved for the brand, as they stand today (the month filter does not touch them).
-- **Sales**: one row per paid proposal, at its first payment, with its country and channel; the amount counts only what is sold (an option the customer declined is not in it). For NEXTBOXX, one row per learner's file, with the installments read in Kura for the month, net of refunds.
+- **Sales**: one row per paid proposal, at its first payment, with its country and channel. For NEXTBOXX, one row per learner's file, with the installments read in Kura for the month, net of refunds.
 - **Subscriptions**: paid proposals with a monthly or yearly line, as long as their recurrences are not stopped; the monthly and yearly totals stay apart. NEXTBOXX is paid in installments, with no subscription.
-- **Licences**: the resellers' installations and the licences sold on proposals, including the CREOPSE content licence when the customer accepted it.
+- **Licences**: the resellers' installations and the licences sold on proposals.
 
 ## Kura and Sève
 
@@ -152,7 +152,7 @@ The requests sent from the websites arrive in the leads (source "Brand website r
 
 ## CREOPSE option and physical infrastructure
 
-- **CREOPSE content licence**: an offer of the ERA and ELEIS grid, proposed as an **option** on a proposal. It is marked "not included in the total". The customer ticks it or not on their payment link, **before paying**: ticked, it is added to their order and schedule; not ticked, no line is kept. Until they choose, neither they nor the Cash desk can pay the proposal. The apps' starters are an internal tool: they appear on no proposal.
+- **CREOPSE content licence**: an option of a website **project quote** ("Showcase website / digital presence" or "Digital presence + mobile app"), not of ERA or ELEIS proposals. On the quote (Billing > Quotes), choose the **planned project type**: for one of those two, an "Option: CREOPSE content licence" field appears; its amount stays outside the total and the PDF marks it "optional". Once the customer has answered, set the quote to "Accepted" and **note whether they took the option**: yes, the line is added to the quote (total, PDF, project); no, it disappears. The choice is logged. No commission. The apps' starters are an internal tool: they appear on no quote.
 - **Physical infrastructure** installed at the customer's (server, network…): an offer of the ERA and ELEIS grid, **billed on a line of its own** on the proposal. It is in neither the commission base, nor the benefits of a contractor outside Togo, nor the turnkey hosting.
 
 ## Import clients

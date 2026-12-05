@@ -138,9 +138,9 @@ Les demandes envoyées depuis les sites arrivent dans les pistes (source « Dema
 
 - **Filtres** : un mois, un pays, un canal de vente (direct, commercial, apporteur, partenaire d'influence, revendeur standard, revendeur en marque blanche). « Effacer » revient à tout voir.
 - **Réseau de la marque** : les commerciaux indépendants qui portent le produit et les revendeurs agréés pour la marque, tels qu'ils sont aujourd'hui (le filtre du mois ne les touche pas).
-- **Ventes** : une ligne par proposition payée, à son premier règlement, avec son pays et son canal ; le montant ne compte que ce qui est vendu (une option que le client a refusée n'y est pas). Pour NEXTBOXX, une ligne par dossier d'apprenant, avec les tranches lues dans Kura du mois, nettes des remboursements.
+- **Ventes** : une ligne par proposition payée, à son premier règlement, avec son pays et son canal . Pour NEXTBOXX, une ligne par dossier d'apprenant, avec les tranches lues dans Kura du mois, nettes des remboursements.
 - **Abonnements** : les propositions payées qui ont une ligne mensuelle ou annuelle, tant que leurs récurrences ne sont pas arrêtées ; les totaux par mois et par an restent séparés. NEXTBOXX se paie par tranches, sans abonnement.
-- **Licences** : les installations des revendeurs et les licences vendues sur proposition, y compris la licence de contenus CREOPSE quand le client l'a acceptée.
+- **Licences** : les installations des revendeurs et les licences vendues sur proposition.
 
 ## Kura et Sève
 
@@ -152,7 +152,7 @@ Les demandes envoyées depuis les sites arrivent dans les pistes (source « Dema
 
 ## Options CREOPSE et infrastructure physique
 
-- **Licence de contenus CREOPSE** : offre de la grille d'ERA et d'ELEIS, proposée en **option** sur une proposition. Elle est indiquée « non comprise dans le total ». Le client la coche ou non sur son lien de paiement, **avant de payer** : cochée, elle s'ajoute à sa commande et à l'échéancier ; non cochée, aucune ligne n'est gardée. Tant qu'il n'a pas choisi, ni lui ni la Caisse ne peuvent payer la proposition. Les starters des applications sont un outil interne : ils ne figurent sur aucune proposition.
+- **Licence de contenus CREOPSE** : option d'un **devis de projet** de site web (« Site vitrine / présence digitale » ou « Présence digitale + application mobile »), pas des propositions ERA et ELEIS. Sur le devis (Facturation > Devis), choisissez le **type de projet prévu** : si c'est l'un des deux, un champ « Option : licence de contenus CREOPSE » apparaît ; son montant reste hors total et le PDF l'indique « en option ». Quand le client a répondu, passez le devis à « Accepté » et **notez s'il a pris l'option** : oui, la ligne est ajoutée au devis (total, PDF, projet) ; non, elle disparaît. Ce choix est tracé au journal. Aucune commission. Les starters des applications sont un outil interne : ils ne figurent sur aucun devis.
 - **Infrastructure physique** installée chez le client (serveur, réseau…) : offre de la grille d'ERA et d'ELEIS, **facturée sur une ligne à part** de la proposition. Elle n'entre ni dans la base des commissions, ni dans les avantages d'un commercial hors Togo, ni dans l'hébergement clé en main.
 
 ## Importer des clients
