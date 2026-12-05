@@ -118,7 +118,16 @@ Les demandes envoyées depuis les sites arrivent dans les pistes (source « Dema
 - **Corriger** une donnée reçue : la correction est enregistrée au journal (qui, quand, avant, après). La source et la date de réception restent celles du dernier message reçu.
 - **Saisir un hébergement** : pour un hébergement que SEDVER n'a pas envoyé (source « Saisie à la main »). Un client ne peut pas avoir deux fois le même domaine ; une ligne peut porter plusieurs domaines, tels que le client est facturé.
 - La **fiche du client** (Administration > Organisations) liste ses hébergements et leur échéance. Un client qui a des hébergements ne peut pas être supprimé.
-- Les hébergements nouveaux n'arrivent pas encore tout seuls : WHMCS n'envoie ni domaine ni échéance, il faut un flux côté SEDVER (voir l'API). D'ici là, saisissez-les à la main. Les alertes d'échéance et la facture de renouvellement viennent ensuite.
+- Les hébergements nouveaux n'arrivent pas encore tout seuls : WHMCS n'envoie ni domaine ni échéance, il faut un flux côté SEDVER (voir l'API). D'ici là, saisissez-les à la main. Le cycle de renouvellement part de l'échéance : voir **Renouvellements SEDVER** ci-dessous.
+
+## Renouvellements SEDVER
+
+**Plateformes > SEDVER > Renouvellements** liste les renouvellements par échéance, avec les étapes des messages faites et à venir. Trois mois avant l'échéance d'un hébergement, Naia vous alerte et **prépare la facture de renouvellement** (brouillon sans numéro, sur le projet « Hébergement SEDVER » du client) ; vous recevez « facture prête à valider ».
+
+- **Valider et envoyer** (vous seul, pas l'administrateur) : relisez le PDF, puis validez. La facture reçoit son numéro et part au client avec son PDF. **Aucune facture ne part sans votre validation.**
+- Ensuite, tant qu'elle n'est pas payée : rappels à un mois, à deux semaines (e-mail et WhatsApp), à trois jours et le jour de l'échéance, où l'hébergement passe à « Coupé » et l'administrateur est prévenu de couper à la main dans SEDVER. Un paiement arrête les rappels et repousse l'échéance d'un an. WhatsApp n'est pas encore branché : l'envoi y est noté « non envoyé » et l'e-mail part.
+- **Messages SEDVER** : vous modifiez les textes (objet et corps, avec les variables comme `{domaine}` ou `{date_renouvellement}`) et le **compte responsable des projets « Hébergement SEDVER »**, à désigner avant la première préparation.
+- Pour l'hébergement d'un établissement d'un revendeur, tout va au **revendeur seul** ; en marque blanche, le texte est neutre et la facture jointe.
 
 ## Importer des clients
 

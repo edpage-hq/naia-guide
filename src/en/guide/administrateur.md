@@ -81,7 +81,16 @@ The **Pole submissions** page gathers what external contributors send that needs
 - **Correct** a received value: the correction is written to the log (who, when, before, after). The source and the date of reception stay those of the last message received.
 - **Enter a hosting**: for a hosting SEDVER did not send (source "Entered by hand"). A client cannot have the same domain twice; a line can carry several domains, as the client is invoiced.
 - The **client's record** (Administration > Organizations) lists its hostings and their renewal date. A client with hostings cannot be deleted.
-- New hostings do not arrive on their own yet: WHMCS sends no domain or renewal date, a flow on SEDVER's side is needed (see the API). Until then, enter them by hand. The renewal alerts and the renewal invoice come next.
+- New hostings do not arrive on their own yet: WHMCS sends no domain or renewal date, a flow on SEDVER's side is needed (see the API). Until then, enter them by hand. The renewal cycle starts from the renewal date: see **SEDVER renewals** below.
+
+## SEDVER renewals
+
+**Platforms > SEDVER > Renewals** (read by the administrator and the Direction) shows, by renewal date, each renewal: the hosting, who is billed, the state (invoice to validate, invoice sent, paid, cut off), the invoice and its PDF, and the eight message steps, done (with their date) or to come. Every day at 8 am Naia creates the renewal three months before the renewal date, prepares the invoice and tells the Direction; **it goes to the client only once the Direction has validated it**.
+
+- **Settings and texts**: **Platforms > SEDVER > Messages** (edited by the Direction alone, read by you) holds the message texts and the account in charge of the "Hébergement SEDVER" projects. Until that account is set, no invoice is prepared and the Direction is told.
+- **Cut-off**: on the renewal date, an unpaid invoice moves the renewal and the hosting to "Cut off" and **you are notified** (and the SEDVER team's address, if set): the technical cut-off stays to do by hand in SEDVER. When it is paid, the hosting is active again and you are told to restore the service.
+- A reseller's establishment is billed and reminded **through the reseller alone**; in white label, the messages are neutral.
+- These invoices get **no** generic unpaid reminders: only the renewal's own reminders go out.
 
 ## Import clients
 

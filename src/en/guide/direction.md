@@ -118,7 +118,16 @@ The requests sent from the websites arrive in the leads (source "Brand website r
 - **Correct** a received value: the correction is written to the log (who, when, before, after). The source and the date of reception stay those of the last message received.
 - **Enter a hosting**: for a hosting SEDVER did not send (source "Entered by hand"). A client cannot have the same domain twice; a line can carry several domains, as the client is invoiced.
 - The **client's record** (Administration > Organizations) lists its hostings and their renewal date. A client with hostings cannot be deleted.
-- New hostings do not arrive on their own yet: WHMCS sends no domain or renewal date, a flow on SEDVER's side is needed (see the API). Until then, enter them by hand. The renewal alerts and the renewal invoice come next.
+- New hostings do not arrive on their own yet: WHMCS sends no domain or renewal date, a flow on SEDVER's side is needed (see the API). Until then, enter them by hand. The renewal cycle starts from the renewal date: see **SEDVER renewals** below.
+
+## SEDVER renewals
+
+**Platforms > SEDVER > Renewals** lists the renewals by renewal date, with the message steps done and to come. Three months before a hosting's renewal date, Naia alerts you and **prepares the renewal invoice** (a draft without a number, on the client's "Hébergement SEDVER" project); you get "invoice ready to validate".
+
+- **Validate and send** (you alone, not the administrator): review the PDF, then validate. The invoice gets its number and goes to the client with its PDF. **No invoice goes out without your validation.**
+- Then, while it is unpaid: reminders at one month, two weeks (e-mail and WhatsApp), three days and on the renewal date, when the hosting moves to "Cut off" and the administrator is told to cut it off by hand in SEDVER. A payment stops the reminders and moves the renewal date a year on. WhatsApp is not connected yet: the attempt is noted "not sent" and the e-mail goes.
+- **SEDVER messages**: you edit the texts (subject and body, with variables such as `{domaine}` or `{date_renouvellement}`) and the **account in charge of the "Hébergement SEDVER" projects**, to set before the first preparation.
+- For a reseller's establishment, everything goes to the **reseller alone**; in white label, the text is neutral and the invoice attached.
 
 ## Import clients
 

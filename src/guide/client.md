@@ -67,6 +67,10 @@ Si un paiement reste en retard, la Direction ou l'administrateur peut bloquer vo
 
 Échangez avec l'équipe projet par la messagerie intégrée. Vous êtes notifié aux étapes clés : jalon atteint, livrable soumis, retard signalé, échéance de paiement due.
 
+## Facture de renouvellement SEDVER
+
+Si votre site ou votre hébergement est chez SEDVER, vous recevez la facture de renouvellement par e-mail (PDF joint), puis dans votre espace : un projet **« Hébergement SEDVER »** apparaît, et l'onglet **Facturation** montre la facture (type « Renouvellement »), son PDF et le paiement en ligne ou la déclaration d'un virement. Elle est à régler au plus tard à la date de renouvellement. Sans paiement, nous vous écrivons un mois, deux semaines et trois jours avant, puis le service peut être coupé ; il est rétabli à la réception du paiement.
+
 ## Clients des produits
 
 Si vous avez acheté ERA, ELEIS ou un service SEDVER, vous n'avez pas forcément de compte Naia :
