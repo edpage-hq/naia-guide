@@ -110,16 +110,27 @@ Reseller prices are kept in **Administration > Reseller price lists**: a change 
 
 The requests sent from the websites arrive in the leads (source "Brand website request") and in the applications.
 
+## SEDVER hostings
+
+**Platforms > SEDVER** (administrator and Direction) lists the hostings of SEDVER's clients, by renewal date: client, domain, renewal date, yearly amount, **source and date of reception** (WHMCS, reprise or entry by hand) and state (active, suspended, ended). Filter by state or source, or search a domain or a client.
+
+- **A hosting's card**: domain, server, SSL certificate, backups, physical infrastructure, last invoice, and where the information comes from. The history below keeps the receptions and corrections, with the value before and after.
+- **Correct** a received value: the correction is written to the log (who, when, before, after). The source and the date of reception stay those of the last message received.
+- **Enter a hosting**: for a hosting SEDVER did not send (source "Entered by hand"). A client cannot have the same domain twice; a line can carry several domains, as the client is invoiced.
+- The **client's record** (Administration > Organizations) lists its hostings and their renewal date. A client with hostings cannot be deleted.
+- New hostings do not arrive on their own yet: WHMCS sends no domain or renewal date, a flow on SEDVER's side is needed (see the API). Until then, enter them by hand. The renewal alerts and the renewal invoice come next.
+
 ## Import clients
 
-**Management > Import clients** brings in what predates Naia, in four steps: the **clients**, then the **projects**, then the **invoices** and the **documents**, each from its own CSV file (semicolon, UTF-8, 2 MB at most). A step stays closed until the previous one has been imported.
+**Management > Import clients** brings in what predates Naia, in five steps: the **clients**, then the **projects**, the **invoices**, the **SEDVER renewals** and the **documents**, each from its own CSV file (semicolon, UTF-8, 2 MB at most). A step stays closed until the previous one has been imported (the renewals only need the clients).
 
 - **Simulate** runs the same processing as **Import**, then undoes it: the report says, row by row, what would be created, updated, left unchanged, skipped (with the reason) or refused (with the reason). Tick "Errors only" to see just the rows to fix, and **Download the report (CSV)** to keep it.
 - A file can be run again: nothing is created twice. A faulty row does not stop the others. A file missing a column is refused as a whole.
 - **Clients**: names are kept as they are. The deleted client (Renafat) is never created. To leave another client out, write its name in "Clients to leave out" (one per line); run a simulation first to see every row.
 - **Projects**: choose the **project manager** (an active account allowed to manage projects) who will be entered on all the reprised projects. They keep their number (`PRJ-2026-001`…), are **completed**, with no phase or milestone; the project list has an **Origin** filter (Naia, reprised). A reprised project shows a "Reprised project (before Naia)" banner and the list of its invoices from before Naia.
 - **Invoices**: kept as they are (`FAC-2026-001`… and `ANT-YYYY-NNN`), never modified, with no reminder or commission. Only `FAC-2026-007` is known to be paid.
-- **Documents** (fourth step, after the projects): the documents of the archive, from `05_documents.csv`, an optional `06_documents_emis.csv` and the **archive folder on the server** (a path: the folder is placed on the server, outside the public folder, before the import; the form does not upload it). Each « Retenu » row is filed on its project as an **internal** document: nothing is shared with the client. « Écarté » rows are reported with their reason, a missing file is a row error. Issued documents get their number (`CDC-2026-003`…) and the level « Client », but are left for the Direction to **share**. Running it again creates nothing twice (same content, same project). The import is recorded under your name: it is the Direction's validation.
+- **SEDVER renewals** (fourth step, after the clients): one hosting per row of `04_renouvellements_sedver.csv` (client, domain, amount, renewal one year after the invoice), with the source "Reprise (import)". The five alert dates of the file are only **checked**: a "Date gap" is reported, the row is imported anyway and nothing of the gap is stored. A hosting already there is never changed (a correction by hand is not overwritten); an unknown client is an error on its row.
+- **Documents** (fifth step, after the projects): the documents of the archive, from `05_documents.csv`, an optional `06_documents_emis.csv` and the **archive folder on the server** (a path: the folder is placed on the server, outside the public folder, before the import; the form does not upload it). Each « Retenu » row is filed on its project as an **internal** document: nothing is shared with the client. « Écarté » rows are reported with their reason, a missing file is a row error. Issued documents get their number (`CDC-2026-003`…) and the level « Client », but are left for the Direction to **share**. Running it again creates nothing twice (same content, same project). The import is recorded under your name: it is the Direction's validation.
 - A reprised client's record shows what is left "To complete", its relation and its domains.
 
 The counters restart after the last number imported: the next project will be `PRJ-2026-018`, the next invoice `FAC-2026-008`.
