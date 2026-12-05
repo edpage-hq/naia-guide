@@ -132,6 +132,29 @@ Les demandes envoyées depuis les sites arrivent dans les pistes (source « Dema
 - Les textes **neutres** (revendeur en marque blanche) sont marqués « Rédigé par Naia, à relire par la Direction » tant que vous ne les avez pas enregistrés.
 - Pour l'hébergement d'un établissement d'un revendeur, tout va au **revendeur seul** ; en marque blanche, le texte est neutre et la facture jointe.
 
+## Marques
+
+**Direction > Marques** (vous seul) montre, pour ERA, ELEIS et NEXTBOXX, le réseau, les ventes, les abonnements et les licences de la marque. Les trois cartes du haut résument chaque marque ; cliquez sur l'une d'elles pour lire ses quatre tableaux. **Chaque total est la somme des lignes du tableau** (la ligne « Total » en bas).
+
+- **Filtres** : un mois, un pays, un canal de vente (direct, commercial, apporteur, partenaire d'influence, revendeur standard, revendeur en marque blanche). « Effacer » revient à tout voir.
+- **Réseau de la marque** : les commerciaux indépendants qui portent le produit et les revendeurs agréés pour la marque, tels qu'ils sont aujourd'hui (le filtre du mois ne les touche pas).
+- **Ventes** : une ligne par proposition payée, à son premier règlement, avec son pays et son canal ; le montant ne compte que ce qui est vendu (une option que le client a refusée n'y est pas). Pour NEXTBOXX, une ligne par dossier d'apprenant, avec les tranches lues dans Kura du mois, nettes des remboursements.
+- **Abonnements** : les propositions payées qui ont une ligne mensuelle ou annuelle, tant que leurs récurrences ne sont pas arrêtées ; les totaux par mois et par an restent séparés. NEXTBOXX se paie par tranches, sans abonnement.
+- **Licences** : les installations des revendeurs et les licences vendues sur proposition, y compris la licence de contenus CREOPSE quand le client l'a acceptée.
+
+## Kura et Sève
+
+**Plateformes > Kura et Sève** (administrateur et Direction) montre ce que Kura envoie à Naia sur NEXTBOXX. Sève, qui fait vivre l'apprentissage, n'envoie rien : seul Kura est lu.
+
+- **Tranches reçues** : apprenant, rang, montant, date de paiement, état (payée, remboursée, annulée), **source** (« Lue dans Kura » ou « Saisie manuelle » du caissier) et **date de réception** par Naia. Filtrez par source ou par état.
+- **Décisions reçues** : admission, refus, **rétractation**, annulation, remboursement, de la plus récente à la plus ancienne, avec la date de la décision quand Kura la donne et la date de réception.
+- Une rétractation est enregistrée et visible ici. **Naia ne reprend pas encore la commission qui en découle** (elle est traitée à part) : elle reste sur la fiche de commission telle quelle.
+
+## Options CREOPSE et infrastructure physique
+
+- **Licence de contenus CREOPSE** : offre de la grille d'ERA et d'ELEIS, proposée en **option** sur une proposition. Elle est indiquée « non comprise dans le total ». Le client la coche ou non sur son lien de paiement, **avant de payer** : cochée, elle s'ajoute à sa commande et à l'échéancier ; non cochée, aucune ligne n'est gardée. Tant qu'il n'a pas choisi, ni lui ni la Caisse ne peuvent payer la proposition. Les starters des applications sont un outil interne : ils ne figurent sur aucune proposition.
+- **Infrastructure physique** installée chez le client (serveur, réseau…) : offre de la grille d'ERA et d'ELEIS, **facturée sur une ligne à part** de la proposition. Elle n'entre ni dans la base des commissions, ni dans les avantages d'un commercial hors Togo, ni dans l'hébergement clé en main.
+
 ## Importer des clients
 
 **Direction > Importer des clients** reprend ce qui précède Naia, en cinq étapes : les **clients**, puis les **projets**, les **factures**, les **renouvellements SEDVER** et les **documents**, chacune depuis son fichier CSV (point-virgule, UTF-8, 2 Mo au plus). Une étape reste fermée tant que la précédente n'a pas été importée (les renouvellements ne demandent que les clients).
