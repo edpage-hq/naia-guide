@@ -95,12 +95,12 @@ La mise au nom d'un établissement et les packs SMS ou WhatsApp à votre marque 
 
 **Support N2** (menu) ouvre vos tickets de niveau 2. Vous restez l'interlocuteur de l'établissement (niveau 1) ; edPage ne le contacte jamais. **Nouveau ticket** : choisissez l'établissement et la priorité, puis donnez la description, les étapes pour reproduire, les vérifications de niveau 1 déjà faites et l'impact.
 
-| Priorité | Exemple | Prise en charge | Solution |
-|---|---|---|---|
-| P1 Bloquant | logiciel à l'arrêt, perte de données, faille | 2 h ouvrées | 1 jour ouvré |
-| P2 Majeur | bulletins, paiements, synchronisation ou alertes dégradés | 4 h ouvrées | 2 jours ouvrés |
-| P3 Mineur | anomalie avec contournement simple | 1 jour ouvré | prochain correctif mensuel |
-| P4 Demande | question, évolution, adaptation | 2 jours ouvrés | réponse ou devis |
+| Priorité    | Exemple                                                   | Prise en charge | Solution                   |
+| ----------- | --------------------------------------------------------- | --------------- | -------------------------- |
+| P1 Bloquant | logiciel à l'arrêt, perte de données, faille              | 2 h ouvrées     | 1 jour ouvré               |
+| P2 Majeur   | bulletins, paiements, synchronisation ou alertes dégradés | 4 h ouvrées     | 2 jours ouvrés             |
+| P3 Mineur   | anomalie avec contournement simple                        | 1 jour ouvré    | prochain correctif mensuel |
+| P4 Demande  | question, évolution, adaptation                           | 2 jours ouvrés  | réponse ou devis           |
 
 Si la maintenance d'un établissement est impayée depuis plus de 15 jours, le support N2 est suspendu pour lui : le ticket est refusé et le motif s'affiche. Il reprend dès l'encaissement. Les heures ouvrées vont de 8 h à 18 h (heure de Lomé), hors week-ends et jours fériés ; un jour ouvré compte 10 h. Pour un établissement en marque blanche, les réponses sont rédigées sans mention d'edPage ni de la marque : vous pouvez les transmettre telles quelles.
 

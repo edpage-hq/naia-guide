@@ -95,12 +95,12 @@ Setting up in the name of an institution and SMS or WhatsApp packs under your br
 
 **N2 support** (menu) opens your level 2 tickets. You remain the institution's contact (level 1); edPage never contacts it. **New ticket**: choose the institution and the priority, then give the description, the steps to reproduce, the level 1 checks already done and the impact.
 
-| Priority | Example | Taken in charge | Solution |
-|---|---|---|---|
-| P1 Blocking | software down, data lost, security flaw | 2 working hours | 1 working day |
-| P2 Major | report cards, payments, synchronisation or alerts degraded | 4 working hours | 2 working days |
-| P3 Minor | anomaly with a simple workaround | 1 working day | next monthly fix |
-| P4 Request | question, evolution, adaptation | 2 working days | answer or quote |
+| Priority    | Example                                                    | Taken in charge | Solution         |
+| ----------- | ---------------------------------------------------------- | --------------- | ---------------- |
+| P1 Blocking | software down, data lost, security flaw                    | 2 working hours | 1 working day    |
+| P2 Major    | report cards, payments, synchronisation or alerts degraded | 4 working hours | 2 working days   |
+| P3 Minor    | anomaly with a simple workaround                           | 1 working day   | next monthly fix |
+| P4 Request  | question, evolution, adaptation                            | 2 working days  | answer or quote  |
 
 If an institution's maintenance has been unpaid for more than 15 days, N2 support is suspended for it: the ticket is refused and the reason is shown. It resumes as soon as the payment is collected. Working hours run from 8:00 to 18:00 (Lomé time), excluding weekends and public holidays; a working day counts 10 hours. For a white label institution, the answers are written without any mention of edPage or the brand: you can forward them as they are.
 

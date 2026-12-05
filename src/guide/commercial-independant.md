@@ -100,10 +100,10 @@ Faites-le une fois, avant de partir en visite, puis vérifiez que la page s'ouvr
 
 ### Sans réseau
 
-- La fiche s'ouvre et se remplit **sans réseau**. **Envoyer la fiche** la range sur le téléphone : l'écran affiche « *n* fiches en attente » et l'heure du dernier essai. Rien n'est perdu si vous fermez la page.
+- La fiche s'ouvre et se remplit **sans réseau**. **Envoyer la fiche** la range sur le téléphone : l'écran affiche « _n_ fiches en attente » et l'heure du dernier essai. Rien n'est perdu si vous fermez la page.
 - Dès que le réseau revient (à l'ouverture de la page, quand le téléphone se reconnecte, puis toutes les 30 secondes tant que la page est ouverte), les fiches partent toutes seules, dans l'ordre. Une fiche renvoyée ne crée jamais de doublon : elle met la piste à jour.
 - La liste **Fiches de ce téléphone** montre l'état de chacune : **En attente**, **Reçue** ou **Refusée**. Une fiche refusée (champ à corriger, séance fermée) reste dans la liste : touchez **Corriger et renvoyer**, corrigez puis envoyez de nouveau.
-- Si votre session a expiré, les fiches restent sur le téléphone et un bandeau rouge dit « Reconnectez-vous pour envoyer *n* fiches ». Touchez **Se reconnecter** : après la connexion, elles partent.
+- Si votre session a expiré, les fiches restent sur le téléphone et un bandeau rouge dit « Reconnectez-vous pour envoyer _n_ fiches ». Touchez **Se reconnecter** : après la connexion, elles partent.
 - En dernier recours, **Copier le résumé** met le texte de la fiche dans le presse-papiers pour l'envoyer par WhatsApp au responsable commercial.
 
 ## Propositions

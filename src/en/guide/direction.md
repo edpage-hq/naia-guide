@@ -178,7 +178,7 @@ The edPage-ICO documents issued in Naia (specifications, scoping note…) also a
 
 ## Deposit, classify and share a document
 
-Menu **Documents**: **Deposit**, then **To classify**. The principle: *Naia proposes, a person validates, then Naia files.* Nothing is filed without validation, and the original file is never changed.
+Menu **Documents**: **Deposit**, then **To classify**. The principle: _Naia proposes, a person validates, then Naia files._ Nothing is filed without validation, and the original file is never changed.
 
 1. **Deposit.** Drop a file or a batch (up to 50, 25 MB each; PDF, Word, Excel, PowerPoint, OpenDocument, PNG, JPG). A file already received (same content) is refused as a duplicate, with a link to the existing one.
 2. **Read the proposal.** In **To classify**, open the document: the preview (PDF, images), what Naia read in it (model reference, project number, issue number, version, date) and its proposal: series, issue number, client, project, folder, confidentiality. The proposed number is the next free one; it is only taken at the validation.

@@ -111,7 +111,7 @@ Les documents edPage-ICO émis dans Naia (cahier des charges, note de cadrage…
 
 ## Déposer et classer un document
 
-Menu **Documents** : **Déposer**, puis **À classer**. Le principe : *Naia propose, une personne valide, puis Naia range.* Rien n'est rangé sans validation, et le fichier d'origine n'est jamais modifié.
+Menu **Documents** : **Déposer**, puis **À classer**. Le principe : _Naia propose, une personne valide, puis Naia range._ Rien n'est rangé sans validation, et le fichier d'origine n'est jamais modifié.
 
 1. **Déposer.** Glissez un fichier ou un lot (50 au plus, 25 Mo chacun ; PDF, Word, Excel, PowerPoint, OpenDocument, PNG, JPG). Un fichier déjà reçu (même contenu) est refusé comme doublon, avec un renvoi vers l'existant.
 2. **Lire la proposition.** Dans **À classer**, ouvrez le document : l'aperçu (PDF, images), ce que Naia y a lu (référence du modèle, numéro de projet, numéro d'émission, version, date) et sa proposition : série, numéro d'émission, client, projet, dossier, confidentialité. Le numéro proposé est le prochain numéro libre ; il n'est pris qu'à la validation.
