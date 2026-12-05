@@ -69,6 +69,12 @@ Naia surveille ces délais (valeurs par défaut) et vous alerte, ainsi que le re
 
 La liste des pistes signale celles en retard et peut se filtrer sur elles.
 
+### Bilan mensuel
+
+Dans **Pistes > Bilan mensuel**, Naia établit tout seul, le 1er de chaque mois, votre bilan du mois écoulé, produit par produit : pistes créées, contacts enregistrés par type, pistes passées à chaque étape, signées ou payées, perdues (avec leur raison), réattribuées ou libérées. Vous ne saisissez rien ; vous êtes prévenu quand il est prêt. Vous ne voyez que le vôtre, et vous pouvez l'**exporter en Excel**.
+
+Une piste compte pour vous à l'étape où vous l'avez fait passer, tant qu'elle était à vous : si elle est réattribuée ensuite, elle compte en « réattribuées », mais vos contacts et vos passages d'étape restent à votre actif.
+
 ## Fiche terrain
 
 Quand une séance de présentation est prévue (par exemple la séance ERA du 30 janvier 2027), vous évaluez chaque école visitée avec la **fiche terrain**, depuis votre téléphone. Elle apparaît dans votre menu dès qu'un produit vous est confié.

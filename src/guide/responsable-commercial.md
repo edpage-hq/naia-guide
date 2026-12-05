@@ -21,6 +21,10 @@ Dans **Pistes**, vous voyez et travaillez toutes les pistes, de tous les produit
 
 Vous pouvez établir vous-même une proposition depuis une piste. Une piste que vous suivez n'attend aucun accord de territoire.
 
+### Bilan mensuel
+
+**Pistes > Bilan mensuel** donne, pour chaque mois écoulé, le bilan de chaque produit (ERA, ELEIS, NEXTBOXX, SEDVER) : le total du réseau, puis chaque membre. Il est établi tout seul le 1er du mois à 6 h et vous êtes prévenu quand il est prêt. Filtrez par mois, produit et membre ; **Exporter en Excel** reprend la vue affichée. Les pistes réattribuées et libérées y sont comptées pour le membre qui les détenait avant. Les mois d'avant la mise en service de ce bilan ne sont pas reconstitués en entier.
+
 ## Séances
 
 **Séances** (menu Commercial) liste les séances de présentation par marque (ERA, ELEIS, NEXTBOXX). Pour en créer une, **Nouvelle séance** : marque, titre, date, heure, lieu et nombre de places (25 par défaut). Vous pouvez la modifier à tout moment (chaque changement est journalisé), la passer à « Tenue » ou « Annulée », et fermer l'envoi de fiches terrain avec **Accepte les fiches terrain**.

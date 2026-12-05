@@ -69,6 +69,12 @@ Naia monitors these deadlines (default values) and alerts you, and the sales man
 
 The leads list flags overdue ones and can be filtered on them.
 
+### Monthly report
+
+In **Leads > Monthly report**, Naia draws up your report for the month gone by on its own, on the 1st of each month, product by product: leads created, contacts recorded by type, leads moved to each step, signed or paid, lost (with their reason), reassigned or released. You enter nothing, and you are told when it is ready. You only see your own, and you can **export it to Excel**.
+
+A lead counts for you at the step you moved it to, while it was yours: if it is reassigned afterwards, it counts as « reassigned », but your contacts and your steps stay yours.
+
 ## Field sheet
 
 When a presentation session is planned (for example the ERA session of 30 January 2027), you assess each school you visit with the **field sheet**, from your phone. It appears in your menu as soon as a product is entrusted to you.

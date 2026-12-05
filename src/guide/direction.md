@@ -45,6 +45,10 @@ La **Direction** décide des invitations aux séances de présentation comme le 
 
 Votre page **Aujourd'hui** montre aussi les projets à risque : ceux dont le pôle Facturation a signalé un retard de paiement en attente de décision, et ceux déjà bloqués.
 
+## Bilan mensuel des pistes
+
+**Pistes > Bilan mensuel** (aussi ouvert à l'administrateur et au responsable commercial) montre le bilan du mois écoulé, produit par produit et membre par membre, établi tout seul le 1er du mois. Vous le lisez et l'exportez en Excel ; vous n'y saisissez rien. À défaut de responsable commercial, c'est vous qui êtes prévenu.
+
 ## Décisions qui vous sont réservées
 
 - **Codes** : changer le code verrouillé sur un client, ou rattacher un code à un client qui n'en a pas dans les 7 jours de son inscription. Toujours avec un motif.
