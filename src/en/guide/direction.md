@@ -45,6 +45,10 @@ The **Direction** decides the invitations to presentation sessions like the sale
 
 Your **Today** page also shows projects at risk: those for which the Billing pole reported an overdue payment awaiting a decision, and those already blocked.
 
+## Monthly lead report
+
+**Leads > Monthly report** (also open to the administrator and the sales manager) shows the report of the month gone by, product by product and member by member, drawn up on its own on the 1st of the month. You read it and export it to Excel; you enter nothing. Without a sales manager, you are the one told when it is ready.
+
 ## Decisions reserved for you
 
 - **Codes**: change the code locked on a client, or link a code to a client who has none within 7 days of their sign-up. Always with a reason.

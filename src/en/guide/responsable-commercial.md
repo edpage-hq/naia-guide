@@ -22,6 +22,10 @@ In **Leads**, you see and work all leads, for every product.
 
 You can draw up a proposal yourself from a lead. A lead you follow needs no territory approval.
 
+### Monthly report
+
+**Leads > Monthly report** gives, for each month gone by, the report of each product (ERA, ELEIS, NEXTBOXX, SEDVER): the network's total, then each member. It is drawn up on its own on the 1st of the month at 6 a.m. and you are told when it is ready. Filter by month, product and member; **Export to Excel** takes the view on screen. Reassigned and released leads are counted for the member who held them before. The months before this report went live are not fully rebuilt.
+
 ## Sessions
 
 **Sessions** (Commercial menu) lists the presentation sessions by brand (ERA, ELEIS, NEXTBOXX). To create one, **New session**: brand, title, date, time, place and number of seats (25 by default). You can change it at any time (every change is logged), set it to "Held" or "Cancelled", and stop taking field sheets with **Accepts field sheets**.
