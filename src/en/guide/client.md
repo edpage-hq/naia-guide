@@ -76,6 +76,7 @@ If your site or hosting is with SEDVER, you receive the renewal invoice by e-mai
 If you bought ERA, ELEIS or a SEDVER service, you don't necessarily have a Naia account:
 
 - **Sales proposal**: you receive it with a personal link. That link lets you read the proposal and its schedule, download its PDF, sign the agreement or subscription when there is one, and pay online or declare a transfer. The product is activated once the first payment is received (and the document signed, if there is one).
+- **Physical infrastructure**: the infrastructure installed at your site (server, network…) appears on a line of its own on the proposal.
 - **Customer area**: the support team sends you a personal link to your edPage customer area. There you create and follow your requests, give or withdraw your consent to a remote intervention, find your proposals, their payment link and your receipts, and rate a resolved request.
 - **Support**: write to <support@edpage.net>. Each e-mail becomes a ticket, and your reply to a support e-mail adds to the same ticket.
 - **Set-up training**: from your customer area, enrol your participants in the sessions planned for your organization, within the number of seats.
