@@ -35,7 +35,7 @@ Depuis l'onglet **Documents** de votre projet :
 - déposez vos propres documents (cahier des charges, pièces administratives, retours) ;
 - validez un livrable ou laissez un commentaire depuis sa fiche. L'équipe projet est prévenue de votre décision.
 
-Vous ne voyez que ce qu'edPage group a **diffusé** à votre intention (vous recevez un e-mail avec un lien vers Naia quand un document est ajouté), et les documents que vous avez vous-même déposés. Les documents internes (notes de travail, spécifications techniques, commissions, pièces d'identité…) ne sont jamais visibles ni téléchargeables par un client.
+Vous ne voyez que ce qu'edPage group a **diffusé** à votre intention (vous recevez un e-mail avec un lien vers Naia quand un document est ajouté), et les documents que vous avez vous-même déposés. Les documents internes (notes de travail, spécifications techniques, commissions, pièces d'identité…) ne sont jamais visibles ni téléchargeables par un client. Les documents d'archive repris dans Naia (antérieurs à la mise en service) sont internes : ils ne vous sont montrés que si la Direction les diffuse. Les documents edPage-ICO que vous avez reçus à leur émission (cahier des charges, note de cadrage…) figurent dans la liste avec leur numéro.
 
 ## Signatures
 

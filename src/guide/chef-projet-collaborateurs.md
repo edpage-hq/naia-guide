@@ -48,6 +48,7 @@ Quand un partenaire dépose sa facture dans l'onglet **Paiements partenaires**, 
 - Le client valide la note de cadrage, le cahier des charges, la proposition de contenus et les maquettes par signature avec un code. Les autres documents se valident dans Naia (bouton **Valider**) par vous ou l'administrateur. Les spécifications techniques et le guide du développeur sont internes par défaut : le client ne les voit pas, sauf si vous les ouvrez à l'émission.
 - Sur un plan de test émis, **Créer le rapport de recette depuis ce plan** prépare le rapport RP-02 avec les cas de test.
 - Les documents de projet sont numérotés PF (pro forma), AVT (avenant), ATT (attestation, créée à la clôture du projet) ; les nouveaux projets sont PRJ-AAAA-NNN. Les numéros déjà émis sont conservés.
+- Un document edPage-ICO émis a aussi sa ligne parmi les **documents du projet** (numéro et modèle, mention « edPage-ICO », sans fichier copié). Un fichier rangé sous ce numéro s'y rattache ; les documents repris de l'archive sont internes jusqu'à ce que la Direction les diffuse.
 - Avant d'ajouter un partenaire à un projet, il doit avoir signé le **contrat-cadre (CT-01)** et la **convention de confidentialité (CT-02)** : l'onglet **Équipe** propose de les envoyer. Pour lui confier des tâches, envoyez-lui sa **fiche de mission (CT-03)** (périmètre, dates, frais, conditions) et attendez sa signature. Le message de refus nomme toujours le document manquant.
 
 ### Déposer et classer un document

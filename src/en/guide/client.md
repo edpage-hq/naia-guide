@@ -35,7 +35,7 @@ From your project's **Documents** tab:
 - upload your own documents (specifications, administrative papers, feedback);
 - approve a deliverable or leave a comment from its page. The project team is told of your decision.
 
-You only see what edPage group has **shared** with you (you get an e-mail with a link to Naia when a document is added) and the documents you deposited yourself. Internal documents (working notes, technical specifications, commissions, identity papers…) are never visible to a client, nor downloadable.
+You only see what edPage group has **shared** with you (you get an e-mail with a link to Naia when a document is added) and the documents you deposited yourself. Internal documents (working notes, technical specifications, commissions, identity papers…) are never visible to a client, nor downloadable. Archive documents brought into Naia (dated before it went live) are internal: you only see them if the Direction shares them. The edPage-ICO documents you received at their emission (specifications, scoping note…) appear in the list with their number.
 
 ## Signatures
 
