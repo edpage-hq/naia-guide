@@ -148,7 +148,7 @@ Les demandes envoyées depuis les sites arrivent dans les pistes (source « Dema
 
 - **Tranches reçues** : apprenant, rang, montant, date de paiement, état (payée, remboursée, annulée), **source** (« Lue dans Kura » ou « Saisie manuelle » du caissier) et **date de réception** par Naia. Filtrez par source ou par état.
 - **Décisions reçues** : admission, refus, **rétractation**, annulation, remboursement, de la plus récente à la plus ancienne, avec la date de la décision quand Kura la donne et la date de réception.
-- Une rétractation est enregistrée et visible ici. **Naia ne reprend pas encore la commission qui en découle** (elle est traitée à part) : elle reste sur la fiche de commission telle quelle.
+- Une rétractation est enregistrée et visible ici. Naia **reprend alors la commission** des tranches déjà encaissées : une ligne de reprise est déduite de la fiche de commissions suivante, sans modifier les fiches déjà émises. Le délai de rétractation (15 jours après l'admission par défaut) se règle dans **Administration > Réglages** ; la commission de la première tranche reste « en attente » jusqu'à sa fin.
 
 ## Options CREOPSE et infrastructure physique
 
