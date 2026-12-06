@@ -52,6 +52,14 @@ Les **Ordres de paiement** (`OP-AAAA-XXX`) naissent d'un événement validé : f
 - Si aucune caisse ne contient assez, l'ordre attend et les administrateurs sont alertés.
 - Une écriture inverse sur le paiement rend l'ordre à nouveau prêt.
 
+### Commissions payées à l'encaissement
+
+Après la date de bascule, chaque encaissement client crée **un ordre de paiement par ligne de commission** (échéance : 3 jours ouvrés). Pour ces ordres, seuls le **Mobile Money** et le **virement** sont proposés, jamais les espèces. Les ordres d'une ligne _retenue_ ou _suspendue_ n'apparaissent pas comme prêts.
+
+- Depuis la fiche d'un encaissement (lien « Fiche de l'encaissement » dans la caisse), enregistrez la **contestation écrite du client** : date de réception, motif et pièce jointe facultative. Les lignes et ordres non payés sont suspendus. **Lever** la contestation (avec la décision) les rétablit.
+- Une contestation reçue après le paiement n'a aucun effet sur les commissions.
+- Le reçu de décaissement du bénéficiaire détaille commission brute, retenue, reprises déduites et encaissement d'origine.
+
 ## Transferts et clôture
 
 - **Transfert entre caisses** : demandez-le (caisses de départ et d'arrivée, montant, motif) ; un administrateur le valide. Vous pouvez annuler votre demande tant qu'elle n'est pas validée.

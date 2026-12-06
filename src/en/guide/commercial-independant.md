@@ -145,6 +145,16 @@ A visitor of the site can choose you: their quotation or contact request then ar
 - A refund or a cancelled payment takes back the matching commission, deducted from your next sheet.
 - On the 1st of each month, Naia draws up your **commission sheet** for the previous month, by product. Validate or contest it within 5 business days; without an answer, it's deemed validated. A validated sheet is paid within 5 business days, with its receipt.
 
+### Payment on collection
+
+From the switchover date set by the Direction, a commission no longer waits for the monthly sheet: **each payment collected from your client creates its own commission line and its own payment order**.
+
+- In **Commissions**, each line shows its state: _To pay_, _Held_, _Suspended_, _Paid_ or _Cancelled_, with the gross amount, any withholding and the **net amount you receive**.
+- A line to pay is settled by the Cashier within **3 working days** (public holidays excluded), by Mobile Money or bank transfer. You then get a **disbursement receipt**, downloadable from the line, showing the gross commission, the withholding, the take-backs deducted and the original payment.
+- A **take-back** (refund, cancelled payment) is deducted from your next order, which never goes negative.
+- Some lines are **held**, with the reason shown: the country's legal validation is not recorded yet, or the NEXTBOXX due date has not been reached. They are released automatically.
+- If the client **disputes the payment in writing**, the matching lines and orders are **suspended** until the Cashier or the Direction settles it. A dispute made after payment changes nothing.
+
 ### If you practise outside Togo
 
 - You also earn a **new country bonus** of 50,000 FCFA on your first collected sale in the country, then, for 24 months after the client is attached, 25% (one-off) or 15% (recurring) on their licences, poles, modules and options, 10% on maintenance and 10% on hosting sold with the licence. These benefits have their own line on the sheet.
