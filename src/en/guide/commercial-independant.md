@@ -169,7 +169,7 @@ From the switchover date set by the Direction, a commission no longer waits for 
 - You also earn a **new country bonus** of 50,000 FCFA on your first collected sale in the country, then, for 24 months after the client is attached, 25% (one-off) or 15% (recurring) on their licences, poles, modules and options, 10% on maintenance and 10% on hosting sold with the licence. These benefits have their own line on the sheet.
 - Until the Direction has recorded the **legal validation of your country**, your sheet is blocked: the commission is kept and you receive it as soon as the validation is recorded.
 - When the Direction decides on a **70/30 split** between two codes on a client, each holder receives their share at their own rate.
-- **Side services**: from a lead's page, draw up the CI-08 confidentiality commitment for an establishment (you sign it with a code received by e-mail, then the establishment signs it through a link valid for 15 days), then declare your services: staff training, offline installation (technical training and quiz validated), data entry (CI-08 signed). You invoice them yourself: Naia invoices nothing and pays no commission on them.
+- **Side services**: from a lead's page, draw up the CI-08 confidentiality commitment for an establishment (you sign it with a code received by e-mail, then the establishment signs it through a link valid for 15 days), then declare your services: staff training, preparing the institution's server (technical training and quiz validated), data entry (CI-08 signed). You invoice them yourself: Naia invoices nothing and pays no commission on them.
 
 ## Contract, objectives and reviews
 

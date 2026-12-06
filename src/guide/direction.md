@@ -88,6 +88,8 @@ Depuis **Suppléance**, déléguez vos décisions à un compte interne pendant v
 
 **Réseau > Revendeurs** (menu Commercial) liste les revendeurs agréés, hors du Togo, par pays, marque et statut. Vous créez un revendeur (**Nouveau revendeur** : raison sociale, pays, signataire ; le Togo est refusé), puis, sur sa fiche :
 
+**Registre des installations et lecture des paramètres d'accès.** **Réseau > Revendeurs > Installations** est le registre unique des installations ERA : vendeur (edPage, réseau, revendeur), hébergement, domaine, dernière vérification, statut. Les paramètres d'accès du serveur d'un établissement (hôte, identifiant, secret) y sont fournis par le revendeur, le commercial hors Togo ou l'administrateur, qui ne peuvent pas les relire. Vous les lisez, comme les agents du support et les responsables de déploiement (équipe Support et Opérations), avec **Lire les paramètres d'accès** : un établissement à la fois, et chaque lecture est écrite au journal d'audit (jamais leur contenu). La même ligne apparaît dans **Établissement > Licence** sur la piste du client.
+
 1. **Autorisez une marque** avec sa formule (standard ou marque blanche). Une marque sans offre revendeur publiée est refusée, avec le message « n'a pas encore d'offre revendeur publiée » ;
 2. **Envoyez le contrat RV-02** : le revendeur le signe dans Naia (numéro `CRV-AAAA-NNN`, version « projet » en attendant le conseil juridique) ;
 3. suivez le **droit d'entrée**, encaissé par le caissier (reçu `REC`), et la **formation technique**, validée par l'administrateur ou le gestionnaire formation ;

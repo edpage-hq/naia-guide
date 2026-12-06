@@ -88,6 +88,8 @@ From **Delegation**, delegate your decisions to an internal account during your 
 
 **Network > Resellers** (Sales menu) lists the approved resellers, outside Togo, by country, brand and status. You create a reseller (**New reseller**: company name, country, signatory; Togo is refused), then, on its file:
 
+**Register of installations and reading access settings.** **Network > Resellers > Installations** is the single register of ERA installations: seller (edPage, network, reseller), hosting, domain, last verification, status. The access settings of an institution's server (host, username, secret) are provided by the reseller, the contractor outside Togo or the administrator, who cannot read them back. You read them, like the support agents and deployment officers (Support & Operations team), with **Read the access settings**: one institution at a time, and every reading is written to the audit log (never their content). The same line appears under **Institution > Licence** on the customer's lead.
+
 1. **Authorize a brand** with its formula (standard or white label). A brand with no published reseller offer is refused, with the message "has no published reseller offer yet";
 2. **Send contract RV-02**: the reseller signs it in Naia (number `CRV-YYYY-NNN`, "draft" version until the legal counsel validates it);
 3. follow the **entry fee**, collected by the cashier (receipt `REC`), and the **technical training**, validated by the administrator or the training manager;
