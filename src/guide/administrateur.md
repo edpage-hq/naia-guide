@@ -32,6 +32,26 @@ La rubrique **Administration** regroupe :
 - **Produits WHMCS** : la correspondance entre les produits WHMCS et les offres de la grille. Un produit inconnu attend d'être classé ici ;
 - **Séries** : le registre des séries de documents et des préfixes de numéros (CCI, CAA, FAC, ANT…), en lecture seule. Pour chacun : ce qu'il désigne, un exemple, s'il est géré dans Naia ou seulement une fiche de référence, son niveau de confidentialité (public, client, interne ou restreint) et le prochain numéro de l'année, affiché sans être consommé. La Direction y a aussi accès. Les pièces hors 2026 portent une référence antérieure `ANT-AAAA-NNN`.
 
+**Réglages des règles métier (Paramètres).** Ces valeurs étaient fixes ; elles se règlent désormais dans l'onglet indiqué, et les écrans et messages qui les citent affichent la valeur en vigueur. Les valeurs par défaut sont celles d'avant.
+
+| Paramètre                                         | Onglet      | Défaut            | Effet                                                                                                                                                        |
+| ------------------------------------------------- | ----------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Validité d'un devis                               | Commercial  | 30 jours          | Durée pendant laquelle un devis envoyé peut être signé                                                                                                       |
+| Part de celui qui a mené au paiement              | Commissions | 70 %              | Partage de commission entre deux commerciaux ; l'autre reçoit le reste. S'applique aux partages enregistrés ensuite : un partage déjà décidé garde ses parts |
+| Taux minimum et maximum d'un apporteur de projets | Commissions | 5 % et 15 %       | Bornes du taux du contrat d'apporteur ; le minimum ne peut pas dépasser le maximum                                                                           |
+| Préavis d'un contrat                              | Commercial  | 15 jours          | Délai entre la demande de fin d'un contrat commercial et son effet                                                                                           |
+| Préavis de retrait d'un produit                   | Commercial  | 15 jours          | Délai avant qu'un produit confié à un commercial lui soit retiré                                                                                             |
+| Rappel de décision sur un contrat                 | Commercial  | 15 jours          | Délai avant le rappel envoyé à la Direction                                                                                                                  |
+| Fenêtre de rattrapage                             | Commercial  | 7 jours           | Délai pendant lequel un code client peut être rattrapé                                                                                                       |
+| Validité de l'engagement de saisie                | Commercial  | 15 jours          | Durée pour signer l'engagement de l'établissement                                                                                                            |
+| Ancienneté maximale d'une vidéo                   | Commercial  | 62 jours          | Plus ancienne date acceptée pour une vidéo de partenaire                                                                                                     |
+| Ancienneté maximale d'un contact de piste         | Commercial  | 30 jours          | Plus ancienne date acceptée pour un contact saisi après coup                                                                                                 |
+| Tâches proches dans « Aujourd'hui »               | Projets     | 2 jours           | Les tâches en retard ou dues dans ce délai remontent au chef de projet                                                                                       |
+| Durées d'accès à distance                         | Support     | 1,2,4,8,24 heures | Durées proposées au client ; de 1 à 8 valeurs croissantes, de 1 à 168                                                                                        |
+| Durée d'un appareil de confiance                  | Sécurité    | 30 jours          | Durée sans code par e-mail sur un navigateur mémorisé. Le code (15 minutes, 5 essais) reste fixe                                                             |
+
+Les textes signés des contrats (préavis de 15 jours, partage 70 % / 30 % du contrat de contractant) gardent leur valeur : changer un de ces réglages demande à la Direction de publier une nouvelle version du modèle.
+
 ## Facturation
 
 Dans la section **Facturation** :
