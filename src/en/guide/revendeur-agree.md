@@ -107,6 +107,8 @@ Your area shows, for each brand, the **activations paid over 12 months**, by pol
 
 An **exclusivity** (amendment RV-03, number `AEX-YYYY-NNN`) reserves a country, a brand and some poles for you: you sign it in Naia. It is obtained by an objective (7 activations paid over 12 months in standard, 10 in white label, renewed every year) or by a prepaid purchase (3 or 5). During the exclusivity, edPage creates no commercial or referrer for that perimeter; the other pole stays open. If the objective is missed at the term, the Direction may lift the exclusivity.
 
+**Commercials in place.** During your exclusivity, the commercials and referrers already active in your country, brand and poles (the list confirmed by edPage, in the annex of your amendment) keep working; none is added. A member with no activity for 12 months may be removed by edPage and is not replaced. You receive the requests from your country's websites that choose no representative, except those of an influence partner, which edPage first gives to a member in place (white label formula).
+
 To order, the brand must be open for you (see above): otherwise the order button does not appear and your area gives the reason. A sale you make earns nobody a commission.
 
 **Institution already followed.** You cannot order for an institution that a lead of a member or of another reseller already follows for the same product (open lead, declared less than a year ago and not released after 60 days without contact): the order is refused with a message. Your **own** lead does not block you. The first declarant keeps the institution; you can order once the other lead is released or closed.
