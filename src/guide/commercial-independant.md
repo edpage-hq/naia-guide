@@ -27,6 +27,13 @@ Vous ne voyez que vos propres pistes. Toute autre page vous ramène à votre esp
 3. Une fois le contrat contre-signé par edPage group, vous créez votre compte. Votre code existe mais il est **inactif**, et aucun produit n'est encore ouvert.
 4. Suivez vos formations depuis **Ma formation** et réussissez leur quiz (80 % de bonnes réponses), dans les **10 jours** qui suivent la création de votre compte. Votre code devient alors actif et vos produits s'ouvrent.
 
+### Quiz et mise en situation
+
+- Dans **Ma formation**, ouvrez **Passer le quiz** : 20 questions, 4 réponses possibles chacune, mélangées à chaque tentative. Naia corrige tout de suite et vous donne votre score, sans révéler les bonnes réponses.
+- Il faut 80 % de bonnes réponses (16 sur 20). En cas d'échec, vous recommencez sans limite après un délai (30 minutes par défaut).
+- Le quiz ne suffit pas : votre **mise en situation** doit aussi être validée par le formateur, le responsable commercial ou la Direction, d'après la grille de mise en situation jointe à la formation. Tant qu'elle ne l'est pas, votre code reste inactif, même avec un quiz réussi.
+- Quiz réussi et mise en situation validée : la formation est validée et votre code devient actif. Seule la Direction peut y déroger, avec un motif.
+
 Pensez à enregistrer vos [coordonnées de paiement](./introduction#coordonnees-de-paiement) dans votre profil.
 
 ## Votre code réseau
