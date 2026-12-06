@@ -29,7 +29,7 @@ Ce guide concerne le **gestionnaire formation** et le **formateur**, internes ou
 La validation a des effets ailleurs dans Naia :
 
 - un acteur commercial qui a validé toutes ses formations voit son **code activé** et ses produits ouverts. Le commercial indépendant doit le faire dans les 10 jours qui suivent la création de son compte ;
-- un commercial indépendant hors Togo ne peut déclarer une installation hors ligne qu'après avoir validé un cours marqué **Habilitation : installation hors ligne** (réglage du cours) ;
+- un commercial indépendant hors Togo ne peut déclarer une préparation du serveur qu'après avoir validé un cours marqué **Habilitation : préparation du serveur** (réglage du cours) ;
 - un partenaire ne peut rejoindre un premier projet qu'après avoir validé une formation « Partenaires et experts ».
 
 ## Quiz en ligne
@@ -46,7 +46,7 @@ Les tentatives sont illimitées, avec un délai après un échec : réglage « D
 
 ## Formation technique des revendeurs
 
-Sur la fiche d'un revendeur agréé (**Réseau > Revendeurs**), vous validez, pour chaque marque, la **formation technique** (installation hors ligne et paramétrage, CI-07) : un bouton **Valider la formation** la date et la met au journal d'audit. C'est la troisième étape de l'agrément, avec le contrat signé et le droit d'entrée encaissé.
+Sur la fiche d'un revendeur agréé (**Réseau > Revendeurs**), vous validez, pour chaque marque, la **formation technique** (préparation du serveur et paramétrage, CI-07) : un bouton **Valider la formation** la date et la met au journal d'audit. C'est la troisième étape de l'agrément, avec le contrat signé et le droit d'entrée encaissé.
 
 ## Nouvelle version d'une formation
 

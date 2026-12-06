@@ -39,7 +39,7 @@ Pour chaque marque, trois étapes sont nécessaires avant l'agrément. Votre esp
 
 1. **Signer le contrat de revendeur agréé (RV-02).** edPage group vous l'envoie : un e-mail vous invite à l'ouvrir dans **Mes documents**, à le lire jusqu'en bas et à le signer avec un code reçu par e-mail. Il porte un numéro `CRV-AAAA-NNN`. Tant que le conseil juridique ne l'a pas validé, il est publié en version « projet » ;
 2. **Payer le droit d'entrée**, dû pour chaque pays couvert : 750 000 FCFA en formule standard, 1 000 000 FCFA en marque blanche (hors taxes). Il est encaissé en une fois à la Caisse d'edPage group, qui vous envoie un **reçu** numéroté ;
-3. **Suivre et réussir la formation technique** (installation hors ligne et paramétrage), validée par edPage group.
+3. **Suivre et réussir la formation technique** (préparation du serveur de l'établissement et paramétrage), validée par edPage group.
 
 Quand les trois étapes sont faites, la Direction ou l'administrateur vous **agrée** pour la marque. Vous pouvez ensuite commander des activations (section suivante).
 
@@ -76,6 +76,8 @@ Si un partenaire d'influence a présenté l'établissement avant la commande, sa
 ### Vos installations
 
 Chaque installation affiche sa clé, ses **licences**, le **type de licence scolaire**, sa version, sa date de mise en service et l'état de sa maintenance : **incluse la première année**, puis à votre charge chaque année (étape suivante du déploiement). Quand le serveur de l'établissement déclare sa clé, Naia en retient l'empreinte ; une **même clé utilisée sur deux serveurs** déclenche une alerte chez edPage group.
+
+**Paramètres d'accès du serveur.** Sur la carte d'une installation, **Renseigner le serveur** vous demande le mode d'hébergement (clé en main SEDVER ou serveur de l'établissement), l'adresse d'ERA et, pour un serveur de l'établissement, l'hôte, le protocole, l'identifiant et le secret d'accès. Ces paramètres sont **chiffrés** et Naia ne vous les réaffiche **jamais** : seules la Direction et l'équipe Support et Opérations les lisent, chaque lecture étant écrite au journal. Saisir de nouveaux paramètres remplace les précédents. Ne les envoyez ni par e-mail ni par ticket.
 
 ## Maintenance annuelle
 

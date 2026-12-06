@@ -29,7 +29,7 @@ This guide is for the **training manager** and the **trainer**, internal or exte
 Validation has effects elsewhere in Naia:
 
 - a sales actor who has passed all their trainings gets their **code activated** and their products opened. The independent sales agent must do so within 10 days of their account's creation;
-- an independent sales agent outside Togo can only declare an offline installation after passing a course marked **Habilitation: offline installation** (course setting);
+- an independent sales agent outside Togo can only declare a server preparation after passing a course marked **Habilitation: server preparation** (course setting);
 - a partner can only join a first project after passing a "Partners and experts" training.
 
 ## Online quiz
@@ -46,7 +46,7 @@ Attempts are unlimited, with a wait after a fail: setting "Wait between two quiz
 
 ## Resellers' technical training
 
-On an approved reseller's file (**Network > Resellers**), you validate, for each brand, the **technical training** (offline installation and set-up, CI-07): a **Validate the training** button dates it and writes it to the audit log. It is the third step of the approval, with the contract signed and the entry fee collected.
+On an approved reseller's file (**Network > Resellers**), you validate, for each brand, the **technical training** (server preparation and set-up, CI-07): a **Validate the training** button dates it and writes it to the audit log. It is the third step of the approval, with the contract signed and the entry fee collected.
 
 ## New version of a training
 

@@ -39,7 +39,7 @@ For each brand, three steps are needed before approval. Your area shows where yo
 
 1. **Sign the approved reseller contract (RV-02).** edPage group sends it to you: an e-mail invites you to open it in **My documents**, read it to the end and sign it with a code received by e-mail. It carries a number `CRV-YYYY-NNN`. Until the legal counsel has validated it, it is published as a "draft" version;
 2. **Pay the entry fee**, due for each country covered: 750,000 FCFA for the standard formula, 1,000,000 FCFA for white label (excluding tax). It is collected in one payment at edPage group's Caisse, which sends you a numbered **receipt**;
-3. **Follow and pass the technical training** (offline installation and set-up), validated by edPage group.
+3. **Follow and pass the technical training** (preparing the institution's server, and set-up), validated by edPage group.
 
 When the three steps are done, the Direction or the administrator **approves** you for the brand. You can then order activations (next section).
 
@@ -76,6 +76,8 @@ If an influence partner introduced the institution before the order, enter the *
 ### Your installations
 
 Each installation shows its key, its **licences**, the **school licence type**, its version, date of entry into service and the state of its maintenance: **included the first year**, then at your charge every year (next step of the roll-out). When the institution's server declares its key, Naia keeps its fingerprint; the **same key used on two servers** raises an alert at edPage group.
+
+**Server access settings.** On an installation's card, **Fill in the server** asks for the hosting mode (SEDVER turnkey or the institution's own server), ERA's address and, for the institution's own server, the host, protocol, username and access secret. These settings are **encrypted** and Naia **never** shows them back to you: only the Direction and the Support & Operations team read them, and every reading is written to the audit log. Entering new settings replaces the old ones. Do not send them by e-mail or in a ticket.
 
 ## Yearly maintenance
 
