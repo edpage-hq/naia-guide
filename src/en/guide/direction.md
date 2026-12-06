@@ -138,6 +138,14 @@ Reseller prices are kept in **Administration > Reseller price lists**, in two ta
 
 **N2 support.** **Commercial > Resellers' support** (administrator and Direction) lists the resellers' N2 tickets (`TKN-YYYY-NNN`), with the **indicators of the quarter**: tickets by priority, delays kept to take them in charge and to solve them. The delays (P1 2 h, P2 4 h, P3 1 day, P4 2 working days; solution P1 1 day, P2 2 days; a working day is 10 h, 8:00 to 18:00 Lomé time) are set in **Settings > Resellers**. A P1 not taken in charge by its delay alerts you, once. A ticket for an institution whose maintenance is cut off is refused with its reason.
 
+### Terminating a reseller
+
+On the reseller's page, **Terminate the reseller** (Direction only) asks for the reason and the effective date (never in the future). The dialog recalls what is still owed or open: the reseller stays the debtor, nothing is cancelled, and an active exclusivity is not lifted by itself; lift it if it must end with the contract.
+
+Immediate effects: the status becomes **Terminated** (final), the portal is closed, orders are impossible and the reseller's account can no longer sign in (web, app, passkeys). Its establishments move to **direct follow-up** by edPage. The list of its establishments is due within 15 days: the administrator or you enter it (add by hand or import a CSV: name, country, contact_name, contact_email, contact_phone) and hand it over. Naia flags the gaps with the register of installations and alerts you, and also alerts you if the list does not arrive by the due date.
+
+For a white-label installation, the switch to "ERA, par edPage" is planned at the first accepted maintenance renewal, at no cost. A terminated standard reseller has no brand switch. You can record the accepted renewal and the completed switch; every step is in the audit log.
+
 ## Network publication
 
 **Management > Network publication** shows, brand by brand, what the websites publish: the approved resellers in the standard formula (with the "Exclusive ERA reseller" mention where it applies) and the independent sales representatives who gave their written agreement. It is exactly the list the websites read, with no code, no entry number, no white-label reseller and no representative without an agreement. "Export as CSV" gives a copy. Below, the representatives' agreements (date, text version, withdrawal) and whether they are published for the chosen brand.

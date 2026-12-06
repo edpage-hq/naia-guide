@@ -54,6 +54,10 @@ A session never changes a lead's status: the demo, the quote and the signature f
 
 **Website requests under an exclusivity.** A website request carrying an influence partner code (EDI-), in a country where a reseller holds a white label exclusivity, arrives as an unassigned lead with the list of members in place: open it and **Assign** it to one of them (only the members on the list are offered). With no member left the request goes to the reseller and you do not see it. A removed commercial, or one who is not on the list, can no longer be given a lead on these poles.
 
+### Terminated reseller: direct follow-up
+
+The establishments of a terminated reseller are followed by edPage. When their maintenance falls due, you receive an alert: propose the yearly maintenance to them (20 % of the catalogue price). When the establishment accepts, open the reseller's page and click **Maintenance renewal accepted**: for a white-label installation, this asks the ERA team to switch it to the edPage brand. **Write to the establishment** sends an e-mail to its contact and records it in the audit log.
+
 ## Requests from the brands' websites
 
 A quotation or contact request sent from a brand's website becomes a lead (source "Brand website request"), attributed to the representative the visitor chose; with no choice it stays **unassigned** and you assign it like the others. An application sent from a website arrives in **Applications** with the role asked for. For a reseller, "Create a reseller" opens Network > Resellers; the application moves to "Reseller created" with a link to the file; you can also decline it.

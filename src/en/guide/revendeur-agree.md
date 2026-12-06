@@ -121,6 +121,10 @@ To order, the brand must be open for you (see above): otherwise the order button
 - **Following the lead.** On its page, **Add a contact** records each exchange and **Next action** keeps your reminder. With no contact recorded for **60 days**, the lead is released and another member may declare the institution; the page shows the expected date. You only see your own leads.
 - **Your code stays private.** The lead is tied to your reseller code, which proves your declaration; it is shown neither to contractors nor to managers. Their list of leads only says "Approved reseller" and your company name.
 
+## End of your contract
+
+If the Direction terminates your contract, your portal is closed, you can no longer order or sign in, and your establishments move to direct follow-up by edPage, which offers them the maintenance when it falls due. You must hand over the list of your establishments (name, country, contact) within 15 days: since your account is blocked, the administrator or the Direction enters it for you. If you had white label, the establishments switch to the edPage brand, at no cost, at their first accepted maintenance renewal. What you still owe remains due.
+
 ## White label
 
 To move from the standard formula to **white label**, edPage group collects the difference of the entry fee (ERA: 250,000 FCFA) then confirms the switch: it applies to your **new** orders, your institutions already activated stay in standard. In **My reseller area**, the brand then shows how many brand elements we received (name, logo, colours, documents, sender of the alerts, domain, WhatsApp Business number, SMS sender name), the version built for you and the **acceptance test**. Until the acceptance test is done, you cannot order in white label.

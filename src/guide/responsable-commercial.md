@@ -53,6 +53,10 @@ La séance ne change jamais le statut d'une piste : la démo, le devis et la sig
 
 **Demandes de sites sous exclusivité.** Une demande d'un site avec un code d'un partenaire d'influence (EDI-), dans un pays où un revendeur a une exclusivité en marque blanche, arrive en piste non attribuée avec la liste des membres en place : ouvrez-la et **Attribuer** à l'un d'eux (seuls les membres de la liste sont proposés). Sans membre en place, la demande va au revendeur et vous ne la voyez pas. Un commercial retiré ou absent de la liste ne peut plus recevoir de piste sur ces pôles.
 
+### Revendeur résilié : suivi direct
+
+Les établissements d'un revendeur résilié sont suivis par edPage. À l'échéance de leur maintenance, vous recevez une alerte : proposez-leur la maintenance annuelle (20 % du prix catalogue). Quand l'établissement accepte, ouvrez la fiche du revendeur et cliquez **Renouvellement de maintenance accepté** : pour une installation en marque blanche, cela demande à l'équipe ERA le passage à la marque d'edPage. **Écrire à l'établissement** envoie un e-mail à son contact et le consigne au journal.
+
 ## Demandes des sites des marques
 
 Une demande de devis ou de contact envoyée depuis le site d'une marque devient une piste (source « Demande du site d'une marque »), attribuée au représentant que le visiteur a choisi ; sans choix, elle reste **non attribuée** et vous l'attribuez comme les autres. Une candidature envoyée depuis un site arrive dans **Candidatures** avec le rôle demandé. Pour un revendeur, le bouton « Créer un revendeur » ouvre Réseau > Revendeurs ; la candidature passe à « Revendeur créé » avec un lien vers la fiche ; vous pouvez aussi la décliner.
