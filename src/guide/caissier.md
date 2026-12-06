@@ -59,6 +59,8 @@ Après la date de bascule, chaque encaissement client crée **un ordre de paieme
 - Depuis la fiche d'un encaissement (lien « Fiche de l'encaissement » dans la caisse), enregistrez la **contestation écrite du client** : date de réception, motif et pièce jointe facultative. Les lignes et ordres non payés sont suspendus. **Lever** la contestation (avec la décision) les rétablit.
 - Une contestation reçue après le paiement n'a aucun effet sur les commissions.
 - Le reçu de décaissement du bénéficiaire détaille commission brute, retenue, reprises déduites et encaissement d'origine.
+- Un ordre de commission **libéré** (échéance J+3 ouvrés) et **toujours impayé** à la fin de son jour d'échéance déclenche une **alerte** pour la Caisse et la Direction, une seule fois par ordre ; elle se referme quand l'ordre est payé.
+- Un **complément** décidé après la contestation d'un membre arrive comme un nouvel ordre, à payer comme les autres ; le paiement déjà fait n'est jamais modifié.
 
 ## Transferts et clôture
 

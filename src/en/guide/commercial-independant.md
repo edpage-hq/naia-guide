@@ -154,6 +154,8 @@ From the switchover date set by the Direction, a commission no longer waits for 
 - A **take-back** (refund, cancelled payment) is deducted from your next order, which never goes negative.
 - Some lines are **held**, with the reason shown: the country's legal validation is not recorded yet, or the NEXTBOXX due date has not been reached. They are released automatically.
 - If the client **disputes the payment in writing**, the matching lines and orders are **suspended** until the Cashier or the Direction settles it. A dispute made after payment changes nothing.
+- Each month Naia draws up your **statement** ("Monthly statements", in **Commissions**): the lines of the past month with their state, the take-backs and the net. It is a **document**: there is **nothing to validate**.
+- You can **contest a payment** from the paid line ("Contest this payment" button, next to its receipt), with a reason, **within 5 working days of the receipt date**; the last day counts, and the button disappears afterwards. Your referent and the Direction are notified, and the Direction answers with a reason **within 10 working days**: payment stands, complement to pay (a new line, paid like the others) or overpayment to take back (deducted from your next order). The paid line itself is never changed.
 
 ### If you practise outside Togo
 
