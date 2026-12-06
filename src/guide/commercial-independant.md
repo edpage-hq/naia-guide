@@ -92,7 +92,7 @@ Quand une séance de présentation est prévue (par exemple la séance ERA du 30
 
 Votre liste **Mes fiches** montre aussi, pour les écoles que vous suivez, la **décision retenue** par le responsable commercial une fois prise (invitée, attente, non retenue), jamais celle des écoles d'un autre membre. Pour une école invitée, touchez **Confirmer** quand elle vous a confirmé sa venue (retouchez pour annuler).
 
-Ce que signifie le score : six notes (taille jusqu'à 2, besoin jusqu'à 3, équipement 1, influence 1, présence à la séance jusqu'à 2, suivi 1). À **7 ou plus**, l'école est proposée pour une invitation ; à **5 ou 6**, pour la liste d'attente ; en dessous, elle n'est pas invitée à cette séance. Un seul critère obligatoire à « Non » (établissement d'enseignement, en activité, décideur identifié, numéro WhatsApp vérifié) suffit pour ne pas l'inviter, quel que soit le score. Le score et la décision sont une **proposition** : c'est le responsable commercial qui décide des invitations.
+Ce que signifie le score : six notes (taille jusqu'à 2, besoin jusqu'à 3, équipement 1, influence 1, présence à la séance jusqu'à 2, suivi 1). À **7 ou plus** (seuil par défaut, réglé par l'administrateur), l'école est proposée pour une invitation ; à **5 ou 6** (seuil de liste d'attente par défaut), pour la liste d'attente ; en dessous, elle n'est pas invitée à cette séance. Un seul critère obligatoire à « Non » (établissement d'enseignement, en activité, décideur identifié, numéro WhatsApp vérifié) suffit pour ne pas l'inviter, quel que soit le score. Le score et la décision sont une **proposition** : c'est le responsable commercial qui décide des invitations.
 
 Si l'école est **déjà suivie par un autre membre**, aucune seconde piste n'est créée : la fiche est transmise au responsable commercial et vous le voyez à l'envoi, sans accès à la piste.
 
@@ -185,7 +185,7 @@ Un visiteur du site peut vous choisir : sa demande de devis ou de contact arrive
 
 ## Contrat, objectifs et bilans
 
-- Votre contrat commence par une **période d'essai de 6 mois**, renouvelable une seule fois pour 6 mois.
+- Votre contrat commence par une **période d'essai** (6 mois par défaut ; la durée de votre contrat est indiquée sur sa fiche), renouvelable une seule fois pour la même durée.
 - Vos **objectifs** sont fixés par mois et par produit : prospection, activation des démos et propositions, ventes.
 - À la fin de chaque mois, un **bilan** compare le réalisé à vos cibles. Vous le retrouvez dans **Mes objectifs et bilans**.
 - 15 jours avant la fin de l'essai, le responsable commercial décide de renouveler ou non votre contrat.
