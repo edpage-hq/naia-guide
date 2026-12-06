@@ -15,7 +15,7 @@ Dans la section **Équipe** du menu :
 - **Utilisateurs** : créez et gérez les comptes, attribuez un ou plusieurs rôles internes, ou un rôle externe. Les changements de rôle sont tracés dans le journal d'audit. Pour retirer un accès, suspendez le compte : un compte suspendu ne peut plus se connecter, ni sur le web ni sur l'application mobile.
 - Créez aussi depuis **Utilisateurs** les comptes des **contributeurs externes** des pôles, et ceux des experts externes que le pôle RH doit pouvoir affecter à un projet.
 - **Demandes de comptes** : traitez les demandes de création ou de retrait envoyées par le gestionnaire RH. Créez le compte (formulaire ou invitation), puis marquez la demande traitée ; un retrait suspend le compte et lui ôte ses rôles.
-- Pour un commercial indépendant, choisissez les **produits confiés** sur sa fiche. Un produit retiré l'est après un préavis de 15 jours ; le reconfier pendant le préavis l'annule.
+- Pour un commercial indépendant ou un apporteur, choisissez les **produits confiés** sur sa fiche (avec le pays et les pôles, à la création). Sous l'exclusivité d'un revendeur pour ce pays, cette marque et ces pôles, la création est refusée avec un message. Un produit retiré l'est après un préavis de 15 jours ; le reconfier pendant le préavis l'annule.
 
 ## Administration
 

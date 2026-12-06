@@ -105,7 +105,7 @@ On the due date of each installation (one year after it went into service, then 
 
 Your area shows, for each brand, the **activations paid over 12 months**, by pole. An **activation** is one paid **new institution**, whatever its licences; licences added later do not count. In **white label**, a volume under **5** on the anniversary of your approval is reported to the Direction, which may move you back to the **standard** formula **for your new sales**; institutions already activated keep their brand.
 
-An **exclusivity** (amendment RV-03, number `AEX-YYYY-NNN`) reserves a country, a brand and some poles for you: you sign it in Naia. It is obtained by an objective (7 activations paid over 12 months in standard, 10 in white label, renewed every year) or by a prepaid purchase (3 or 5). During the exclusivity, edPage creates no commercial or referrer for that perimeter; the other pole stays open. If the objective is missed at the term, the Direction may lift the exclusivity.
+An **exclusivity** (amendment RV-03, number `AEX-YYYY-NNN`) reserves a country, a brand and some poles for you: you sign it in Naia, once the Direction has confirmed the list of the commercials in place printed in its annex. It is obtained by an objective (7 activations paid over 12 months in standard, 10 in white label, renewed every year) or by a prepaid purchase (3 or 5). During the exclusivity, edPage creates no commercial or referrer for that perimeter; the other pole stays open. If the objective is missed at the term, the Direction may lift the exclusivity.
 
 **Commercials in place.** During your exclusivity, the commercials and referrers already active in your country, brand and poles (the list confirmed by edPage, in the annex of your amendment) keep working; none is added. A member with no activity for 12 months may be removed by edPage and is not replaced. You receive the requests from your country's websites that choose no representative, except those of an influence partner, which edPage first gives to a member in place (white label formula).
 
@@ -123,7 +123,7 @@ To order, the brand must be open for you (see above): otherwise the order button
 
 ## End of your contract
 
-If the Direction terminates your contract, your portal is closed, you can no longer order or sign in, and your establishments move to direct follow-up by edPage, which offers them the maintenance when it falls due. You must hand over the list of your establishments (name, country, contact) within 15 days: since your account is blocked, the administrator or the Direction enters it for you. If you had white label, the establishments switch to the edPage brand, at no cost, at their first accepted maintenance renewal. What you still owe remains due.
+If the Direction terminates your contract, your portal is closed, you can no longer order or sign in, and your establishments move to direct follow-up by edPage, which offers them the maintenance when it falls due. You must hand over the list of your establishments (name, country, contact) within 15 days: since your account is blocked, the administrator or the Direction enters it for you. If you had white label, the establishments switch to the edPage brand, at no cost, at their first accepted maintenance renewal. Your exclusivities end on the effective date. What you still owe remains due.
 
 ## White label
 
