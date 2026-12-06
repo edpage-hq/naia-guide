@@ -128,6 +128,18 @@ From an ERA or ELEIS lead's sheet, draw up a **proposal**:
 For a client outside your country of practice (Togo by default), a proposal can only be sent after Management's written approval, given on the lead's sheet.
 :::
 
+### Payment in two installments (ERA)
+
+Once Management has opened the option, an ERA proposal can be paid **in two installments, at no charge**: pick "Two installments" instead of "Cash".
+
+- 60% of the licence is paid at order, 40% on a **balance date of your choice between 3 and 6 months** from today (both limits count; the date is checked when the draft is saved and when it is sent);
+- only the licence lines are split this way; maintenance and the other lines keep their usual billing;
+- the school is activated at the first installment, with a **provisional key**; the final key follows when the balance is paid;
+- you earn **one commission per installment collected**, as for any payment: the second installment's commission is due when it is collected;
+- the proposal's schedule ("Échéancier", Proposals tab of the lead) shows each installment, its date and what is left to pay; the school's sheet, "Licence" section, shows the balance and the key. A week before the balance date, Naia warns you.
+
+This option exists for ERA only; it is not offered for ELEIS.
+
 ### Requesting a discount
 
 You never grant a discount alone. From the draft, request it with a justification:

@@ -62,6 +62,15 @@ Après la date de bascule, chaque encaissement client crée **un ordre de paieme
 - Un ordre de commission **libéré** (échéance J+3 ouvrés) et **toujours impayé** à la fin de son jour d'échéance déclenche une **alerte** pour la Caisse et la Direction, une seule fois par ordre ; elle se referme quand l'ordre est payé.
 - Un **complément** décidé après la contestation d'un membre arrive comme un nouvel ordre, à payer comme les autres ; le paiement déjà fait n'est jamais modifié.
 
+## Licence payée en deux tranches
+
+Pour une licence ERA payée en deux tranches (60 % puis 40 %), encaissez chaque tranche comme un paiement de la proposition. Le solde n'est pas relancé par les relances habituelles : Naia s'en charge.
+
+- **7 jours avant** la date du solde, le client reçoit un rappel.
+- **Le jour du paiement du solde**, Naia émet la clé définitive, révoque la clé provisoire et remet l'installation en service si elle avait été mise en lecture seule.
+- **15 jours après la date du solde sans paiement**, la clé provisoire expire et l'installation passe en lecture seule. Vous (et la Direction) recevez **une alerte** ; encaisser le solde lève tout.
+- Chaque tranche encaissée donne sa propre commission, payée selon la règle habituelle ; si l'établissement conteste une tranche par écrit, enregistrez la contestation sur le paiement : la commission est suspendue puis payée au règlement.
+
 ## Transferts et clôture
 
 - **Transfert entre caisses** : demandez-le (caisses de départ et d'arrivée, montant, motif) ; un administrateur le valide. Vous pouvez annuler votre demande tant qu'elle n'est pas validée.

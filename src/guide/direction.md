@@ -76,6 +76,13 @@ Quand le pôle Facturation signale un paiement **en retard** sur un jalon factur
 - **Ne pas bloquer** : le projet continue normalement ; le signalement est considéré comme traité.
 - Quand le pôle Facturation signale le retour **à jour**, **débloquez le projet** depuis sa fiche.
 
+## Paiement en deux tranches
+
+- **Ouvrir l'option** : le réglage « Paiements > Paiement en deux tranches » (`payments.two_installments_enabled`) est **éteint par défaut**. Ne l'allumez qu'une fois confirmé avec l'équipe ERA qu'ERA lit la date d'expiration de la clé. Les autres réglages du groupe : 60 % à la première tranche, solde entre 3 et 6 mois, rappel 7 jours avant, 15 jours de grâce.
+- **Portée** : établissements ERA seulement. ELEIS n'est pas couvert pour l'instant.
+- **Rappel et impayé** : chaque jour, Naia rappelle le solde au client et au membre rattaché 7 jours avant la date, une seule fois. À 15 jours de retard, la clé provisoire expire, l'installation passe en lecture seule, un blocage « support et activations suspendus » est posé et la caisse et vous recevez une alerte. Le paiement du solde rétablit tout : clé définitive, retour en service, blocage levé.
+- **Où regarder** : « Fiche établissement > Licence » (modalité, solde, clé provisoire ou définitive, expiration) et l'« Échéancier » des propositions (badge « Solde impayé »).
+
 ## Suppléance
 
 Depuis **Suppléance**, déléguez vos décisions à un compte interne pendant votre absence : choisissez la période, le périmètre (litiges, commercial, dépenses et paiements, blocages, contrats, prix sur devis, paie) et le motif.

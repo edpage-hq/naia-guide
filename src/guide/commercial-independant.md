@@ -128,6 +128,18 @@ L'**envoi** est définitif : la proposition reçoit son numéro et une date de v
 Pour un client situé hors de votre pays d'exercice (le Togo par défaut), une proposition ne peut partir qu'après l'accord écrit de la Direction, donné sur la fiche de la piste.
 :::
 
+### Paiement en deux tranches (ERA)
+
+Quand la Direction a ouvert l'option, une proposition ERA peut se payer **en deux tranches, sans frais** : choisissez « Deux tranches » à la place de « Comptant ».
+
+- 60 % de la licence se paient à la commande, 40 % à une **date de solde choisie entre 3 et 6 mois** après aujourd'hui (les deux bornes comptent ; la date est vérifiée à l'enregistrement du brouillon et à l'envoi) ;
+- seules les lignes de licence se partagent ainsi ; la maintenance et les autres lignes gardent leur facturation ;
+- l'établissement est activé dès la première tranche, avec une **clé provisoire** ; la clé définitive suit au paiement du solde ;
+- vous touchez **une commission par tranche encaissée**, comme pour tout paiement : la commission de la seconde tranche n'est due qu'à son encaissement ;
+- l'« Échéancier » de la proposition (onglet Propositions de la piste) montre chaque tranche, sa date et ce qui reste à payer ; la fiche de l'établissement, rubrique « Licence », montre le solde et la clé. Une semaine avant la date du solde, Naia vous prévient.
+
+Cette option n'existe que pour ERA ; elle n'est pas proposée pour ELEIS.
+
 ### Demander une remise
 
 Vous n'accordez jamais seul une remise. Depuis le brouillon, demandez-la avec une justification :
