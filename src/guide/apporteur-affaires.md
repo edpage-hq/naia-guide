@@ -19,6 +19,13 @@ Votre page **Aujourd'hui** montre votre code et son statut, les clients que vous
 3. Une fois la convention contre-signée par edPage group, vous créez votre compte. Votre code existe, mais il est encore **inactif**.
 4. Suivez votre formation (environ 1 h) depuis **Ma formation** et réussissez son quiz (80 % de bonnes réponses). Votre code devient alors actif.
 
+### Passer le quiz
+
+- Dans **Ma formation**, ouvrez **Passer le quiz** : 10 questions, 4 réponses possibles chacune. L'ordre des questions et des réponses change à chaque tentative.
+- Envoyez vos réponses : la correction est immédiate et Naia vous donne votre score, sans vous dire quelles réponses étaient justes.
+- Il faut 80 % de bonnes réponses (8 sur 10). En cas d'échec, vous pouvez recommencer sans limite, après un délai (30 minutes par défaut).
+- Dès que le quiz est réussi, votre formation est validée et votre code devient actif. Aucun code n'est activé sans quiz réussi, sauf dérogation écrite de la Direction.
+
 Aucune commission n'est possible avant que votre code soit actif.
 
 ## Votre contrat

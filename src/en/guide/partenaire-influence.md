@@ -24,6 +24,13 @@ You never see clients' data: only the anonymous list of your code's uses (date, 
 3. Once edPage group has countersigned the charter, you create your account. Your code exists, but it's **not active**.
 4. Take your training (about 1 h 30) from **My training** and pass its quiz (80% correct answers). Your code then becomes active.
 
+### Taking the quiz
+
+- In **My training**, open **Take the quiz**: 10 questions, 4 possible answers each, shuffled at every attempt.
+- Send your answers: Naia marks them at once and gives you your score, without revealing the right answers.
+- You need 80% correct answers (8 out of 10). If you fail, you try again without limit after a wait (30 minutes by default).
+- Once the quiz is passed, your training is validated and your code becomes active. Without a passed quiz, only Management can activate your code, by a reasoned waiver.
+
 Remember to save your [payment details](./introduction#payment-details) in your profile.
 
 ## Your partner code

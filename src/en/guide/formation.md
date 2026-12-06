@@ -32,6 +32,18 @@ Validation has effects elsewhere in Naia:
 - an independent sales agent outside Togo can only declare an offline installation after passing a course marked **Habilitation: offline installation** (course setting);
 - a partner can only join a first project after passing a "Partners and experts" training.
 
+## Online quiz
+
+The quiz for independent sales agents (20 questions), referrers (10) and influence partners (10) is taken online, in **My training**. You prepare it in **Training > Quiz** (administrator and training manager):
+
+1. **Import** Management's JSON file. One bank is created per audience; importing the same version again changes nothing, and a new version is added without erasing past attempts.
+2. Check that each training is **attached to its bank** (automatic for the referrer, partner and ERA sales agent trainings). A training with no imported bank is validated by hand, like the CI-07 technical training until a technical bank exists.
+3. Upload the training course, the role-play grid and the technical training (PDF) as the training's **materials**.
+
+For a training with an online quiz, the **Validate** button is gone: passing the quiz (80%) validates the training and activates the code. For an independent sales agent, the **role-play** is still to be validated (**Validate the role-play** button on the enrolment) by the trainer, the sales manager or Management; the code turns active when the quiz and the role-play are both validated, in either order.
+
+Attempts are unlimited, with a wait after a fail: setting "Wait between two quiz attempts" (30 minutes).
+
 ## Resellers' technical training
 
 On an approved reseller's file (**Network > Resellers**), you validate, for each brand, the **technical training** (offline installation and set-up, CI-07): a **Validate the training** button dates it and writes it to the audit log. It is the third step of the approval, with the contract signed and the entry fee collected.

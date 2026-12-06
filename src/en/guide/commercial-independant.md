@@ -27,6 +27,13 @@ You only see your own leads. Any other page takes you back to your space.
 3. Once edPage group has countersigned the contract, you create your account. Your code exists but it's **not active**, and no product is open yet.
 4. Take your trainings from **My training** and pass their quiz (80% correct answers), within **10 days** of your account's creation. Your code then becomes active and your products open.
 
+### Quiz and role-play
+
+- In **My training**, open **Take the quiz**: 20 questions, 4 possible answers each, shuffled at every attempt. Naia marks them at once and gives you your score, without revealing the right answers.
+- You need 80% correct answers (16 out of 20). If you fail, you try again without limit after a wait (30 minutes by default).
+- The quiz is not enough: your **role-play** must also be validated by the trainer, the sales manager or Management, using the role-play grid attached to the training. Until it is, your code stays inactive, even with a passed quiz.
+- Quiz passed and role-play validated: the training is validated and your code becomes active. Only Management can waive this, with a reason.
+
 Remember to save your [payment details](./introduction#payment-details) in your profile.
 
 ## Your network code

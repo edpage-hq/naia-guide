@@ -32,6 +32,18 @@ La validation a des effets ailleurs dans Naia :
 - un commercial indépendant hors Togo ne peut déclarer une installation hors ligne qu'après avoir validé un cours marqué **Habilitation : installation hors ligne** (réglage du cours) ;
 - un partenaire ne peut rejoindre un premier projet qu'après avoir validé une formation « Partenaires et experts ».
 
+## Quiz en ligne
+
+Le quiz des commerciaux indépendants (20 questions), des apporteurs (10) et des partenaires d'influence (10) se passe en ligne, dans **Ma formation**. Vous le préparez dans **Formation > Quiz** (administrateur et gestionnaire formation) :
+
+1. **Importez** le fichier JSON de la Direction. Une banque est créée par public ; réimporter la même version ne change rien, et une nouvelle version s'ajoute sans effacer les tentatives passées.
+2. Vérifiez que chaque formation est **rattachée à sa banque** (c'est automatique pour les formations des apporteurs, partenaires et commerciaux ERA). Une formation sans banque importée se valide à la main, comme la formation technique CI-07 tant qu'aucune banque technique n'existe.
+3. Déposez comme **supports** de la formation le parcours de formation, la grille de mise en situation et la formation technique (PDF).
+
+Pour une formation avec quiz en ligne, le bouton **Valider** disparaît : la réussite du quiz (80 %) valide la formation et active le code. Pour un commercial indépendant, il reste à valider la **mise en situation** (bouton **Valider la mise en situation** sur l'inscription), par le formateur, le responsable commercial ou la Direction ; le code s'active quand le quiz et la mise en situation sont validés, dans l'ordre que vous voulez.
+
+Les tentatives sont illimitées, avec un délai après un échec : réglage « Délai entre deux tentatives au quiz » (30 minutes).
+
 ## Formation technique des revendeurs
 
 Sur la fiche d'un revendeur agréé (**Réseau > Revendeurs**), vous validez, pour chaque marque, la **formation technique** (installation hors ligne et paramétrage, CI-07) : un bouton **Valider la formation** la date et la met au journal d'audit. C'est la troisième étape de l'agrément, avec le contrat signé et le droit d'entrée encaissé.

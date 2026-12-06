@@ -24,6 +24,13 @@ Vous ne voyez jamais les données des clients : seulement la liste anonyme des u
 3. Une fois la charte contre-signée par edPage group, vous créez votre compte. Votre code existe, mais il est **inactif**.
 4. Suivez votre formation (environ 1 h 30) depuis **Ma formation** et réussissez son quiz (80 % de bonnes réponses). Votre code devient alors actif.
 
+### Passer le quiz
+
+- Dans **Ma formation**, ouvrez **Passer le quiz** : 10 questions, 4 réponses possibles chacune, mélangées à chaque tentative.
+- Envoyez vos réponses : Naia corrige tout de suite et vous donne votre score, sans révéler les bonnes réponses.
+- Il faut 80 % de bonnes réponses (8 sur 10). En cas d'échec, vous recommencez sans limite après un délai (30 minutes par défaut).
+- Une fois le quiz réussi, votre formation est validée et votre code devient actif. Sans quiz réussi, seule la Direction peut activer votre code, par dérogation motivée.
+
 Pensez à enregistrer vos [coordonnées de paiement](./introduction#coordonnees-de-paiement) dans votre profil.
 
 ## Votre code partenaire
