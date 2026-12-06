@@ -127,3 +127,7 @@ If an institution's maintenance has been unpaid for more than 15 days, N2 suppor
 ## Publication on the brand's website
 
 While you are approved in the **standard formula** for a brand, your company name and country appear on the "Find a representative" page of that brand's website, with the "Exclusive reseller" mention if you hold an exclusivity in force. A **white-label** reseller is never published. Your code is never published. A quotation or contact request where a visitor chooses you arrives in "My leads".
+
+## New version of your reseller contract (RV-02) or exclusivity amendment (RV-03)
+
+The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents**. The products entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.

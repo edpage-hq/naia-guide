@@ -55,3 +55,7 @@ Votre **relevé mensuel** est un document sans validation, et vous pouvez **cont
 ::: warning Fraude
 À la deuxième fraude constatée par la Direction sur votre code, il est suspendu automatiquement.
 :::
+
+## Nouvelle version de votre charte
+
+Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous demande de signer la nouvelle à votre connexion suivante : lisez-la jusqu'en bas, demandez le code reçu par e-mail et signez. Tant que ce n'est pas fait, vous ne pouvez pas continuer dans l'application. Votre ancienne version et sa signature restent consultables dans **Mes documents**. Les produits qui vous sont confiés ne changent pas : ils dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.

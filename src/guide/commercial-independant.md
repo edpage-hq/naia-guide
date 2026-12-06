@@ -171,3 +171,7 @@ Un visiteur du site peut vous choisir : sa demande de devis ou de contact arrive
 - À la fin de chaque mois, un **bilan** compare le réalisé à vos cibles. Vous le retrouvez dans **Mes objectifs et bilans**.
 - 15 jours avant la fin de l'essai, le responsable commercial décide de renouveler ou non votre contrat.
 - À la fin du contrat, votre compte est suspendu, votre code est retiré (il reste attaché à vos clients) et vos pistes ouvertes sont réattribuées. Les licences encaissées dans les 6 mois et les mensualités des abonnements signés pendant votre contrat vous restent dues, sauf manquement grave.
+
+## Nouvelle version de votre contrat
+
+Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous demande de signer la nouvelle à votre connexion suivante : lisez-la jusqu'en bas, demandez le code reçu par e-mail et signez. Tant que ce n'est pas fait, vous ne pouvez pas continuer dans l'application. Votre ancienne version et sa signature restent consultables dans **Mes documents**. Les produits qui vous sont confiés ne changent pas : ils dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
