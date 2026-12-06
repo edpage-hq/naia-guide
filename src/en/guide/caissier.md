@@ -52,6 +52,14 @@ Attach the supporting document to the request, to the payment or afterwards. An 
 - If no cash desk holds enough, the order waits and the administrators are alerted.
 - A reverse entry on the payment makes the order ready again.
 
+### Commissions paid on collection
+
+After the switchover date, each client payment creates **one payment order per commission line** (due within 3 working days). For these orders only **Mobile Money** and **bank transfer** are offered, never cash. Orders of a _held_ or _suspended_ line do not show as ready.
+
+- From a payment's sheet (the "Payment sheet" link in the cash register), record the **client's written dispute**: date received, reason and an optional attachment. Unpaid lines and orders are suspended. **Lifting** the dispute (with the decision) restores them.
+- A dispute received after payment has no effect on commissions.
+- The beneficiary's disbursement receipt details the gross commission, withholding, take-backs deducted and the original payment.
+
 ## Transfers and closing
 
 - **Transfer between cash desks**: request it (from and to desks, amount, reason); an administrator validates it. You can cancel your request until it's validated.

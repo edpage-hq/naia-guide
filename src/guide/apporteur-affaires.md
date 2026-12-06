@@ -39,6 +39,16 @@ Votre **contrat d'apport d'affaires (CT-04)** fixe votre taux de commission (5 �
 - Le 1er de chaque mois, Naia établit votre **fiche de commissions** du mois précédent, par produit. Depuis **Commissions**, validez-la ou contestez-la sous 5 jours ouvrés ; sans réponse, elle est considérée comme validée.
 - Une fiche validée est payée par la Caisse, avec le mode enregistré dans votre profil, et vous recevez son reçu.
 
+### Paiement à l'encaissement
+
+À partir de la date de bascule fixée par la Direction, la commission n'attend plus la fiche mensuelle : **chaque encaissement de votre client crée une ligne de commission et un ordre de paiement distinct**.
+
+- Dans **Commissions**, chaque ligne affiche son état : _À payer_, _Retenue_, _Suspendue_, _Payée_ ou _Annulée_, avec le montant brut, la retenue éventuelle et le **net à recevoir**.
+- Une ligne à payer est réglée par la Caisse sous **3 jours ouvrés** (jours fériés exclus), en Mobile Money ou par virement. Vous recevez ensuite un **reçu de décaissement**, téléchargeable depuis la ligne, qui rappelle la commission brute, la retenue, les reprises déduites et l'encaissement d'origine.
+- Une **reprise** (remboursement, paiement annulé) est déduite de votre prochain ordre ; il ne devient jamais négatif.
+- Certaines lignes sont **retenues** avec leur motif affiché : validation juridique du pays pas encore enregistrée, ou échéance NEXTBOXX pas encore atteinte. Elles sont libérées automatiquement.
+- Si le client **conteste par écrit** son paiement, les lignes et ordres correspondants sont **suspendus** jusqu'à la décision de la Caisse ou de la Direction. Une contestation postérieure au paiement ne change rien.
+
 Depuis la V3, vous ne touchez plus rien sur les projets et services d'edPage group. Les commissions déjà calculées sur d'anciens projets restent dues et figurent toujours dans votre historique.
 
 ## Inviter un client

@@ -48,6 +48,8 @@ Les vidéos doivent être publiées sur **au moins 2 canaux** par mois (YouTube,
 - Un client dont la remise est refusée ne vous rapporte rien. Si le refus intervient après coup (contrôle ou fraude constatée), ce qui reste de votre part sur ce client est repris sur votre relevé suivant.
 - Le 1er de chaque mois, Naia établit votre **relevé** du mois précédent. Validez-le ou contestez-le sous 5 jours ouvrés ; sans réponse, il est considéré comme validé, puis payé avec son reçu.
 
+À partir de la date de bascule fixée par la Direction, chaque encaissement crée sa **propre ligne de commission, payée sous 3 jours ouvrés** (Mobile Money ou virement) avec un reçu de décaissement, sans attendre le relevé. Une ligne peut être _retenue_ ou _suspendue_ en cas de contestation écrite du client ; une reprise est déduite de votre prochain ordre.
+
 ::: warning Fraude
 À la deuxième fraude constatée par la Direction sur votre code, il est suspendu automatiquement.
 :::

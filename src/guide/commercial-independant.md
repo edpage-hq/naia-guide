@@ -145,6 +145,16 @@ Un visiteur du site peut vous choisir : sa demande de devis ou de contact arrive
 - Un remboursement ou un paiement annulé reprend la commission correspondante, déduite de votre fiche suivante.
 - Le 1er de chaque mois, Naia établit votre **fiche de commissions** du mois précédent, par produit. Validez-la ou contestez-la sous 5 jours ouvrés ; sans réponse, elle est considérée comme validée. Une fiche validée est payée sous 5 jours ouvrés, avec son reçu.
 
+### Paiement à l'encaissement
+
+À partir de la date de bascule fixée par la Direction, la commission n'attend plus la fiche mensuelle : **chaque encaissement de votre client crée une ligne de commission et un ordre de paiement distinct**.
+
+- Dans **Commissions**, chaque ligne affiche son état : _À payer_, _Retenue_, _Suspendue_, _Payée_ ou _Annulée_, avec le montant brut, la retenue éventuelle et le **net à recevoir**.
+- Une ligne à payer est réglée par la Caisse sous **3 jours ouvrés** (jours fériés exclus), en Mobile Money ou par virement. Vous recevez ensuite un **reçu de décaissement**, téléchargeable depuis la ligne, qui rappelle la commission brute, la retenue, les reprises déduites et l'encaissement d'origine.
+- Une **reprise** (remboursement, paiement annulé) est déduite de votre prochain ordre ; il ne devient jamais négatif.
+- Certaines lignes sont **retenues** avec leur motif affiché : validation juridique du pays pas encore enregistrée, ou échéance NEXTBOXX pas encore atteinte. Elles sont libérées automatiquement.
+- Si le client **conteste par écrit** son paiement, les lignes et ordres correspondants sont **suspendus** jusqu'à la décision de la Caisse ou de la Direction. Une contestation postérieure au paiement ne change rien.
+
 ### Si vous exercez hors du Togo
 
 - Vous touchez en plus une **prime de nouveau pays** de 50 000 FCFA à votre première vente encaissée dans le pays, puis, pendant 24 mois après le rattachement du client, 25 % (paiement unique) ou 15 % (récurrent) sur ses licences, pôles, modules et options, 10 % sur la maintenance et 10 % sur l'hébergement vendu avec la licence. Ces avantages ont leur propre ligne sur la fiche.

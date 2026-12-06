@@ -48,6 +48,8 @@ Videos must appear on **at least 2 channels** a month (YouTube, TikTok, Instagra
 - A client whose discount is refused earns you nothing. If the refusal comes afterwards (check or fraud found), what's left of your share on that client is taken back on your next statement.
 - On the 1st of each month, Naia draws up your **statement** for the previous month. Validate or contest it within 5 business days; without an answer, it's deemed validated, then paid with its receipt.
 
+From the switchover date set by the Direction, each payment collected creates its **own commission line, paid within 3 working days** (Mobile Money or bank transfer) with a disbursement receipt, without waiting for the statement. A line may be _held_, or _suspended_ if the client disputes in writing; a take-back is deducted from your next order.
+
 ::: warning Fraud
 At the second fraud found by Management on your code, it's suspended automatically.
 :::
