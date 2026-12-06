@@ -79,6 +79,8 @@ Each installation shows its key, its **licences**, the **school licence type**, 
 
 **Server access settings.** On an installation's card, **Fill in the server** asks for the hosting mode (SEDVER turnkey or the institution's own server), ERA's address and, for the institution's own server, the host, protocol, username and access secret. These settings are **encrypted** and Naia **never** shows them back to you: only the Direction and the Support & Operations team read them, and every reading is written to the audit log. Entering new settings replaces the old ones. Do not send them by e-mail or in a ticket.
 
+**Licence key and daily verification.** Each installation's licence key is handed over when the order is activated; the ERA server presents it to Naia every day, with its fingerprint and address. You do not see the signed key: edPage (the administrator) registers it from the domain and fingerprint the ERA team provides. If a server changes address or machine, ask edPage to use "Change server": the old key is revoked. With no check for 3 days, you get the "Key not verified" alert; at 7 days the installation goes **Read only** until the next check (alerts go live once ERA's daily call is in service).
+
 ## Yearly maintenance
 
 On the due date of each installation (one year after it went into service, then every year), Naia creates a **maintenance due** in your name, at the price list in force that day for your formula: 20% of the catalogue price of **each licence** of the institution (a complete pole counts once; for instance 100,000 + 90,000 + 190,000 FCFA for Structure & admissions, Academic life and Higher education). It appears in **Maintenance schedule** in your area. Naia writes to you only: never to the institution.
