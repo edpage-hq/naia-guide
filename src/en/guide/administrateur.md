@@ -32,6 +32,26 @@ The **Administration** section gathers:
 - **WHMCS products**: the mapping between WHMCS products and the grid's offers. An unknown product waits to be sorted here;
 - **Series**: the read-only register of document series and number prefixes (CCI, CAA, FAC, ANT…). For each: what it stands for, an example, whether Naia manages it or it is only a reference card, its confidentiality level (public, client, internal or restricted) and the next number of the year, shown without being used up. The Direction can open it too. Documents from before 2026 carry an earlier reference `ANT-AAAA-NNN`.
 
+**Business-rule settings (Settings).** These values used to be fixed; they are now set on the tab shown, and the screens and messages that mention them display the value in force. Defaults are the former values.
+
+| Setting                                        | Tab         | Default          | Effect                                                                                                                                               |
+| ---------------------------------------------- | ----------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Quote validity                                 | Commercial  | 30 days          | How long a sent quote can be signed                                                                                                                  |
+| Share of whoever led to the payment            | Commissions | 70%              | Commission split between two sales members; the other gets the rest. Applies to splits recorded afterwards: a split already decided keeps its shares |
+| Minimum and maximum rate of a project referrer | Commissions | 5% and 15%       | Bounds of the rate in the referrer contract; the minimum cannot exceed the maximum                                                                   |
+| Contract notice                                | Commercial  | 15 days          | Delay between the request to end a commercial contract and its effect                                                                                |
+| Product withdrawal notice                      | Commercial  | 15 days          | Delay before a product entrusted to a sales member is withdrawn                                                                                      |
+| Contract decision reminder                     | Commercial  | 15 days          | Delay before the reminder sent to the Direction                                                                                                      |
+| Catch-up window                                | Commercial  | 7 days           | Period during which a customer code can be caught up                                                                                                 |
+| Data entry commitment validity                 | Commercial  | 15 days          | Time to sign the establishment's commitment                                                                                                          |
+| Maximum age of a video                         | Commercial  | 62 days          | Oldest date accepted for a partner video                                                                                                             |
+| Maximum age of a lead contact                  | Commercial  | 30 days          | Oldest date accepted for a contact entered afterwards                                                                                                |
+| Near tasks in "Today"                          | Projects    | 2 days           | Overdue tasks, or due within this delay, show up for the project manager                                                                             |
+| Remote access durations                        | Support     | 1,2,4,8,24 hours | Durations offered to the customer; 1 to 8 ascending values, from 1 to 168                                                                            |
+| Remembered device duration                     | Security    | 30 days          | Time without an e-mailed code on a remembered browser. The code (15 minutes, 5 attempts) stays fixed                                                 |
+
+The signed contract texts (15 days' notice, the 70% / 30% split of the contractor contract) keep their value: changing one of these settings means the Direction publishes a new template version.
+
 ## Billing
 
 In the **Billing** section:
