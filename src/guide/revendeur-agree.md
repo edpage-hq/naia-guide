@@ -121,6 +121,10 @@ Pour pouvoir commander, il faut que la marque soit ouverte pour vous (voir ci-de
 - **Suivre la piste.** Sur sa fiche, **Ajouter un contact** enregistre chaque échange et **Prochaine action** garde votre rappel. Sans contact enregistré pendant **60 jours**, la piste est libérée et un autre membre peut déclarer l'établissement ; la fiche affiche la date prévue. Vous ne voyez que vos pistes.
 - **Votre code reste privé.** La piste est rattachée à votre code revendeur, qui prouve votre déclaration ; il ne s'affiche ni aux commerciaux ni aux responsables. Leur liste de pistes indique seulement « Revendeur agréé » et votre raison sociale.
 
+## Fin de votre contrat
+
+Si la Direction résilie votre contrat, votre portail est fermé, vous ne pouvez plus commander ni vous connecter, et vos établissements passent en suivi direct par edPage, qui leur propose la maintenance à leur échéance. Vous devez remettre la liste de vos établissements (nom, pays, contact) sous 15 jours : comme votre compte est bloqué, l'administrateur ou la Direction la saisit pour vous. Si vous aviez la marque blanche, les établissements passent à la marque d'edPage, sans frais, à leur premier renouvellement de maintenance accepté. Ce que vous devez encore reste dû.
+
 ## Marque blanche
 
 Pour passer de la formule standard à la **marque blanche**, edPage group encaisse la différence du droit d'entrée (ERA : 250 000 FCFA) puis valide le passage : il vaut pour vos **nouvelles** commandes, vos établissements déjà activés restent en standard. Dans **Mon espace revendeur**, la marque indique ensuite combien d'éléments de marque nous avons reçus (nom, logo, couleurs, documents, expéditeur des alertes, domaine, numéro WhatsApp Business, nom d'expéditeur SMS), la version fabriquée pour vous et la **recette**. Tant que la recette n'est pas faite, vous ne pouvez pas commander en marque blanche.

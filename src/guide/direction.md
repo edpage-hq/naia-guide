@@ -138,6 +138,14 @@ Les prix revendeur se tiennent dans **Administration > Barèmes revendeurs**, en
 
 **Support N2.** **Commercial > Support des revendeurs** (administrateur et Direction) liste les tickets N2 (`TKN-AAAA-NNN`) des revendeurs, avec les **indicateurs du trimestre** : tickets par priorité, délais de prise en charge et de solution tenus. Les délais (P1 2 h, P2 4 h, P3 1 jour, P4 2 jours ouvrés ; solution P1 1 jour, P2 2 jours ; un jour ouvré = 10 h, de 8 h à 18 h heure de Lomé) se règlent dans **Paramètres > Revendeurs**. Un P1 non pris en charge à son délai vous alerte, une fois. Un ticket d'un établissement dont la maintenance est coupée est refusé avec son motif.
 
+### Résilier un revendeur
+
+Sur la fiche du revendeur, **Résilier le revendeur** (Direction seule) demande le motif et la date d'effet (jamais dans le futur). La fenêtre rappelle ce qui reste dû ou ouvert : le revendeur reste débiteur, rien n'est annulé, et une exclusivité active n'est pas levée toute seule, à vous de la lever si elle doit finir avec le contrat.
+
+Effets immédiats : le statut devient **Résilié** (définitif), le portail est fermé, les commandes sont impossibles et le compte du revendeur ne peut plus se connecter (web, application, clés d'accès). Ses établissements passent en **suivi direct** par edPage. La liste de ses établissements est attendue sous 15 jours : l'administrateur ou vous la saisissez (ajout ou import CSV : name, country, contact_name, contact_email, contact_phone) et la remettez ; Naia signale les écarts avec le registre des installations et vous alerte, ainsi que si la liste n'arrive pas à l'échéance.
+
+Pour une installation en marque blanche, le passage à « ERA, par edPage » est planifié au premier renouvellement de maintenance accepté, sans frais. Un revendeur standard résilié n'a pas de passage de marque. Vous pouvez enregistrer le renouvellement accepté et le passage fait ; chaque étape est au journal.
+
 ## Publication du réseau
 
 **Direction > Publication du réseau** montre, marque par marque, ce que les sites publient : les revendeurs agréés en formule standard (avec la mention « Revendeur exclusif ERA » le cas échéant) et les commerciaux indépendants qui ont donné leur accord écrit. C'est exactement la liste que lisent les sites, sans code, sans numéro d'ordre, sans revendeur en marque blanche ni commercial sans accord. « Exporter en CSV » en donne une copie. Dessous, les accords des commerciaux (date, version du texte, retrait) et s'ils sont publiés pour la marque choisie.
