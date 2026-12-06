@@ -51,15 +51,35 @@ Sans contrat signé, sans droit d'entrée encaissé ou sans formation validée, 
 
 Une commande d'activation, ou **bon de commande (BCA)**, concerne **un seul établissement**. Dans **Mon espace revendeur**, section **Commandes d'activation** :
 
-1. **Nouvelle commande** : choisissez la marque, le **pôle** (scolaire, supérieur avec Structure & admissions, ou supérieur sans), nommez l'établissement (nom, pays, contact) et joignez, si besoin, vos **devis d'adaptation** (PDF, Word, Excel ou image, 10 Mo au plus). Le prix affiché est celui de l'offre revendeur de votre formule le jour de la commande : il est **gardé sur la commande**, même si le barème change ensuite. La commande est d'abord un **brouillon** : vous pouvez joindre d'autres devis ou l'annuler ;
+1. **Nouvelle commande** : choisissez la marque, nommez l'établissement (nom, pays, contact) et choisissez ce qu'il achète : un **pôle complet** (scolaire ou supérieur, remise de 25 %) ou des **licences à l'unité** (remise de 15 %). Joignez, si besoin, vos **devis d'adaptation** (PDF, Word, Excel ou image, 10 Mo au plus). Le calcul se met à jour en direct : prix normal, remise, **prix revendeur** et **maintenance par an** dès la 2e année. Ce prix est celui de l'offre revendeur de votre formule le jour de la commande : il est **gardé sur la commande**, même si le barème change ensuite. La commande est d'abord un **brouillon** : vous pouvez joindre d'autres devis ou l'annuler ;
 2. **Envoyer pour paiement** : le bon porte un numéro `BCA-AAAA-NNN`. Vous réglez **le montant complet** à la Caisse d'edPage group (ni moins, ni plus) : vous recevez un **reçu** et la commande passe à « payée ». Une commande payée ne s'annule plus ;
 3. **Activation** : edPage group active la commande **sous 5 jours ouvrés** après le paiement. Naia crée alors une **clé de licence** unique, visible sur la commande et dans vos **installations**, et l'établissement est inscrit au registre des installations avec sa date de mise en service.
 
-Chaque installation affiche sa clé, sa version, sa date de mise en service et l'état de sa maintenance : **incluse la première année**, puis à votre charge chaque année (étape suivante du déploiement). Quand le serveur de l'établissement déclare sa clé, Naia en retient l'empreinte ; une **même clé utilisée sur deux serveurs** déclenche une alerte chez edPage group.
+### Les règles de commande
+
+Naia refuse un bon qui les enfreint et explique pourquoi :
+
+- **Structure & admissions d'abord.** Une licence à l'unité n'est possible que si l'établissement a déjà Structure & admissions, ou si vous le commandez dans le même bon (la case se coche toute seule) ;
+- **Pas de pôle complet après Structure & admissions.** Un pôle complet est refusé pour un établissement qui a déjà Structure & admissions : commandez alors les licences à l'unité ;
+- **Une licence déjà acquise** (ou déjà commandée) est refusée ;
+- **Le type de licence scolaire est fixé à la première activation scolaire** : un établissement qui a pris le pôle complet continue au pôle complet, un établissement qui a pris des licences à l'unité continue à l'unité. Seule la Direction peut y déroger, par écrit ;
+- **Un nouvel établissement ne se commande qu'une fois.** Si le nom et le pays existent déjà dans vos installations, utilisez **Ajouter des licences**.
+
+### Ajouter des licences à un établissement
+
+Sur la carte d'une installation, **Ajouter des licences** ouvre un bon pour cet établissement : les licences déjà acquises sont cochées et grisées, et le **pôle complet** est grisé dès que l'établissement a Structure & admissions. Le bon se paie comme les autres, mais **ne crée ni nouvelle clé ni nouvelle activation** : à l'activation, les licences rejoignent l'installation. Leur maintenance est facturée à partir de la **prochaine échéance** de l'établissement, sans prorata.
+
+### Le code partenaire
+
+Si un partenaire d'influence a présenté l'établissement avant la commande, saisissez le **code partenaire** (de la forme `EDI-…`) que l'établissement vous a donné. Naia vérifie, à la commande, que le partenaire est bien antérieur ; si oui, edPage group verse sa commission au partenaire, **sans rien changer à votre prix**. Si le code est inconnu ou postérieur, la commande est tout de même enregistrée, sans commission, et la Direction est prévenue. Le partenaire ne voit jamais votre nom ni votre formule.
+
+### Vos installations
+
+Chaque installation affiche sa clé, ses **licences**, le **type de licence scolaire**, sa version, sa date de mise en service et l'état de sa maintenance : **incluse la première année**, puis à votre charge chaque année (étape suivante du déploiement). Quand le serveur de l'établissement déclare sa clé, Naia en retient l'empreinte ; une **même clé utilisée sur deux serveurs** déclenche une alerte chez edPage group.
 
 ## Maintenance annuelle
 
-À la date d'échéance de chaque installation (un an après sa mise en service, puis chaque année), Naia crée une **échéance de maintenance** à votre nom, au prix du barème en vigueur ce jour-là pour votre formule et le pôle de l'établissement. Elle figure dans **Échéancier de maintenance** de votre espace. Naia ne vous écrit qu'à vous : jamais à l'établissement.
+À la date d'échéance de chaque installation (un an après sa mise en service, puis chaque année), Naia crée une **échéance de maintenance** à votre nom, au prix du barème en vigueur ce jour-là pour votre formule : 20 % du prix catalogue de **chaque licence** de l'établissement (un pôle complet compte une fois ; par exemple 100 000 + 90 000 + 190 000 FCFA pour Structure & admissions, Vie académique et Supérieur et professionnel). Elle figure dans **Échéancier de maintenance** de votre espace. Naia ne vous écrit qu'à vous : jamais à l'établissement.
 
 - **Relances** : vous êtes prévenu **30 jours** puis **7 jours** avant l'échéance.
 - **Paiement** : à la Caisse, en une fois et pour le montant exact, avec un reçu. La prochaine échéance tombe alors un an plus tard.
@@ -67,7 +87,7 @@ Chaque installation affiche sa clé, sa version, sa date de mise en service et l
 
 ## Votre volume et votre exclusivité
 
-Votre espace affiche, pour chaque marque, les **activations payées sur 12 mois**, par pôle. En **marque blanche**, un volume inférieur à **5** à la date anniversaire de votre agrément est signalé à la Direction, qui peut vous repasser en formule **standard pour vos nouvelles ventes** ; vos établissements déjà activés gardent leur marque.
+Votre espace affiche, pour chaque marque, les **activations payées sur 12 mois**, par pôle. Une **activation** est un **nouvel établissement** payé, quelles que soient ses licences ; les licences ajoutées ensuite ne comptent pas. En **marque blanche**, un volume inférieur à **5** à la date anniversaire de votre agrément est signalé à la Direction, qui peut vous repasser en formule **standard pour vos nouvelles ventes** ; vos établissements déjà activés gardent leur marque.
 
 Une **exclusivité** (avenant RV-03, numéro `AEX-AAAA-NNN`) vous réserve un pays, une marque et des pôles : vous la signez dans Naia. Elle s'obtient par un objectif (7 activations payées sur 12 mois en standard, 10 en marque blanche, renouvelé chaque année) ou par un achat d'avance (3 ou 5). Pendant l'exclusivité, edPage ne crée aucun commercial ni apporteur pour ce périmètre ; l'autre pôle reste ouvert. Si l'objectif n'est pas atteint au terme, la Direction peut lever l'exclusivité.
 

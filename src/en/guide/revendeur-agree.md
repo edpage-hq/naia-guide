@@ -51,15 +51,35 @@ Without a signed contract, a collected entry fee or a validated training, an ord
 
 An activation order, or **order form (BCA)**, concerns **one institution only**. In **My reseller area**, section **Activation orders**:
 
-1. **New order**: choose the brand, the **pole** (school, higher education with Structure & admissions, or without), name the institution (name, country, contact) and attach, if needed, your **adaptation quotes** (PDF, Word, Excel or image, 10 MB at most). The price shown is the one of the reseller offer for your formula on the day of the order: it is **kept on the order**, even if the price list changes afterwards. The order starts as a **draft**: you can attach more quotes or cancel it;
+1. **New order**: choose the brand, name the institution (name, country, contact) and choose what it buys: a **complete pole** (school or higher education, 25% discount) or **unit licences** (15% discount). Attach, if needed, your **adaptation quotes** (PDF, Word, Excel or image, 10 MB at most). The calculation updates live: normal price, discount, **reseller price** and **maintenance per year** from the 2nd year. The price is the one of the reseller offer for your formula on the day of the order: it is **kept on the order**, even if the price list changes afterwards. The order starts as a **draft**: you can attach more quotes or cancel it;
 2. **Send for payment**: the form carries a number `BCA-YYYY-NNN`. You pay **the full amount** at edPage group's Caisse (no less, no more): you receive a **receipt** and the order becomes "paid". A paid order can no longer be cancelled;
 3. **Activation**: edPage group activates the order **within 5 working days** of the payment. Naia then creates a unique **licence key**, shown on the order and in your **installations**, and the institution is entered in the register of installations with its date of entry into service.
 
-Each installation shows its key, version, date of entry into service and the state of its maintenance: **included the first year**, then at your charge every year (next step of the roll-out). When the institution's server declares its key, Naia keeps its fingerprint; the **same key used on two servers** raises an alert at edPage group.
+### Ordering rules
+
+Naia refuses an order that breaks them and says why:
+
+- **Structure & admissions first.** A unit licence is only possible if the institution already has Structure & admissions, or if you order it in the same form (its box ticks itself);
+- **No complete pole after Structure & admissions.** A complete pole is refused for an institution that already has Structure & admissions: order the unit licences instead;
+- **A licence already acquired** (or already ordered) is refused;
+- **The school licence type is fixed at the first school activation**: an institution that took the complete pole stays on the complete pole, one that took unit licences stays on unit licences. Only the Direction can make an exception, in writing;
+- **A new institution is ordered only once.** If the name and country already exist in your installations, use **Add licences**.
+
+### Adding licences to an institution
+
+On an installation's card, **Add licences** opens an order for that institution: the licences already acquired are ticked and greyed, and the **complete pole** is greyed as soon as the institution has Structure & admissions. The order is paid like the others but **creates no new key and no new activation**: on activation, the licences join the installation. Their maintenance is charged from the institution's **next due date**, without proration.
+
+### The partner code
+
+If an influence partner introduced the institution before the order, enter the **partner code** (of the form `EDI-…`) the institution gave you. Naia checks, at the order, that the partner came first; if so, edPage group pays its commission to the partner, **without changing your price**. If the code is unknown or later, the order is still recorded, without commission, and the Direction is told. The partner never sees your name or your formula.
+
+### Your installations
+
+Each installation shows its key, its **licences**, the **school licence type**, its version, date of entry into service and the state of its maintenance: **included the first year**, then at your charge every year (next step of the roll-out). When the institution's server declares its key, Naia keeps its fingerprint; the **same key used on two servers** raises an alert at edPage group.
 
 ## Yearly maintenance
 
-On the due date of each installation (one year after it went into service, then every year), Naia creates a **maintenance due** in your name, at the price list in force that day for your formula and the institution's pole. It appears in **Maintenance schedule** in your area. Naia writes to you only: never to the institution.
+On the due date of each installation (one year after it went into service, then every year), Naia creates a **maintenance due** in your name, at the price list in force that day for your formula: 20% of the catalogue price of **each licence** of the institution (a complete pole counts once; for instance 100,000 + 90,000 + 190,000 FCFA for Structure & admissions, Academic life and Higher education). It appears in **Maintenance schedule** in your area. Naia writes to you only: never to the institution.
 
 - **Reminders**: you are told **30 days** then **7 days** before the due date.
 - **Payment**: at the Caisse, in one payment and for the exact amount, with a receipt. The next due then falls a year later.
@@ -67,7 +87,7 @@ On the due date of each installation (one year after it went into service, then 
 
 ## Your volume and your exclusivity
 
-Your area shows, for each brand, the **activations paid over 12 months**, by pole. In **white label**, a volume under **5** on the anniversary of your approval is reported to the Direction, which may move you back to the **standard** formula **for your new sales**; institutions already activated keep their brand.
+Your area shows, for each brand, the **activations paid over 12 months**, by pole. An **activation** is one paid **new institution**, whatever its licences; licences added later do not count. In **white label**, a volume under **5** on the anniversary of your approval is reported to the Direction, which may move you back to the **standard** formula **for your new sales**; institutions already activated keep their brand.
 
 An **exclusivity** (amendment RV-03, number `AEX-YYYY-NNN`) reserves a country, a brand and some poles for you: you sign it in Naia. It is obtained by an objective (7 activations paid over 12 months in standard, 10 in white label, renewed every year) or by a prepaid purchase (3 or 5). During the exclusivity, edPage creates no commercial or referrer for that perimeter; the other pole stays open. If the objective is missed at the term, the Direction may lift the exclusivity.
 
