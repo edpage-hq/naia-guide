@@ -83,6 +83,13 @@ When the Billing pole reports an **overdue** payment on a billable milestone, yo
 - **Reminder and non-payment**: every day, Naia reminds the client and the attached member of the balance 7 days before its date, once. At 15 days late, the provisional key expires, the installation goes read only, a "support and activations suspended" block is set and the cash desk and you receive an alert. Paying the balance restores everything: final key, back in service, block lifted.
 - **Where to look**: "Establishment sheet > Licence" (mode, balance, provisional or final key, expiry) and the proposals' schedule ("Échéancier", "Solde impayé" badge).
 
+## Resellers paying in two installments
+
+- **Decide**: on the reseller's file, each request (BCA or entry fee) is accepted or refused with a reason. A red note flags a reseller who already paid a due late: refusal is suggested, you decide. Without acceptance, the full price is due. The same setting as for institutions must be on.
+- **Reminder and non-payment**: one reminder at J-7 to the reseller, the Cash desk, the sales manager and you. At J+15 without the balance: BCA, provisional key expired, installation read only and reseller suspended (portal, new orders, demos, N2 support); entry fee, approval of the brand suspended. The reseller stays the debtor.
+- **Recovery**: payment of the balance restores exactly what it had suspended, with a log. It never lifts a suspension you decided.
+- **Suspend by hand**: on the reseller's file, "Suspend the reseller" (reason required) and "Lift the suspension". Only you lift it.
+
 ## Delegation
 
 From **Delegation**, delegate your decisions to an internal account during your absence: choose the period, the scope (disputes, sales, expenses and payments, blocks, contracts, prices on quote, payroll) and the reason.

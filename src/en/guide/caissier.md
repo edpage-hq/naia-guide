@@ -71,6 +71,10 @@ For an ERA licence paid in two installments (60% then 40%), collect each install
 - **15 days after the balance date without payment**, the provisional key expires and the installation goes read only. You (and Management) receive **one alert**; collecting the balance lifts everything.
 - Each installment collected gives its own commission, paid under the usual rule; if the school contests an installment in writing, record the dispute on the payment: the commission is suspended, then paid once it is settled.
 
+## Reseller paying in two installments
+
+When the Direction has accepted the two installments of a reseller (BCA or entry fee), the Cash desk expects **the first installment** (60%), then **the balance** (40%): the amount must be exact. As long as the Direction has not accepted, or if it refused, only the full price is accepted. The J-7 reminder and the J+15 alert reach you (as well as the reseller, the sales manager and the Direction); collecting the balance restores what the non-payment had suspended.
+
 ## Transfers and closing
 
 - **Transfer between cash desks**: request it (from and to desks, amount, reason); an administrator validates it. You can cancel your request until it's validated.

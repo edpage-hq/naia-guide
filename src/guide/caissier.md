@@ -71,6 +71,10 @@ Pour une licence ERA payée en deux tranches (60 % puis 40 %), encaissez chaque 
 - **15 jours après la date du solde sans paiement**, la clé provisoire expire et l'installation passe en lecture seule. Vous (et la Direction) recevez **une alerte** ; encaisser le solde lève tout.
 - Chaque tranche encaissée donne sa propre commission, payée selon la règle habituelle ; si l'établissement conteste une tranche par écrit, enregistrez la contestation sur le paiement : la commission est suspendue puis payée au règlement.
 
+## Revendeur payant en deux tranches
+
+Quand la Direction a accepté les deux tranches d'un revendeur (BCA ou droit d'entrée), la Caisse attend **la première tranche** (60 %), puis **le solde** (40 %) : le montant doit être exact. Tant que la Direction n'a pas accepté, ou si elle a refusé, seul le prix complet est accepté. Le rappel à J-7 et l'alerte à J+15 arrivent chez vous (comme chez le revendeur, le responsable commercial et la Direction) ; encaisser le solde rétablit ce que l'impayé avait suspendu.
+
 ## Transferts et clôture
 
 - **Transfert entre caisses** : demandez-le (caisses de départ et d'arrivée, montant, motif) ; un administrateur le valide. Vous pouvez annuler votre demande tant qu'elle n'est pas validée.

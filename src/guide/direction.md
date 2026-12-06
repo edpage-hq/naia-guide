@@ -83,6 +83,13 @@ Quand le pôle Facturation signale un paiement **en retard** sur un jalon factur
 - **Rappel et impayé** : chaque jour, Naia rappelle le solde au client et au membre rattaché 7 jours avant la date, une seule fois. À 15 jours de retard, la clé provisoire expire, l'installation passe en lecture seule, un blocage « support et activations suspendus » est posé et la caisse et vous recevez une alerte. Le paiement du solde rétablit tout : clé définitive, retour en service, blocage levé.
 - **Où regarder** : « Fiche établissement > Licence » (modalité, solde, clé provisoire ou définitive, expiration) et l'« Échéancier » des propositions (badge « Solde impayé »).
 
+## Paiement en deux tranches des revendeurs
+
+- **Décider** : sur la fiche du revendeur, chaque demande (BCA ou droit d'entrée) s'accepte ou se refuse avec un motif. Une mention rouge signale un revendeur qui a déjà payé une échéance en retard : le refus est suggéré, vous décidez. Sans acceptation, le prix complet est dû. Le même réglage que pour les établissements doit être allumé.
+- **Rappel et impayé** : rappel unique à J-7 au revendeur, à la Caisse, au responsable commercial et à vous. À J+15 sans solde : BCA, clé provisoire expirée, installation en lecture seule et revendeur suspendu (portail, nouvelles commandes, démos, support N2) ; droit d'entrée, agrément de la marque suspendu. Le revendeur reste débiteur.
+- **Reprise** : le paiement du solde rétablit exactement ce qu'il avait suspendu, avec journal. Il ne lève jamais une suspension que vous avez décidée.
+- **Suspendre à la main** : sur la fiche du revendeur, « Suspendre le revendeur » (motif obligatoire) et « Lever la suspension ». Seul vous la levez.
+
 ## Suppléance
 
 Depuis **Suppléance**, déléguez vos décisions à un compte interne pendant votre absence : choisissez la période, le périmètre (litiges, commercial, dépenses et paiements, blocages, contrats, prix sur devis, paie) et le motif.
