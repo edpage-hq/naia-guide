@@ -53,6 +53,7 @@ Your **Today** page also shows projects at risk: those for which the Billing pol
 
 - **Codes**: change the code locked on a client, or link a code to a client who has none within 7 days of their sign-up. Always with a reason.
 - **Partner code discount**: grant it as an exception or refuse it (fraud found), from the lead's page.
+- **Contractor objectives**: **Administration > Contractor objectives** sets the objectives copied to each new independent contractor contract (one per product, month and indicator), like the administrator; contracts already opened keep theirs. The trial length is set in Settings > Commercial.
 - **Territory**: give the written approval that lets an independent sales agent send a proposal to a client outside their country of practice.
 - **Country of practice**: change a network member's country, from their commercial contract page. A country other than Togo needs the "outside Togo" document: Naia sends it to the member to sign and the country changes once it is signed, or you record a document signed outside Naia (title, signing date, signatory). You also accept applications from outside Togo, choosing the country. The member receives a new code in that country and keeps their clients; their former number is never given again.
 - **Legal validation of a country**: from **Countries**, record the validation (date, counsel's reference, mandatory attachment). Until it is recorded, the commission sheets of that country are blocked; they restart with a new 5-working-day delay as soon as it is recorded.

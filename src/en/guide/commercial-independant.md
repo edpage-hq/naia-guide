@@ -92,7 +92,7 @@ When a presentation session is planned (for example the ERA session of 30 Januar
 
 Your **My sheets** list also shows, for the schools you follow, the **decision taken** by the sales manager once made (invited, waiting, not retained), never the one for another member's schools. For an invited school, tap **Confirm** when it has confirmed it is coming (tap again to undo).
 
-What the score means: six notes (size up to 2, need up to 3, equipment 1, influence 1, attendance at the session up to 2, follow-up 1). At **7 or more**, the school is proposed for an invitation; at **5 or 6**, for the waiting list; below that, it is not invited to this session. A single mandatory criterion at "No" (teaching establishment, active, decision maker identified, WhatsApp number verified) is enough not to invite it, whatever the score. The score and the decision are a **proposal**: the sales manager decides the invitations.
+What the score means: six notes (size up to 2, need up to 3, equipment 1, influence 1, attendance at the session up to 2, follow-up 1). At **7 or more** (the default threshold, set by the administrator), the school is proposed for an invitation; at **5 or 6** (the default waiting-list threshold), for the waiting list; below that, it is not invited to this session. A single mandatory criterion at "No" (teaching establishment, active, decision maker identified, WhatsApp number verified) is enough not to invite it, whatever the score. The score and the decision are a **proposal**: the sales manager decides the invitations.
 
 If the school is **already followed by another member**, no second lead is created: the sheet is passed on to the sales manager and you see it on sending, without access to the lead.
 
@@ -185,7 +185,7 @@ From the switchover date set by the Direction, a commission no longer waits for 
 
 ## Contract, objectives and reviews
 
-- Your contract starts with a **6-month trial period**, renewable only once for 6 months.
+- Your contract starts with a **trial period** (6 months by default; your contract's length is shown on its page), renewable only once for the same length.
 - Your **objectives** are set by month and by product: prospecting, demo and proposal activation, sales.
 - At the end of each month, a **review** compares what you achieved with your targets. You find it in **My objectives and reviews**.
 - 15 days before the end of the trial, the sales manager decides whether to renew your contract.
