@@ -15,7 +15,7 @@ In the menu's **Team** section:
 - **Users**: create and manage accounts, assign one or more internal roles, or an external role. Role changes are recorded in the audit log. To remove access, suspend the account: a suspended account can no longer sign in, neither on the web nor on the mobile app.
 - Also create from **Users** the accounts of the poles' **external contributors**, and those of external experts the HR pole must be able to assign to a project.
 - **Account requests**: handle the creation or removal requests sent by the HR manager. Create the account (form or invitation), then mark the request handled; a removal suspends the account and takes away its roles.
-- For an independent sales agent, choose the **products entrusted** on their page. A product is withdrawn after 15 days' notice; entrusting it again during the notice cancels the withdrawal.
+- For an independent sales agent or a referrer, choose the **products entrusted** on their page (with the country and poles when creating). Under a reseller's exclusivity for that country, brand and poles, the creation is refused with a message. A product is withdrawn after 15 days' notice; entrusting it again during the notice cancels the withdrawal.
 
 ## Administration
 

@@ -105,7 +105,7 @@ Si l'option est ouverte par la Direction, vous pouvez demander à payer **un BCA
 
 Votre espace affiche, pour chaque marque, les **activations payées sur 12 mois**, par pôle. Une **activation** est un **nouvel établissement** payé, quelles que soient ses licences ; les licences ajoutées ensuite ne comptent pas. En **marque blanche**, un volume inférieur à **5** à la date anniversaire de votre agrément est signalé à la Direction, qui peut vous repasser en formule **standard pour vos nouvelles ventes** ; vos établissements déjà activés gardent leur marque.
 
-Une **exclusivité** (avenant RV-03, numéro `AEX-AAAA-NNN`) vous réserve un pays, une marque et des pôles : vous la signez dans Naia. Elle s'obtient par un objectif (7 activations payées sur 12 mois en standard, 10 en marque blanche, renouvelé chaque année) ou par un achat d'avance (3 ou 5). Pendant l'exclusivité, edPage ne crée aucun commercial ni apporteur pour ce périmètre ; l'autre pôle reste ouvert. Si l'objectif n'est pas atteint au terme, la Direction peut lever l'exclusivité.
+Une **exclusivité** (avenant RV-03, numéro `AEX-AAAA-NNN`) vous réserve un pays, une marque et des pôles : vous la signez dans Naia, une fois que la Direction a confirmé la liste des commerciaux en place qui figure en annexe. Elle s'obtient par un objectif (7 activations payées sur 12 mois en standard, 10 en marque blanche, renouvelé chaque année) ou par un achat d'avance (3 ou 5). Pendant l'exclusivité, edPage ne crée aucun commercial ni apporteur pour ce périmètre ; l'autre pôle reste ouvert. Si l'objectif n'est pas atteint au terme, la Direction peut lever l'exclusivité.
 
 **Les commerciaux en place.** Pendant votre exclusivité, les commerciaux et apporteurs déjà actifs dans votre pays, marque et pôles (la liste confirmée par edPage, en annexe de votre avenant) continuent de travailler ; aucun n'est ajouté. Un membre sans activité pendant 12 mois peut être retiré par edPage sans être remplacé. Vous recevez les demandes des sites de votre pays qui ne choisissent aucun représentant, sauf celles d'un partenaire d'influence que edPage confie d'abord à un membre en place (formule marque blanche).
 
@@ -123,7 +123,7 @@ Pour pouvoir commander, il faut que la marque soit ouverte pour vous (voir ci-de
 
 ## Fin de votre contrat
 
-Si la Direction résilie votre contrat, votre portail est fermé, vous ne pouvez plus commander ni vous connecter, et vos établissements passent en suivi direct par edPage, qui leur propose la maintenance à leur échéance. Vous devez remettre la liste de vos établissements (nom, pays, contact) sous 15 jours : comme votre compte est bloqué, l'administrateur ou la Direction la saisit pour vous. Si vous aviez la marque blanche, les établissements passent à la marque d'edPage, sans frais, à leur premier renouvellement de maintenance accepté. Ce que vous devez encore reste dû.
+Si la Direction résilie votre contrat, votre portail est fermé, vous ne pouvez plus commander ni vous connecter, et vos établissements passent en suivi direct par edPage, qui leur propose la maintenance à leur échéance. Vous devez remettre la liste de vos établissements (nom, pays, contact) sous 15 jours : comme votre compte est bloqué, l'administrateur ou la Direction la saisit pour vous. Si vous aviez la marque blanche, les établissements passent à la marque d'edPage, sans frais, à leur premier renouvellement de maintenance accepté. Vos exclusivités prennent fin à la date d'effet. Ce que vous devez encore reste dû.
 
 ## Marque blanche
 
