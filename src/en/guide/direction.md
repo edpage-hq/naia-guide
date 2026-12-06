@@ -76,6 +76,13 @@ When the Billing pole reports an **overdue** payment on a billable milestone, yo
 - **Don't block**: the project goes on normally; the report is considered handled.
 - When the Billing pole reports it **up to date**, **unblock the project** from its page.
 
+## Payment in two installments
+
+- **Opening the option**: the setting "Payments > Payment in two installments" (`payments.two_installments_enabled`) is **off by default**. Turn it on only once the ERA team has confirmed that ERA reads the key's expiry date. The other settings of the group: 60% at the first installment, balance between 3 and 6 months, reminder 7 days before, 15 days of grace.
+- **Scope**: ERA schools only. ELEIS is not covered for now.
+- **Reminder and non-payment**: every day, Naia reminds the client and the attached member of the balance 7 days before its date, once. At 15 days late, the provisional key expires, the installation goes read only, a "support and activations suspended" block is set and the cash desk and you receive an alert. Paying the balance restores everything: final key, back in service, block lifted.
+- **Where to look**: "Establishment sheet > Licence" (mode, balance, provisional or final key, expiry) and the proposals' schedule ("Échéancier", "Solde impayé" badge).
+
 ## Delegation
 
 From **Delegation**, delegate your decisions to an internal account during your absence: choose the period, the scope (disputes, sales, expenses and payments, blocks, contracts, prices on quote, payroll) and the reason.

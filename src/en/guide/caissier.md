@@ -62,6 +62,15 @@ After the switchover date, each client payment creates **one payment order per c
 - A **released** commission order (due on working day 3) that is **still unpaid** at the end of its due day raises an **alert** for the Cashier and the Direction, once per order; it closes when the order is paid.
 - A **complement** decided after a member's contest arrives as a new order, to be paid like the others; the payment already made is never changed.
 
+## Licence paid in two installments
+
+For an ERA licence paid in two installments (60% then 40%), collect each installment as a payment of the proposal. The balance is not chased by the usual reminders: Naia handles it.
+
+- **7 days before** the balance date, the client receives a reminder.
+- **On the day the balance is paid**, Naia issues the final key, revokes the provisional key and puts the installation back in service if it had gone read only.
+- **15 days after the balance date without payment**, the provisional key expires and the installation goes read only. You (and Management) receive **one alert**; collecting the balance lifts everything.
+- Each installment collected gives its own commission, paid under the usual rule; if the school contests an installment in writing, record the dispute on the payment: the commission is suspended, then paid once it is settled.
+
 ## Transfers and closing
 
 - **Transfer between cash desks**: request it (from and to desks, amount, reason); an administrator validates it. You can cancel your request until it's validated.
