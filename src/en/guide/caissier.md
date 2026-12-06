@@ -59,6 +59,8 @@ After the switchover date, each client payment creates **one payment order per c
 - From a payment's sheet (the "Payment sheet" link in the cash register), record the **client's written dispute**: date received, reason and an optional attachment. Unpaid lines and orders are suspended. **Lifting** the dispute (with the decision) restores them.
 - A dispute received after payment has no effect on commissions.
 - The beneficiary's disbursement receipt details the gross commission, withholding, take-backs deducted and the original payment.
+- A **released** commission order (due on working day 3) that is **still unpaid** at the end of its due day raises an **alert** for the Cashier and the Direction, once per order; it closes when the order is paid.
+- A **complement** decided after a member's contest arrives as a new order, to be paid like the others; the payment already made is never changed.
 
 ## Transfers and closing
 
