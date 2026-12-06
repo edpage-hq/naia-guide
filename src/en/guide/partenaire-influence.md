@@ -55,3 +55,7 @@ Your **monthly statement** is a document with nothing to validate, and you can *
 ::: warning Fraud
 At the second fraud found by Management on your code, it's suspended automatically.
 :::
+
+## New version of your charter
+
+The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents**. The products entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.

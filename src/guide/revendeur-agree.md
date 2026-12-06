@@ -127,3 +127,7 @@ Si la maintenance d'un établissement est impayée depuis plus de 15 jours, le s
 ## Publication sur le site de la marque
 
 Tant que vous êtes agréé en **formule standard** pour une marque, votre raison sociale et votre pays figurent sur la page « Trouver un représentant » du site de cette marque, avec la mention « Revendeur exclusif » si vous avez une exclusivité en vigueur. Un revendeur en **marque blanche** n'est jamais publié. Votre code n'est jamais publié. Une demande de devis ou de contact où un visiteur vous choisit arrive dans « Mes pistes ».
+
+## Nouvelle version de votre contrat de revendeur (RV-02) ou votre avenant d’exclusivité (RV-03)
+
+Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous envoie, pour chaque marque agréée (RV-02) et chaque exclusivité en vigueur (RV-03), une **invitation à signer** la nouvelle : une notification et un e-mail, puis le document apparaît dans **Mes documents** avec le statut « Envoyé ». Lisez-le jusqu'en bas, demandez le code reçu par e-mail et signez avant la date indiquée. Rien n'est bloqué dans votre espace en attendant. Votre ancienne version et sa signature restent consultables dans **Mes documents**. Les produits qui vous sont confiés ne changent pas : ils dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.

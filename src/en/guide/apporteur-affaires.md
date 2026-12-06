@@ -61,3 +61,7 @@ From **Invite**, invite a client to Naia and follow the activation of their acce
 
 - **Price grid**: view each product's offers and their current price, to inform the clients you recommend.
 - **My requests to edPage**: ask the support team your questions. Your queue is handled first, with an answer within 24 business hours.
+
+## New version of your agreement
+
+The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents**. The products entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.

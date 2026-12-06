@@ -61,3 +61,7 @@ Depuis **Inviter**, invitez un client sur Naia et suivez l'activation de son acc
 
 - **Grille de prix** : consultez les offres de chaque produit et leur prix en vigueur, pour renseigner les clients que vous recommandez.
 - **Mes demandes à edPage** : posez vos questions au support. Votre file est traitée en priorité, avec une réponse sous 24 h ouvrées.
+
+## Nouvelle version de votre convention
+
+Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous demande de signer la nouvelle à votre connexion suivante : lisez-la jusqu'en bas, demandez le code reçu par e-mail et signez. Tant que ce n'est pas fait, vous ne pouvez pas continuer dans l'application. Votre ancienne version et sa signature restent consultables dans **Mes documents**. Les produits qui vous sont confiés ne changent pas : ils dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.

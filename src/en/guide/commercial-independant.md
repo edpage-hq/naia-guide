@@ -171,3 +171,7 @@ From the switchover date set by the Direction, a commission no longer waits for 
 - At the end of each month, a **review** compares what you achieved with your targets. You find it in **My objectives and reviews**.
 - 15 days before the end of the trial, the sales manager decides whether to renew your contract.
 - At the end of the contract, your account is suspended, your code is withdrawn (it stays attached to your clients) and your open leads are reassigned. Licences collected within 6 months and monthly payments of subscriptions signed during your contract remain due to you, except for serious misconduct.
+
+## New version of your contract
+
+The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents**. The products entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.
