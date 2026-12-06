@@ -81,6 +81,18 @@ Chaque installation affiche sa clé, ses **licences**, le **type de licence scol
 
 **Clé de licence et vérification quotidienne.** La clé de licence de chaque installation est remise à l'activation de la commande ; le serveur ERA la présente chaque jour à Naia, avec son empreinte et son adresse. Vous ne voyez pas la clé signée : elle est enregistrée par edPage (l'administrateur) à partir du domaine et de l'empreinte que l'équipe ERA lui donne. Si un serveur change d'adresse ou de machine, demandez à edPage d'utiliser « Changer de serveur » : l'ancienne clé est révoquée. Sans vérification depuis 3 jours, vous recevez l'alerte « Clé non vérifiée » ; à 7 jours, l'installation passe en **Lecture seule** jusqu'à la vérification suivante (alertes en service une fois l'appel quotidien d'ERA activé).
 
+## Payer en deux tranches
+
+Si l'option est ouverte par la Direction, vous pouvez demander à payer **un BCA** ou **le droit d'entrée** d'une marque en deux tranches : **60 %** maintenant, **40 %** à la date de solde que vous choisissez, **entre 3 et 6 mois** après la demande.
+
+1. Sur le BCA (avant son paiement) ou sur la marque, cliquez sur **Payer en deux tranches**, choisissez la date du solde et envoyez la demande.
+2. La **Direction accepte ou refuse** (avec un motif). Tant qu'elle n'a pas accepté, le prix complet est dû. Elle peut refuser si vous avez déjà payé une échéance en retard.
+3. Une fois acceptée, payez la première tranche à la Caisse : le BCA peut être activé sous 5 jours ouvrés avec une **clé provisoire** ; pour le droit d'entrée, la première tranche suffit pour l'agrément et la formation suit.
+4. **7 jours avant** la date du solde, vous recevez un rappel.
+5. Le solde payé, la **clé définitive** remplace la clé provisoire.
+
+**Si le solde n'est pas payé 15 jours après la date** : pour un BCA, la clé provisoire expire, l'installation passe en lecture seule et votre espace est **suspendu** (portail, nouvelles commandes, démos, support N2) ; pour le droit d'entrée, l'agrément de la marque est suspendu. Vous restez débiteur du solde, même si l'établissement vous a payé. Dès que le solde est encaissé, Naia rétablit tout ce que cet impayé avait suspendu. Une suspension décidée par la Direction pour un autre motif n'est jamais levée par ce paiement.
+
 ## Maintenance annuelle
 
 À la date d'échéance de chaque installation (un an après sa mise en service, puis chaque année), Naia crée une **échéance de maintenance** à votre nom, au prix du barème en vigueur ce jour-là pour votre formule : 20 % du prix catalogue de **chaque licence** de l'établissement (un pôle complet compte une fois ; par exemple 100 000 + 90 000 + 190 000 FCFA pour Structure & admissions, Vie académique et Supérieur et professionnel). Elle figure dans **Échéancier de maintenance** de votre espace. Naia ne vous écrit qu'à vous : jamais à l'établissement.

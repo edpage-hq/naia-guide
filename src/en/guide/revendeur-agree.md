@@ -81,6 +81,18 @@ Each installation shows its key, its **licences**, the **school licence type**, 
 
 **Licence key and daily verification.** Each installation's licence key is handed over when the order is activated; the ERA server presents it to Naia every day, with its fingerprint and address. You do not see the signed key: edPage (the administrator) registers it from the domain and fingerprint the ERA team provides. If a server changes address or machine, ask edPage to use "Change server": the old key is revoked. With no check for 3 days, you get the "Key not verified" alert; at 7 days the installation goes **Read only** until the next check (alerts go live once ERA's daily call is in service).
 
+## Paying in two installments
+
+If the Direction has opened the option, you can ask to pay **an activation order (BCA)** or the **entry fee** of a brand in two installments: **60%** now, **40%** on the balance date you choose, **3 to 6 months** after the request.
+
+1. On the BCA (before it is paid) or on the brand, click **Pay in two installments**, choose the balance date and send the request.
+2. The **Direction accepts or refuses** (with a reason). Until it accepts, the full price is due. It may refuse if you already paid a due late.
+3. Once accepted, pay the first installment at the Cash desk: the BCA can be activated within 5 working days with a **provisional key**; for the entry fee, the first installment is enough for the approval and the training follows.
+4. **7 days before** the balance date, you receive a reminder.
+5. When the balance is paid, the **final key** replaces the provisional one.
+
+**If the balance is unpaid 15 days after the date**: for a BCA, the provisional key expires, the installation becomes read only and your area is **suspended** (portal, new orders, demos, N2 support); for the entry fee, the approval of the brand is suspended. You stay the debtor of the balance, even if the institution paid you. As soon as the balance is collected, Naia restores everything this non-payment had suspended. A suspension decided by the Direction for another reason is never lifted by this payment.
+
 ## Yearly maintenance
 
 On the due date of each installation (one year after it went into service, then every year), Naia creates a **maintenance due** in your name, at the price list in force that day for your formula: 20% of the catalogue price of **each licence** of the institution (a complete pole counts once; for instance 100,000 + 90,000 + 190,000 FCFA for Structure & admissions, Academic life and Higher education). It appears in **Maintenance schedule** in your area. Naia writes to you only: never to the institution.
