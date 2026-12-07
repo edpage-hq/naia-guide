@@ -8,6 +8,18 @@ Suivre vos projets, valider vos livrables, signer et régler vos factures.
 
 Ce guide concerne les clients qui ont un **projet** avec edPage group (site web, application, conseil, infrastructure…). Si vous avez acheté un produit (ERA, ELEIS, SEDVER, NEXTBOXX), voir [Clients des produits](#clients-des-produits) plus bas.
 
+Première connexion (activation du compte, conditions générales, code reçu par e-mail) : voir l'[introduction](./introduction#premiere-connexion). Les sigles (RA, RP, edPage-ICO…) sont dans le [glossaire](./glossaire).
+
+## Chaque jour
+
+Ouvrez **Aujourd'hui** : regardez d'abord les **Documents à valider**, puis vos échéances de facturation. Surveillez la cloche : jalon atteint, livrable soumis, retard signalé, facture émise, échéance de paiement due.
+
+Les délais à connaître :
+
+- **Facture impayée** : vous êtes relancé après l'échéance. Si le retard persiste, la Direction ou l'administrateur peut bloquer votre projet : vous gardez l'accès, mais la progression du projet est suspendue jusqu'au déblocage ;
+- **Devis** : un devis non signé au bout de 30 jours expire ;
+- **Document à signer** : un document non signé à temps expire, et il faut en demander un nouveau.
+
 ## Votre page « Aujourd'hui »
 
 Après connexion, la page **Aujourd'hui** regroupe :
@@ -21,11 +33,11 @@ Après connexion, la page **Aujourd'hui** regroupe :
 
 Sur la fiche d'un projet, la navigation à gauche regroupe les informations par thème :
 
-- **Suivi** : les phases du projet et leurs jalons, une vue Gantt de l'ensemble, et le détail des tâches en cours.
+- **Suivi** (onglets **Phases**, **Gantt** et **Tâches**) : les phases du projet et leurs jalons, une vue Gantt de l'ensemble, et le détail des tâches en cours.
 - **Collaboration** : les documents partagés, l'équipe affectée à votre projet et la messagerie.
 - **Finance** : les signatures à effectuer, la facturation et, s'il y en a un, l'avenant.
 
-À chaque jalon non facturable atteint, votre chef de projet peut laisser un **compte rendu**, visible depuis l'onglet Suivi. Certains jalons incluent aussi un **lien de démo** vers une version fonctionnelle du projet à cette étape.
+À chaque jalon non facturable atteint, votre chef de projet peut laisser un **compte rendu**, visible depuis l'onglet **Phases** (groupe **Suivi**). Certains jalons incluent aussi un **lien de démo** vers une version fonctionnelle du projet à cette étape.
 
 ## Documents et livrables
 
@@ -35,7 +47,7 @@ Depuis l'onglet **Documents** de votre projet :
 - déposez vos propres documents (cahier des charges, pièces administratives, retours) ;
 - validez un livrable ou laissez un commentaire depuis sa fiche. L'équipe projet est prévenue de votre décision.
 
-Vous ne voyez que ce qu'edPage group a **diffusé** à votre intention (vous recevez un e-mail avec un lien vers Naia quand un document est ajouté), et les documents que vous avez vous-même déposés. Les documents internes (notes de travail, spécifications techniques, commissions, pièces d'identité…) ne sont jamais visibles ni téléchargeables par un client. Les documents d'archive repris dans Naia (antérieurs à la mise en service) sont internes : ils ne vous sont montrés que si la Direction les diffuse. Les documents edPage-ICO que vous avez reçus à leur émission (cahier des charges, note de cadrage…) figurent dans la liste avec leur numéro.
+Vous ne voyez que ce qu'edPage group a **diffusé** à votre intention (vous recevez un e-mail avec un lien vers Naia quand un document est ajouté), et les documents que vous avez vous-même déposés. Les documents internes (notes de travail, spécifications techniques, commissions, pièces d'identité…) ne sont jamais visibles ni téléchargeables par un client. Les documents d'archive repris dans Naia (antérieurs à la mise en service) sont internes : ils ne vous sont montrés que si la Direction les diffuse. Les documents edPage-ICO (les documents types d'edPage group pour les projets) que vous avez reçus à leur émission (cahier des charges, note de cadrage…) figurent dans la liste avec leur numéro.
 
 ## Signatures
 
@@ -44,7 +56,7 @@ Certains documents demandent votre signature, depuis l'onglet **Signatures** :
 - le **bon de livraison**, à la remise d'un livrable ou d'un équipement ;
 - l'**attestation de bonne fin d'exécution**, à la clôture du projet ;
 - un éventuel **avenant**, une fois qu'il a été préparé par l'administrateur. L'onglet n'apparaît qu'à ce moment-là ;
-- le **devis** et les **rapports** d'avancement ou de projet (RA, RP).
+- le **devis** et les **rapports** : le **rapport d'avancement** (RA) et le **rapport de projet** (RP).
 
 Vous signez avec un code reçu par e-mail : ouvrez le document, lisez-le jusqu'au bout, cliquez sur **Recevoir mon code de signature**, saisissez le code puis **Signer**. Vous pouvez aussi **Refuser** en indiquant un motif. Quand edPage a aussi signé, vous recevez par e-mail l'exemplaire scellé en PDF. Un rapport d'avancement (RA) signé valide le jalon concerné. Un devis non signé au bout de 30 jours expire.
 

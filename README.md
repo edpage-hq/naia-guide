@@ -2,7 +2,7 @@
 
 ## Description
 
-The user guide of [Naia](https://naia.edpage.net), edPage group's management platform. One page per role (client, sales network, partners, project teams, Cash, support, HR, training, administration, Management), in French (root locale) and English. The content describes Naia V3.
+The user guide of [Naia](https://naia.edpage.net), edPage group's management platform. One page per role (client, sales network, partners, project teams, Cash, support, HR, training, administration, Management), in French (root locale) and English. The content describes Naia v4.0 (December 2026).
 
 Built from the edpage-hq `guide-starter` template: [VitePress](https://vitepress.dev) with local search, multi-version docs and CI.
 
@@ -60,12 +60,20 @@ pnpm docs:build   # fails on broken links/markdown
 
 ## Environments
 
-| Env        | URL                                                         | Deployment |
-| ---------- | ----------------------------------------------------------- | ---------- |
-| Staging    | _fill in once this project's staging environment exists_    |            |
-| Production | _fill in once this project's production environment exists_ |            |
+| Env        | URL                                       | Deployment                           |
+| ---------- | ----------------------------------------- | ------------------------------------ |
+| Production | <https://edpage-hq.github.io/naia-guide/> | Automatic, on every push to `master` |
 
-`pnpm docs:deploy` builds the site and publishes `.vitepress/build` to the `gh-pages` branch via [gh-pages](https://github.com/tschaub/gh-pages). Adjust `VITE_BASE` to match how the site is actually served (root domain vs. GitHub Pages project path) before deploying.
+Naia links to this site (`guide_url` in its configuration).
+
+## Publishing
+
+`.github/workflows/deploy.yml` publishes the guide to GitHub Pages. It runs on every push to `master` (that is, when a pull request is merged) and can be started by hand from the Actions tab (**Deploy**, then **Run workflow**). It:
+
+1. installs the dependencies and builds the site with `VITE_BASE=/naia-guide/` and `VITE_SITE_URL=https://edpage-hq.github.io/naia-guide/`;
+2. pushes `.vitepress/build` to the `gh-pages` branch, which GitHub Pages serves (the workflow needs `contents: write`, nothing else).
+
+The Pages settings of the repository (source: the `gh-pages` branch) are not managed by the workflow. To publish from your machine instead, run `VITE_BASE=/naia-guide/ VITE_SITE_URL=https://edpage-hq.github.io/naia-guide/ pnpm docs:deploy`.
 
 ## Contacts
 

@@ -6,14 +6,26 @@ layout: doc
 
 Sell the products entrusted to you, follow your leads and your commissions.
 
+First sign-in (code sent by e-mail, general terms, signing your contract): see the [introduction](./introduction#first-sign-in). The abbreviations (ED-, ERA, NEXTBOXX, CI-08…) are in the [glossary](./glossaire).
+
+## Every day
+
+Your account has no **Today** page: you land in the **Commercial space**. Check your overdue leads there (the list flags them and can be filtered on them), then the follow-ups due today.
+
+Watch your notifications: demo about to end (7 days before), deadline missed, commission sheet to validate (before the switchover, see [Commissions](#commissions)), monthly report ready, new version of your contract to sign.
+
+If a deadline is missed (see [Deadlines to meet](#deadlines-to-meet)), you and the sales manager are alerted; for a missed first contact on ERA or ELEIS, the lead goes to another sales agent. Your training must be done within 10 days of your account's creation: after that, the sales manager and the Direction are alerted; nothing is cut off automatically, but your code stays inactive until the training is validated.
+
 ## Your space
 
 You work in the **Commercial space**, which gathers everything you need. Your menu contains:
 
 - **Commercial space**: your network code and its status, your entrusted products, your leads and your contacts;
 - **Leads**: your clients in progress, product by product;
+- **Monthly report**: your report for the month gone by;
+- **Field sheet**: the assessment of the schools you visit (see [Field sheet](#field-sheet)), present as soon as a product is entrusted to you;
 - **Price grid**: your products' active offers and their current price;
-- **Commissions**: your commissions and your monthly sheets;
+- **Commissions**: your commissions, your monthly sheets or statements (see [Commissions](#commissions));
 - **My objectives and reviews**: your contract, your targets and your monthly reviews;
 - **My training**: the trainings to pass;
 - **My requests to edPage**: your questions to support.
@@ -29,10 +41,10 @@ You only see your own leads. Any other page takes you back to your space.
 
 ### Quiz and role-play
 
-- In **My training**, open **Take the quiz**: 20 questions, 4 possible answers each, shuffled at every attempt. Naia marks them at once and gives you your score, without revealing the right answers.
+- In **My training**, open **Take the quiz**, then click **Start the quiz**: 20 questions, 4 possible answers each, shuffled at every attempt. Click **Send my answers**: Naia marks them at once and gives you your score, without revealing the right answers.
 - You need 80% correct answers (16 out of 20). If you fail, you try again without limit after a wait (30 minutes by default).
 - The quiz is not enough: your **role-play** must also be validated by the trainer, the sales manager or Management, using the role-play grid attached to the training. Until it is, your code stays inactive, even with a passed quiz.
-- Quiz passed and role-play validated: the training is validated and your code becomes active. Only Management can waive this, with a reason.
+- Quiz passed and role-play validated: the training is validated and your code becomes active. Only Management can waive this, with a reason; the training then shows **Quiz waived by the Direction**.
 
 Remember to save your [payment details](./introduction#payment-details) in your profile.
 
@@ -78,7 +90,7 @@ The leads list flags overdue ones and can be filtered on them.
 
 ### Monthly report
 
-In **Leads > Monthly report**, Naia draws up your report for the month gone by on its own, on the 1st of each month, product by product: leads created, contacts recorded by type, leads moved to each step, signed or paid, lost (with their reason), reassigned or released. You enter nothing, and you are told when it is ready. You only see your own, and you can **export it to Excel**.
+In **Monthly report** (an entry of your menu), Naia draws up your report for the month gone by on its own, on the 1st of each month, product by product: leads created, contacts recorded by type, leads moved to each step, signed or paid, lost (with their reason), reassigned or released. You enter nothing, and you are told when it is ready. You only see your own, and you can **export it to Excel**.
 
 A lead counts for you at the step you moved it to, while it was yours: if it is reassigned afterwards, it counts as « reassigned », but your contacts and your steps stay yours.
 
@@ -161,18 +173,22 @@ A visitor of the site can choose you: their quotation or contact request then ar
 - You earn a commission on what your clients actually paid, line by line, at each payment: by default 25% on ERA and ELEIS licences, 15% on the ELEIS cloud subscription, and on each NEXTBOXX instalment according to the scale. Nothing on maintenance or options.
 - ELEIS cloud monthly payments are commissioned for the first 12 months. In Togo, poles, modules and options sold after the first sale earn no commission.
 - You earn nothing on a client from a country other than yours, unless the Direction gave a territory approval on their lead.
-- A refund or a cancelled payment takes back the matching commission, deducted from your next sheet.
-- On the 1st of each month, Naia draws up your **commission sheet** for the previous month, by product. Validate or contest it within 5 business days; without an answer, it's deemed validated. A validated sheet is paid within 5 business days, with its receipt.
+- A refund or a cancelled payment takes back the matching commission, deducted from your next payment.
 
-### Payment on collection
+### Two payment regimes
 
-From the switchover date set by the Direction, a commission no longer waits for the monthly sheet: **each payment collected from your client creates its own commission line and its own payment order**.
+A commission is paid under one of two regimes. A **switchover date**, set by the administrator on the Direction's decision (setting "Per-payment commissions: switchover date"), separates them. Sheets already issued before that date run their course normally.
+
+**Before the switchover date (old regime).** On the 1st of each month, Naia draws up your **commission sheet** for the previous month, by product. Validate or contest it within 5 business days; without an answer, it's deemed validated. A validated sheet is paid within 5 business days, with its receipt.
+
+**From the switchover date.** A commission no longer waits for the monthly sheet: **each payment collected from your client creates its own commission line and its own payment order**.
 
 - In **Commissions**, each line shows its state: _To pay_, _Held_, _Suspended_, _Paid_ or _Cancelled_, with the gross amount, any withholding and the **net amount you receive**.
 - A line to pay is settled by the Cashier within **3 working days** (public holidays excluded), by Mobile Money or bank transfer. You then get a **disbursement receipt**, downloadable from the line, showing the gross commission, the withholding, the take-backs deducted and the original payment.
 - A **take-back** (refund, cancelled payment) is deducted from your next order, which never goes negative.
-- Some lines are **held**, with the reason shown: the country's legal validation is not recorded yet, or the NEXTBOXX due date has not been reached. They are released automatically.
+- Some lines are **held**, with the reason shown: the country's legal validation is not recorded yet, the NEXTBOXX withdrawal period has not elapsed, or the end-of-project attestation is missing. They are released automatically.
 - If the client **disputes the payment in writing**, the matching lines and orders are **suspended** until the Cashier or the Direction settles it. A dispute made after payment changes nothing.
+- A line can also be **Contested**: you contested its payment and the Direction has to decide (see below).
 - Each month Naia draws up your **statement** ("Monthly statements", in **Commissions**): the lines of the past month with their state, the take-backs and the net. It is a **document**: there is **nothing to validate**.
 - You can **contest a payment** from the paid line ("Contest this payment" button, next to its receipt), with a reason, **within 5 working days of the receipt date**; the last day counts, and the button disappears afterwards. Your referent and the Direction are notified, and the Direction answers with a reason **within 10 working days**: payment stands, complement to pay (a new line, paid like the others) or overpayment to take back (deducted from your next order). The paid line itself is never changed.
 
@@ -193,4 +209,4 @@ From the switchover date set by the Direction, a commission no longer waits for 
 
 ## New version of your contract
 
-The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents**. The products entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.
+The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents** (your account menu: your name, at the bottom of the left menu). The products entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.

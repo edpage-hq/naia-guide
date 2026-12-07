@@ -18,7 +18,20 @@ Your access is deliberately narrow: you only see **My space**, which holds your 
 
 ## Getting your account
 
-Your account is created by Naia's administrator, who gives you your credentials. On your first sign-in, change your password from **Settings > Security** (the gear icon at the top of the screen). If you leave the pole, the administrator revokes your access.
+Your account is created by Naia's administrator, who gives you your credentials. On your first sign-in, change your password from **Settings > Security** (the gear icon at the top of the screen, next to the language selector). If you leave the pole, the administrator revokes your access.
+
+For the rest of your first sign-in (general terms, a possible code sent by e-mail), see the [introduction](./introduction#first-sign-in). The abbreviations are in the [glossary](./glossaire).
+
+## Every day
+
+Your account has no **Today** page: you land directly on **My space**. Check your list of submissions and your pole's form there.
+
+The notifications to watch (in the application and by e-mail) depend on your pole:
+
+- **HR**: each new reinforcement need;
+- **Billing**: each new billable milestone to report.
+
+No deadline runs on your side: a submission becomes "Processed" as soon as it has had its effect. But a reinforcement need or a payment status that you leave pending holds up the project manager, or a project's unblocking, until you handle it.
 
 ## Following your submissions
 

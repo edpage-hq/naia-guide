@@ -8,6 +8,18 @@ Follow your projects, approve your deliverables, sign and pay your invoices.
 
 This guide is for clients who have a **project** with edPage group (website, application, consulting, infrastructure…). If you bought a product (ERA, ELEIS, SEDVER, NEXTBOXX), see [Product clients](#product-clients) below.
 
+First sign-in (account activation, general terms, code sent by e-mail): see the [introduction](./introduction#first-sign-in). The abbreviations (RA, RP, edPage-ICO…) are in the [glossary](./glossaire).
+
+## Every day
+
+Open **Today**: look first at the **Documents to validate**, then at your billing due dates. Watch the bell: milestone reached, deliverable submitted, delay reported, invoice issued, payment due.
+
+The deadlines to know:
+
+- **Unpaid invoice**: you're reminded after the due date. If the delay persists, the Direction or the administrator can block your project: you keep access, but the project's progress is suspended until it's unblocked;
+- **Quote**: a quote not signed after 30 days expires;
+- **Document to sign**: a document not signed in time expires, and you have to ask for a new one.
+
 ## Your "Today" page
 
 After signing in, the **Today** page gathers:
@@ -21,11 +33,11 @@ After signing in, the **Today** page gathers:
 
 On a project's page, the navigation on the left groups information by theme:
 
-- **Tracking**: the project's phases and milestones, a Gantt view of the whole, and the details of tasks in progress.
+- **Tracking** (**Phases**, **Gantt** and **Tasks** tabs): the project's phases and milestones, a Gantt view of the whole, and the details of tasks in progress.
 - **Collaboration**: shared documents, the team assigned to your project and messaging.
 - **Finance**: signatures to make, billing and, if there is one, the amendment.
 
-At each non-billable milestone reached, your project manager can leave a **report**, visible from the Tracking tab. Some milestones also include a **demo link** to a working version of the project at that stage.
+At each non-billable milestone reached, your project manager can leave a **report**, visible from the **Phases** tab (**Tracking** group). Some milestones also include a **demo link** to a working version of the project at that stage.
 
 ## Documents and deliverables
 
@@ -44,7 +56,7 @@ Some documents need your signature, from the **Signatures** tab:
 - the **delivery note**, when a deliverable or equipment is handed over;
 - the **certificate of completion**, when the project closes;
 - an **amendment**, if any, once the administrator has prepared it. The tab only appears then;
-- the **quote** and the progress or project **reports** (RA, RP).
+- the **quote** and the **reports**: the **progress report** (RA) and the **project report** (RP).
 
 You sign with a code sent by e-mail: open the document, read it to the end, click **Get my signing code**, enter the code, then **Sign**. You can also **Refuse** with a reason. Once edPage has signed too, you receive the sealed PDF copy by e-mail. A signed progress report (RA) validates its milestone. A quote not signed after 30 days expires.
 

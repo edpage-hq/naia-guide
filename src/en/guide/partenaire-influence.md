@@ -6,6 +6,16 @@ layout: doc
 
 Publish your videos with your code and follow the clients it brings.
 
+## First sign-in
+
+After your account is activated, see the [introduction](./introduction#first-sign-in): code sent by e-mail, general terms, and signing your charter in **My documents** (your account menu: your name, at the bottom of the left menu). The abbreviations (EDI-, ERA, NEXTBOXX…) are in the [glossary](./glossaire).
+
+## Every day
+
+Your account has no **Today** page: you land in the **Ambassador space**. Check the month's video counter and the latest uses of your code there. Watch your notifications: code paused, new version of your charter to sign.
+
+Deadlines: at least 3 videos a month, recorded within 3 business days. With no video for 60 days, your code is paused until the next video. A charter to sign again blocks the application until it's signed.
+
 ## Your space
 
 You work in the **Ambassador space**. Your menu contains:
@@ -26,10 +36,10 @@ You never see clients' data: only the anonymous list of your code's uses (date, 
 
 ### Taking the quiz
 
-- In **My training**, open **Take the quiz**: 10 questions, 4 possible answers each, shuffled at every attempt.
-- Send your answers: Naia marks them at once and gives you your score, without revealing the right answers.
+- In **My training**, open **Take the quiz**, then click **Start the quiz**: 10 questions, 4 possible answers each, shuffled at every attempt.
+- Click **Send my answers**: Naia marks them at once and gives you your score, without revealing the right answers.
 - You need 80% correct answers (8 out of 10). If you fail, you try again without limit after a wait (30 minutes by default).
-- Once the quiz is passed, your training is validated and your code becomes active. Without a passed quiz, only Management can activate your code, by a reasoned waiver.
+- Once the quiz is passed, your training is validated and your code becomes active. Without a passed quiz, only Management can activate your code, by a reasoned waiver: the training then shows **Quiz waived by the Direction**.
 
 Remember to save your [payment details](./introduction#payment-details) in your profile.
 
@@ -39,7 +49,7 @@ Your code is in the form `EDI-NAME`. It's **public**: you share it in your video
 
 - It gives the client a **5% discount** on their first purchase, once. This discount is reserved for clients edPage group has never known: Naia checks it, and refuses it to a known client ("This code is reserved for new clients").
 - The first active code a client gives is linked to them for good. A client already linked to another code can't use yours, and you can't use your own code.
-- Your space gives one **personal link** per product (ERA Admissions, ELEIS CRM, Kura pre-registration, sedver.com order) that pre-fills your code in the form.
+- Your space gives one **personal link** per product (ERA Admissions, ELEIS CRM, Kura pre-registration, sedver.com order) that pre-fills your code in the form. Copy the link of the product you want from your space and put it in your video's description: the client who opens it finds your code already filled in.
 
 ## Your videos
 
@@ -53,11 +63,19 @@ Videos must appear on **at least 2 channels** a month (YouTube, TikTok, Instagra
 
 - You earn a commission on the **first purchase** of each client who came through your code, calculated on what they actually paid: by default 15% on ERA and ELEIS licences, and 5% on each NEXTBOXX instalment of an admitted learner.
 - A client whose discount is refused earns you nothing. If the refusal comes afterwards (check or fraud found), what's left of your share on that client is taken back on your next statement.
-- On the 1st of each month, Naia draws up your **statement** for the previous month. Validate or contest it within 5 business days; without an answer, it's deemed validated, then paid with its receipt.
 
-From the switchover date set by the Direction, each payment collected creates its **own commission line, paid within 3 working days** (Mobile Money or bank transfer) with a disbursement receipt, without waiting for the statement. A line may be _held_, or _suspended_ if the client disputes in writing; a take-back is deducted from your next order.
+**Two payment regimes, depending on a switchover date.** The administrator sets the switchover date (setting "Per-payment commissions: switchover date"), on the Direction's decision.
 
-Your **monthly statement** is a document with nothing to validate, and you can **contest a payment** from its receipt within **5 working days**; the Direction answers within 10 working days.
+- **Before that date** (old regime): on the 1st of each month, Naia draws up a commission **sheet** for the previous month. Validate or contest it within 5 business days; without an answer it is deemed validated, then paid.
+- **From that date**: each payment collected creates its **own commission line**, paid within 3 business days (Mobile Money or bank transfer) with a disbursement receipt. The **monthly statement** is then only a summary, with nothing to validate. You can **contest a payment** from its receipt within 5 business days; the Direction decides within 10 business days. These delays are the default values.
+
+Sheets issued before the switchover run their course normally.
+
+A commission line can be in one of these states:
+
+- **Held**: it waits for a condition. There are three: the country's legal validation, the NEXTBOXX withdrawal period, the end-of-project attestation;
+- **Suspended**: the client disputed their payment in writing;
+- **Contested**: you contested the payment, the Direction has to decide.
 
 ::: warning Fraud
 At the second fraud found by Management on your code, it's suspended automatically.
