@@ -13,8 +13,15 @@ Ce guide concerne le **revendeur agréé** : une entreprise établie **hors du T
 Vous travaillez dans **Mon espace revendeur**. Votre menu contient :
 
 - **Mon espace revendeur** : votre code, vos marques et formules, l'état de votre entrée, vos commandes d'activation et vos installations ;
+- **Mes pistes** : les établissements que vous avez déclarés (voir [Déclarer vos pistes](#declarer-vos-pistes)) ;
 - **Support N2** : vos tickets de support de niveau 2 ;
-- **Mes documents** : les documents qu'edPage group vous adresse, à signer ou signés.
+- **Mes documents** : les documents qu'edPage group vous adresse, à signer ou signés. Pour vous, il figure dans ce menu ; les autres rôles le trouvent dans le menu de leur compte.
+
+Première connexion (code reçu par e-mail, conditions générales, signature de votre contrat) : voir l'[introduction](./introduction#premiere-connexion). Les sigles (BCA, RV-02, EDR-, N2…) sont expliqués dans le [glossaire](./glossaire).
+
+## Chaque jour
+
+Ouvrez **Mon espace revendeur**. Il montre ce qui demande votre attention : une étape d'entrée à terminer, une commande à payer, une échéance de maintenance proche, un ticket N2 qui a reçu une réponse, un contrat ou un avenant à signer. Vos alertes arrivent en notifications et par e-mail. Votre compte n'a pas de page « Aujourd'hui » : tout part de cet espace.
 
 Vous ne voyez rien des autres revendeurs, ni des commerciaux, apporteurs ou partenaires du réseau. Vous ne touchez aucune commission : vous achetez au prix revendeur et vous vendez au prix que vous fixez.
 
@@ -31,7 +38,7 @@ Pour chaque marque, vous avez une formule :
 
 Les prix de chaque formule sont ceux de l'offre revendeur de la marque (pour ERA, l'offre `edPage-ADC-RV-01`), versionnés : un changement de prix ne touche que ce qui est commandé après sa date.
 
-Votre prix n'est pas saisi, il est **calculé** : le prix normal de chaque licence du catalogue, moins une remise de **25 %** sur un pôle complet ou de **15 %** sur une licence à l'unité. Pour ERA, le pôle scolaire complet vaut 2 025 000 FCFA au prix normal, soit **1 518 750 FCFA** pour vous ; la maintenance annuelle (à partir de la 2e année) est de 20 % du prix catalogue du pôle, soit 340 000 FCFA. Votre espace affiche la grille complète dans **Prix revendeur calculés**.
+Votre prix n'est pas saisi, il est **calculé** : le prix normal de chaque licence du catalogue, moins une remise de **25 %** sur un pôle complet ou de **15 %** sur une licence à l'unité. Pour ERA, le pôle scolaire complet vaut 2 025 000 FCFA au prix normal, soit **1 518 750 FCFA** pour vous ; la maintenance annuelle (à partir de la 2e année) est de 20 % du prix catalogue de chaque licence, soit 340 000 FCFA pour ce pôle complet (voir [Maintenance annuelle](#maintenance-annuelle)). Votre espace affiche la grille complète dans **Prix revendeur calculés**.
 
 ## Entrer dans le réseau
 
@@ -39,7 +46,7 @@ Pour chaque marque, trois étapes sont nécessaires avant l'agrément. Votre esp
 
 1. **Signer le contrat de revendeur agréé (RV-02).** edPage group vous l'envoie : un e-mail vous invite à l'ouvrir dans **Mes documents**, à le lire jusqu'en bas et à le signer avec un code reçu par e-mail. Il porte un numéro `CRV-AAAA-NNN`. Tant que le conseil juridique ne l'a pas validé, il est publié en version « projet » ;
 2. **Payer le droit d'entrée**, dû pour chaque pays couvert : 750 000 FCFA en formule standard, 1 000 000 FCFA en marque blanche (hors taxes). Il est encaissé en une fois à la Caisse d'edPage group, qui vous envoie un **reçu** numéroté ;
-3. **Suivre et réussir la formation technique** (préparation du serveur de l'établissement et paramétrage), validée par edPage group.
+3. **Suivre et réussir la formation technique** (préparation du serveur de l'établissement et paramétrage). Votre compte n'a pas de menu « Ma formation » : edPage group vous la dispense et en enregistre la validation, que votre espace affiche ensuite. Tant que vous n'êtes pas agréé, votre interlocuteur chez edPage group est la personne qui vous a envoyé votre invitation ; à défaut, voyez la page [Besoin d'aide ?](./support).
 
 Quand les trois étapes sont faites, la Direction ou l'administrateur vous **agrée** pour la marque. Vous pouvez ensuite commander des activations (section suivante).
 
@@ -79,7 +86,7 @@ Chaque installation affiche sa clé, ses **licences**, le **type de licence scol
 
 **Paramètres d'accès du serveur.** Sur la carte d'une installation, **Renseigner le serveur** vous demande le mode d'hébergement (clé en main SEDVER ou serveur de l'établissement), l'adresse d'ERA et, pour un serveur de l'établissement, l'hôte, le protocole, l'identifiant et le secret d'accès. Ces paramètres sont **chiffrés** et Naia ne vous les réaffiche **jamais** : seules la Direction et l'équipe Support et Opérations les lisent, chaque lecture étant écrite au journal. Saisir de nouveaux paramètres remplace les précédents. Ne les envoyez ni par e-mail ni par ticket.
 
-**Clé de licence et vérification quotidienne.** La clé de licence de chaque installation est remise à l'activation de la commande ; le serveur ERA la présente chaque jour à Naia, avec son empreinte et son adresse. Vous ne voyez pas la clé signée : elle est enregistrée par edPage (l'administrateur) à partir du domaine et de l'empreinte que l'équipe ERA lui donne. Si un serveur change d'adresse ou de machine, demandez à edPage d'utiliser « Changer de serveur » : l'ancienne clé est révoquée. Sans vérification depuis 3 jours, vous recevez l'alerte « Clé non vérifiée » ; à 7 jours, l'installation passe en **Lecture seule** jusqu'à la vérification suivante (alertes en service une fois l'appel quotidien d'ERA activé).
+**Clé de licence et vérification quotidienne.** La clé de licence de chaque installation est remise à l'activation de la commande ; le serveur ERA la présente chaque jour à Naia, avec son empreinte et son adresse. Vous ne voyez pas la clé signée : elle est enregistrée par edPage (l'administrateur) à partir du domaine et de l'empreinte que l'équipe ERA lui donne. Si un serveur change d'adresse ou de machine, demandez à edPage d'utiliser « Changer de serveur » : l'ancienne clé est révoquée. Sans vérification depuis 3 jours, vous recevez l'alerte « Clé non vérifiée » ; à 7 jours, l'installation passe en **Lecture seule** jusqu'à la vérification suivante (ces alertes ne partent qu'une fois que l'administrateur a activé « Vérification quotidienne exigée », c'est-à-dire quand l'appel quotidien d'ERA est en service ; d'ici là, rien n'est signalé).
 
 ## Payer en deux tranches
 
@@ -95,7 +102,7 @@ Si l'option est ouverte par la Direction, vous pouvez demander à payer **un BCA
 
 ## Maintenance annuelle
 
-À la date d'échéance de chaque installation (un an après sa mise en service, puis chaque année), Naia crée une **échéance de maintenance** à votre nom, au prix du barème en vigueur ce jour-là pour votre formule : 20 % du prix catalogue de **chaque licence** de l'établissement (un pôle complet compte une fois ; par exemple 100 000 + 90 000 + 190 000 FCFA pour Structure & admissions, Vie académique et Supérieur et professionnel). Elle figure dans **Échéancier de maintenance** de votre espace. Naia ne vous écrit qu'à vous : jamais à l'établissement.
+À la date d'échéance de chaque installation (un an après sa mise en service, puis chaque année), Naia crée une **échéance de maintenance** à votre nom, au prix du barème en vigueur ce jour-là pour votre formule : 20 % du prix catalogue de **chaque licence** de l'établissement (un pôle complet compte une fois : 340 000 FCFA par an pour le pôle scolaire d'ERA. Pour des licences à l'unité, on additionne : par exemple 100 000 + 90 000 + 190 000 FCFA pour Structure & admissions, Vie académique et Supérieur et professionnel). Elle figure dans **Échéancier de maintenance** de votre espace. Naia ne vous écrit qu'à vous : jamais à l'établissement.
 
 - **Relances** : vous êtes prévenu **30 jours** puis **7 jours** avant l'échéance.
 - **Paiement** : à la Caisse, en une fois et pour le montant exact, avec un reçu. La prochaine échéance tombe alors un an plus tard.
@@ -113,7 +120,7 @@ Pour pouvoir commander, il faut que la marque soit ouverte pour vous (voir ci-de
 
 **Établissement déjà suivi.** Vous ne pouvez pas commander pour un établissement qu'une piste d'un membre ou d'un autre revendeur suit déjà pour le même produit (piste ouverte, déclarée il y a moins d'un an et pas libérée après 60 jours sans contact) : le bon est refusé avec un message. Votre **propre** piste ne vous bloque pas. Le premier déclarant garde l'établissement ; vous pourrez commander quand l'autre piste sera libérée ou close.
 
-## Déclarer vos pistes
+## Déclarer vos pistes {#declarer-vos-pistes}
 
 **Mes pistes** (menu de votre espace) liste les établissements que vous avez déclarés. **Déclarer une piste** : choisissez le produit, saisissez le contact et l'établissement, puis éventuellement votre prochaine action. Vous ne proposez que les produits des marques pour lesquelles vous êtes agréé.
 

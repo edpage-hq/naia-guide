@@ -79,6 +79,7 @@ function sidebarGuide(): SidebarItemType[] {
       items: [
         { text: 'Introduction', link: 'introduction' },
         { text: "Besoin d'aide ?", link: 'support' },
+        { text: 'Glossaire', link: 'glossaire' },
       ],
     },
     {

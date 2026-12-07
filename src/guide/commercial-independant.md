@@ -6,14 +6,26 @@ layout: doc
 
 Vendre les produits qui vous sont confiés, suivre vos pistes et vos commissions.
 
+Première connexion (code reçu par e-mail, conditions générales, signature de votre contrat) : voir l'[introduction](./introduction#premiere-connexion). Les sigles (ED-, ERA, NEXTBOXX, CI-08…) sont dans le [glossaire](./glossaire).
+
+## Chaque jour
+
+Votre compte n'a pas de page **Aujourd'hui** : vous arrivez dans l'**Espace commercial**. Regardez-y vos pistes en retard (la liste les signale et se filtre dessus), puis vos relances du jour.
+
+Surveillez les notifications : démo qui arrive à sa fin (7 jours avant), délai dépassé, fiche de commissions à valider (avant la bascule, voir [Commissions](#commissions)), bilan mensuel prêt, nouvelle version de votre contrat à signer.
+
+Si un délai est dépassé (voir [Délais à respecter](#delais-a-respecter)), vous et le responsable commercial êtes alertés ; pour un premier contact manqué sur ERA ou ELEIS, la piste passe à un autre commercial. Votre formation doit être faite dans les 10 jours qui suivent la création de votre compte : passé ce délai, le responsable commercial et la Direction sont alertés ; rien n'est coupé automatiquement, mais votre code reste inactif tant que la formation n'est pas validée.
+
 ## Votre espace
 
 Vous travaillez dans l'**Espace commercial**, qui regroupe tout ce dont vous avez besoin. Votre menu contient :
 
 - **Espace commercial** : votre code réseau et son statut, vos produits confiés, vos pistes et vos contacts ;
 - **Pistes** : vos clients en cours, produit par produit ;
+- **Bilan mensuel** : votre bilan du mois écoulé ;
+- **Fiche terrain** : l'évaluation des écoles visitées (voir [Fiche terrain](#fiche-terrain)), présente dès qu'un produit vous est confié ;
 - **Grille de prix** : les offres actives de vos produits et leur prix en vigueur ;
-- **Commissions** : vos commissions et vos fiches mensuelles ;
+- **Commissions** : vos commissions, vos fiches mensuelles ou vos relevés (voir [Commissions](#commissions)) ;
 - **Mes objectifs et bilans** : votre contrat, vos cibles et vos bilans mensuels ;
 - **Ma formation** : les formations à valider ;
 - **Mes demandes à edPage** : vos questions au support.
@@ -29,10 +41,10 @@ Vous ne voyez que vos propres pistes. Toute autre page vous ramène à votre esp
 
 ### Quiz et mise en situation
 
-- Dans **Ma formation**, ouvrez **Passer le quiz** : 20 questions, 4 réponses possibles chacune, mélangées à chaque tentative. Naia corrige tout de suite et vous donne votre score, sans révéler les bonnes réponses.
+- Dans **Ma formation**, ouvrez **Passer le quiz**, puis cliquez sur **Commencer le quiz** : 20 questions, 4 réponses possibles chacune, mélangées à chaque tentative. Cliquez sur **Envoyer mes réponses** : Naia corrige tout de suite et vous donne votre score, sans révéler les bonnes réponses.
 - Il faut 80 % de bonnes réponses (16 sur 20). En cas d'échec, vous recommencez sans limite après un délai (30 minutes par défaut).
 - Le quiz ne suffit pas : votre **mise en situation** doit aussi être validée par le formateur, le responsable commercial ou la Direction, d'après la grille de mise en situation jointe à la formation. Tant qu'elle ne l'est pas, votre code reste inactif, même avec un quiz réussi.
-- Quiz réussi et mise en situation validée : la formation est validée et votre code devient actif. Seule la Direction peut y déroger, avec un motif.
+- Quiz réussi et mise en situation validée : la formation est validée et votre code devient actif. Seule la Direction peut y déroger, avec un motif ; la formation affiche alors **Quiz levé par la Direction**.
 
 Pensez à enregistrer vos [coordonnées de paiement](./introduction#coordonnees-de-paiement) dans votre profil.
 
@@ -64,7 +76,7 @@ Une piste suit un client sur un produit. Chaque produit a ses étapes :
 - **Journal des contacts** : enregistrez chaque appel, message, e-mail, rendez-vous ou visite. Un contact ne se modifie ni ne se supprime.
 - **Démo** : une démo dure 60 jours à partir du passage à « démo faite ». La fiche montre sa date de fin, et vous êtes prévenu 7 jours avant.
 
-### Délais à respecter
+### Délais à respecter {#delais-a-respecter}
 
 Naia surveille ces délais (valeurs par défaut) et vous alerte, ainsi que le responsable commercial, si l'un d'eux est dépassé :
 
@@ -78,7 +90,7 @@ La liste des pistes signale celles en retard et peut se filtrer sur elles.
 
 ### Bilan mensuel
 
-Dans **Pistes > Bilan mensuel**, Naia établit tout seul, le 1er de chaque mois, votre bilan du mois écoulé, produit par produit : pistes créées, contacts enregistrés par type, pistes passées à chaque étape, signées ou payées, perdues (avec leur raison), réattribuées ou libérées. Vous ne saisissez rien ; vous êtes prévenu quand il est prêt. Vous ne voyez que le vôtre, et vous pouvez l'**exporter en Excel**.
+Dans **Bilan mensuel** (entrée de votre menu), Naia établit tout seul, le 1er de chaque mois, votre bilan du mois écoulé, produit par produit : pistes créées, contacts enregistrés par type, pistes passées à chaque étape, signées ou payées, perdues (avec leur raison), réattribuées ou libérées. Vous ne saisissez rien ; vous êtes prévenu quand il est prêt. Vous ne voyez que le vôtre, et vous pouvez l'**exporter en Excel**.
 
 Une piste compte pour vous à l'étape où vous l'avez fait passer, tant qu'elle était à vous : si elle est réattribuée ensuite, elle compte en « réattribuées », mais vos contacts et vos passages d'étape restent à votre actif.
 
@@ -161,18 +173,22 @@ Un visiteur du site peut vous choisir : sa demande de devis ou de contact arrive
 - Vous touchez une commission sur ce que vos clients ont réellement payé, ligne par ligne, à chaque encaissement : par défaut 25 % sur les licences ERA et ELEIS, 15 % sur l'abonnement cloud ELEIS, et sur chaque tranche NEXTBOXX selon le barème. Rien sur la maintenance ni les options.
 - Les mensualités du cloud ELEIS sont commissionnées pendant les 12 premiers mois. Au Togo, les pôles, modules et options vendus après la première vente ne rapportent pas de commission.
 - Vous ne touchez rien sur un client d'un autre pays que le vôtre, sauf accord de territoire de la Direction sur sa piste.
-- Un remboursement ou un paiement annulé reprend la commission correspondante, déduite de votre fiche suivante.
-- Le 1er de chaque mois, Naia établit votre **fiche de commissions** du mois précédent, par produit. Validez-la ou contestez-la sous 5 jours ouvrés ; sans réponse, elle est considérée comme validée. Une fiche validée est payée sous 5 jours ouvrés, avec son reçu.
+- Un remboursement ou un paiement annulé reprend la commission correspondante, déduite de votre prochain paiement.
 
-### Paiement à l'encaissement
+### Deux régimes de paiement
 
-À partir de la date de bascule fixée par la Direction, la commission n'attend plus la fiche mensuelle : **chaque encaissement de votre client crée une ligne de commission et un ordre de paiement distinct**.
+La commission se paie selon l'un de deux régimes. Une **date de bascule**, fixée par l'administrateur sur décision de la Direction (réglage « Paiement des commissions à l'encaissement : date de bascule »), les sépare. Les fiches déjà émises avant cette date finissent leur cours normalement.
+
+**Avant la date de bascule (ancien régime).** Le 1er de chaque mois, Naia établit votre **fiche de commissions** du mois précédent, par produit. Validez-la ou contestez-la sous 5 jours ouvrés ; sans réponse, elle est considérée comme validée. Une fiche validée est payée sous 5 jours ouvrés, avec son reçu.
+
+**À partir de la date de bascule.** La commission n'attend plus la fiche mensuelle : **chaque encaissement de votre client crée une ligne de commission et un ordre de paiement distinct**.
 
 - Dans **Commissions**, chaque ligne affiche son état : _À payer_, _Retenue_, _Suspendue_, _Payée_ ou _Annulée_, avec le montant brut, la retenue éventuelle et le **net à recevoir**.
 - Une ligne à payer est réglée par la Caisse sous **3 jours ouvrés** (jours fériés exclus), en Mobile Money ou par virement. Vous recevez ensuite un **reçu de décaissement**, téléchargeable depuis la ligne, qui rappelle la commission brute, la retenue, les reprises déduites et l'encaissement d'origine.
 - Une **reprise** (remboursement, paiement annulé) est déduite de votre prochain ordre ; il ne devient jamais négatif.
-- Certaines lignes sont **retenues** avec leur motif affiché : validation juridique du pays pas encore enregistrée, ou échéance NEXTBOXX pas encore atteinte. Elles sont libérées automatiquement.
+- Certaines lignes sont **retenues** avec leur motif affiché : la validation juridique du pays n'est pas encore enregistrée, le délai de rétractation NEXTBOXX n'est pas écoulé, ou l'attestation de fin de projet manque. Elles sont libérées automatiquement.
 - Si le client **conteste par écrit** son paiement, les lignes et ordres correspondants sont **suspendus** jusqu'à la décision de la Caisse ou de la Direction. Une contestation postérieure au paiement ne change rien.
+- Une ligne peut aussi être **Contestée** : vous avez contesté son paiement et la Direction doit décider (voir ci-dessous).
 - Chaque mois, Naia établit votre **relevé** (« Relevés mensuels », dans **Commissions**) : la liste des lignes du mois écoulé avec leur état, les reprises et le net. C'est un **document** : il n'y a **rien à valider**.
 - Vous pouvez **contester un paiement** depuis la ligne payée (bouton « Contester ce paiement », à côté de son reçu), avec un motif, **dans les 5 jours ouvrés après la date du reçu** ; le dernier jour compte, le bouton disparaît ensuite. Votre référent et la Direction sont avertis, et la Direction vous répond avec un motif **sous 10 jours ouvrés** : paiement maintenu, complément à verser (une nouvelle ligne, payée comme les autres) ou trop-perçu à reprendre (déduit de votre prochain ordre). La ligne payée n'est jamais modifiée.
 
@@ -193,4 +209,4 @@ Un visiteur du site peut vous choisir : sa demande de devis ou de contact arrive
 
 ## Nouvelle version de votre contrat
 
-Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous demande de signer la nouvelle à votre connexion suivante : lisez-la jusqu'en bas, demandez le code reçu par e-mail et signez. Tant que ce n'est pas fait, vous ne pouvez pas continuer dans l'application. Votre ancienne version et sa signature restent consultables dans **Mes documents**. Les produits qui vous sont confiés ne changent pas : ils dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
+Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous demande de signer la nouvelle à votre connexion suivante : lisez-la jusqu'en bas, demandez le code reçu par e-mail et signez. Tant que ce n'est pas fait, vous ne pouvez pas continuer dans l'application. Votre ancienne version et sa signature restent consultables dans **Mes documents** (menu de votre compte : votre nom, en bas du menu de gauche). Les produits qui vous sont confiés ne changent pas : ils dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.

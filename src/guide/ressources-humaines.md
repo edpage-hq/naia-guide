@@ -8,6 +8,21 @@ Tenir les dossiers du personnel, les congés et la paie ; consulter son propre d
 
 Ce guide couvre deux profils : le **gestionnaire RH**, qui tient le module, et le **salarié**, qui consulte son dossier.
 
+Première connexion (code reçu par e-mail, conditions générales, document à signer) : voir l'[introduction](./introduction#premiere-connexion). Les sigles sont dans le [glossaire](./glossaire).
+
+## Chaque jour
+
+Ouvrez **Aujourd'hui**. Le gestionnaire RH y voit, dans **À traiter** :
+
+- **Congés à décider** : les demandes en attente (hors les vôtres) ;
+- **Paies en brouillon** : les lots de paie que vous n'avez pas encore envoyés à la Direction.
+
+Un salarié responsable hiérarchique y voit **Congés de mon équipe**, les demandes de ses subordonnés à décider.
+
+Surveillez aussi les notifications : nouvelle demande de congé, lot de paie renvoyé par la Direction, fin de période d'essai ou de CDD à venir (30 jours avant, par défaut).
+
+Une demande de congé reste en attente tant qu'elle n'est pas décidée. Un lot de paie non envoyé retarde les bulletins et les paiements du mois.
+
 ## Partie A — Gestionnaire RH
 
 La double authentification est obligatoire pour vous (voir [Sécurité du compte](./introduction#double-authentification)). Seuls vous et la Direction voyez les salaires ; l'administrateur gère les comptes mais n'a pas accès aux dossiers.
@@ -18,19 +33,21 @@ Dans **Ressources humaines**, onglet **Personnel** :
 
 - ouvrez un dossier pour un compte interne (jamais pour un client, un partenaire ou un acteur commercial) : poste, contrat, responsable hiérarchique, salaire, coordonnées de paiement ;
 - joignez les pièces : contrat, identité, diplôme, médical… Elles sont stockées chiffrées et lisibles par vous, la Direction et le salarié concerné ;
-- la fin d'une période d'essai ou d'un CDD vous est signalée 30 jours avant (par défaut).
+- la fin d'une période d'essai ou d'un CDD vous est signalée 30 jours avant (par défaut) ; la liste affiche alors un badge d'échéance ;
+- quand un salarié part, renseignez sa **date de départ** : la liste affiche **Parti le** suivi de la date, et **Conservation échue** une fois la durée de conservation passée.
 
-Chaque ouverture de dossier et chaque lecture de pièce sont inscrites au journal d'audit. Après le départ d'un salarié et la durée de conservation (5 ans par défaut), vous pouvez purger son dossier : les pièces et les données personnelles sont effacées, l'identité et les dates gardées.
+Chaque ouverture de dossier et chaque lecture de pièce sont inscrites au journal d'audit. Une fois la mention **Conservation échue** affichée (5 ans après le départ par défaut), vous pouvez cliquer sur **Purger le dossier** : les pièces et les données personnelles sont effacées, l'identité et les dates gardées.
 
 ### Congés et absences
 
 - Onglet **Réglages** : définissez les types de congés (jours par an, payé ou non, décompté du solde ou non) et les jours fériés.
 - Onglet **Congés** : les demandes et le calendrier des absences des deux mois à venir. Une demande est validée par le responsable hiérarchique du salarié ; à défaut, par vous ou la Direction. Vous pouvez annuler un congé déjà validé.
 - Le décompte se fait en jours ouvrés, sans les week-ends ni les jours fériés.
+- Sur le dossier d'un salarié, la section **Congés et absences** montre ses soldes. Vous pouvez y **saisir un congé à sa place** (formulaire de demande) et y **fixer son solde d'ouverture** : choisissez le type de congé et l'année, saisissez le **Solde d'ouverture** en jours, puis **Fixer le solde**. Faites-le pour un salarié qui arrive avec des jours déjà acquis.
 
 ### Demandes de comptes
 
-Pour une arrivée ou un départ, envoyez une **demande de création ou de retrait de compte** à l'administrateur, qui la traite.
+Pour une arrivée ou un départ, envoyez une **demande de création ou de retrait de compte** à l'administrateur, qui la traite. Le formulaire est en bas de l'onglet **Personnel** : renseignez nom, e-mail et motif, puis **Envoyer à l'administrateur**. La liste des demandes montre si elles sont traitées ou rejetées.
 
 ### Paie
 
@@ -38,11 +55,13 @@ Dans **Paie**, chaque mois :
 
 1. **Ouvrez le mois** : chaque salarié en poste qui a un salaire de base reçoit un bulletin.
 2. **Saisissez les variables** : primes, heures supplémentaires, retenues. Naia calcule le brut, la CNSS, l'IRPP et le net, avec les taux en vigueur.
-3. **Envoyez le lot** à la Direction, qui le valide ou vous le renvoie avec un motif. Vous ne validez jamais un lot que vous avez préparé.
+3. **Envoyez le lot** à la Direction (**Envoyer à la Direction**), qui le valide ou vous le renvoie avec un motif. Vous ne validez jamais un lot que vous avez préparé.
+
+Un lot passe par trois états : **En préparation** (vous le complétez), **À valider par la Direction**, puis **Validé**. Si la Direction le renvoie, il repasse en préparation avec la mention **Renvoyé par la Direction** et son motif : corrigez, puis envoyez-le de nouveau.
 
 À la validation, les bulletins (`BUL-AAAA-XXX`) sont émis sur le papier en-tête, chaque bulletin reçoit son ordre de paiement dans la Caisse, et les charges sociales et l'IRPP deviennent des dépenses à payer le mois suivant.
 
-Naia produit aussi les états à déclarer en Excel (CNSS et IRPP du mois, état annuel) et l'attestation de travail. La télédéclaration se fait hors de Naia. Pour un salarié qui arrive en cours d'année, saisissez ses cumuls de paie d'ouverture.
+Naia produit aussi les états à déclarer en Excel (CNSS et IRPP du mois, état annuel) et l'**attestation de travail** (PDF), disponible sur le dossier du salarié. La télédéclaration se fait hors de Naia. Pour un salarié qui arrive en cours d'année, saisissez ses **cumuls de paie d'ouverture** sur son dossier : choisissez l'année, saisissez les cumuls, puis **Enregistrer les cumuls**.
 
 ## Partie B — Salarié {#partie-b-salarie}
 

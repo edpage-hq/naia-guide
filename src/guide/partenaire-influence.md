@@ -6,6 +6,16 @@ layout: doc
 
 Publier vos vidéos avec votre code et suivre les clients venus par lui.
 
+## Première connexion
+
+Après l'activation de votre compte, voir l'[introduction](./introduction#premiere-connexion) : code reçu par e-mail, conditions générales, et signature de votre charte dans **Mes documents** (menu de votre compte : votre nom, en bas du menu de gauche). Les sigles (EDI-, ERA, NEXTBOXX…) sont dans le [glossaire](./glossaire).
+
+## Chaque jour
+
+Votre compte n'a pas de page **Aujourd'hui** : vous arrivez dans l'**Espace partenaire d'influence**. Regardez-y le compteur de vidéos du mois et les dernières utilisations de votre code. Surveillez les notifications : code mis en pause, nouvelle version de votre charte à signer.
+
+Les délais : 3 vidéos par mois au minimum, enregistrées sous 3 jours ouvrés. Sans vidéo pendant 60 jours, votre code est mis en pause jusqu'à la prochaine vidéo. Une charte à re-signer bloque l'application tant qu'elle n'est pas signée.
+
 ## Votre espace
 
 Vous travaillez dans l'**Espace partenaire d'influence**. Votre menu contient :
@@ -26,10 +36,10 @@ Vous ne voyez jamais les données des clients : seulement la liste anonyme des u
 
 ### Passer le quiz
 
-- Dans **Ma formation**, ouvrez **Passer le quiz** : 10 questions, 4 réponses possibles chacune, mélangées à chaque tentative.
-- Envoyez vos réponses : Naia corrige tout de suite et vous donne votre score, sans révéler les bonnes réponses.
+- Dans **Ma formation**, ouvrez **Passer le quiz**, puis cliquez sur **Commencer le quiz** : 10 questions, 4 réponses possibles chacune, mélangées à chaque tentative.
+- Cliquez sur **Envoyer mes réponses** : Naia corrige tout de suite et vous donne votre score, sans révéler les bonnes réponses.
 - Il faut 80 % de bonnes réponses (8 sur 10). En cas d'échec, vous recommencez sans limite après un délai (30 minutes par défaut).
-- Une fois le quiz réussi, votre formation est validée et votre code devient actif. Sans quiz réussi, seule la Direction peut activer votre code, par dérogation motivée.
+- Une fois le quiz réussi, votre formation est validée et votre code devient actif. Sans quiz réussi, seule la Direction peut activer votre code, par dérogation motivée : la formation affiche alors **Quiz levé par la Direction**.
 
 Pensez à enregistrer vos [coordonnées de paiement](./introduction#coordonnees-de-paiement) dans votre profil.
 
@@ -39,7 +49,7 @@ Votre code est de la forme `EDI-NOM`. Il est **public** : vous le diffusez dans 
 
 - Il donne au client une **remise de 5 %** sur son premier achat, une seule fois. Cette remise est réservée aux clients qu'edPage group n'a jamais connus : Naia le vérifie, et la refuse à un client déjà connu (« Ce code est réservé aux nouveaux clients »).
 - Le premier code actif qu'un client donne lui est rattaché pour de bon. Un client déjà rattaché à un autre code ne peut pas utiliser le vôtre, et vous ne pouvez pas utiliser votre propre code.
-- Votre espace donne un **lien personnel** par produit (ERA Admissions, ELEIS CRM, pré-inscription Kura, commande sedver.com) qui pré-remplit votre code dans le formulaire.
+- Votre espace donne un **lien personnel** par produit (ERA Admissions, ELEIS CRM, pré-inscription Kura, commande sedver.com) qui pré-remplit votre code dans le formulaire. Copiez le lien du produit voulu depuis votre espace et placez-le dans la description de votre vidéo : le client qui l'ouvre trouve votre code déjà saisi.
 
 ## Vos vidéos
 
@@ -53,11 +63,19 @@ Les vidéos doivent être publiées sur **au moins 2 canaux** par mois (YouTube,
 
 - Vous touchez une commission sur le **premier achat** de chaque client venu par votre code, calculée sur ce qu'il a réellement payé : par défaut 15 % sur les licences ERA et ELEIS, et 5 % sur chaque tranche NEXTBOXX d'un apprenant admis.
 - Un client dont la remise est refusée ne vous rapporte rien. Si le refus intervient après coup (contrôle ou fraude constatée), ce qui reste de votre part sur ce client est repris sur votre relevé suivant.
-- Le 1er de chaque mois, Naia établit votre **relevé** du mois précédent. Validez-le ou contestez-le sous 5 jours ouvrés ; sans réponse, il est considéré comme validé, puis payé avec son reçu.
 
-À partir de la date de bascule fixée par la Direction, chaque encaissement crée sa **propre ligne de commission, payée sous 3 jours ouvrés** (Mobile Money ou virement) avec un reçu de décaissement, sans attendre le relevé. Une ligne peut être _retenue_ ou _suspendue_ en cas de contestation écrite du client ; une reprise est déduite de votre prochain ordre.
+**Deux régimes de paiement, selon une date de bascule.** La date de bascule est fixée par l'administrateur (réglage « Paiement des commissions à l'encaissement : date de bascule »), sur décision de la Direction.
 
-Votre **relevé mensuel** est un document sans validation, et vous pouvez **contester un paiement** depuis son reçu dans les **5 jours ouvrés** ; la Direction répond sous 10 jours ouvrés.
+- **Avant cette date** (ancien régime) : le 1er de chaque mois, Naia établit une **fiche** de commissions pour le mois précédent. Validez-la ou contestez-la sous 5 jours ouvrés ; sans réponse, elle est considérée comme validée, puis payée.
+- **À partir de cette date** : chaque encaissement crée sa **propre ligne de commission**, payée sous 3 jours ouvrés (Mobile Money ou virement) avec un reçu de décaissement. Le **relevé mensuel** n'est plus qu'un récapitulatif, sans validation. Vous pouvez **contester un paiement** depuis son reçu sous 5 jours ouvrés ; la Direction décide sous 10 jours ouvrés. Ces délais sont les valeurs par défaut.
+
+Les fiches émises avant la bascule finissent leur cours normalement.
+
+Une ligne de commission peut porter l'un de ces états :
+
+- **Retenue** : elle attend une condition. Il y en a trois : la validation juridique du pays, le délai de rétractation NEXTBOXX, l'attestation de fin de projet ;
+- **Suspendue** : le client a contesté son paiement par écrit ;
+- **Contestée** : vous avez contesté le paiement, la Direction doit décider.
 
 ::: warning Fraude
 À la deuxième fraude constatée par la Direction sur votre code, il est suspendu automatiquement.

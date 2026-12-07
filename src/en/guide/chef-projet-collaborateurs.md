@@ -8,16 +8,30 @@ Run and execute projects day to day.
 
 This guide covers two closely related profiles: the **Project manager**, who runs a project end to end, and **Collaborators / Consultants** (7 job types), who carry out the technical work assigned to them.
 
+First sign-in (code sent by e-mail, general terms, document to sign): see the [introduction](./introduction#first-sign-in). The abbreviations (RA, RP, CT-01, NEXTBOXX…) are in the [glossary](./glossaire).
+
+## Every day
+
+Open **Today**, under **To do**:
+
+- **My ongoing tasks**: your tasks, overdue ones first;
+- **Tasks of my projects coming due** (project manager): the tasks of your projects that are overdue or due within 2 days, whoever carries them;
+- **Documents to validate** (project manager): the documents waiting on your projects.
+
+Watch your notifications (the bell): milestone reached, deliverable submitted, partner invoice to validate, delay reported, reinforcement request handled.
+
+Due dates: the day before a task's due date, the assignee gets a reminder; the day after, if the task isn't done, you and the assignee are told, once. Nothing is blocked automatically: it's up to you to move the date or follow up. A project blocked for non-payment raises no reminder and no alert.
+
 ## Part A — Project manager
 
 ### Creating and running a project
 
 - Create a project from **Projects > New project**: client, project manager and **project type**. The chosen type pre-fills the phases and milestones of the matching methodology (eight types: Website / digital presence, Custom application or platform, Digital transformation consulting, Information systems architecture, Cloud & infrastructure, Cybersecurity, AI & data, Training).
 - A project can also come from a Commercial pole request validated by the administrator, or, for a **deployment project**, from the first paid sale of ERA or ELEIS (it's then given to the deployment officer, and nothing is invoiced on it).
-- Adjust the pre-filled phases and milestones if needed (rename, reorder, set each billable milestone's billing percentage) from the project page's **Tracking** tab.
+- Adjust the pre-filled phases and milestones if needed (rename, reorder, set each billable milestone's billing percentage) from the project page's **Phases** tab (in the **Tracking** group of the left menu).
 - Each project carries a unique reference (e.g. `NAIA-0142`), which the poles use to refer to it.
 - Build the team from the **Team** tab and assign tasks, including to external partners. Specify how they're paid (flat fee, milestone percentage or daily rate). A partner can only join their first project after passing a "Partners and experts" training.
-- From **Invite**, invite a partner or a collaborator to Naia.
+- If the administrator gave you the right, the **Invite** entry (**Team** menu) lets you invite a partner or a collaborator to Naia. You can only invite those two roles; without the right, the entry doesn't appear.
 - Need reinforcement? In the **Team** tab, **Request reinforcement**: describe the required profile (e.g. "Senior Vue developer") and add details if needed. The request goes to the HR pole; the person they pick joins the team, and you're notified.
 - The Support and Commercial poles can report a development need on your project: it becomes a task, with a **Support** or **Commercial** badge showing its origin, and you're notified.
 - Track overall progress with the **Gantt** view (by phase and milestone) or the **Kanban** view (by task status).
@@ -44,7 +58,7 @@ When a partner uploads their invoice in the **Partner payments** tab, check it a
 ### Reports, signatures and partner contracts
 
 - In the **Reports** tab, create a report from one of the 12 templates (RA-01 to RA-04, RP-01 to RP-08): the sections are pre-filled, you complete them, then send it for signature. The client and edPage sign with a code; each document gets a number (RAI for an RA, RAP for an RP).
-- In the **Project documents** tab, write the edPage-ICO documents from a template: framing note, functional specification, technical specification, content proposal, mock-ups, developer guide, test plan, operations file. A draft has no number, and neither does the **PDF preview**. **Issue** gives the number (NDC, CDC, STE, PCN, MQE, GDV, CRT, DEX) and freezes the text; a **new version** keeps the number (1.1, 1.2…).
+- In the **Project documents** tab, write the edPage-ICO documents (edPage group's standard project documents) from a template: framing note, functional specification, technical specification, content proposal, mock-ups, developer guide, test plan, operations file. A draft has no number, and neither does the **PDF preview**. **Issue** gives the number (NDC, CDC, STE, PCN, MQE, GDV, CRT, DEX) and freezes the text; a **new version** keeps the number (1.1, 1.2…).
 - An issued edPage-ICO document also has its row among the **project documents** (number and model, an « edPage-ICO » mention, no file copied). A file filed under that number joins it; archive documents brought into Naia are internal until the Direction shares them.
 - The client validates the framing note, the functional specification, the content proposal and the mock-ups by signing with a code. The other documents are validated in Naia (**Validate** button) by you or the administrator. The technical specification and the developer guide are internal by default: the client does not see them unless you open them when issuing.
 - On an issued test plan, **Create the test report from this plan** prepares the RP-02 report with the test cases.
@@ -69,10 +83,11 @@ The flow is the same whatever your job (Digital transformation consultant, Devel
 ### Your assignments
 
 - View the tasks assigned to you, across all projects, from **My Tasks** or a project's **Tasks** tab.
-- Update their progress (to do, in progress, done) and upload your deliverables from their page.
+- Update their progress from **My Tasks**: **Start** a task to do, **Finish** a task in progress, **Reopen** a finished task. A task can only start after the tasks it depends on, and not on a project blocked for non-payment.
+- With **Time spent**, enter the total hours spent on the task since it began, in quarter hours (1.25 for 1 h 15). Upload your deliverables from the task's page.
 - **My Tasks** puts overdue tasks first, then sorts them by due date and priority. The project manager sets the due date and priority. You get a reminder the day before each due date, and an alert if it passes.
 - Talk with the project manager and, depending on the context, with the client, through the project's messaging.
 
-### Your file and your trainings
+### Your file
 
-If you're an edPage group employee, **My HR file** gives you access to your file, your leaves and your payslips (see the [Human resources guide](./ressources-humaines#part-b-employee)). **My training** lists the trainings you're enrolled in.
+If you're an edPage group employee, **My HR file** gives you access to your file, your leaves and your payslips (see the [Human resources guide](./ressources-humaines#part-b-employee)).

@@ -1,0 +1,46 @@
+name: Deploy
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-guide
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Build
+        run: pnpm docs:build
+        env:
+          VITE_BASE: /naia-guide/
+          VITE_SITE_URL: https://edpage-hq.github.io/naia-guide/
+
+      - name: Publish to gh-pages
+        run: |
+          touch .vitepress/build/.nojekyll
+          pnpm exec gh-pages -d .vitepress/build --dotfiles \
+            --repo "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" \
+            --user "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>" \
+            --message "docs: deploy ${GITHUB_SHA::7}"
+        env:
+          GH_TOKEN: ${{ github.token }}

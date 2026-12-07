@@ -10,6 +10,14 @@ Recommander des clients avec votre code et suivre vos commissions.
 
 Vous recommandez des clients à edPage group ; edPage group vend et livre. Votre outil est votre **code apporteur**, de la forme `EDA-01TG4827` (votre numéro d'entrée dans votre pays, le code du pays, puis quatre chiffres). Naia l'attribue. Il est privé : vous le donnez directement aux clients que vous recommandez.
 
+Première connexion (code reçu par e-mail, conditions générales, signature de votre convention) : voir l'[introduction](./introduction#premiere-connexion). Les sigles (EDA-, AA-03, ERA, NEXTBOXX…) sont dans le [glossaire](./glossaire).
+
+## Chaque jour
+
+Ouvrez **Aujourd'hui** : votre code et son statut, les clients que vous avez apportés, vos commissions. Surveillez les notifications : fiche de commissions à valider (avant la date de bascule), nouvelle version de votre convention à signer.
+
+Les délais : une fiche de commissions se valide ou se conteste sous 5 jours ouvrés (sans réponse, elle est validée) ; un paiement se conteste sous 5 jours ouvrés après la date de son reçu (voir [Vos commissions](#vos-commissions)). Une convention à re-signer bloque l'application tant qu'elle n'est pas signée.
+
 Votre page **Aujourd'hui** montre votre code et son statut, les clients que vous avez apportés, vos commissions et vos invitations. Elle ne montre ni projets, ni jalons, ni tâches : ce n'est pas votre rôle de les suivre.
 
 ## Rejoindre le réseau
@@ -21,16 +29,16 @@ Votre page **Aujourd'hui** montre votre code et son statut, les clients que vous
 
 ### Passer le quiz
 
-- Dans **Ma formation**, ouvrez **Passer le quiz** : 10 questions, 4 réponses possibles chacune. L'ordre des questions et des réponses change à chaque tentative.
-- Envoyez vos réponses : la correction est immédiate et Naia vous donne votre score, sans vous dire quelles réponses étaient justes.
+- Dans **Ma formation**, ouvrez **Passer le quiz**, puis cliquez sur **Commencer le quiz** : 10 questions, 4 réponses possibles chacune. L'ordre des questions et des réponses change à chaque tentative.
+- Cliquez sur **Envoyer mes réponses** : la correction est immédiate et Naia vous donne votre score, sans vous dire quelles réponses étaient justes.
 - Il faut 80 % de bonnes réponses (8 sur 10). En cas d'échec, vous pouvez recommencer sans limite, après un délai (30 minutes par défaut).
-- Dès que le quiz est réussi, votre formation est validée et votre code devient actif. Aucun code n'est activé sans quiz réussi, sauf dérogation écrite de la Direction.
+- Dès que le quiz est réussi, votre formation est validée et votre code devient actif. Aucun code n'est activé sans quiz réussi, sauf dérogation de la Direction : la formation affiche alors **Quiz levé par la Direction**.
 
 Aucune commission n'est possible avant que votre code soit actif.
 
 ## Votre contrat
 
-Votre **contrat d'apport d'affaires (CT-04)** fixe votre taux de commission (5 à 15 %). Vous le signez dans **Mes documents**, avec un code reçu par e-mail. Tant qu'il n'est pas signé, vous ne pouvez pas être rattaché à un projet.
+Vous avez signé la **convention d'apport d'affaires (AA-03)** à votre candidature. Elle fixe votre commission à **10 % sur les licences** (taux par défaut). Vous la retrouvez, avec ses éventuelles nouvelles versions, dans **Mes documents** (menu de votre compte : votre nom, en bas du menu de gauche) ; on y signe avec un code reçu par e-mail.
 
 ## Votre code
 
@@ -42,19 +50,22 @@ Votre **contrat d'apport d'affaires (CT-04)** fixe votre taux de commission (5 �
 ## Vos commissions
 
 - Vous touchez une commission sur le **premier achat** de chaque client apporté, calculée sur ce que le client a réellement payé, à chaque encaissement : 10 % par défaut sur les licences ERA et ELEIS, et sur les tranches NEXTBOXX selon le barème en vigueur.
-- Un remboursement ou un paiement annulé reprend la commission correspondante, déduite de votre fiche suivante.
-- Le 1er de chaque mois, Naia établit votre **fiche de commissions** du mois précédent, par produit. Depuis **Commissions**, validez-la ou contestez-la sous 5 jours ouvrés ; sans réponse, elle est considérée comme validée.
-- Une fiche validée est payée par la Caisse, avec le mode enregistré dans votre profil, et vous recevez son reçu.
+- Un remboursement ou un paiement annulé reprend la commission correspondante, déduite de votre prochain paiement.
 
-### Paiement à l'encaissement
+### Deux régimes de paiement
 
-À partir de la date de bascule fixée par la Direction, la commission n'attend plus la fiche mensuelle : **chaque encaissement de votre client crée une ligne de commission et un ordre de paiement distinct**.
+La commission se paie selon l'un de deux régimes. Une **date de bascule**, fixée par l'administrateur sur décision de la Direction (réglage « Paiement des commissions à l'encaissement : date de bascule »), les sépare. Les fiches déjà émises avant cette date finissent leur cours normalement.
+
+**Avant la date de bascule (ancien régime).** Le 1er de chaque mois, Naia établit votre **fiche de commissions** du mois précédent, par produit. Depuis **Commissions**, validez-la ou contestez-la sous 5 jours ouvrés ; sans réponse, elle est considérée comme validée. Une fiche validée est payée par la Caisse, avec le mode enregistré dans votre profil, et vous recevez son reçu.
+
+**À partir de la date de bascule.** La commission n'attend plus la fiche mensuelle : **chaque encaissement de votre client crée une ligne de commission et un ordre de paiement distinct**.
 
 - Dans **Commissions**, chaque ligne affiche son état : _À payer_, _Retenue_, _Suspendue_, _Payée_ ou _Annulée_, avec le montant brut, la retenue éventuelle et le **net à recevoir**.
 - Une ligne à payer est réglée par la Caisse sous **3 jours ouvrés** (jours fériés exclus), en Mobile Money ou par virement. Vous recevez ensuite un **reçu de décaissement**, téléchargeable depuis la ligne, qui rappelle la commission brute, la retenue, les reprises déduites et l'encaissement d'origine.
 - Une **reprise** (remboursement, paiement annulé) est déduite de votre prochain ordre ; il ne devient jamais négatif.
-- Certaines lignes sont **retenues** avec leur motif affiché : validation juridique du pays pas encore enregistrée, ou échéance NEXTBOXX pas encore atteinte. Elles sont libérées automatiquement.
+- Certaines lignes sont **retenues** avec leur motif affiché : la validation juridique du pays n'est pas encore enregistrée, le délai de rétractation NEXTBOXX n'est pas écoulé, ou l'attestation de fin de projet manque. Elles sont libérées automatiquement.
 - Si le client **conteste par écrit** son paiement, les lignes et ordres correspondants sont **suspendus** jusqu'à la décision de la Caisse ou de la Direction. Une contestation postérieure au paiement ne change rien.
+- Une ligne peut aussi être **Contestée** : vous avez contesté son paiement et la Direction doit décider (voir ci-dessous).
 - Chaque mois, Naia établit votre **relevé** (« Relevés mensuels », dans **Commissions**) : la liste des lignes du mois écoulé avec leur état, les reprises et le net. C'est un **document** : il n'y a **rien à valider**.
 - Vous pouvez **contester un paiement** depuis la ligne payée (bouton « Contester ce paiement », à côté de son reçu), avec un motif, **dans les 5 jours ouvrés après la date du reçu** ; le dernier jour compte, le bouton disparaît ensuite. Votre référent et la Direction sont avertis, et la Direction vous répond avec un motif **sous 10 jours ouvrés** : paiement maintenu, complément à verser (une nouvelle ligne, payée comme les autres) ou trop-perçu à reprendre (déduit de votre prochain ordre). La ligne payée n'est jamais modifiée.
 
@@ -62,7 +73,7 @@ Depuis la V3, vous ne touchez plus rien sur les projets et services d'edPage gro
 
 ## Inviter un client
 
-Depuis **Inviter**, invitez un client sur Naia et suivez l'activation de son accès. C'est le seul type de compte que vous pouvez inviter.
+Si l'administrateur vous en a donné le droit, l'entrée **Inviter** apparaît dans votre menu : elle vous permet d'inviter un client sur Naia et de suivre l'activation de son accès. C'est le seul type de compte que vous pouvez inviter. Sans ce droit, l'entrée n'apparaît pas.
 
 ## Grille de prix et support
 

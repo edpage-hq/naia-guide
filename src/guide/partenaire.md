@@ -14,9 +14,19 @@ Un chef de projet vous a invité à intervenir sur un ou plusieurs projets. Votr
 Avant de rejoindre un premier projet, vous devez avoir validé une formation du parcours « Partenaires et experts ». Vous y êtes inscrit depuis **Ma formation**. Un partenaire déjà affecté à un projet avant cette règle reste affectable.
 :::
 
+## Première connexion
+
+Votre compte s'active par l'invitation du chef de projet. Pour le code reçu par e-mail, les conditions générales et l'endroit où signer vos documents, voir l'[introduction](./introduction#premiere-connexion). Les sigles (CT-01…) sont dans le [glossaire](./glossaire).
+
+## Chaque jour
+
+Ouvrez **Aujourd'hui**. Dans **À traiter**, **Mes tâches en cours** liste vos tâches, celles en retard en tête. Surveillez les notifications : nouvelle tâche, validation ou retour sur un livrable, nouvelle échéance, reçu de paiement, projet bloqué pour impayé.
+
+Les délais : un rappel vous est envoyé la veille de chaque échéance, et une alerte si elle est dépassée. Le chef de projet est prévenu du retard. Une facture que vous avez déposée reste en attente jusqu'à sa validation par le chef de projet. Pour toute difficulté, voir [Besoin d'aide ?](./support).
+
 ## Vos contrats
 
-Avant d'être ajouté à un projet, vous signez le **contrat-cadre (CT-01)** et la **convention de confidentialité (CT-02)**, avec un seul code. Pour chaque projet, une **fiche de mission (CT-03)** précise votre périmètre, vos dates et vos frais : des tâches ne peuvent vous être confiées qu'une fois qu'elle est signée. Ces documents sont dans **Mes documents** ; vous signez avec un code reçu par e-mail.
+Avant d'être ajouté à un projet, vous signez le **contrat-cadre (CT-01)** et la **convention de confidentialité (CT-02)**, avec un seul code. Pour chaque projet, une **fiche de mission (CT-03)** précise votre périmètre, vos dates et vos frais : des tâches ne peuvent vous être confiées qu'une fois qu'elle est signée. Ces documents sont dans **Mes documents**, dans le menu de votre compte (votre nom, en bas du menu de gauche) ; vous signez avec un code reçu par e-mail.
 
 ## Vos tâches
 

@@ -13,8 +13,15 @@ This guide is for the **approved reseller**: a company established **outside Tog
 You work in **My reseller area**. Your menu contains:
 
 - **My reseller area**: your code, your brands and formulas, where your entry stands, your activation orders and your installations;
+- **My leads**: the institutions you declared (see [Declaring your leads](#declaring-your-leads));
 - **N2 support**: your level 2 support tickets;
-- **My documents**: the documents edPage group sends you, to sign or signed.
+- **My documents**: the documents edPage group sends you, to sign or signed. For you it is in this menu; other roles find it in their account menu.
+
+First sign-in (code received by e-mail, general terms, signing your contract): see the [introduction](./introduction#first-sign-in). The abbreviations (BCA, RV-02, EDR-, N2…) are explained in the [glossary](./glossaire).
+
+## Every day
+
+Open **My reseller area**. It shows what needs your attention: an entry step to finish, an order to pay, a maintenance due coming up, an N2 ticket that got an answer, a contract or amendment to sign. Your alerts arrive as notifications and by e-mail. Your account has no "Today" page: everything starts from this area.
 
 You see nothing of other resellers, nor of the network's sales agents, referrers or partners. You earn no commission: you buy at the reseller price and sell at the price you set.
 
@@ -31,7 +38,7 @@ For each brand you have a formula:
 
 The prices of each formula are those of the brand's reseller offer (for ERA, offer `edPage-ADC-RV-01`), versioned: a price change only affects what is ordered after its date.
 
-Your price is not typed, it is **computed**: the normal price of each licence in the catalogue, minus a **25 %** discount on a complete pole or **15 %** on a single licence. For ERA, the complete school pole is worth 2,025,000 FCFA at the normal price, i.e. **1,518,750 FCFA** for you; the yearly maintenance (from the 2nd year) is 20 % of the pole's catalogue price, i.e. 340,000 FCFA. Your area shows the full table under **Computed reseller prices**.
+Your price is not typed, it is **computed**: the normal price of each licence in the catalogue, minus a **25 %** discount on a complete pole or **15 %** on a single licence. For ERA, the complete school pole is worth 2,025,000 FCFA at the normal price, i.e. **1,518,750 FCFA** for you; the yearly maintenance (from the 2nd year) is 20 % of the catalogue price of each licence, i.e. 340,000 FCFA for this complete pole (see [Yearly maintenance](#yearly-maintenance)). Your area shows the full table under **Computed reseller prices**.
 
 ## Joining the network
 
@@ -39,7 +46,7 @@ For each brand, three steps are needed before approval. Your area shows where yo
 
 1. **Sign the approved reseller contract (RV-02).** edPage group sends it to you: an e-mail invites you to open it in **My documents**, read it to the end and sign it with a code received by e-mail. It carries a number `CRV-YYYY-NNN`. Until the legal counsel has validated it, it is published as a "draft" version;
 2. **Pay the entry fee**, due for each country covered: 750,000 FCFA for the standard formula, 1,000,000 FCFA for white label (excluding tax). It is collected in one payment at edPage group's Caisse, which sends you a numbered **receipt**;
-3. **Follow and pass the technical training** (preparing the institution's server, and set-up), validated by edPage group.
+3. **Follow and pass the technical training** (preparing the institution's server, and set-up). Your account has no "My training" menu: edPage group gives it to you and records its validation, which your area then shows. Until you are approved, your contact at edPage group is the person who sent your invitation; otherwise see [Need help?](./support).
 
 When the three steps are done, the Direction or the administrator **approves** you for the brand. You can then order activations (next section).
 
@@ -79,7 +86,7 @@ Each installation shows its key, its **licences**, the **school licence type**, 
 
 **Server access settings.** On an installation's card, **Fill in the server** asks for the hosting mode (SEDVER turnkey or the institution's own server), ERA's address and, for the institution's own server, the host, protocol, username and access secret. These settings are **encrypted** and Naia **never** shows them back to you: only the Direction and the Support & Operations team read them, and every reading is written to the audit log. Entering new settings replaces the old ones. Do not send them by e-mail or in a ticket.
 
-**Licence key and daily verification.** Each installation's licence key is handed over when the order is activated; the ERA server presents it to Naia every day, with its fingerprint and address. You do not see the signed key: edPage (the administrator) registers it from the domain and fingerprint the ERA team provides. If a server changes address or machine, ask edPage to use "Change server": the old key is revoked. With no check for 3 days, you get the "Key not verified" alert; at 7 days the installation goes **Read only** until the next check (alerts go live once ERA's daily call is in service).
+**Licence key and daily verification.** Each installation's licence key is handed over when the order is activated; the ERA server presents it to Naia every day, with its fingerprint and address. You do not see the signed key: edPage (the administrator) registers it from the domain and fingerprint the ERA team provides. If a server changes address or machine, ask edPage to use "Change server": the old key is revoked. With no check for 3 days, you get the "Key not verified" alert; at 7 days the installation goes **Read only** until the next check (these alerts only go out once the administrator has switched on "Daily verification required", i.e. when ERA's daily call is in service; until then nothing is flagged).
 
 ## Paying in two installments
 
@@ -95,7 +102,7 @@ If the Direction has opened the option, you can ask to pay **an activation order
 
 ## Yearly maintenance
 
-On the due date of each installation (one year after it went into service, then every year), Naia creates a **maintenance due** in your name, at the price list in force that day for your formula: 20% of the catalogue price of **each licence** of the institution (a complete pole counts once; for instance 100,000 + 90,000 + 190,000 FCFA for Structure & admissions, Academic life and Higher education). It appears in **Maintenance schedule** in your area. Naia writes to you only: never to the institution.
+On the due date of each installation (one year after it went into service, then every year), Naia creates a **maintenance due** in your name, at the price list in force that day for your formula: 20% of the catalogue price of **each licence** of the institution (a complete pole counts once: 340,000 FCFA a year for ERA's school pole. For single licences the amounts add up: for instance 100,000 + 90,000 + 190,000 FCFA for Structure & admissions, Academic life and Higher education). It appears in **Maintenance schedule** in your area. Naia writes to you only: never to the institution.
 
 - **Reminders**: you are told **30 days** then **7 days** before the due date.
 - **Payment**: at the Caisse, in one payment and for the exact amount, with a receipt. The next due then falls a year later.

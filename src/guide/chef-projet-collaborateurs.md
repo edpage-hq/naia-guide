@@ -8,16 +8,30 @@ Piloter et exécuter les projets au quotidien.
 
 Ce guide couvre deux profils proches : le **Chef de projet**, qui pilote un projet de bout en bout, et les **Collaborateurs / Consultants** (7 métiers), qui réalisent les missions techniques qui leur sont confiées.
 
+Première connexion (code reçu par e-mail, conditions générales, document à signer) : voir l'[introduction](./introduction#premiere-connexion). Les sigles (RA, RP, CT-01, NEXTBOXX…) sont dans le [glossaire](./glossaire).
+
+## Chaque jour
+
+Ouvrez **Aujourd'hui**, dans **À traiter** :
+
+- **Mes tâches en cours** : vos tâches, celles en retard en tête ;
+- **Tâches de mes projets à échéance** (chef de projet) : les tâches de vos projets en retard ou à rendre dans les 2 jours, quel que soit leur assigné ;
+- **Documents à valider** (chef de projet) : les documents en attente sur vos projets.
+
+Surveillez les notifications (la cloche) : jalon atteint, livrable soumis, facture de partenaire à valider, retard signalé, demande de renfort traitée.
+
+Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un rappel ; le lendemain, si la tâche n'est pas terminée, vous et l'assigné êtes prévenus, une seule fois. Rien n'est bloqué automatiquement : c'est à vous de décaler la date ou de relancer. Un projet bloqué pour impayé ne déclenche ni rappel ni alerte.
+
 ## Partie A — Chef de projet
 
 ### Créer et piloter un projet
 
 - Créez un projet depuis **Projets > Nouveau projet** : client, chef de projet et **type de projet**. Le type choisi pré-remplit les phases et jalons de la méthodologie correspondante (huit types : Site web / présence digitale, Application ou plateforme sur mesure, Conseil en transformation numérique, Architecture des systèmes d'information, Cloud & Infrastructures, Cybersécurité, Intelligence artificielle & données, Formation).
 - Un projet peut aussi naître d'une demande du pôle Commercial validée par l'administrateur, ou, pour un **projet de déploiement**, de la première vente payée d'ERA ou d'ELEIS (il est alors confié au chargé de déploiement, et rien n'y est facturé).
-- Ajustez les phases et jalons pré-remplis si besoin (renommage, ordre, pourcentage de facturation de chaque jalon facturable) depuis l'onglet **Suivi** de la fiche projet.
+- Ajustez les phases et jalons pré-remplis si besoin (renommage, ordre, pourcentage de facturation de chaque jalon facturable) depuis l'onglet **Phases** de la fiche projet (groupe **Suivi** du menu de gauche).
 - Chaque projet porte une référence unique (par exemple `NAIA-0142`), utilisée par les pôles pour le désigner.
 - Constituez l'équipe depuis l'onglet **Équipe** et affectez les tâches, y compris à des partenaires externes. Précisez leur mode de rémunération (forfait, pourcentage de jalon ou taux journalier). Un partenaire ne peut rejoindre son premier projet qu'après avoir validé une formation « Partenaires et experts ».
-- Depuis **Inviter**, invitez un partenaire ou un collaborateur sur Naia.
+- Si l'administrateur vous en a donné le droit, l'entrée **Inviter** (menu **Équipe**) vous permet d'inviter un partenaire ou un collaborateur sur Naia. Vous ne pouvez inviter que ces deux rôles ; sans ce droit, l'entrée n'apparaît pas.
 - Besoin d'un renfort ? Dans l'onglet **Équipe**, **Demander un renfort** : décrivez le profil requis (par exemple « Dev Vue senior ») et ajoutez des précisions si besoin. La demande part au pôle RH ; la personne retenue rejoint l'équipe, et vous en êtes notifié.
 - Les pôles Support et Commercial peuvent signaler un besoin de développement sur votre projet : il devient une tâche, avec un badge **Support** ou **Commercial** qui en indique l'origine, et vous êtes notifié.
 - Suivez l'avancement global avec les vues **Gantt** (par phase et jalon) ou **Kanban** (par statut de tâche).
@@ -44,7 +58,7 @@ Quand un partenaire dépose sa facture dans l'onglet **Paiements partenaires**, 
 ### Rapports, signatures et contrats des partenaires
 
 - Dans l'onglet **Rapports**, créez un rapport à partir de l'un des 12 modèles (RA-01 à RA-04, RP-01 à RP-08) : les sections sont préremplies, vous les complétez, puis vous l'envoyez en signature. Le client et edPage signent avec un code ; chaque document reçoit un numéro (RAI pour un RA, RAP pour un RP).
-- Dans l'onglet **Documents de projet**, rédigez les documents edPage-ICO à partir d'un modèle : note de cadrage, cahier des charges, spécifications techniques, proposition de contenus, maquettes, guide du développeur, plan de test et recette, dossier d'exploitation. Le brouillon n'a pas de numéro et l'**aperçu PDF** non plus. **Émettre** donne le numéro (NDC, CDC, STE, PCN, MQE, GDV, CRT, DEX) et fige le texte ; une **nouvelle version** garde le numéro (1.1, 1.2…).
+- Dans l'onglet **Documents de projet**, rédigez les documents edPage-ICO (les documents types d'edPage group pour les projets) à partir d'un modèle : note de cadrage, cahier des charges, spécifications techniques, proposition de contenus, maquettes, guide du développeur, plan de test et recette, dossier d'exploitation. Le brouillon n'a pas de numéro et l'**aperçu PDF** non plus. **Émettre** donne le numéro (NDC, CDC, STE, PCN, MQE, GDV, CRT, DEX) et fige le texte ; une **nouvelle version** garde le numéro (1.1, 1.2…).
 - Le client valide la note de cadrage, le cahier des charges, la proposition de contenus et les maquettes par signature avec un code. Les autres documents se valident dans Naia (bouton **Valider**) par vous ou l'administrateur. Les spécifications techniques et le guide du développeur sont internes par défaut : le client ne les voit pas, sauf si vous les ouvrez à l'émission.
 - Sur un plan de test émis, **Créer le rapport de recette depuis ce plan** prépare le rapport RP-02 avec les cas de test.
 - Les documents de projet sont numérotés PF (pro forma), AVT (avenant), ATT (attestation, créée à la clôture du projet) ; les nouveaux projets sont PRJ-AAAA-NNN. Les numéros déjà émis sont conservés.
@@ -69,10 +83,11 @@ Le parcours est le même quel que soit votre métier (Consultant en transformati
 ### Vos missions
 
 - Consultez les tâches qui vous sont assignées, tous projets confondus, depuis **Mes tâches** ou l'onglet **Tâches** d'un projet.
-- Mettez à jour leur avancement (à faire, en cours, terminée) et déposez vos livrables depuis leur fiche.
+- Mettez à jour leur avancement depuis **Mes tâches** : **Commencer** une tâche à faire, **Terminer** une tâche en cours, **Rouvrir** une tâche terminée. Une tâche ne peut commencer qu'après celles dont elle dépend, et pas sur un projet bloqué pour impayé.
+- Avec **Temps passé**, indiquez le total des heures passées sur la tâche depuis son début, par quarts d'heure (1,25 pour 1 h 15). Déposez vos livrables depuis la fiche de la tâche.
 - **Mes tâches** place en tête les tâches en retard, puis les classe par échéance et par priorité. L'échéance et la priorité sont fixées par le chef de projet. Vous recevez un rappel la veille de chaque échéance, et une alerte si elle est dépassée.
 - Échangez avec le chef de projet et, selon le contexte, avec le client, par la messagerie du projet.
 
-### Votre dossier et vos formations
+### Votre dossier
 
-Si vous êtes salarié d'edPage group, **Mon dossier RH** vous donne accès à votre dossier, vos congés et vos bulletins de paie (voir le [guide Ressources humaines](./ressources-humaines#partie-b-salarie)). **Ma formation** liste les formations auxquelles vous êtes inscrit.
+Si vous êtes salarié d'edPage group, **Mon dossier RH** vous donne accès à votre dossier, vos congés et vos bulletins de paie (voir le [guide Ressources humaines](./ressources-humaines#partie-b-salarie)).
