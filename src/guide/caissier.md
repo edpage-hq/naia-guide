@@ -6,9 +6,17 @@ layout: doc
 
 Tenir la Caisse : encaisser, émettre les reçus, payer, clôturer.
 
-La Caisse est le journal de trésorerie d'edPage group, en FCFA, réparti sur plusieurs caisses : espèces siège, mobile money, banque, NEXTBOXX (compte Kura) et SEDVER. Le caissier enregistre, l'administrateur valide, la Direction lit tout. La double authentification est obligatoire pour vous (voir [Sécurité du compte](./introduction#double-authentification)).
+La Caisse est le journal de trésorerie d'edPage group, en FCFA, réparti sur plusieurs caisses : espèces siège, mobile money, banque, NEXTBOXX (compte Kura) et SEDVER. Le caissier enregistre, l'administrateur valide, la Direction lit tout. La double authentification est obligatoire pour vous (voir [Sécurité du compte](./introduction#double-authentification)). Les sigles de cette page (BCA, Kura, WHMCS, SYSCOHADA…) sont expliqués dans le [glossaire](./glossaire).
 
-Votre page **Aujourd'hui** liste ce qui vous attend : dépenses et ordres de paiement à payer, virements de clients à confirmer.
+## Chaque jour
+
+**Dans Aujourd'hui** (bloc « À traiter »), trois groupes : **Dépenses à payer** (validées, que vous n'avez pas validées vous-même), **Ordres de paiement à régler** (prêts, même règle) et **Virements à confirmer** (virements déclarés par des clients).
+
+**Ce que Naia fait seule.** Un ordre de paiement sort de sa pause et devient prêt, vérifié toutes les 5 minutes ; les commissions retenues sont libérées chaque matin vers 6 h ; les rappels avant échéance et les relances après échéance partent chaque jour à 8 h. **Ce qui n'arrive que par notification** : l'alerte d'un ordre de commission libéré mais toujours impayé en fin de jour d'échéance, l'alerte de solde de licence impayé 15 jours après la date, et le rappel et l'alerte d'un revendeur payant en deux tranches.
+
+**Chaque matin.** Ouvrez Aujourd'hui : confirmez les virements après vérification du relevé, payez les dépenses et les ordres prêts, puis regardez le **Compte d'attente**. **Chaque soir** : comptez la caisse et demandez la **clôture journalière**.
+
+**Chaque mois.** Tirez l'**état de caisse** du mois (PDF et Excel) et le journal ; contrôlez les **impayés et échéances** ; vérifiez les tranches NEXTBOXX et leurs rapprochements quotidiens ; remettez à la comptabilité l'export **Comptable SYSCOHADA** (CSV ou Excel).
 
 ## Principes
 
@@ -24,7 +32,7 @@ Depuis la fiche d'une caisse, **Encaisser** un paiement : montant, mode, date, r
 - une proposition envoyée ;
 - le **droit d'entrée d'un revendeur** (objet « Droit d'entrée revendeur », puis la marque du revendeur) : il se paie en une fois et en entier, au montant du barème en vigueur pour sa formule, et coche l'étape correspondante de son agrément ;
 - l'**échéance de maintenance d'un revendeur** (objet « Maintenance du revendeur », puis l'établissement et sa date) : elle se paie en une fois et pour le **montant exact** ; l'encaissement rétablit la maintenance si elle était coupée ;
-- la **commande d'activation d'un revendeur** (objet « Commande d'activation », puis le bon `BCA-…` envoyé pour paiement) : elle se paie en une fois et **pour le montant exact** du bon ; le reçu passe la commande à « payée » et lance le délai d'activation de 5 jours ouvrés ;
+- la **commande d'activation d'un revendeur** (objet « Commande d'activation », puis le bon d'activation `BCA-…` envoyé pour paiement) : elle se paie en une fois et **pour le montant exact** du bon ; le reçu passe la commande à « payée » et lance le délai d'activation de 5 jours ouvrés ;
 - une autre recette (licence, abonnement, maintenance, hébergement, services, tranche NEXTBOXX, commande SEDVER…), avec le nom du payeur.
 
 Chaque paiement identifié reçoit son **reçu** (`REC-AAAA-XXX`), envoyé en PDF au payeur dont l'adresse est connue. Il se renvoie depuis le journal. Un reçu dont la ligne est corrigée s'imprime « annulé ».
@@ -60,7 +68,7 @@ Après la date de bascule, chaque encaissement client crée **un ordre de paieme
 - Une contestation reçue après le paiement n'a aucun effet sur les commissions.
 - Le reçu de décaissement du bénéficiaire détaille commission brute, retenue, reprises déduites et encaissement d'origine.
 - Un ordre de commission **libéré** (échéance J+3 ouvrés) et **toujours impayé** à la fin de son jour d'échéance déclenche une **alerte** pour la Caisse et la Direction, une seule fois par ordre ; elle se referme quand l'ordre est payé.
-- Un **complément** décidé après la contestation d'un membre arrive comme un nouvel ordre, à payer comme les autres ; le paiement déjà fait n'est jamais modifié.
+- Quand un **membre** conteste un paiement de commission, la **Direction** décide ; vous n'avez rien à trancher. Un **complément** décidé arrive comme un nouvel ordre, à payer comme les autres ; le paiement déjà fait n'est jamais modifié.
 
 ## Licence payée en deux tranches
 
@@ -73,7 +81,7 @@ Pour une licence ERA payée en deux tranches (60 % puis 40 %), encaissez chaque 
 
 ## Revendeur payant en deux tranches
 
-Quand la Direction a accepté les deux tranches d'un revendeur (BCA ou droit d'entrée), la Caisse attend **la première tranche** (60 %), puis **le solde** (40 %) : le montant doit être exact. Tant que la Direction n'a pas accepté, ou si elle a refusé, seul le prix complet est accepté. Le rappel à J-7 et l'alerte à J+15 arrivent chez vous (comme chez le revendeur, le responsable commercial et la Direction) ; encaisser le solde rétablit ce que l'impayé avait suspendu.
+Quand la Direction a accepté les deux tranches d'un revendeur (BCA ou droit d'entrée), la Caisse attend **la première tranche** (60 %), puis **le solde** (40 %) : le montant doit être exact. Tant que la Direction n'a pas accepté, ou si elle a refusé, seul le prix complet est accepté. Le rappel 7 jours avant l'échéance (J-7) et l'alerte 15 jours après (J+15) arrivent chez vous (comme chez le revendeur, le responsable commercial et la Direction) ; encaisser le solde rétablit ce que l'impayé avait suspendu.
 
 ## Transferts et clôture
 
@@ -89,6 +97,6 @@ NEXTBOXX et SEDVER (WHMCS) remboursent dans Kura et dans WHMCS, et Naia l'enregi
 ## Suivi
 
 - **Impayés et échéances** : tout ce qui est dû, avec les rappels envoyés. Naia envoie lui-même les rappels avant échéance et les relances après échéance, chaque jour à 8 h.
-- **États de caisse** : pour une période et une caisse (ou toutes), les soldes d'ouverture et de clôture, les entrées et sorties par nature et par mode, les recettes par produit et par client, les dépenses par type, les commissions à payer et les impayés. L'état s'exporte en PDF et en Excel, le journal en PDF, Excel et CSV, et un export SYSCOHADA est prévu pour le comptable.
-- **NEXTBOXX (Kura)** : les tranches payées dans Kura. Tant que la lecture automatique de Kura n'est pas branchée, saisissez chaque tranche à la main, avec la référence du reçu Kura.
+- **États de caisse** : pour une période et une caisse (ou toutes), les soldes d'ouverture et de clôture, les entrées et sorties par nature et par mode, les recettes par produit et par client, les dépenses par type, les commissions à payer et les impayés. L'état s'exporte en PDF et en Excel, le journal en PDF, Excel et CSV, et, dans **Rapports**, les exports **Comptable SYSCOHADA (CSV)** et **Comptable SYSCOHADA (Excel)** servent au comptable.
+- **NEXTBOXX (Kura)** : les tranches payées dans Kura, avec leur source : « Lue dans Kura » ou « Saisie manuelle ». Tant que la lecture de Kura n'est pas branchée (l'en-tête de la page le dit), saisissez chaque tranche à la main, avec la référence du reçu Kura ; une fois branchée, Naia lit Kura toutes les heures. Une tranche saisie à la main se corrige avec **Corriger** : « Remboursée dans Kura » (avec le montant remboursé) ou « Annulée dans Kura ». Une tranche lue dans Kura ne se corrige pas dans Naia : Kura la corrige lui-même.
 - **Commissions ventes** et **Factures**, **Avoirs** : en lecture.

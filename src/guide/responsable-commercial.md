@@ -6,7 +6,25 @@ layout: doc
 
 Animer le réseau de vente : pistes, codes, remises, candidatures, contrats et commissions.
 
-La double authentification est obligatoire pour vous (voir [Sécurité du compte](./introduction#double-authentification)). Votre page **Aujourd'hui** liste ce qui vous attend : pistes à attribuer, candidatures à examiner, remises à décider, fiches de commissions contestées.
+La double authentification est obligatoire pour vous (voir [Sécurité du compte](./introduction#double-authentification)). Les sigles de cette page (ERA, ELEIS, NEXTBOXX, SEDVER, BCA…) sont expliqués dans le [glossaire](./glossaire). Votre première connexion (code reçu par e-mail, conditions d'utilisation) est décrite dans l'[introduction](./introduction).
+
+## Chaque jour
+
+**Dans Aujourd'hui** (bloc « À traiter »), cinq groupes :
+
+- **Leads à attribuer** : les pistes sans commercial ;
+- **Candidatures à examiner** ;
+- **Remises à décider** (24 h pour répondre) ;
+- **Relevés de commissions contestés** : les fiches mensuelles de l'ancien régime contestées par leur bénéficiaire ; vous les tranchez ;
+- **Paiements de commissions contestés** : vous les voyez, mais **seule la Direction décide** d'une contestation de paiement.
+
+**Ce qui n'arrive que par notification** : un délai dépassé par un commercial (premier contact, proposition, relance), une demande de participation sur une piste, un conflit sur une fiche terrain de séance, la décision à prendre 15 jours avant la fin d'un essai, l'échéance de maintenance d'un établissement de revendeur résilié, et le bilan mensuel des pistes quand il est prêt.
+
+**Ce que Naia fait seule.** Toutes les heures : les délais des pistes (rappels, retours à votre vivier). Chaque jour vers 5 h : fin d'essai et préavis des contrats ; vers 7 h : devis expirés, pause des codes de partenaires d'influence sans vidéo, maintenance des revendeurs. Le 1er du mois à 6 h : le bilan mensuel des pistes.
+
+**Chaque matin.** Ouvrez Aujourd'hui : attribuez les pistes, tranchez les remises, examinez les candidatures. Regardez la liste des pistes en retard et vos notifications.
+
+**Chaque mois.** Lisez le **Bilan mensuel** et les **Vidéos des partenaires**, passez en revue les contrats dont l'essai se termine, les commissions contestées et le suivi des revendeurs résiliés.
 
 ## Pistes
 
@@ -19,11 +37,11 @@ Dans **Pistes**, vous voyez et travaillez toutes les pistes, de tous les produit
 - **Demandes de participation** : quand un membre déclare un établissement déjà suivi pour le même produit, il peut demander à participer ; vous êtes prévenu (à défaut la Direction). Sur la fiche de la piste, section **Participants**, **Accepter** ou **Refuser** (une seule fois, tracé). Le premier déclarant reste titulaire : ni le code ni les commissions ne changent.
 - **Pistes des revendeurs agréés** : elles apparaissent dans la liste avec le repère **Revendeur agréé** et la raison sociale du revendeur ; leur code n'est jamais affiché. Elles protègent l'établissement comme celles des membres (un commercial qui le déclare est refusé, sans demande de participation possible : un revendeur ne perçoit pas de commission) et se libèrent après 60 jours sans contact. Le revendeur les suit lui-même : vous ne pouvez pas les attribuer tant qu'elles lui appartiennent, seulement une fois libérées.
 
-Vous pouvez établir vous-même une proposition depuis une piste. Une piste que vous suivez n'attend aucun accord de territoire.
+Vous pouvez établir vous-même une proposition depuis une piste. Une piste que vous suivez n'attend aucun accord de territoire. L'accord de territoire d'un commercial qui vend hors de son pays est donné par la Direction seule.
 
 ### Bilan mensuel
 
-**Pistes > Bilan mensuel** donne, pour chaque mois écoulé, le bilan de chaque produit (ERA, ELEIS, NEXTBOXX, SEDVER) : le total du réseau, puis chaque membre. Il est établi tout seul le 1er du mois à 6 h et vous êtes prévenu quand il est prêt. Filtrez par mois, produit et membre ; **Exporter en Excel** reprend la vue affichée. Les pistes réattribuées et libérées y sont comptées pour le membre qui les détenait avant. Les mois d'avant la mise en service de ce bilan ne sont pas reconstitués en entier.
+**Bilan mensuel** (section Commercial du menu, à côté de **Pistes**) donne, pour chaque mois écoulé, le bilan de chaque produit (ERA, ELEIS, NEXTBOXX, SEDVER) : le total du réseau, puis chaque membre. Il est établi tout seul le 1er du mois à 6 h et vous êtes prévenu quand il est prêt. Filtrez par mois, produit et membre ; **Exporter en Excel** reprend la vue affichée. Les pistes réattribuées et libérées y sont comptées pour le membre qui les détenait avant. Les mois d'avant la mise en service de ce bilan ne sont pas reconstitués en entier.
 
 ## Séances
 
@@ -44,12 +62,12 @@ La séance ne change jamais le statut d'une piste : la démo, le devis et la sig
 
 ## Codes et vidéos
 
-- **Codes** : activez à la main le code d'un acteur dont la formation est validée, suspendez-le ou réactivez-le, chaque fois avec un motif.
+- **Codes** : un code s'active quand la formation est validée : le **quiz** réussi et, pour un commercial indépendant, la **mise en situation** validée. Vous suspendez et réactivez un code, chaque fois avec un motif. Seule la **Direction** peut lever le quiz (« Lever le quiz et activer »). Les codes commencent par `ED-` (commercial indépendant), `EDA-` (apporteur d'affaires), `EDI-` (partenaire d'influence) ou `EDR-` (revendeur).
 - **Vidéos des partenaires** : suivez, mois par mois, le nombre de vidéos et de preuves en retard de chaque partenaire d'influence. Un manque lève une alerte ; suspendre le code reste votre décision.
 
 ## Revendeurs
 
-**Réseau > Revendeurs** (menu Commercial) se lit : l'échéancier de maintenance, le volume sur 12 mois et les exclusivités figurent sur la fiche ; la liste des revendeurs agréés hors du Togo et leur fiche (marques, formules, état de l'entrée, échéancier de maintenance, volume sur 12 mois et exclusivités). Quand un revendeur détient l'exclusivité d'un pays, d'une marque et d'un pôle, la validation d'une candidature qui les vise est refusée ; l'autre pôle reste ouvert. La création, le contrat, l'agrément et les barèmes sont tenus par l'administrateur et la Direction. Le registre **Installations** (même menu) liste les établissements équipés par les revendeurs, sans leurs clés de licence. Le code `EDR-` d'un revendeur n'est jamais dans la liste des **Codes**, et une vente d'un revendeur ne donne aucune commission à un commercial, un apporteur ou un partenaire d'influence, même si l'établissement leur était rattaché.
+**Revendeurs** (section Commercial du menu) se lit : l'échéancier de maintenance, le volume sur 12 mois et les exclusivités figurent sur la fiche ; la liste des revendeurs agréés hors du Togo et leur fiche (marques, formules, état de l'entrée, échéancier de maintenance, volume sur 12 mois et exclusivités). Quand un revendeur détient l'exclusivité d'un pays, d'une marque et d'un pôle, la validation d'une candidature qui les vise est refusée ; l'autre pôle reste ouvert. La création, le contrat, l'agrément et les barèmes sont tenus par l'administrateur et la Direction. Le registre **Installations** (même menu) liste les établissements équipés par les revendeurs, sans leurs clés de licence. Le code `EDR-` d'un revendeur n'est jamais dans la liste des **Codes**, et une vente d'un revendeur ne donne aucune commission à un commercial, un apporteur ou un partenaire d'influence, même si l'établissement leur était rattaché.
 
 **Demandes de sites sous exclusivité.** Une demande d'un site avec un code d'un partenaire d'influence (EDI-), dans un pays où un revendeur a une exclusivité en marque blanche, arrive en piste non attribuée avec la liste des membres en place : ouvrez-la et **Attribuer** à l'un d'eux (seuls les membres de la liste sont proposés). Sans membre en place, la demande va au revendeur et vous ne la voyez pas. Un commercial retiré ou absent de la liste ne peut plus recevoir de piste sur ces pôles.
 
@@ -59,7 +77,7 @@ Les établissements d'un revendeur résilié sont suivis par edPage. À l'éché
 
 ## Demandes des sites des marques
 
-Une demande de devis ou de contact envoyée depuis le site d'une marque devient une piste (source « Demande du site d'une marque »), attribuée au représentant que le visiteur a choisi ; sans choix, elle reste **non attribuée** et vous l'attribuez comme les autres. Une candidature envoyée depuis un site arrive dans **Candidatures** avec le rôle demandé. Pour un revendeur, le bouton « Créer un revendeur » ouvre Réseau > Revendeurs ; la candidature passe à « Revendeur créé » avec un lien vers la fiche ; vous pouvez aussi la décliner.
+Une demande de devis ou de contact envoyée depuis le site d'une marque devient une piste (source « Demande du site d'une marque »), attribuée au représentant que le visiteur a choisi ; sans choix, elle reste **non attribuée** et vous l'attribuez comme les autres. Une candidature envoyée depuis un site arrive dans **Candidatures** avec le rôle demandé. Pour un revendeur, le bouton « Créer un revendeur » ouvre **Revendeurs** ; la candidature passe à « Revendeur créé » avec un lien vers la fiche ; vous pouvez aussi la décliner.
 
 ## Remises à valider
 
@@ -72,13 +90,17 @@ Les commerciaux demandent leurs remises dans Naia ; c'est vous qui décidez, dep
 ## Candidatures et contrats
 
 - **Candidatures** : les candidatures déposées depuis la page « Rejoindre le réseau edPage ». Acceptez-en une en confirmant ou en corrigeant le rôle et en choisissant les produits confiés et au moins un **pôle visé** (scolaire, supérieur avec ou sans Structure & admissions) : le candidat reçoit son lien de signature. Ou déclinez-la avec un motif interne ; le candidat reçoit un e-mail neutre, sans le motif.
-- **Contrats commerciaux** : démarrez le contrat d'un commercial, d'un apporteur ou d'un partenaire d'influence, ajustez ses objectifs mensuels, consultez ses bilans. 15 jours avant la fin de la période d'essai d'un commercial, vous êtes invité à décider : renouveler une fois, ou ne pas renouveler. Vous pouvez aussi mettre fin à un contrat avant son terme, avec un préavis de 15 jours ou immédiatement pour manquement grave.
+- **Contrats commerciaux** (le partage de commission 70 % / 30 % entre deux codes est décidé par la Direction seule) : démarrez le contrat d'un commercial, d'un apporteur ou d'un partenaire d'influence, ajustez ses objectifs mensuels, consultez ses bilans. 15 jours avant la fin de la période d'essai d'un commercial, vous êtes invité à décider : renouveler une fois, ou ne pas renouveler. Vous pouvez aussi mettre fin à un contrat avant son terme, avec un préavis de 15 jours ou immédiatement pour manquement grave.
 - **Passer en apporteur d'affaires** : sur la fiche du contrat d'un commercial, ce bouton le fait devenir apporteur, avec un motif. Il garde son numéro (`ED-…` devient `EDA-…`), ses clients et ses pistes ; son contrat de commercial est clos et un contrat d'apporteur démarre le même jour. Ses produits lui sont retirés : réattribuez ses pistes si besoin. Naia envoie au membre l'avenant et la convention d'apport, qu'il signe d'un seul code : le changement s'applique quand les deux sont signés, et un refus vous est signalé. Vous pouvez aussi enregistrer un changement déjà signé hors de Naia. Le sens inverse passe par une nouvelle formation et un nouveau contrat.
 - **Notifier un membre** : sur la fiche du contrat, la section **Documents** liste les documents du membre et leur état. **Notifier** prépare un brouillon (bilan de période d'essai, préavis, mise en demeure, résiliation immédiate, retrait d'un produit ou d'un pays, suspension du code d'un partenaire d'influence) à partir d'un document signé ; la Direction l'envoie. Il n'a pas d'effet automatique sur le contrat.
 
 ## Commissions ventes
 
-**Commissions ventes** montre les commissions de tous les bénéficiaires et leurs fiches mensuelles. Quand un bénéficiaire conteste sa fiche, c'est vous qui tranchez.
+**Commissions ventes** (section Commercial du menu) montre les commissions de tous les bénéficiaires. Deux régimes se suivent. La **date de bascule** est fixée par la Direction et saisie par l'administrateur : avant elle, et tant qu'elle n'est pas fixée, l'ancien régime s'applique.
+
+- **Ancien régime : fiches mensuelles.** Le bénéficiaire valide sa fiche ou la conteste sous 5 jours. Quand il la conteste (état « Contestée »), c'est vous qui tranchez (**Trancher et valider**). Les fiches déjà émises vont à leur terme après la bascule.
+- **Nouveau régime : une ligne par encaissement.** Chaque paiement du client crée une ligne de commission, payée 3 jours ouvrés plus tard. Une ligne a un état : **À payer**, **Retenue** (trois raisons : validation juridique du pays en attente, délai de rétractation NEXTBOXX, attestation de fin de projet), **Suspendue** (contestation écrite de l'établissement), **Payée**, **Contestée** ou **Annulée**. Le bénéficiaire n'a plus de fiche à valider : il reçoit un **relevé mensuel**, document sans validation.
+- **Contestation d'un paiement par un membre** : elle apparaît dans la section « Contestations de paiement » et dans votre Aujourd'hui, mais **la Direction décide** (paiement maintenu, complément ou trop-perçu).
 
 ## Formation
 

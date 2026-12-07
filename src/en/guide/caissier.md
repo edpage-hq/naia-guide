@@ -6,9 +6,17 @@ layout: doc
 
 Keep the Cash module: collect payments, issue receipts, pay, close.
 
-The Cash module is edPage group's cash journal, in FCFA, split across several cash desks: head-office cash, mobile money, bank, NEXTBOXX (Kura account) and SEDVER. The cashier records, the administrator validates, Management reads everything. Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)).
+The Cash module is edPage group's cash journal, in FCFA, split across several cash desks: head-office cash, mobile money, bank, NEXTBOXX (Kura account) and SEDVER. The cashier records, the administrator validates, Management reads everything. Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)). The acronyms on this page (BCA, Kura, WHMCS, SYSCOHADA…) are explained in the [glossary](./glossaire).
 
-Your **Today** page lists what's waiting for you: expenses and payment orders to pay, client transfers to confirm.
+## Every day
+
+**In Today** ("To process" block), three groups: **Expenses to pay** (approved, that you did not approve yourself), **Payment orders to settle** (ready, same rule) and **Bank transfers to confirm** (transfers declared by clients).
+
+**What Naia does by itself.** A payment order leaves its pause and becomes ready, checked every 5 minutes; held commissions are released every morning around 6 am; reminders before the due date and follow-ups after it go out every day at 8 am. **What only arrives by notification**: the alert for a released commission order still unpaid at the end of its due day, the alert for an unpaid licence balance 15 days after its date, and the reminder and alert of a reseller paying in two installments.
+
+**Every morning.** Open Today: confirm the transfers after checking the statement, pay the expenses and the ready orders, then look at the **Suspense account**. **Every evening**: count the cash and request the **daily closing**.
+
+**Every month.** Run the month's **cash statement** (PDF and Excel) and the journal; check **Unpaid and due**; check the NEXTBOXX instalments and their daily reconciliations; hand the **SYSCOHADA accounting** export (CSV or Excel) to the accountant.
 
 ## Principles
 
@@ -24,7 +32,7 @@ From a cash desk's page, **Collect** a payment: amount, method, date, reference 
 - a sent proposal;
 - a **reseller's entry fee** (purpose "Reseller entry fee", then the reseller's brand): it is paid in one payment, in full, at the amount of the price list in force for its formula, and ticks the matching step of its approval;
 - a **reseller's maintenance due** (purpose "Reseller maintenance", then the institution and its date): it is paid in one payment and for the **exact amount**; the payment restores the maintenance if it was cut off;
-- a **reseller's activation order** (purpose "Activation order", then the `BCA-…` form sent for payment): it is paid in one payment and for the **exact amount** of the form; the receipt turns the order to "paid" and starts the 5-working-day activation delay;
+- a **reseller's activation order** (purpose "Activation order", then the `BCA-…` activation order form sent for payment): it is paid in one payment and for the **exact amount** of the form; the receipt turns the order to "paid" and starts the 5-working-day activation delay;
 - another income (licence, subscription, maintenance, hosting, services, NEXTBOXX instalment, SEDVER order…), with the payer's name.
 
 Each identified payment gets its **receipt** (`REC-AAAA-XXX`), sent as a PDF to the payer whose address is known. It can be resent from the journal. A receipt whose line is corrected prints as "cancelled".
@@ -60,7 +68,7 @@ After the switchover date, each client payment creates **one payment order per c
 - A dispute received after payment has no effect on commissions.
 - The beneficiary's disbursement receipt details the gross commission, withholding, take-backs deducted and the original payment.
 - A **released** commission order (due on working day 3) that is **still unpaid** at the end of its due day raises an **alert** for the Cashier and the Direction, once per order; it closes when the order is paid.
-- A **complement** decided after a member's contest arrives as a new order, to be paid like the others; the payment already made is never changed.
+- When a **member** contests a commission payment, **Management** decides; you have nothing to rule on. A **complement** that is decided arrives as a new order, to be paid like the others; the payment already made is never changed.
 
 ## Licence paid in two installments
 
@@ -73,7 +81,7 @@ For an ERA licence paid in two installments (60% then 40%), collect each install
 
 ## Reseller paying in two installments
 
-When the Direction has accepted the two installments of a reseller (BCA or entry fee), the Cash desk expects **the first installment** (60%), then **the balance** (40%): the amount must be exact. As long as the Direction has not accepted, or if it refused, only the full price is accepted. The J-7 reminder and the J+15 alert reach you (as well as the reseller, the sales manager and the Direction); collecting the balance restores what the non-payment had suspended.
+When the Direction has accepted the two installments of a reseller (BCA or entry fee), the Cash desk expects **the first installment** (60%), then **the balance** (40%): the amount must be exact. As long as the Direction has not accepted, or if it refused, only the full price is accepted. The reminder 7 days before the due date (J-7) and the alert 15 days after it (J+15) reach you (as well as the reseller, the sales manager and the Direction); collecting the balance restores what the non-payment had suspended.
 
 ## Transfers and closing
 
@@ -89,6 +97,6 @@ NEXTBOXX and SEDVER (WHMCS) refund in Kura and in WHMCS, and Naia records it.
 ## Follow-up
 
 - **Unpaid and due**: everything owed, with the reminders sent. Naia sends reminders before the due date and follow-ups after it on its own, every day at 8 am.
-- **Cash statements**: for a period and a desk (or all), opening and closing balances, inflows and outflows by nature and by method, income by product and by client, expenses by type, commissions to pay and unpaid items. The statement exports to PDF and Excel, the journal to PDF, Excel and CSV, and a SYSCOHADA export is provided for the accountant.
-- **NEXTBOXX (Kura)**: the instalments paid in Kura. Until the automatic reading of Kura is connected, enter each instalment by hand, with the Kura receipt reference.
+- **Cash statements**: for a period and a desk (or all), opening and closing balances, inflows and outflows by nature and by method, income by product and by client, expenses by type, commissions to pay and unpaid items. The statement exports to PDF and Excel, the journal to PDF, Excel and CSV, and, in **Reports**, the **SYSCOHADA accounting (CSV)** and **SYSCOHADA accounting (Excel)** exports are for the accountant.
+- **NEXTBOXX (Kura)**: the instalments paid in Kura, with their source: "Read in Kura" or "Manual entry". Until the reading of Kura is connected (the page header says so), enter each instalment by hand, with the Kura receipt reference; once connected, Naia reads Kura every hour. An instalment entered by hand is corrected with **Correct**: "Refunded in Kura" (with the refunded amount) or "Cancelled in Kura". An instalment read from Kura is not corrected in Naia: Kura corrects it itself.
 - **Sales commissions**, **Invoices** and **Credit notes**: read-only.

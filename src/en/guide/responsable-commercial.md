@@ -6,7 +6,25 @@ layout: doc
 
 Run the sales network: leads, codes, discounts, applications, contracts and commissions.
 
-Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)). Your **Today** page lists what's waiting for you: leads to assign, applications to review, discounts to decide, contested commission sheets.
+Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)). The acronyms on this page (ERA, ELEIS, NEXTBOXX, SEDVER, BCA…) are explained in the [glossary](./glossaire). Your first sign-in (code received by e-mail, terms of use) is described in the [introduction](./introduction).
+
+## Every day
+
+**In Today** ("To process" block), five groups:
+
+- **Leads to assign**: leads with no sales agent;
+- **Applications to review**;
+- **Discounts to decide** (24 h to answer);
+- **Contested commission statements**: the old-regime monthly sheets contested by their beneficiary; you settle them;
+- **Contested commission payments**: you see them, but **only Management decides** on a payment contest.
+
+**What only arrives by notification**: a deadline missed by a sales agent (first contact, proposal, follow-up), a participation request on a lead, a conflict on a session field sheet, the decision to take 15 days before a trial ends, the maintenance due date of a terminated reseller's establishment, and the monthly lead report when it is ready.
+
+**What Naia does by itself.** Every hour: lead deadlines (reminders, returns to your pool). Every day around 5 am: trial ends and notices of contracts; around 7 am: expired quotes, pause of influence-partner codes without videos, reseller maintenance. On the 1st of the month at 6 am: the monthly lead report.
+
+**Every morning.** Open Today: assign the leads, rule on the discounts, review the applications. Look at the list of late leads and your notifications.
+
+**Every month.** Read the **Monthly report** and the **Partner videos**, review the contracts whose trial is ending, the contested commissions and the follow-up of terminated resellers.
 
 ## Leads
 
@@ -20,11 +38,11 @@ In **Leads**, you see and work all leads, for every product.
 - **Leads of approved resellers**: they appear in the list with the **Approved reseller** marker and the reseller's company name; their code is never shown. They protect the institution like members' leads (a contractor who declares it is refused, with no request to take part possible: a reseller earns no commission) and are released after 60 days without contact. The reseller follows them itself: you cannot assign them while they belong to it, only once released.
 - **Deadlines**: you're alerted of each deadline passed by a sales agent (first contact, proposal, follow-up). The list can be filtered on overdue leads.
 
-You can draw up a proposal yourself from a lead. A lead you follow needs no territory approval.
+You can draw up a proposal yourself from a lead. A lead you follow needs no territory approval. The territory approval of a sales agent selling outside their country is given by Management alone.
 
 ### Monthly report
 
-**Leads > Monthly report** gives, for each month gone by, the report of each product (ERA, ELEIS, NEXTBOXX, SEDVER): the network's total, then each member. It is drawn up on its own on the 1st of the month at 6 a.m. and you are told when it is ready. Filter by month, product and member; **Export to Excel** takes the view on screen. Reassigned and released leads are counted for the member who held them before. The months before this report went live are not fully rebuilt.
+**Monthly report** (Commercial section of the menu, next to **Leads**) gives, for each month gone by, the report of each product (ERA, ELEIS, NEXTBOXX, SEDVER): the network's total, then each member. It is drawn up on its own on the 1st of the month at 6 a.m. and you are told when it is ready. Filter by month, product and member; **Export to Excel** takes the view on screen. Reassigned and released leads are counted for the member who held them before. The months before this report went live are not fully rebuilt.
 
 ## Sessions
 
@@ -45,12 +63,12 @@ A session never changes a lead's status: the demo, the quote and the signature f
 
 ## Codes and videos
 
-- **Codes**: manually activate the code of an actor whose training is validated, suspend or reactivate it, each time with a reason.
+- **Codes**: a code is activated once the training is validated: the **quiz** passed and, for an independent sales agent, the **role-play** validated. You suspend and reactivate a code, each time with a reason. Only **Management** can waive the quiz ("Waive the quiz and activate"). Codes start with `ED-` (independent sales agent), `EDA-` (referrer), `EDI-` (influence partner) or `EDR-` (reseller).
 - **Partner videos**: follow, month by month, each influence partner's number of videos and late proofs. A shortfall raises an alert; suspending the code remains your decision.
 
 ## Resellers
 
-**Network > Resellers** (Sales menu) is read-only for you: the list of approved resellers outside Togo and their file (brands, formulas, where the entry stands, maintenance schedule, volume over 12 months and exclusivities). When a reseller holds an exclusivity for a country, brand and pole, validating an application aimed at them is refused; the other pole stays open. Creating them, the contract, the approval and the price lists are kept by the administrator and the Direction. The **Installations** register (same menu) lists the institutions equipped by the resellers, without their licence keys. A reseller's `EDR-` code is never in the **Codes** list, and a reseller's sale earns no commission for a sales agent, a referrer or an influence partner, even if the school was attached to them.
+**Resellers** (Commercial section of the menu) is read-only for you: the list of approved resellers outside Togo and their file (brands, formulas, where the entry stands, maintenance schedule, volume over 12 months and exclusivities). When a reseller holds an exclusivity for a country, brand and pole, validating an application aimed at them is refused; the other pole stays open. Creating them, the contract, the approval and the price lists are kept by the administrator and the Direction. The **Installations** register (same menu) lists the institutions equipped by the resellers, without their licence keys. A reseller's `EDR-` code is never in the **Codes** list, and a reseller's sale earns no commission for a sales agent, a referrer or an influence partner, even if the school was attached to them.
 
 **Website requests under an exclusivity.** A website request carrying an influence partner code (EDI-), in a country where a reseller holds a white label exclusivity, arrives as an unassigned lead with the list of members in place: open it and **Assign** it to one of them (only the members on the list are offered). With no member left the request goes to the reseller and you do not see it. A removed commercial, or one who is not on the list, can no longer be given a lead on these poles.
 
@@ -60,7 +78,7 @@ The establishments of a terminated reseller are followed by edPage. When their m
 
 ## Requests from the brands' websites
 
-A quotation or contact request sent from a brand's website becomes a lead (source "Brand website request"), attributed to the representative the visitor chose; with no choice it stays **unassigned** and you assign it like the others. An application sent from a website arrives in **Applications** with the role asked for. For a reseller, "Create a reseller" opens Network > Resellers; the application moves to "Reseller created" with a link to the file; you can also decline it.
+A quotation or contact request sent from a brand's website becomes a lead (source "Brand website request"), attributed to the representative the visitor chose; with no choice it stays **unassigned** and you assign it like the others. An application sent from a website arrives in **Applications** with the role asked for. For a reseller, "Create a reseller" opens **Resellers**; the application moves to "Reseller created" with a link to the file; you can also decline it.
 
 ## Discounts to decide
 
@@ -73,12 +91,16 @@ Sales agents request their discounts in Naia; you decide, from **Discounts to de
 ## Applications and contracts
 
 - **Applications**: the applications submitted from the "Join the edPage network" page. Accept one by confirming or correcting the role and choosing the entrusted products and at least one **target pole** (school, higher education with or without Structure & admissions): the applicant receives their signing link. Or decline it with an internal reason; the applicant receives a neutral e-mail, without the reason.
-- **Commercial contracts**: start the contract of a sales agent, referrer or influence partner, adjust their monthly objectives, read their reviews. 15 days before the end of a sales agent's trial period, you're asked to decide: renew once, or don't renew. You can also end a contract early, with 15 days' notice or immediately for serious misconduct.
+- **Commercial contracts** (the 70% / 30% commission split between two codes is decided by Management alone): start the contract of a sales agent, referrer or influence partner, adjust their monthly objectives, read their reviews. 15 days before the end of a sales agent's trial period, you're asked to decide: renew once, or don't renew. You can also end a contract early, with 15 days' notice or immediately for serious misconduct.
 - **Make a referrer**: on a sales agent's contract page, this button makes them a referrer, with a reason. They keep their number (`ED-…` becomes `EDA-…`), their clients and their leads; their sales agent contract is closed and a referrer contract starts the same day. Their products are withdrawn: reassign their leads if needed. Naia sends the member the amendment and the referral agreement, which they sign with a single code: the change applies once both are signed, and a refusal is reported to you. You can also record a change already signed outside Naia. The other way round takes a new training and a new contract.
 
 ## Sales commissions
 
-**Sales commissions** shows all beneficiaries' commissions and their monthly sheets. When a beneficiary contests their sheet, you settle it.
+**Sales commissions** (Commercial section of the menu) shows all beneficiaries' commissions. Two regimes follow one another. The **switchover date** is set by Management and entered by the administrator: before it, and while it is not set, the old regime applies.
+
+- **Old regime: monthly sheets.** The beneficiary validates the sheet or contests it within 5 days. When they contest it ("Contested"), you settle it (**Settle and validate**). Sheets already issued run their course after the switchover.
+- **New regime: one line per payment.** Each client payment creates a commission line, paid 3 working days later. A line has a status: **To pay**, **Held** (three reasons: country legal validation pending, NEXTBOXX withdrawal period, project completion certificate), **Suspended** (written dispute from the institution), **Paid**, **Contested** or **Cancelled**. The beneficiary no longer has a sheet to validate: they receive a **monthly statement**, a document with no validation.
+- **A member contesting a payment**: it shows in the "Payment contests" section and in your Today, but **Management decides** (payment stands, complement or overpayment).
 
 ## Training
 

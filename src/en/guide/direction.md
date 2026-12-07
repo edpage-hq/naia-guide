@@ -10,7 +10,37 @@ Decide what is yours to decide and follow all activity.
 
 You read everything that happens on Naia: projects, sales, Cash, support, human resources and payroll. You act on the decisions that are yours, gathered in **To decide**. Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)).
 
-Managing accounts, roles and back-office settings stays with the administrator.
+Managing accounts, roles and the back-office **Settings** stays with the administrator: you do not open that screen. When one of your decisions is set in Settings, you take the decision and **ask the administrator** to apply it (see [Settings you decide](#settings-you-decide)).
+
+The codes and abbreviations on this page (BCA, RV-02, N2, ERA…) are explained in the [glossary](./glossaire). Your first sign-in (code received by e-mail, terms of use) is described in the [introduction](./introduction).
+
+## Every day
+
+Naia tells you what needs you in three ways: the **To decide** list, notifications, and what Naia does on its own every night and every morning.
+
+**On Today.** The "To do" block shows the "Direction decisions": the five oldest, with the total. **View all** opens **To decide** (see below). If you have appointed a delegate, they only see the scope you gave them. Further down you find your own tasks in progress.
+
+**What only arrives as a notification** (in the app and by e-mail, never in To decide). Open your notifications every morning:
+
+- the SEDVER renewal invoice **ready to validate**, then its reminders if it is still not validated;
+- a reseller's requests to **pay in two installments**, to accept or refuse on its page;
+- a member in place under an exclusivity with **no sale or lead for 12 months**, to remove from the list or not;
+- a **white label** reseller **under the minimum** on its anniversary date;
+- the **list of establishments** of a terminated reseller, when it does not arrive by the deadline;
+- licence alerts: key not verified, duplicate key, unpaid balance;
+- a paid activation that is **late**, and a payment contest left **without a decision** past its delay;
+- the **monthly lead report**, if there is no sales manager.
+
+**What Naia does on its own.** These runs create the work you then find:
+
+- **every hour**: lead delays, Kura reading; **every 15 minutes**: support delays and resellers' P1 tickets;
+- **every day around 5:00–6:00**: end of trial and notice of the sales contracts, commission sheets (old regime), release of held commissions;
+- **every day from 7:00 to 8:00**: expired quotes, late activations, resellers' maintenance and volume, exclusivities, terminated resellers, SEDVER renewals, reminders of unpaid items, task due dates, licence verification, balances of licences paid in two installments;
+- **on the 1st of the month at 6:00**: the monthly lead report and the monthly commission statements.
+
+**Every morning.** Open Today, then **To decide** (oldest first), then your notifications. Look at the projects at risk. If you are away, set up a [delegation](#delegation).
+
+**Every month.** Read **Indicators** and the **monthly report**, the commissions **Overview** (lines to pay, suspended, contested), the payroll batch to validate, **Brands** and, every quarter, the resellers' support indicators. Also review the SEDVER renewals of the next three months.
 
 ## To decide
 
@@ -47,27 +77,38 @@ Your **Today** page also shows projects at risk: those for which the Billing pol
 
 ## Monthly lead report
 
-**Leads > Monthly report** (also open to the administrator and the sales manager) shows the report of the month gone by, product by product and member by member, drawn up on its own on the 1st of the month. You read it and export it to Excel; you enter nothing. Without a sales manager, you are the one told when it is ready.
+**Monthly report** (Sales section of the menu, next to **Leads**; also open to the administrator and the sales manager) shows the report of the month gone by, product by product and member by member, drawn up on its own on the 1st of the month. You read it and export it to Excel; you enter nothing. Without a sales manager, you are the one told when it is ready.
 
 ## Decisions reserved for you
 
 - **Codes**: change the code locked on a client, or link a code to a client who has none within 7 days of their sign-up. Always with a reason.
 - **Partner code discount**: grant it as an exception or refuse it (fraud found), from the lead's page.
-- **Contractor objectives**: **Administration > Contractor objectives** sets the objectives copied to each new independent contractor contract (one per product, month and indicator), like the administrator; contracts already opened keep theirs. The trial length is set in Settings > Commercial.
+- **Contractor objectives**: **Administration > Contractor objectives** sets the objectives copied to each new independent contractor contract (one per product, month and indicator), like the administrator; contracts already opened keep theirs. The trial length ("Contractor trial length") is decided by you and applied by the administrator.
 - **Territory**: give the written approval that lets an independent sales agent send a proposal to a client outside their country of practice.
 - **Country of practice**: change a network member's country, from their commercial contract page. A country other than Togo needs the "outside Togo" document: Naia sends it to the member to sign and the country changes once it is signed, or you record a document signed outside Naia (title, signing date, signatory). You also accept applications from outside Togo, choosing the country. The member receives a new code in that country and keeps their clients; their former number is never given again.
 - **Legal validation of a country**: from **Countries**, record the validation (date, counsel's reference, mandatory attachment). Until it is recorded, the commission sheets of that country are blocked; they restart with a new 5-working-day delay as soon as it is recorded.
 - **Tracking by country**: from **Countries**, the "Tracking by country" link shows members, leads, sales and commissions, for all countries or one, over a month or since the start. The totals are the sum of the rows.
-- **Per-payment commissions**: in **Settings**, the setting "Per-payment commissions: switchover date" (empty by default = today's monthly sheets) sets the **switchover date**. From that date each payment collected creates a commission line and its payment order (due within 3 working days, Mobile Money or bank transfer). Lines before the date stay on sheets. _Held_ lines (country not validated, NEXTBOXX due date) are released automatically; a client's written dispute suspends unpaid lines until lifted. You can record and lift disputes like the Cashier.
-- **Payment contests**: a member can contest a commission payment from its receipt within 5 working days (setting "Window to contest a commission payment"). They show in **To decide** (disputes) and in the "Payment contests" section of **Commissions**: **Decide** (reason required) within 10 working days (setting "Window to decide a contest"), otherwise you are alerted. Decisions: payment stands, **complement** (new line and order) or **overpayment** (take-back deducted from the next order). The paid line is never changed.
-- **Monthly statements**: on the 1st of the month each beneficiary of the new regime gets a statement (a document, no validation). The **Overview** counts lines to pay, suspended and contested, and the remaining old-regime sheets.
+- **Per-payment commissions**: you decide the **switchover date**; the administrator enters it in Settings ("Per-payment commissions: switchover date", empty until the date is set). From that date each payment collected creates a commission line and its payment order (due within 3 working days, Mobile Money or bank transfer), and the beneficiary no longer has a monthly sheet to validate or contest for these lines: they receive a statement. Lines before the date stay on the **monthly sheets of the old regime** until settled; no new sheet covers later lines. _Held_ lines (country not validated, NEXTBOXX due date) are released automatically; a client's written dispute suspends unpaid lines until lifted. You can record and lift disputes like the Cashier.
+- **Payment contests** (only you decide; the cashier records them, the sales manager sees them in their Today but does not rule on them): a member can contest a commission payment from its receipt within 5 working days ("Window to contest a commission payment"). They show in **To decide** (disputes) and in the "Payment contests" section of **Commissions**: **Decide** (reason required) within 10 working days ("Window to decide a contest"), otherwise you are alerted. Decisions: payment stands, **complement** (new line and order) or **overpayment** (take-back deducted from the next order). The paid line is never changed.
+- **Monthly statements**: on the 1st of the month each beneficiary of the new regime (payment on collection) gets a statement: a document with no validation. The **Overview** counts lines to pay, suspended and contested, and the old-regime sheets still to be settled.
 - **Quiz waiver**: a code is activated only after a passed quiz (and, for a sales agent, the role-play validated). Only Management can waive this: from **Codes** (**Waive the quiz and activate** button) or from the application (reason field next to **Validate the training and activate**). The reason is mandatory and goes in the audit log.
 - **70/30 commission split**: on a lead's page, record the decision (two active codes, reference, date). It applies to later sales by proposal, not to NEXTBOXX.
 - **Contractual notices**: the sales manager prepares the draft; you send it from the member's page. It is counter-signed in your name and the member receives it with its PDF.
-- **Price grid**: promotional periods and the partner code discount rate.
-- **Expense validation thresholds**, by type, from **Expenses**.
+- **Price grid**: promotional periods and the partner code discount rate, which you set yourself in **Price grid**.
+- **Expense validation thresholds**, by type, which you set yourself from **Expenses** (the administrator does not see them).
 - **Refunds**: approve or refuse them.
-- **SEDVER direct clients**: create them, with a reason.
+- **SEDVER direct clients**: create them, with a reason (SEDVER: website hosting; see the [glossary](./glossaire)).
+
+## Settings you decide
+
+The **Settings** screen is reserved to the administrator. For the settings below, you decide, then **you ask the administrator** to enter them: they set the value, the effective date (never in the past) and a reason, and the history keeps the old value (see [Back-office settings](./administrateur#back-office-settings)).
+
+- **Commission switchover date**: "Per-payment commissions: switchover date" (Commissions tab). Empty until you have chosen the date.
+- **Payment in two installments** (Payments tab): the "Payment in two installments" setting stays **off** until the ERA team has confirmed that ERA reads the key's expiry date. The other settings of the group (first installment, balance delay, reminder, grace days) are set the same way.
+- **Daily licence verification** (Licences tab): "Daily verification enforced" stays on **No** until ERA has put the daily call into service; no alert goes out before. The alert and read-only delays are set in the same tab.
+- **Other network delays and rates**: contractor trial length, quiz threshold and delays, commission rates, contest windows, reseller delays, lead protection. All are listed, with their default value, in the [back-office settings](./administrateur#back-office-settings).
+
+**What you set yourself, without the administrator** (these settings do not appear in Settings): the expense validation thresholds (**Expenses**), the partner code discount rate (**Price grid**), the payment details printed on the SEDVER renewal invoice and the account in charge of the "Hébergement SEDVER" projects (**SEDVER messages**).
 
 ## Blocking for non-payment
 
@@ -79,15 +120,15 @@ When the Billing pole reports an **overdue** payment on a billable milestone, yo
 
 ## Payment in two installments
 
-- **Opening the option**: the setting "Payments > Payment in two installments" (`payments.two_installments_enabled`) is **off by default**. Turn it on only once the ERA team has confirmed that ERA reads the key's expiry date. The other settings of the group: 60% at the first installment, balance between 3 and 6 months, reminder 7 days before, 15 days of grace.
+- **Opening the option**: the setting "Payment in two installments" (Payments tab) is **off by default**. You decide to turn it on, but only once the ERA team has confirmed that ERA reads the key's expiry date; **then ask the administrator** to turn it on. The other settings of the group: 60% at the first installment, balance between 3 and 6 months, reminder 7 days before, 15 days of grace.
 - **Scope**: ERA schools only. ELEIS is not covered for now.
 - **Reminder and non-payment**: every day, Naia reminds the client and the attached member of the balance 7 days before its date, once. At 15 days late, the provisional key expires, the installation goes read only, a "support and activations suspended" block is set and the cash desk and you receive an alert. Paying the balance restores everything: final key, back in service, block lifted.
 - **Where to look**: "Establishment sheet > Licence" (mode, balance, provisional or final key, expiry) and the proposals' schedule ("Échéancier", "Solde impayé" badge).
 
 ## Resellers paying in two installments
 
-- **Decide**: on the reseller's file, each request (BCA or entry fee) is accepted or refused with a reason. A red note flags a reseller who already paid a due late: refusal is suggested, you decide. Without acceptance, the full price is due. The same setting as for institutions must be on.
-- **Reminder and non-payment**: one reminder at J-7 to the reseller, the Cash desk, the sales manager and you. At J+15 without the balance: BCA, provisional key expired, installation read only and reseller suspended (portal, new orders, demos, N2 support); entry fee, approval of the brand suspended. The reseller stays the debtor.
+- **Decide**: on the reseller's file, each request (activation order form, or **BCA**, or entry fee) is accepted or refused with a reason. You are told by notification. A red note flags a reseller who already paid a due late: refusal is suggested, you decide. Without acceptance, the full price is due. The same setting as for institutions must be on (ask the administrator).
+- **Reminder and non-payment**: one reminder 7 days before the due date (D-7) to the reseller, the Cash desk, the sales manager and you. At 15 days after the due date (D+15) without the balance: for a BCA, provisional key expired, installation read only and reseller suspended (portal, new orders, demos, N2 support); for an entry fee, approval of the brand suspended. The reseller stays the debtor.
 - **Recovery**: payment of the balance restores exactly what it had suspended, with a log. It never lifts a suspension you decided.
 - **Suspend by hand**: on the reseller's file, "Suspend the reseller" (reason required) and "Lift the suspension". Only you lift it.
 
@@ -155,21 +196,15 @@ The requests sent from the websites arrive in the leads (source "Brand website r
 
 ## SEDVER hostings
 
-**Platforms > SEDVER** (administrator and Direction) lists the hostings of SEDVER's clients, by renewal date: client, domain, renewal date, yearly amount, **source and date of reception** (WHMCS, reprise or entry by hand) and state (active, suspended, ended). Filter by state or source, or search a domain or a client.
-
-- **A hosting's card**: domain, server, SSL certificate, backups, physical infrastructure, last invoice, and where the information comes from. The history below keeps the receptions and corrections, with the value before and after.
-- **Correct** a received value: the correction is written to the log (who, when, before, after). The source and the date of reception stay those of the last message received.
-- **Enter a hosting**: for a hosting SEDVER did not send (source "Entered by hand"). A client cannot have the same domain twice; a line can carry several domains, as the client is invoiced.
-- The **client's record** (Administration > Organizations) lists its hostings and their renewal date. A client with hostings cannot be deleted.
-- New hostings do not arrive on their own yet: WHMCS sends no domain or renewal date, a flow on SEDVER's side is needed (see the API). Until then, enter them by hand. The renewal cycle starts from the renewal date: see **SEDVER renewals** below.
+The **administrator** keeps the list of SEDVER clients' hostings (**Platforms > SEDVER**): viewing, correcting and entering by hand. You read it like them. The detail (a hosting's card, correction, entry) is in [the administrator's guide](./administrateur#sedver-hostings). What follows, which is yours, is the renewal cycle.
 
 ## SEDVER renewals
 
-**Platforms > SEDVER > Renewals** lists the renewals by renewal date, with the message steps done and to come. Three months before a hosting's renewal date, Naia alerts you and **prepares the renewal invoice** (a draft without a number, on the client's "Hébergement SEDVER" project); you get "invoice ready to validate".
+**Platforms > SEDVER > Renewals** (only you validate; the administrator reads) lists the renewals by renewal date, with the message steps done and to come. SEDVER is edPage's website hosting activity. Three months before a hosting's renewal date, Naia alerts you (notification) and **prepares the renewal invoice** (a draft without a number, on the client's "Hébergement SEDVER" project); you get "invoice ready to validate".
 
 - **Validate and send** (you alone, not the administrator): review the PDF, then validate. The invoice gets its number and goes to the client with its PDF. **No invoice goes out without your validation.**
 - Then, while it is unpaid: reminders at one month, two weeks (e-mail and WhatsApp), three days and on the renewal date, when the hosting moves to "Cut off" and the administrator is told to cut it off by hand in SEDVER. A payment stops the reminders and moves the renewal date a year on. WhatsApp is not connected yet: the attempt is noted "not sent" and the e-mail goes.
-- **SEDVER messages**: you edit the texts (subject and body, with variables such as `{domaine}` or `{date_renouvellement}`) and the **account in charge of the "Hébergement SEDVER" projects**, to set before the first preparation.
+- **SEDVER messages** (Platforms section): you edit the texts (subject and body, with variables such as `{domaine}` or `{date_renouvellement}`) and the **account in charge of the "Hébergement SEDVER" projects**, to set before the first preparation.
 - **Invoice not validated**: if it is still not validated one month, two weeks and three days before the renewal date, you get an alert (one per date). Until it is validated, nothing goes to the client.
 - **Payment details**: on the Messages screen, enter the details (bank, IBAN, Mobile Money): they are printed on the renewal invoice, under "Payment terms". Empty, nothing is printed.
 - The **neutral** texts (white label reseller) are marked "Written by Naia, to be reviewed by the Direction" until you have saved them.
@@ -187,11 +222,11 @@ The requests sent from the websites arrive in the leads (source "Brand website r
 
 ## Kura and Sève
 
-**Platforms > Kura and Sève** (administrator and Management) shows what Kura sends Naia about NEXTBOXX. Sève, which runs the learning, sends nothing: only Kura is read.
+**Platforms > Kura and Sève** (administrator and Management, read only) shows what Kura sends Naia about NEXTBOXX. Kura is NEXTBOXX's platform, which collects the learners' installments. Sève, which runs the learning, sends nothing: only Kura is read.
 
 - **Installments received**: learner, rank, amount, payment date, state (paid, refunded, cancelled), **source** ("Read from Kura" or the cashier's "Manual entry") and the **date Naia received it**. Filter by source or state.
 - **Decisions received**: admission, refusal, **withdrawal**, cancellation, refund, most recent first, with the decision date when Kura gives it and the date of reception.
-- A withdrawal is recorded and shown here. Naia then **takes the commission back** on the installments already collected: a reversal line is deducted from the next commission sheet, without changing the sheets already issued. The withdrawal period (15 days after admission by default) is set in **Administration > Settings**; the first installment's commission stays "pending" until it ends.
+- A withdrawal is recorded and shown here. Naia then **takes the commission back** on the installments already collected: a reversal line is deducted from the next commission sheet, without changing the sheets already issued. The withdrawal period (15 days after admission by default, "NEXTBOXX withdrawal period" setting, Commissions tab) is set by the administrator in **Administration > Settings**; the first installment's commission stays "pending" until it ends.
 
 ## CREOPSE option and physical infrastructure
 
@@ -200,44 +235,13 @@ The requests sent from the websites arrive in the leads (source "Brand website r
 
 ## Import clients
 
-**Management > Import clients** brings in what predates Naia, in five steps: the **clients**, then the **projects**, the **invoices**, the **SEDVER renewals** and the **documents**, each from its own CSV file (semicolon, UTF-8, 2 MB at most). A step stays closed until the previous one has been imported (the renewals only need the clients).
-
-- **Simulate** runs the same processing as **Import**, then undoes it: the report says, row by row, what would be created, updated, left unchanged, skipped (with the reason) or refused (with the reason). Tick "Errors only" to see just the rows to fix, and **Download the report (CSV)** to keep it.
-- A file can be run again: nothing is created twice. A faulty row does not stop the others. A file missing a column is refused as a whole.
-- **Clients**: names are kept as they are. The deleted client (Renafat) is never created. To leave another client out, write its name in "Clients to leave out" (one per line); run a simulation first to see every row.
-- **Projects**: choose the **project manager** (an active account allowed to manage projects) who will be entered on all the reprised projects. They keep their number (`PRJ-2026-001`…), are **completed**, with no phase or milestone; the project list has an **Origin** filter (Naia, reprised). A reprised project shows a "Reprised project (before Naia)" banner and the list of its invoices from before Naia.
-- **Invoices**: kept as they are (`FAC-2026-001`… and `ANT-YYYY-NNN`), never modified, with no reminder or commission. Only `FAC-2026-007` is known to be paid.
-- **SEDVER renewals** (fourth step, after the clients): one hosting per row of `04_renouvellements_sedver.csv` (client, domain, amount, renewal one year after the invoice), with the source "Reprise (import)". The five alert dates of the file are only **checked**: a "Date gap" is reported, the row is imported anyway and nothing of the gap is stored. A hosting already there is never changed (a correction by hand is not overwritten); an unknown client is an error on its row.
-- **Documents** (fifth step, after the projects): the documents of the archive, from `05_documents.csv`, an optional `06_documents_emis.csv` and the **archive folder on the server** (a path: the folder is placed on the server, outside the public folder, before the import; the form does not upload it). Each « Retenu » row is filed on its project as an **internal** document: nothing is shared with the client. « Écarté » rows are reported with their reason, a missing file is a row error. Issued documents get their number (`CDC-2026-003`…) and the level « Client », but are left for the Direction to **share**. Running it again creates nothing twice (same content, same project). The import is recorded under your name: it is the Direction's validation.
-- A reprised client's record shows what is left "To complete", its relation and its domains.
-
-The counters restart after the last number imported: the next project will be `PRJ-2026-018`, the next invoice `FAC-2026-008`.
-
-The edPage-ICO documents issued in Naia (specifications, scoping note…) also appear among the **project documents**, with their number and model (an « edPage-ICO » mention), with no second file: the client already received them at the emission. A file filed under the number of such a document joins it instead of creating a second one.
+**Management > Import clients** brings in what predates Naia, in five steps: clients, projects, invoices, SEDVER renewals and documents, each from a CSV file. The administrator and you can run it; the import is recorded under the name of whoever launches it, and for documents it is the Direction's validation. The full instructions (simulation, report, rules of each step) are in [the administrator's guide](./administrateur#import-clients).
 
 ## Deposit, classify and share a document
 
-Menu **Documents**: **Deposit**, then **To classify**. The principle: _Naia proposes, a person validates, then Naia files._ Nothing is filed without validation, and the original file is never changed.
+**Documents** menu: **Deposit**, then **To classify**. Naia proposes, a person validates, then Naia files. The step-by-step (deposit, proposal, correction, validation, confidentiality levels, warnings, documents before 2026, **Off-Naia**) is in [the administrator's guide](./administrateur#deposit-and-classify-a-document).
 
-1. **Deposit.** Drop a file or a batch (up to 50, 25 MB each; PDF, Word, Excel, PowerPoint, OpenDocument, PNG, JPG). A file already received (same content) is refused as a duplicate, with a link to the existing one.
-2. **Read the proposal.** In **To classify**, open the document: the preview (PDF, images), what Naia read in it (model reference, project number, issue number, version, date) and its proposal: series, issue number, client, project, folder, confidentiality. The proposed number is the next free one; it is only taken at the validation.
-3. **Correct if needed.** Change the series, the project, the client, the folder or the confidentiality. Every correction is recorded in the log (who, when, before, after).
-4. **Validate** (one click if the proposal fits) or **Reject** (with a reason). The document is filed under the client and the project; the original file stays as it was.
-5. **Share with the client.** A **client** or **public** document only appears in the client's space once the Direction or the administrator shares it: the client gets an e-mail with a link to Naia, never the file as an attachment.
-
-Special cases: with no reference, Naia proposes a series from the name and the text (low confidence); a **new version** (same reference, same project) replaces the previous one, which stays in the history; an **older** version raises an alert and is only validated after an explicit, traced confirmation; a document with no project is filed on the client alone.
-
-Levels: **public** and **client** (visible to the client once shared), **internal** (edPage staff, according to their rights on the project), **restricted** (administrator, Direction and the depositor: identity papers, statutes, commissions, codes). An internal document is never shared with the client.
-
-Warnings: when reading a file, Naia flags (never blocking) a document of the **COM** series that contains "edPage group", the RCCM or the NIF, and an **internal** or **restricted** document without the word "Confidentiel". The orange box shows at the top of the page, before the validation: fix the document, or validate if the warning does not apply. Nothing is checked in an image.
-
-Documents from before 2026: Naia reads the document date (you can correct it in the **Document date** field). Before 2026, the document gets an **ANT-YYYY-NNN** number at the validation (one counter per year, e.g. ANT-2024-001) instead of an issue number; the number it carried is kept (in the reference if empty, otherwise in the log).
-
-### Off-Naia documents
-
-Menu **Documents > Off-Naia**: the reference sheets of the documents Naia does not store (guides, trainings, references, communication, competitions, sessions, events). A sheet gives the **code** (e.g. edPage-ADC-SE-12), **title**, **version**, **series** (COM, CO, SE, EV, CI, AA, PI, JUR, INT, REF), the document's **location** and its **confidentiality**; it holds no file. Search by code or title, create a sheet (the code must be unique and of the chosen series) or open one to edit it: at the bottom of the sheet, the **history** shows who changed what, and when.
-
-The **Direction** (like the administrator) is the only one to click **Share with the client** on the page of a filed document.
+What is yours: with the administrator, you alone click **Share with the client** on a filed document of **client** or **public** level. The client receives an e-mail with a link to Naia, never the file as an attachment. An **internal** document is never shared.
 
 ## Document series
 
