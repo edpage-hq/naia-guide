@@ -38,9 +38,10 @@ jobs:
       - name: Publish to gh-pages
         run: |
           touch .vitepress/build/.nojekyll
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           pnpm exec gh-pages -d .vitepress/build --dotfiles \
             --repo "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" \
-            --user "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>" \
             --message "docs: deploy ${GITHUB_SHA::7}"
         env:
           GH_TOKEN: ${{ github.token }}
