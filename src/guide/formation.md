@@ -6,7 +6,24 @@ layout: doc
 
 Tenir le catalogue, les sessions et la validation des formations.
 
-Ce guide concerne le **gestionnaire formation** et le **formateur**, internes ou externes. L'administrateur, la Direction et le responsable commercial ont les mêmes droits dans **Formation**. Votre page **Aujourd'hui** liste les formations à valider.
+Ce guide concerne le **gestionnaire formation** et le **formateur**, internes ou externes. Tous n'ont pas les mêmes droits dans **Formation** :
+
+- **catalogue, sessions, inscriptions, présence et validation** : le gestionnaire formation, l'administrateur, la Direction et le responsable commercial ;
+- **mise en situation** d'un commercial indépendant : le gestionnaire formation, le responsable commercial et la Direction (pas l'administrateur) ;
+- **import du quiz** et rattachement d'une banque de questions : l'administrateur et le gestionnaire formation ;
+- **formation technique des revendeurs** (CI-07) : l'administrateur et le gestionnaire formation.
+
+Les sigles (CI-07…) sont expliqués dans le [glossaire](./glossaire).
+
+## Chaque jour
+
+**Dans Aujourd'hui**, le groupe **Formations à valider** n'apparaît que pour le **gestionnaire formation** : les présences à valider, les plus anciennes d'abord. Les autres rôles n'ont pas ce groupe et ouvrent **Formation** directement.
+
+**Ce qui n'arrive que par une alerte** : un commercial indépendant dont la formation n'est pas validée 10 jours après la création de son compte. C'est une alerte seulement : rien n'est bloqué.
+
+**Chaque matin.** Ouvrez Aujourd'hui, émargez les sessions de la veille et validez les participants. Regardez les mises en situation en attente.
+
+**Chaque mois.** Contrôlez les sessions à venir (places, formateur), les banques de questions rattachées, les formations techniques de revendeurs à valider et les formations à passer en nouvelle version.
 
 ## Catalogue et sessions
 
@@ -28,7 +45,7 @@ Ce guide concerne le **gestionnaire formation** et le **formateur**, internes ou
 
 La validation a des effets ailleurs dans Naia :
 
-- un acteur commercial qui a validé toutes ses formations voit son **code activé** et ses produits ouverts. Le commercial indépendant doit le faire dans les 10 jours qui suivent la création de son compte ;
+- un acteur commercial qui a validé toutes ses formations voit son **code activé** et ses produits ouverts. Le commercial indépendant doit le faire dans les 10 jours qui suivent la création de son compte (au-delà, seule une alerte est levée) ;
 - un commercial indépendant hors Togo ne peut déclarer une préparation du serveur qu'après avoir validé un cours marqué **Habilitation : préparation du serveur** (réglage du cours) ;
 - un partenaire ne peut rejoindre un premier projet qu'après avoir validé une formation « Partenaires et experts ».
 
@@ -40,13 +57,13 @@ Le quiz des commerciaux indépendants (20 questions), des apporteurs (10) et des
 2. Vérifiez que chaque formation est **rattachée à sa banque** (c'est automatique pour les formations des apporteurs, partenaires et commerciaux ERA). Une formation sans banque importée se valide à la main, comme la formation technique CI-07 tant qu'aucune banque technique n'existe.
 3. Déposez comme **supports** de la formation le parcours de formation, la grille de mise en situation et la formation technique (PDF).
 
-Pour une formation avec quiz en ligne, le bouton **Valider** disparaît : la réussite du quiz (80 %) valide la formation et active le code. Pour un commercial indépendant, il reste à valider la **mise en situation** (bouton **Valider la mise en situation** sur l'inscription), par le formateur, le responsable commercial ou la Direction ; le code s'active quand le quiz et la mise en situation sont validés, dans l'ordre que vous voulez.
+Pour une formation avec quiz en ligne, le bouton **Valider** disparaît : la réussite du quiz (80 %) valide la formation et active le code. Le participant lance le quiz depuis **Ma formation** : **Passer le quiz**, puis **Commencer le quiz**, puis **Envoyer mes réponses**. Si la Direction lève le quiz pour un participant (« Lever le quiz et activer »), son inscription affiche « Quiz levé par la Direction ». Pour un commercial indépendant, il reste à valider la **mise en situation** (bouton **Valider la mise en situation** sur l'inscription), par le formateur, le responsable commercial ou la Direction ; le code s'active quand le quiz et la mise en situation sont validés, dans l'ordre que vous voulez.
 
 Les tentatives sont illimitées, avec un délai après un échec : réglage « Délai entre deux tentatives au quiz » (30 minutes).
 
 ## Formation technique des revendeurs
 
-Sur la fiche d'un revendeur agréé (**Réseau > Revendeurs**), vous validez, pour chaque marque, la **formation technique** (préparation du serveur et paramétrage, CI-07) : un bouton **Valider la formation** la date et la met au journal d'audit. C'est la troisième étape de l'agrément, avec le contrat signé et le droit d'entrée encaissé.
+Sur la fiche d'un revendeur agréé (**Revendeurs**, section Commercial du menu), l'administrateur ou le gestionnaire formation valide, pour chaque marque, la **formation technique** (préparation du serveur et paramétrage, appelée CI-07) : un bouton **Valider la formation** la date et la met au journal d'audit. C'est la troisième étape de l'agrément, avec le contrat signé et le droit d'entrée encaissé. Le revendeur n'a pas de menu « Ma formation ».
 
 ## Nouvelle version d'une formation
 

@@ -6,7 +6,24 @@ layout: doc
 
 Keep the training catalogue, sessions and validations.
 
-This guide is for the **training manager** and the **trainer**, internal or external. The administrator, Management and the sales manager have the same rights in **Training**. Your **Today** page lists the trainings to validate.
+This guide is for the **training manager** and the **trainer**, internal or external. Not everyone has the same rights in **Training**:
+
+- **catalogue, sessions, enrolments, attendance and validation**: the training manager, the administrator, Management and the sales manager;
+- **role-play** of an independent sales agent: the training manager, the sales manager and Management (not the administrator);
+- **quiz import** and attaching a question bank: the administrator and the training manager;
+- **resellers' technical training** (CI-07): the administrator and the training manager.
+
+The codes (CI-07…) are explained in the [glossary](./glossaire).
+
+## Every day
+
+**In Today**, the **Trainings to validate** group only appears for the **training manager**: the attendances to validate, oldest first. Other roles do not have this group and open **Training** directly.
+
+**What only arrives as an alert**: an independent sales agent whose training is not validated 10 days after their account was created. It is an alert only: nothing is blocked.
+
+**Every morning.** Open Today, record attendance of yesterday's sessions and validate the participants. Look at the role-plays waiting.
+
+**Every month.** Check the upcoming sessions (seats, trainer), the attached question banks, the resellers' technical trainings to validate and the trainings to move to a new version.
 
 ## Catalogue and sessions
 
@@ -28,7 +45,7 @@ This guide is for the **training manager** and the **trainer**, internal or exte
 
 Validation has effects elsewhere in Naia:
 
-- a sales actor who has passed all their trainings gets their **code activated** and their products opened. The independent sales agent must do so within 10 days of their account's creation;
+- a sales actor who has passed all their trainings gets their **code activated** and their products opened. The independent sales agent must do so within 10 days of their account's creation (after that, only an alert is raised);
 - an independent sales agent outside Togo can only declare a server preparation after passing a course marked **Habilitation: server preparation** (course setting);
 - a partner can only join a first project after passing a "Partners and experts" training.
 
@@ -40,13 +57,13 @@ The quiz for independent sales agents (20 questions), referrers (10) and influen
 2. Check that each training is **attached to its bank** (automatic for the referrer, partner and ERA sales agent trainings). A training with no imported bank is validated by hand, like the CI-07 technical training until a technical bank exists.
 3. Upload the training course, the role-play grid and the technical training (PDF) as the training's **materials**.
 
-For a training with an online quiz, the **Validate** button is gone: passing the quiz (80%) validates the training and activates the code. For an independent sales agent, the **role-play** is still to be validated (**Validate the role-play** button on the enrolment) by the trainer, the sales manager or Management; the code turns active when the quiz and the role-play are both validated, in either order.
+For a training with an online quiz, the **Validate** button is gone: passing the quiz (80%) validates the training and activates the code. The participant takes the quiz from **My training**: **Take the quiz**, then **Start the quiz**, then **Send my answers**. If Management waives the quiz for a participant ("Waive the quiz and activate"), their enrolment shows "Quiz waived by the Direction". For an independent sales agent, the **role-play** is still to be validated (**Validate the role-play** button on the enrolment) by the trainer, the sales manager or Management; the code turns active when the quiz and the role-play are both validated, in either order.
 
 Attempts are unlimited, with a wait after a fail: setting "Wait between two quiz attempts" (30 minutes).
 
 ## Resellers' technical training
 
-On an approved reseller's file (**Network > Resellers**), you validate, for each brand, the **technical training** (server preparation and set-up, CI-07): a **Validate the training** button dates it and writes it to the audit log. It is the third step of the approval, with the contract signed and the entry fee collected.
+On an approved reseller's file (**Resellers**, Commercial section of the menu), the administrator or the training manager validates, for each brand, the **technical training** (server preparation and set-up, called CI-07): a **Validate the training** button dates it and writes it to the audit log. It is the third step of the approval, with the contract signed and the entry fee collected. The reseller has no "My training" menu.
 
 ## New version of a training
 
