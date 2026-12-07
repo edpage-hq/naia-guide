@@ -10,6 +10,14 @@ Recommend clients with your code and follow your commissions.
 
 You recommend clients to edPage group; edPage group sells and delivers. Your tool is your **referrer code**, in the form `EDA-01TG4827` (your entry number in your country, the country code, then four digits). Naia assigns it. It's private: you give it directly to the clients you recommend.
 
+First sign-in (code sent by e-mail, general terms, signing your agreement): see the [introduction](./introduction#first-sign-in). The abbreviations (EDA-, AA-03, ERA, NEXTBOXX…) are in the [glossary](./glossaire).
+
+## Every day
+
+Open **Today**: your code and its status, the clients you've brought, your commissions. Watch your notifications: commission sheet to validate (before the switchover date), new version of your agreement to sign.
+
+Deadlines: a commission sheet is validated or contested within 5 business days (without an answer it's validated); a payment is contested within 5 business days of its receipt date (see [Your commissions](#your-commissions)). An agreement to sign again blocks the application until it's signed.
+
 Your **Today** page shows your code and its status, the clients you've brought, your commissions and your invitations. It shows no projects, milestones or tasks: following them isn't your role.
 
 ## Joining the network
@@ -21,16 +29,16 @@ Your **Today** page shows your code and its status, the clients you've brought, 
 
 ### Taking the quiz
 
-- In **My training**, open **Take the quiz**: 10 questions, 4 possible answers each. The order of the questions and answers changes at every attempt.
-- Send your answers: marking is immediate and Naia gives you your score, without telling you which answers were right.
+- In **My training**, open **Take the quiz**, then click **Start the quiz**: 10 questions, 4 possible answers each. The order of the questions and answers changes at every attempt.
+- Click **Send my answers**: marking is immediate and Naia gives you your score, without telling you which answers were right.
 - You need 80% correct answers (8 out of 10). If you fail, you can try again without limit, after a wait (30 minutes by default).
-- As soon as the quiz is passed, your training is validated and your code becomes active. No code is activated without a passed quiz, except by written waiver from Management.
+- As soon as the quiz is passed, your training is validated and your code becomes active. No code is activated without a passed quiz, except by waiver from Management: the training then shows **Quiz waived by the Direction**.
 
 No commission is possible before your code is active.
 
 ## Your contract
 
-Your **business referral contract (CT-04)** sets your commission rate (5 to 15%). You sign it in **My documents**, with a code sent by e-mail. Until it is signed, you cannot be attached to a project.
+You signed the **business referral agreement (AA-03)** when you applied. It sets your commission at **10% on licences** (the default rate). You find it, with any new versions, in **My documents** (your account menu: your name, at the bottom of the left menu); documents are signed there with a code sent by e-mail.
 
 ## Your code
 
@@ -42,19 +50,22 @@ Your **business referral contract (CT-04)** sets your commission rate (5 to 15%)
 ## Your commissions
 
 - You earn a commission on the **first purchase** of each client you bring, calculated on what the client actually paid, at each payment: 10% by default on ERA and ELEIS licences, and on NEXTBOXX instalments according to the current scale.
-- A refund or a cancelled payment takes back the matching commission, deducted from your next sheet.
-- On the 1st of each month, Naia draws up your **commission sheet** for the previous month, by product. From **Commissions**, validate or contest it within 5 business days; without an answer, it's deemed validated.
-- A validated sheet is paid by the Cash module, with the method saved in your profile, and you receive its receipt.
+- A refund or a cancelled payment takes back the matching commission, deducted from your next payment.
 
-### Payment on collection
+### Two payment regimes
 
-From the switchover date set by the Direction, a commission no longer waits for the monthly sheet: **each payment collected from your client creates its own commission line and its own payment order**.
+A commission is paid under one of two regimes. A **switchover date**, set by the administrator on the Direction's decision (setting "Per-payment commissions: switchover date"), separates them. Sheets already issued before that date run their course normally.
+
+**Before the switchover date (old regime).** On the 1st of each month, Naia draws up your **commission sheet** for the previous month, by product. From **Commissions**, validate or contest it within 5 business days; without an answer, it's deemed validated. A validated sheet is paid by the Cash module, with the method saved in your profile, and you receive its receipt.
+
+**From the switchover date.** A commission no longer waits for the monthly sheet: **each payment collected from your client creates its own commission line and its own payment order**.
 
 - In **Commissions**, each line shows its state: _To pay_, _Held_, _Suspended_, _Paid_ or _Cancelled_, with the gross amount, any withholding and the **net amount you receive**.
 - A line to pay is settled by the Cashier within **3 working days** (public holidays excluded), by Mobile Money or bank transfer. You then get a **disbursement receipt**, downloadable from the line, showing the gross commission, the withholding, the take-backs deducted and the original payment.
 - A **take-back** (refund, cancelled payment) is deducted from your next order, which never goes negative.
-- Some lines are **held**, with the reason shown: the country's legal validation is not recorded yet, or the NEXTBOXX due date has not been reached. They are released automatically.
+- Some lines are **held**, with the reason shown: the country's legal validation is not recorded yet, the NEXTBOXX withdrawal period has not elapsed, or the end-of-project attestation is missing. They are released automatically.
 - If the client **disputes the payment in writing**, the matching lines and orders are **suspended** until the Cashier or the Direction settles it. A dispute made after payment changes nothing.
+- A line can also be **Contested**: you contested its payment and the Direction has to decide (see below).
 - Each month Naia draws up your **statement** ("Monthly statements", in **Commissions**): the lines of the past month with their state, the take-backs and the net. It is a **document**: there is **nothing to validate**.
 - You can **contest a payment** from the paid line ("Contest this payment" button, next to its receipt), with a reason, **within 5 working days of the receipt date**; the last day counts, and the button disappears afterwards. Your referent and the Direction are notified, and the Direction answers with a reason **within 10 working days**: payment stands, complement to pay (a new line, paid like the others) or overpayment to take back (deducted from your next order). The paid line itself is never changed.
 
@@ -62,7 +73,7 @@ Since V3, you no longer earn anything on edPage group's projects and services. C
 
 ## Inviting a client
 
-From **Invite**, invite a client to Naia and follow the activation of their access. It's the only type of account you can invite.
+If the administrator gave you the right, the **Invite** entry appears in your menu: it lets you invite a client to Naia and follow the activation of their access. It's the only type of account you can invite. Without that right, the entry doesn't appear.
 
 ## Price grid and support
 

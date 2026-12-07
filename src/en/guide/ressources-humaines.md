@@ -8,6 +8,21 @@ Keep staff files, leaves and payroll; view your own file.
 
 This guide covers two profiles: the **HR manager**, who keeps the module, and the **employee**, who views their file.
 
+First sign-in (code sent by e-mail, general terms, document to sign): see the [introduction](./introduction#first-sign-in). The abbreviations are in the [glossary](./glossaire).
+
+## Every day
+
+Open **Today**. The HR manager sees, under **To do**:
+
+- **Leave requests to decide**: the pending requests (other than your own);
+- **Draft payrolls**: the payroll batches you haven't yet sent to Management.
+
+An employee who is a line manager sees **My team's leave requests**, the requests of their reports to decide.
+
+Also watch your notifications: new leave request, payroll batch sent back by Management, end of a trial period or fixed-term contract coming up (30 days before, by default).
+
+A leave request stays pending until it's decided. A payroll batch that isn't sent delays the month's payslips and payments.
+
 ## Part A — HR manager
 
 Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)). Only you and Management see salaries; the administrator manages accounts but has no access to files.
@@ -18,19 +33,21 @@ In **Human resources**, **Staff** tab:
 
 - open a file for an internal account (never for a client, a partner or a sales actor): position, contract, line manager, salary, payment details;
 - attach documents: contract, ID, diploma, medical… They're stored encrypted and readable by you, Management and the employee concerned;
-- the end of a trial period or a fixed-term contract is flagged to you 30 days before (by default).
+- the end of a trial period or a fixed-term contract is flagged to you 30 days before (by default); the list then shows a deadline badge;
+- when an employee leaves, enter their **leaving date**: the list shows **Left on** followed by the date, and **Retention over** once the retention period has passed.
 
-Each file opening and each document read is recorded in the audit log. After an employee leaves and the retention period ends (5 years by default), you can purge their file: documents and personal data are erased, identity and dates kept.
+Each file opening and each document read is recorded in the audit log. Once the **Retention over** mention shows (5 years after departure by default), you can click **Purge the file**: documents and personal data are erased, identity and dates kept.
 
 ### Leaves and absences
 
 - **Settings** tab: define leave types (days per year, paid or not, counted against the balance or not) and public holidays.
 - **Leaves** tab: the requests and the calendar of absences for the next two months. A request is validated by the employee's line manager; failing that, by you or Management. You can cancel a leave already validated.
 - Leave is counted in business days, without weekends or public holidays.
+- On an employee's file, the **Leaves and absences** section shows their balances. You can **enter a leave on their behalf** (request form) and **set their opening balance** there: choose the leave type and the year, enter the **Opening balance** in days, then **Set balance**. Do it for an employee who joins with days already earned.
 
 ### Account requests
 
-For an arrival or a departure, send an **account creation or removal request** to the administrator, who handles it.
+For an arrival or a departure, send an **account creation or removal request** to the administrator, who handles it. The form is at the bottom of the **Staff** tab: fill in name, e-mail and reason, then **Send to the administrator**. The list of requests shows whether they're handled or rejected.
 
 ### Payroll
 
@@ -38,11 +55,13 @@ In **Payroll**, each month:
 
 1. **Open the month**: each employee in post with a base salary gets a payslip.
 2. **Enter the variables**: bonuses, overtime, deductions. Naia calculates gross pay, CNSS, IRPP and net pay, with the rates in force.
-3. **Send the batch** to Management, who validates it or sends it back with a reason. You never validate a batch you prepared.
+3. **Send the batch** to Management (**Send to the Direction**), who validates it or sends it back with a reason. You never validate a batch you prepared.
+
+A batch goes through three states: **Being prepared** (you complete it), **To validate by the Direction**, then **Validated**. If Management sends it back, it returns to preparation with the mention **Sent back by the Direction** and its reason: correct it, then send it again.
 
 On validation, payslips (`BUL-AAAA-XXX`) are issued on the letterhead, each payslip gets its payment order in the Cash module, and social charges and IRPP become expenses to pay the following month.
 
-Naia also produces the returns to file in Excel (monthly CNSS and IRPP, annual statement) and the employment certificate. E-filing happens outside Naia. For an employee who joins mid-year, enter their opening payroll totals.
+Naia also produces the returns to file in Excel (monthly CNSS and IRPP, annual statement) and the **work certificate** (PDF), available on the employee's file. E-filing happens outside Naia. For an employee who joins mid-year, enter their **opening payroll totals** on their file: choose the year, enter the totals, then **Save the totals**.
 
 ## Part B — Employee {#part-b-employee}
 

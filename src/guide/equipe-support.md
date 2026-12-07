@@ -6,7 +6,27 @@ layout: doc
 
 Traiter les demandes des clients et mettre en service les produits vendus.
 
-Ce guide concerne trois rôles : l'**agent support**, le **chargé de déploiement** et l'**équipe NEXTBOXX**. Votre page **Aujourd'hui** liste les tickets sans agent et vos tickets en cours.
+Ce guide concerne trois rôles, qui n'ont pas les mêmes écrans :
+
+| Rôle                      | Ce que vous avez                                                                   | Où lire                                                                  |
+| ------------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| **Agent support**         | Les tickets, les installations ERA, vos tâches                                     | [Tickets](#traiter-un-ticket) et [Installations ERA](#installations-era) |
+| **Chargé de déploiement** | Les projets de mise en service, vos tâches, les installations ERA, pas les tickets | [Chargé de déploiement](#charge-de-deploiement)                          |
+| **Équipe NEXTBOXX**       | Uniquement la file des tickets NEXTBOXX                                            | [Tickets](#traiter-un-ticket)                                            |
+
+Les trois rôles peuvent se combiner sur un même compte : vous avez alors les écrans de chacun. Première connexion (code reçu par e-mail, conditions d'utilisation, document à signer) : voir l'[introduction](./introduction#premiere-connexion). Les sigles (ERA, ELEIS, NEXTBOXX, N1 à N3…) sont expliqués dans le [glossaire](./glossaire).
+
+## Chaque jour
+
+Ouvrez **Aujourd'hui**. Vous y voyez, dans **À traiter** :
+
+- **Tickets sans agent** : les tickets ouverts que personne n'a pris, le plus pressé en premier (agent support et équipe NEXTBOXX) ;
+- **Mes tickets en cours** : les tickets qui vous sont attribués et qui n'attendent pas le client ;
+- **Mes tâches en cours** : vos tâches de projet, les plus urgentes d'abord.
+
+L'équipe NEXTBOXX ne voit que les tickets de sa file. Le chargé de déploiement, qui n'a pas de tickets, ne voit que ses tâches.
+
+Chaque ticket a une échéance (voir [Délais](#delais)). Vous recevez une alerte avant qu'elle soit dépassée. Si elle est dépassée, la Direction est alertée à son tour : prenez donc les tickets sans agent dès le matin, avant ceux qui ont le temps.
 
 ## D'où viennent les tickets
 
@@ -19,21 +39,28 @@ Tout devient un ticket dans **Support** :
 Les tickets sont rangés en **files** :
 
 - **Clients** ;
-- **Réseau** : commerciaux indépendants, apporteurs et partenaires d'influence, avec une réponse sous 24 h ouvrées ;
+- **Réseau commercial** : commerciaux indépendants, apporteurs et partenaires d'influence, avec une réponse sous 24 h ouvrées ;
 - **NEXTBOXX** : questions pédagogiques et décisions d'admission, routées à l'équipe NEXTBOXX.
+
+Les revendeurs agréés n'écrivent pas dans ces files : leurs demandes techniques passent par leur propre espace, et c'est l'administrateur qui les traite.
 
 ## Traiter un ticket
 
 Sur la fiche d'un ticket, la conversation est à gauche, et le panneau **Suivi** à droite.
 
-1. **Prenez-le en charge** : choisissez l'agent, puis le statut, le niveau (N1 à N3) et la catégorie (incident, demande, question, bug produit, visite, pédagogique, recours sur un refus de remise).
-2. **Vérifiez le droit au support**, affiché sur le ticket. Il suit le paiement du client : licence et maintenance à jour, abonnement à jour, support complet pendant une démo, communauté seulement pour le CRM ELEIS gratuit. Les clients SEDVER sont servis dans WHMCS, sauf les clients directs.
+1. **Prenez-le en charge** : choisissez l'agent, puis le statut, le niveau (N1 à N3) et la catégorie (incident, demande, question, bug produit, visite, pédagogique, recours sur un refus de remise). Le niveau (N1 à N3) situe le ticket dans le traitement ; l'escalade en développement le passe d'office en N3.
+2. **Vérifiez le droit au support**, affiché sur le ticket. Il suit le paiement du client :
+   - **Support complet** : licence et maintenance à jour, ou abonnement à jour ;
+   - **En démo : support complet** ;
+   - **Communauté seulement** : CRM ELEIS gratuit ;
+   - **Traité dans WHMCS** : les clients SEDVER sont servis dans WHMCS, sauf les clients directs ;
+   - **Impayé : support suspendu** : une échéance de paiement du client est dépassée. Le support est suspendu tant qu'elle n'est pas réglée ; en cas de doute, demandez à la Direction.
 3. **Répondez** au client, ou ajoutez une **note interne** qu'il ne voit pas.
 4. **Résolvez** : le client peut noter la réponse de 1 à 5 dans son espace client.
 
-### Délais
+### Délais {#delais}
 
-Selon la gravité, 4 h, 24 h ou 72 h pour une licence ELEIS ; 5 jours ouvrés pour une visite d'évaluation ; 24 h ouvrées pour le reste. Vous êtes alerté avant le dépassement, la Direction au dépassement. Un ticket requalifié recalcule son délai.
+Les délais sont comptés en heures ouvrées. Selon la gravité (**Critique**, **Majeure** ou **Mineure**), 4 h, 24 h ou 72 h pour une licence ELEIS ; 5 jours ouvrés pour une visite d'évaluation ; 24 h ouvrées pour le reste. Vous êtes alerté avant le dépassement, la Direction au dépassement. Un ticket requalifié recalcule son délai.
 
 ## Espace client
 
@@ -45,9 +72,50 @@ Planifiez une visite depuis le ticket, puis rédigez son compte rendu et son chi
 
 ## Escalade et recours
 
-- **Escalader vers un projet** : un bug produit qui demande du développement devient une tâche du projet choisi, avec le badge **Support**.
+- **Escalader en développement** : un bug produit qui demande du développement devient une tâche du projet choisi, avec le badge **Support**. Le ticket passe en N3.
 - **Recours sur un refus de remise** : la Direction décide. Accordé, la remise s'applique à la proposition encore en brouillon.
 
-## Projets de déploiement
+## Installations ERA
 
-La première vente payée d'ERA ou d'ELEIS ouvre un **projet de mise en service** ou de prise en main. Il est confié au chargé de déploiement, qui le pilote comme un projet ordinaire (voir le [guide Chef de projet](./chef-projet-collaborateurs)). Rien n'y est facturé : c'est compris dans la vente. Les sessions de formation des utilisateurs du client s'y rattachent, et le client y inscrit ses participants depuis son espace client.
+L'entrée **Support > Installations** ouvre le registre de tous les établissements équipés d'ERA, quel que soit le vendeur (edPage, réseau commercial ou revendeur agréé). Elle est ouverte à l'agent support et au chargé de déploiement. Le chargé de déploiement, qui n'a pas d'autre entrée dans la rubrique Support, la voit comme un simple lien **Installations** dans le menu de gauche, après **Aujourd'hui**, **Mes tâches** et **Projets**. L'équipe NEXTBOXX n'y a pas accès.
+
+### Lire le registre
+
+Chaque ligne donne l'établissement, son vendeur, la marque et la formule (le nom du revendeur s'affiche en texte simple, sans lien vers sa fiche), l'hébergement et le domaine, la date de dernière vérification de la clé, le **statut** (**Active**, **Lecture seule** ou **Révoquée**), la version, la mise en service et la maintenance. Les filtres en haut de page permettent de chercher par marque, statut, vendeur, maintenance ou serveur.
+
+À repérer :
+
+- **Serveur non déclaré** : l'installation n'a pas encore de serveur enregistré ;
+- **Clé sur deux serveurs** : la même clé est vue sur deux serveurs. C'est anormal : signalez-le à l'administrateur ;
+- **Lecture seule** ou **Révoquée** : la licence ne fonctionne plus normalement ; regardez aussi l'état de la maintenance ;
+- maintenance **Incluse** (première année), **Facturée** (échéance affichée) ou **Suspendue** (impayée).
+
+### Lire les paramètres d'accès d'un serveur
+
+Quand un établissement héberge ERA sur son propre serveur, le revendeur, l'administrateur ou le prestataire concerné a déposé les paramètres pour s'y connecter. Ils sont chiffrés et personne ne les affiche par défaut.
+
+1. Dans la colonne **Hébergement** de la ligne, cliquez sur **Lire les paramètres d'accès**.
+2. Notez ce dont vous avez besoin : hôte, protocole, identifiant, secret, notes.
+3. Cliquez sur **Masquer** quand vous avez fini.
+
+Chaque lecture est enregistrée au journal, à votre nom. Ne lisez ces paramètres que pour une intervention précise, et ne les recopiez ni dans un ticket, ni dans un e-mail, ni dans une note.
+
+### Ce que vous ne pouvez pas faire
+
+- Voir la **clé de licence signée**, copier une clé, **Enregistrer le serveur** ou **Changer de serveur** : c'est réservé à l'administrateur (la Direction peut voir les clés).
+- Déposer ou remplacer les paramètres d'accès : ils sont fournis par le revendeur ou par l'administrateur. S'ils manquent, le message **Aucun paramètre d'accès fourni** s'affiche : demandez-les.
+- Modifier un revendeur, ses commandes ou sa maintenance.
+
+À qui s'adresser : l'**administrateur** pour une clé, un serveur à enregistrer ou à changer, une clé sur deux serveurs ; le **responsable commercial** ou la **Direction** pour un revendeur ou une maintenance impayée.
+
+## Chargé de déploiement {#charge-de-deploiement}
+
+Vous n'avez pas accès aux tickets. Votre travail passe par les projets et le registre des installations :
+
+- **Projets** : la première vente payée d'ERA ou d'ELEIS ouvre un **projet de mise en service** ou de prise en main. Il vous est confié ; vous le pilotez comme un projet ordinaire (voir le [guide Chef de projet](./chef-projet-collaborateurs)). Rien n'y est facturé : c'est compris dans la vente. Les sessions de formation des utilisateurs du client s'y rattachent, et le client y inscrit ses participants depuis son espace client ;
+- **Mes tâches** : les tâches de ces projets qui vous sont attribuées ;
+- **Installations** (lien du menu de gauche) : le registre et la lecture des paramètres d'accès, comme pour l'agent support (voir [Installations ERA](#installations-era)). Lisez-les pour mettre un serveur en service ou le dépanner, jamais par curiosité.
+
+## Équipe NEXTBOXX
+
+Vous voyez les tickets de la file **NEXTBOXX** : questions pédagogiques et décisions d'admission. Le traitement d'un ticket est le même que pour l'agent support (voir [Traiter un ticket](#traiter-un-ticket)). Vous ne voyez ni les autres files, ni les installations.

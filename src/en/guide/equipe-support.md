@@ -6,7 +6,27 @@ layout: doc
 
 Handle clients' requests and set up the products sold.
 
-This guide is for three roles: the **support agent**, the **deployment officer** and the **NEXTBOXX team**. Your **Today** page lists tickets with no agent and your tickets in progress.
+This guide is for three roles, which don't have the same screens:
+
+| Role                   | What you have                                              | Where to read                                                                       |
+| ---------------------- | ---------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| **Support agent**      | Tickets, ERA installations, your tasks                     | [Handling a ticket](#handling-a-ticket) and [ERA installations](#era-installations) |
+| **Deployment officer** | Set-up projects, your tasks, ERA installations, no tickets | [Deployment officer](#deployment-officer)                                           |
+| **NEXTBOXX team**      | Only the NEXTBOXX ticket queue                             | [Handling a ticket](#handling-a-ticket)                                             |
+
+The three roles can be combined on one account: you then have each one's screens. First sign-in (code sent by e-mail, general terms, document to sign): see the [introduction](./introduction#first-sign-in). The abbreviations (ERA, ELEIS, NEXTBOXX, N1 to N3…) are explained in the [glossary](./glossaire).
+
+## Every day
+
+Open **Today**. Under **To do** you see:
+
+- **Unassigned tickets**: open tickets nobody has taken, the most urgent first (support agent and NEXTBOXX team);
+- **My open tickets**: tickets assigned to you that aren't waiting for the client;
+- **My ongoing tasks**: your project tasks, the most urgent first.
+
+The NEXTBOXX team only sees its own queue's tickets. The deployment officer, who has no tickets, only sees their tasks.
+
+Each ticket has a deadline (see [Deadlines](#deadlines)). You're alerted before it passes. If it does pass, Management is alerted in turn: so take the unassigned tickets first thing in the morning, before the ones that have time.
 
 ## Where tickets come from
 
@@ -19,21 +39,28 @@ Everything becomes a ticket in **Support**:
 Tickets are sorted into **queues**:
 
 - **Clients**;
-- **Network**: independent sales agents, referrers and influence partners, with an answer within 24 business hours;
+- **Commercial network**: independent sales agents, referrers and influence partners, with an answer within 24 business hours;
 - **NEXTBOXX**: teaching questions and admission decisions, routed to the NEXTBOXX team.
+
+Approved resellers don't write in these queues: their technical requests go through their own space, and the administrator handles them.
 
 ## Handling a ticket
 
 On a ticket's page, the conversation is on the left, and the **Follow-up** panel on the right.
 
-1. **Take it on**: choose the agent, then the status, the level (N1 to N3) and the category (incident, request, question, product bug, visit, teaching, appeal against a refused discount).
-2. **Check the support entitlement**, shown on the ticket. It follows the client's payment: licence and maintenance up to date, subscription up to date, full support during a demo, community only for the free ELEIS CRM. SEDVER clients are served in WHMCS, except direct clients.
+1. **Take it on**: choose the agent, then the status, the level (N1 to N3) and the category (incident, request, question, product bug, visit, teaching, appeal against a refused discount). The level (N1 to N3) places the ticket in the handling; escalating to development moves it to N3 automatically.
+2. **Check the support entitlement**, shown on the ticket. It follows the client's payment:
+   - **Full support**: licence and maintenance up to date, or subscription up to date;
+   - **In demo: full support**;
+   - **Community only**: the free ELEIS CRM;
+   - **Handled in WHMCS**: SEDVER clients are served in WHMCS, except direct clients;
+   - **Unpaid: support suspended**: a payment due date of the client has passed. Support is suspended until it's paid; if in doubt, ask Management.
 3. **Reply** to the client, or add an **internal note** they don't see.
 4. **Resolve**: the client can rate the answer from 1 to 5 in their customer area.
 
 ### Deadlines
 
-Depending on severity, 4 h, 24 h or 72 h for an ELEIS licence; 5 business days for an evaluation visit; 24 business hours for the rest. You're alerted before the deadline passes, Management when it does. A requalified ticket recalculates its deadline.
+Deadlines are counted in business hours. Depending on severity (**Critical**, **Major** or **Minor**), 4 h, 24 h or 72 h for an ELEIS licence; 5 business days for an evaluation visit; 24 business hours for the rest. You're alerted before the deadline passes, Management when it does. A requalified ticket recalculates its deadline.
 
 ## Customer area
 
@@ -45,9 +72,50 @@ Plan a visit from the ticket, then write its report and costing, travel costs in
 
 ## Escalation and appeals
 
-- **Escalate to a project**: a product bug that needs development becomes a task on the chosen project, with the **Support** badge.
+- **Escalate to development**: a product bug that needs development becomes a task on the chosen project, with the **Support** badge. The ticket moves to N3.
 - **Appeal against a refused discount**: Management decides. If granted, the discount applies to the proposal still in draft.
 
-## Deployment projects
+## ERA installations
 
-The first paid sale of ERA or ELEIS opens a **set-up** or onboarding **project**. It's given to the deployment officer, who runs it like an ordinary project (see the [Project manager guide](./chef-projet-collaborateurs)). Nothing is invoiced on it: it's included in the sale. The client's user training sessions are attached to it, and the client enrols their participants from their customer area.
+The **Support > Installations** entry opens the register of every institution equipped with ERA, whoever sold it (edPage, the commercial network or an approved reseller). It's open to the support agent and the deployment officer. The deployment officer, who has no other entry in the Support section, sees it as a plain **Installations** link in the left menu, after **Today**, **My Tasks** and **Projects**. The NEXTBOXX team has no access.
+
+### Reading the register
+
+Each row gives the institution, its seller, the brand and formula (the reseller's name shows as plain text, with no link to their sheet), hosting and domain, the date the key was last verified, the **status** (**Active**, **Read only** or **Revoked**), the version, the in-service date and the maintenance. The filters at the top of the page search by brand, status, seller, maintenance or server.
+
+What to look for:
+
+- **Server not declared**: the installation has no registered server yet;
+- **Key on two servers**: the same key is seen on two servers. That's abnormal: report it to the administrator;
+- **Read only** or **Revoked**: the licence no longer works normally; also check the maintenance state;
+- maintenance **Included** (first year), **Billed** (due date shown) or **Suspended** (unpaid).
+
+### Reading a server's access settings
+
+When an institution hosts ERA on its own server, the reseller, the administrator or the contractor concerned has filed the settings needed to connect. They're encrypted and nobody sees them by default.
+
+1. In the **Hosting** column of the row, click **Read the access settings**.
+2. Note what you need: host, protocol, username, secret, notes.
+3. Click **Hide** when you're done.
+
+Each reading is written to the journal, under your name. Only read these settings for a specific intervention, and don't copy them into a ticket, an e-mail or a note.
+
+### What you can't do
+
+- See the **signed licence key**, copy a key, **Register the server** or **Change server**: this is reserved to the administrator (Management can see keys).
+- File or replace the access settings: the reseller or the administrator provides them. If they're missing, the message **No access settings provided** shows: ask for them.
+- Change a reseller, their orders or their maintenance.
+
+Whom to ask: the **administrator** for a key, a server to register or change, a key on two servers; the **sales manager** or **Management** for a reseller or unpaid maintenance.
+
+## Deployment officer
+
+You have no access to tickets. Your work goes through projects and the installations register:
+
+- **Projects**: the first paid sale of ERA or ELEIS opens a **set-up** or onboarding **project**. It's given to you; you run it like an ordinary project (see the [Project manager guide](./chef-projet-collaborateurs)). Nothing is invoiced on it: it's included in the sale. The client's user training sessions are attached to it, and the client enrols their participants from their customer area;
+- **My Tasks**: the tasks of these projects assigned to you;
+- **Installations** (a link in the left menu): the register and the reading of access settings, as for the support agent (see [ERA installations](#era-installations)). Read them to put a server in service or fix it, never out of curiosity.
+
+## NEXTBOXX team
+
+You see the tickets of the **NEXTBOXX** queue: teaching questions and admission decisions. A ticket is handled the same way as for the support agent (see [Handling a ticket](#handling-a-ticket)). You see neither the other queues nor the installations.

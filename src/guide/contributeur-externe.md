@@ -18,7 +18,20 @@ Votre accès est volontairement restreint : vous ne voyez que **Mon espace**, qu
 
 ## Obtenir son compte
 
-Votre compte est créé par l'administrateur de Naia, qui vous communique vos identifiants. À votre première connexion, changez votre mot de passe depuis **Paramètres > Sécurité** (icône d'engrenage en haut de l'écran). Si vous quittez le pôle, l'administrateur révoque votre accès.
+Votre compte est créé par l'administrateur de Naia, qui vous communique vos identifiants. À votre première connexion, changez votre mot de passe depuis **Paramètres > Sécurité** (icône d'engrenage en haut de l'écran, à côté du sélecteur de langue). Si vous quittez le pôle, l'administrateur révoque votre accès.
+
+Pour le reste de la première connexion (conditions générales, code éventuel reçu par e-mail), voir l'[introduction](./introduction#premiere-connexion). Les sigles sont dans le [glossaire](./glossaire).
+
+## Chaque jour
+
+Votre compte n'a pas de page **Aujourd'hui** : vous arrivez directement sur **Mon espace**. Regardez-y la liste de vos soumissions et le formulaire de votre pôle.
+
+Les notifications à surveiller (dans l'application et par e-mail) dépendent de votre pôle :
+
+- **RH** : chaque nouveau besoin de renfort ;
+- **Facturation** : chaque nouveau jalon facturable à signaler.
+
+Aucun délai ne court de votre côté : une soumission passe à « Traité » dès qu'elle a produit son effet. Mais un besoin de renfort ou un statut de paiement que vous laissez en attente bloque le chef de projet, ou le déblocage d'un projet, tant que vous ne l'avez pas traité.
 
 ## Suivre vos soumissions
 

@@ -14,9 +14,19 @@ A project manager has invited you to work on one or more projects. Your access i
 Before joining a first project, you must have passed a training from the "Partners and experts" track. You're enrolled from **My training**. A partner already assigned to a project before this rule can still be assigned.
 :::
 
+## First sign-in
+
+Your account is activated by the project manager's invitation. For the code sent by e-mail, the general terms and where to sign your documents, see the [introduction](./introduction#first-sign-in). The abbreviations (CT-01…) are in the [glossary](./glossaire).
+
+## Every day
+
+Open **Today**. Under **To do**, **My ongoing tasks** lists your tasks, overdue ones first. Watch your notifications: new task, approval or feedback on a deliverable, new due date, payment receipt, project blocked for non-payment.
+
+Deadlines: a reminder is sent the day before each due date, and an alert if it's passed. The project manager is told of the delay. An invoice you've submitted stays pending until the project manager validates it. For any difficulty, see [Need help?](./support).
+
 ## Your contracts
 
-Before being added to a project, you sign the **framework contract (CT-01)** and the **confidentiality agreement (CT-02)**, with a single code. For each project, a **mission sheet (CT-03)** sets your scope, dates and expenses: tasks can only be given to you once it is signed. These documents are in **My documents**; you sign with a code sent by e-mail.
+Before being added to a project, you sign the **framework contract (CT-01)** and the **confidentiality agreement (CT-02)**, with a single code. For each project, a **mission sheet (CT-03)** sets your scope, dates and expenses: tasks can only be given to you once it is signed. These documents are in **My documents**, in your account menu (your name, at the bottom of the left menu); you sign with a code sent by e-mail.
 
 ## Your tasks
 

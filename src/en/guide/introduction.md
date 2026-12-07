@@ -18,34 +18,35 @@ This guide is organized by role. Each account only sees what concerns it: each p
 
 ### Clients and external network
 
-| Role                        | What they do on Naia                                                        | Guide                                                     |
-| --------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------- |
-| **Client**                  | Follows their project, approves deliverables, signs and pays their invoices | [Client guide](./client)                                  |
-| **Partner**                 | Carries out the tasks a project manager gives them, uploads their invoices  | [Partner guide](./partenaire)                             |
-| **Referrer**                | Recommends clients with their `EDA-` code, follows their commissions        | [Referrer guide](./apporteur-affaires)                    |
-| **Independent sales agent** | Sells the products entrusted to them with their `ED-` code, follows leads   | [Independent sales agent guide](./commercial-independant) |
-| **Influence partner**       | Publishes videos with their `EDI-` code, follows the clients it brings      | [Influence partner guide](./partenaire-influence)         |
-| **External contributor**    | A pole member who sends their requests to Naia from a single screen         | [External contributor guide](./contributeur-externe)      |
+| Role                        | What they do on Naia                                                                   | Guide                                                     |
+| --------------------------- | -------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| **Client**                  | Follows their project, approves deliverables, signs and pays their invoices            | [Client guide](./client)                                  |
+| **Partner**                 | Carries out the tasks a project manager gives them, uploads their invoices             | [Partner guide](./partenaire)                             |
+| **Referrer**                | Recommends clients with their `EDA-` code, follows their commissions                   | [Referrer guide](./apporteur-affaires)                    |
+| **Independent sales agent** | Sells the products entrusted to them with their `ED-` code, follows leads              | [Independent sales agent guide](./commercial-independant) |
+| **Influence partner**       | Publishes videos with their `EDI-` code, follows the clients it brings                 | [Influence partner guide](./partenaire-influence)         |
+| **Approved reseller**       | Resells ERA licences to its institutions, places its orders, follows its installations | [Approved reseller guide](./revendeur-agree)              |
+| **External contributor**    | A pole member who sends their requests to Naia from a single screen                    | [External contributor guide](./contributeur-externe)      |
 
 ### edPage group team
 
-| Role                          | What they do on Naia                                                               | Guide                                                                 |
-| ----------------------------- | ---------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| **Project manager**           | Runs one or more projects end to end                                               | [Project manager & Collaborators guide](./chef-projet-collaborateurs) |
-| **Collaborator**              | Carries out technical assignments (development, consulting, cybersecurity…)        | [Project manager & Collaborators guide](./chef-projet-collaborateurs) |
-| **Sales manager**             | Runs the sales network: leads, discounts, applications, contracts, commissions     | [Sales manager guide](./responsable-commercial)                       |
-| **Cashier**                   | Keeps the Cash module: receipts, payments, closings                                | [Cashier guide](./caissier)                                           |
-| **Support agent, deployment** | Handles client tickets and sets up the products sold                               | [Support team guide](./equipe-support)                                |
-| **HR manager, employee**      | Keeps staff files, leaves and payroll; each employee sees their own file           | [Human resources guide](./ressources-humaines)                        |
-| **Training manager, trainer** | Keeps the training catalogue, sessions and validations                             | [Training guide](./formation)                                         |
-| **Administrator**             | Manages accounts, billing and settings, and validates Cash operations              | [Administrator guide](./administrateur)                               |
-| **Management**                | Decides what is theirs to decide ("To decide") and follows indicators for all work | [Management guide](./direction)                                       |
+| Role                                                 | What they do on Naia                                                                   | Guide                                                                 |
+| ---------------------------------------------------- | -------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| **Project manager**                                  | Runs one or more projects end to end                                                   | [Project manager & Collaborators guide](./chef-projet-collaborateurs) |
+| **Collaborator**                                     | Carries out technical assignments (development, consulting, cybersecurity…)            | [Project manager & Collaborators guide](./chef-projet-collaborateurs) |
+| **Sales manager**                                    | Runs the sales network: leads, discounts, applications, contracts, commissions         | [Sales manager guide](./responsable-commercial)                       |
+| **Cashier**                                          | Keeps the Cash module: receipts, payments, closings                                    | [Cashier guide](./caissier)                                           |
+| **Support agent, deployment officer, NEXTBOXX team** | Handles client tickets, sets up the products sold, answers NEXTBOXX teaching questions | [Support team guide](./equipe-support)                                |
+| **HR manager, employee**                             | Keeps staff files, leaves and payroll; each employee sees their own file               | [Human resources guide](./ressources-humaines)                        |
+| **Training manager, trainer**                        | Keeps the training catalogue, sessions and validations                                 | [Training guide](./formation)                                         |
+| **Administrator**                                    | Manages accounts, billing and settings, and validates Cash operations                  | [Administrator guide](./administrateur)                               |
+| **Management**                                       | Decides what is theirs to decide ("To decide") and follows indicators for all work     | [Management guide](./direction)                                       |
 
 ### Several roles on one account
 
 A member of the edPage group team can hold several internal roles, for instance project manager and collaborator, or administrator and cashier. Their rights are then the sum of each role's rights, and their menu gathers all the matching sections.
 
-External roles (client, partner, referrer, independent sales agent, influence partner, external contributor) stay alone on their account.
+External roles (client, partner, referrer, independent sales agent, influence partner, approved reseller, external contributor) stay alone on their account.
 
 Some roles can't be held by the same person for the same operation: for instance, whoever validates an expense doesn't pay it. Naia tells you when an action is refused for that reason.
 
@@ -57,9 +58,31 @@ There is no open sign-up on Naia. Your account is opened in one of three ways:
 - **by the administrator**, who creates your account and gives you your credentials;
 - **by application**, to join the sales network (independent sales agent, referrer or influence partner): on the sign-in page ("Want to join the edPage network?"), follow the **Apply** link and fill in the form. If your application is accepted, you receive a link to sign your document and create your account.
 
-You then sign in from the sign-in page with your e-mail address and password, or with Google or Apple if your account is linked to them.
+### Accepting an invitation
+
+1. Open the link received by e-mail. The **Activate your account** page appears.
+2. Choose your password, then click **Activate my account**.
+3. On the first screen that follows, accept the general terms (see below).
+
+An invitation link expires, or is replaced if a new invitation is sent to you: the message **Invitation link no longer valid** then appears. Ask the person who invited you for a new invitation.
+
+### Signing in afterwards
+
+From the sign-in page, use your e-mail address and password, or **Sign in with a passkey** if you saved one, or Google or Apple if your account is linked to them.
 
 If you think you should have access to Naia without having received an invitation, contact the person who should have invited you, or see [Need help?](./support).
+
+## First sign-in
+
+Each role page points here for your first day. In order:
+
+1. **Activate your account** (invitation) or sign in with the credentials you received;
+2. **Enter the code received by e-mail** if your role requires it (see [Two-factor authentication](#two-factor-authentication));
+3. **Accept the general terms**;
+4. **Sign your document** if one is sent to you (contract, agreement). It is in **My documents**, in your account menu: click your name at the bottom of the left menu, then **My documents**. For an approved reseller, **My documents** is also in the left menu;
+5. **Later**, when edPage group publishes a new version of a document you signed, Naia asks you to sign it again at your next sign-in, before going further.
+
+Your payment method and details go in your profile (see [Payment details](#payment-details)).
 
 ## Your "Today" page
 
@@ -83,7 +106,7 @@ Your account menu also holds **My documents**: the documents edPage group sends 
 
 If your role requires it (administrator, Management, sales manager, cashier, HR manager), Naia asks you for a second code at every sign-in, after your password:
 
-- **by default, a 6-digit code is sent to you by e-mail.** Enter it on the screen that appears. It's valid for 15 minutes; if you don't receive it, click **Send a new code** (at most once a minute) and check your spam folder;
+- **by default, a 6-digit code is sent to you by e-mail.** Enter it on the screen that appears. It's valid for 15 minutes and works once. After 5 wrong entries it is cancelled: ask for a new one. If you don't receive it, click **Send a new code** (at most once a minute) and check your spam folder;
 - tick **Remember this device for 30 days** to stop receiving a code on this browser for 30 days. Don't do it on a shared computer;
 - if you prefer, turn on an authenticator app (Google Authenticator, Microsoft Authenticator…) from **Settings > Security**: it gives you the code, and you no longer receive an e-mail.
 
@@ -110,4 +133,9 @@ You're notified (bell icon at the top of the screen, and often by e-mail) at the
 
 ## Language
 
-Naia is available in French and English. The language selector is at the top right of the screen, on every page.
+Naia is available in French and English. Once signed in, choose the language in your account menu (**Language**); on the sign-in page, the selector is at the top of the screen.
+
+## Going further
+
+- [Glossary](./glossaire): abbreviations and business words (CT-04, BCA, ERA, J+15…);
+- [Need help?](./support): where to ask your question.

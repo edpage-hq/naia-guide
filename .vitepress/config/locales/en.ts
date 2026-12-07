@@ -54,6 +54,7 @@ function sidebarGuide(): SidebarItemType[] {
       items: [
         { text: 'Introduction', link: 'introduction' },
         { text: 'Need help?', link: 'support' },
+        { text: 'Glossary', link: 'glossaire' },
       ],
     },
     {

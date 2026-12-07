@@ -18,34 +18,35 @@ Ce guide est organisé par rôle. Chaque compte ne voit que ce qui le concerne :
 
 ### Clients et réseau externe
 
-| Rôle                       | Ce qu'il fait sur Naia                                                      | Guide                                                    |
-| -------------------------- | --------------------------------------------------------------------------- | -------------------------------------------------------- |
-| **Client**                 | Suit son projet, valide les livrables, signe et règle ses factures          | [Guide Client](./client)                                 |
-| **Partenaire**             | Réalise les tâches qu'un chef de projet lui confie, dépose ses factures     | [Guide Partenaire](./partenaire)                         |
-| **Apporteur d'affaires**   | Recommande des clients avec son code `EDA-`, suit ses commissions           | [Guide Apporteur d'affaires](./apporteur-affaires)       |
-| **Commercial indépendant** | Vend les produits qui lui sont confiés avec son code `ED-`, suit ses pistes | [Guide Commercial indépendant](./commercial-independant) |
-| **Partenaire d'influence** | Publie des vidéos avec son code `EDI-`, suit les clients venus par son code | [Guide Partenaire d'influence](./partenaire-influence)   |
-| **Contributeur externe**   | Membre d'un pôle qui transmet ses demandes à Naia depuis un écran unique    | [Guide Contributeur externe](./contributeur-externe)     |
+| Rôle                       | Ce qu'il fait sur Naia                                                                    | Guide                                                    |
+| -------------------------- | ----------------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| **Client**                 | Suit son projet, valide les livrables, signe et règle ses factures                        | [Guide Client](./client)                                 |
+| **Partenaire**             | Réalise les tâches qu'un chef de projet lui confie, dépose ses factures                   | [Guide Partenaire](./partenaire)                         |
+| **Apporteur d'affaires**   | Recommande des clients avec son code `EDA-`, suit ses commissions                         | [Guide Apporteur d'affaires](./apporteur-affaires)       |
+| **Commercial indépendant** | Vend les produits qui lui sont confiés avec son code `ED-`, suit ses pistes               | [Guide Commercial indépendant](./commercial-independant) |
+| **Partenaire d'influence** | Publie des vidéos avec son code `EDI-`, suit les clients venus par son code               | [Guide Partenaire d'influence](./partenaire-influence)   |
+| **Revendeur agréé**        | Revend les licences ERA à ses établissements, passe ses commandes, suit ses installations | [Guide Revendeur agréé](./revendeur-agree)               |
+| **Contributeur externe**   | Membre d'un pôle qui transmet ses demandes à Naia depuis un écran unique                  | [Guide Contributeur externe](./contributeur-externe)     |
 
 ### Équipe edPage group
 
-| Rôle                                  | Ce qu'il fait sur Naia                                                                   | Guide                                                                 |
-| ------------------------------------- | ---------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| **Chef de projet**                    | Pilote un ou plusieurs projets de bout en bout                                           | [Guide Chef de projet & Collaborateurs](./chef-projet-collaborateurs) |
-| **Collaborateur**                     | Réalise les missions techniques (développement, conseil, cybersécurité…)                 | [Guide Chef de projet & Collaborateurs](./chef-projet-collaborateurs) |
-| **Responsable commercial**            | Anime le réseau de vente : pistes, remises, candidatures, contrats, commissions          | [Guide Responsable commercial](./responsable-commercial)              |
-| **Caissier**                          | Tient la Caisse : encaissements, reçus, paiements, clôtures                              | [Guide Caissier](./caissier)                                          |
-| **Agent support, déploiement**        | Traite les tickets des clients et met en service les produits vendus                     | [Guide Équipe support](./equipe-support)                              |
-| **Gestionnaire RH, salarié**          | Tient les dossiers du personnel, les congés et la paie ; chaque salarié voit son dossier | [Guide Ressources humaines](./ressources-humaines)                    |
-| **Gestionnaire formation, formateur** | Tient le catalogue, les sessions et la validation des formations                         | [Guide Formation](./formation)                                        |
-| **Administrateur**                    | Gère les comptes, la facturation, les paramètres et valide les opérations de la Caisse   | [Guide Administrateur](./administrateur)                              |
-| **Direction**                         | Décide de ce qui lui revient (« À décider ») et suit les indicateurs de toute l'activité | [Guide Direction](./direction)                                        |
+| Rôle                                                      | Ce qu'il fait sur Naia                                                                                         | Guide                                                                 |
+| --------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| **Chef de projet**                                        | Pilote un ou plusieurs projets de bout en bout                                                                 | [Guide Chef de projet & Collaborateurs](./chef-projet-collaborateurs) |
+| **Collaborateur**                                         | Réalise les missions techniques (développement, conseil, cybersécurité…)                                       | [Guide Chef de projet & Collaborateurs](./chef-projet-collaborateurs) |
+| **Responsable commercial**                                | Anime le réseau de vente : pistes, remises, candidatures, contrats, commissions                                | [Guide Responsable commercial](./responsable-commercial)              |
+| **Caissier**                                              | Tient la Caisse : encaissements, reçus, paiements, clôtures                                                    | [Guide Caissier](./caissier)                                          |
+| **Agent support, chargé de déploiement, équipe NEXTBOXX** | Traite les tickets des clients, met en service les produits vendus, répond aux questions pédagogiques NEXTBOXX | [Guide Équipe support](./equipe-support)                              |
+| **Gestionnaire RH, salarié**                              | Tient les dossiers du personnel, les congés et la paie ; chaque salarié voit son dossier                       | [Guide Ressources humaines](./ressources-humaines)                    |
+| **Gestionnaire formation, formateur**                     | Tient le catalogue, les sessions et la validation des formations                                               | [Guide Formation](./formation)                                        |
+| **Administrateur**                                        | Gère les comptes, la facturation, les paramètres et valide les opérations de la Caisse                         | [Guide Administrateur](./administrateur)                              |
+| **Direction**                                             | Décide de ce qui lui revient (« À décider ») et suit les indicateurs de toute l'activité                       | [Guide Direction](./direction)                                        |
 
 ### Plusieurs rôles sur un même compte
 
 Un membre de l'équipe edPage group peut cumuler plusieurs rôles internes, par exemple chef de projet et collaborateur, ou administrateur et caissier. Ses droits sont alors l'addition de ceux de chaque rôle, et son menu regroupe toutes les rubriques correspondantes.
 
-Les rôles externes (client, partenaire, apporteur, commercial indépendant, partenaire d'influence, contributeur externe) restent seuls sur leur compte.
+Les rôles externes (client, partenaire, apporteur, commercial indépendant, partenaire d'influence, revendeur agréé, contributeur externe) restent seuls sur leur compte.
 
 Certains rôles ne peuvent pas être tenus par la même personne pour une même opération : par exemple, celui qui valide une dépense ne la paie pas. Naia vous l'indique quand une action vous est refusée pour cette raison.
 
@@ -57,9 +58,31 @@ Il n'y a pas d'inscription libre sur Naia. Votre compte est ouvert de l'une de c
 - **par l'administrateur**, qui crée votre compte et vous communique vos identifiants ;
 - **par candidature**, pour rejoindre le réseau commercial (commercial indépendant, apporteur d'affaires ou partenaire d'influence) : depuis la page de connexion, suivez le lien **Déposer une candidature**, puis remplissez le formulaire. Si votre candidature est acceptée, vous recevez un lien pour signer votre document et créer votre compte.
 
-Ensuite, vous vous connectez depuis la page de connexion avec votre adresse e-mail et votre mot de passe, ou avec Google ou Apple si votre compte y est lié.
+### Accepter une invitation
+
+1. Ouvrez le lien reçu par e-mail. La page **Activer votre compte** s'affiche.
+2. Choisissez votre mot de passe, puis cliquez sur **Activer mon compte**.
+3. Au premier écran qui suit, acceptez les conditions générales (voir plus bas).
+
+Un lien d'invitation expire, ou est remplacé si une nouvelle invitation vous est envoyée : le message **Lien d'invitation expiré** s'affiche alors. Demandez une nouvelle invitation à la personne qui vous a invité.
+
+### Se connecter ensuite
+
+Depuis la page de connexion, utilisez votre adresse e-mail et votre mot de passe, ou **Se connecter avec une clé d'accès** si vous en avez enregistré une, ou Google ou Apple si votre compte y est lié.
 
 Si vous pensez devoir accéder à Naia sans avoir reçu d'invitation, contactez la personne qui aurait dû vous inviter, ou consultez la page [Besoin d'aide ?](./support).
+
+## Première connexion {#premiere-connexion}
+
+Chaque page de rôle renvoie ici pour votre premier jour. Dans l'ordre :
+
+1. **Activez votre compte** (invitation) ou connectez-vous avec les identifiants reçus ;
+2. **Saisissez le code reçu par e-mail** si votre rôle l'exige (voir [Double authentification](#double-authentification)) ;
+3. **Acceptez les conditions générales** ;
+4. **Signez votre document** si on vous en adresse un (contrat, convention). Il se trouve dans **Mes documents**, dans le menu de votre compte : cliquez sur votre nom, en bas du menu de gauche, puis sur **Mes documents**. Chez le revendeur agréé, **Mes documents** est aussi dans le menu à gauche ;
+5. **Plus tard**, quand edPage group publie une nouvelle version d'un document que vous avez signé, Naia vous demande de le signer de nouveau à la connexion suivante, avant d'aller plus loin.
+
+Votre mode de paiement et vos coordonnées se renseignent dans votre profil (voir [Coordonnées de paiement](#coordonnees-de-paiement)).
 
 ## Votre page « Aujourd'hui »
 
@@ -83,7 +106,7 @@ Le menu de votre compte contient aussi **Mes documents** : les documents que edP
 
 Si votre rôle l'exige (administrateur, Direction, responsable commercial, caissier, gestionnaire RH), Naia vous demande un second code à chaque connexion, après votre mot de passe :
 
-- **par défaut, un code à 6 chiffres vous est envoyé par e-mail.** Saisissez-le sur l'écran qui s'affiche. Il est valable 15 minutes ; si vous ne le recevez pas, cliquez sur **Renvoyer un code** (au plus une fois par minute) et vérifiez vos courriers indésirables ;
+- **par défaut, un code à 6 chiffres vous est envoyé par e-mail.** Saisissez-le sur l'écran qui s'affiche. Il est valable 15 minutes et ne sert qu'une fois. Après 5 saisies erronées, il est annulé : demandez-en un nouveau ; si vous ne le recevez pas, cliquez sur **Renvoyer un code** (au plus une fois par minute) et vérifiez vos courriers indésirables ;
 - cochez **Se souvenir de cet appareil** pour ne plus recevoir de code sur ce navigateur pendant 30 jours. Ne le faites pas sur un ordinateur partagé ;
 - si vous préférez, activez une application d'authentification (Google Authenticator, Microsoft Authenticator…) depuis **Paramètres > Sécurité** : c'est elle qui vous donnera le code, et vous ne recevrez plus d'e-mail.
 
@@ -100,7 +123,7 @@ Depuis **Paramètres > Sécurité**, vous pouvez :
 
 Depuis **Paramètres > Mon historique**, vous retrouvez les actions que vous avez faites sur Naia et vos connexions.
 
-### Coordonnées de paiement
+### Coordonnées de paiement {#coordonnees-de-paiement}
 
 Si edPage group vous paie (partenaire, apporteur, commercial indépendant, partenaire d'influence), enregistrez dans votre profil votre mode de paiement préféré (mobile money ou virement) et votre numéro ou compte. Ces informations sont chiffrées ; le caissier les lit au moment de vous payer.
 
@@ -110,4 +133,9 @@ Vous êtes notifié (icône cloche en haut de l'écran, et souvent par e-mail) a
 
 ## Langue
 
-Naia est disponible en français et en anglais. Le sélecteur de langue se trouve en haut à droite de l'écran, sur toutes les pages.
+Naia est disponible en français et en anglais. Une fois connecté, choisissez la langue dans le menu de votre compte (**Langue**) ; sur la page de connexion, le sélecteur est en haut de l'écran.
+
+## Pour aller plus loin
+
+- [Glossaire](./glossaire) : les sigles et les mots du métier (CT-04, BCA, ERA, J+15…) ;
+- [Besoin d'aide ?](./support) : où poser votre question.
