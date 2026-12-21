@@ -102,6 +102,14 @@ Les commerciaux demandent leurs remises dans Naia ; c'est vous qui décidez, dep
 - **Nouveau régime : une ligne par encaissement.** Chaque paiement du client crée une ligne de commission, payée 3 jours ouvrés plus tard. Une ligne a un état : **À payer**, **Retenue** (trois raisons : validation juridique du pays en attente, délai de rétractation NEXTBOXX, attestation de fin de projet), **Suspendue** (contestation écrite de l'établissement), **Payée**, **Contestée** ou **Annulée**. Le bénéficiaire n'a plus de fiche à valider : il reçoit un **relevé mensuel**, document sans validation.
 - **Contestation d'un paiement par un membre** : elle apparaît dans la section « Contestations de paiement » et dans votre Aujourd'hui, mais **la Direction décide** (paiement maintenu, complément ou trop-perçu).
 
+### Règles du partenaire d'influence et ELEIS
+
+La Direction fixe une **date d'effet**. Pour les propositions envoyées à partir de cette date :
+
+- la remise du code partenaire ne porte que sur les licences d'ERA et d'ELEIS ;
+- le partenaire est commissionné sur le prix initial des licences, et sur le cloud ELEIS pendant 12 mois ; le commercial et l'apporteur restent commissionnés sur le prix après remise ;
+- tant qu'ELEIS n'est pas ouvert au réseau, une vente ELEIS ne donne aucune commission, à personne. La fiche de la piste, onglet des propositions, l'indique sous la vente.
+
 ## Formation
 
 Vous pouvez être formateur d'une session et valider les formations des acteurs commerciaux (voir le [guide Formation](./formation)).
