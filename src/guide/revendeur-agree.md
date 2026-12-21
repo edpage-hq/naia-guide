@@ -146,10 +146,10 @@ La mise au nom d'un établissement et les packs SMS ou WhatsApp à votre marque 
 
 | Priorité    | Exemple                                                   | Prise en charge | Solution                   |
 | ----------- | --------------------------------------------------------- | --------------- | -------------------------- |
-| P1 Bloquant | logiciel à l'arrêt, perte de données, faille              | 2 h ouvrées     | 10 h ouvrées               |
-| P2 Majeur   | bulletins, paiements, synchronisation ou alertes dégradés | 4 h ouvrées     | 20 h ouvrées               |
-| P3 Mineur   | anomalie avec contournement simple                        | 10 h ouvrées    | prochain correctif mensuel |
-| P4 Demande  | question, évolution, adaptation                           | 20 h ouvrées    | réponse ou devis           |
+| P1 Bloquant | logiciel à l'arrêt, perte de données, faille              | 2 h ouvrées     | 1 jour ouvré               |
+| P2 Majeur   | bulletins, paiements, synchronisation ou alertes dégradés | 4 h ouvrées     | 2 jours ouvrés             |
+| P3 Mineur   | anomalie avec contournement simple                        | 1 jour ouvré    | prochain correctif mensuel |
+| P4 Demande  | question, évolution, adaptation                           | 2 jours ouvrés  | réponse ou devis           |
 
 Si la maintenance d'un établissement est impayée depuis plus de 15 jours, le support N2 est suspendu pour lui : le ticket est refusé et le motif s'affiche. Il reprend dès l'encaissement. Les heures ouvrées vont de 8 h 30 à 17 h 30 (heure de Lomé), hors week-ends et jours fériés ; un jour ouvré compte 9 h. Pour un établissement en marque blanche, les réponses sont rédigées sans mention d'edPage ni de la marque : vous pouvez les transmettre telles quelles.
 
