@@ -78,7 +78,7 @@ If the administrator gave you the right, the **Invite** entry appears in your me
 ## Price grid and support
 
 - **Price grid**: view each product's offers and their current price, to inform the clients you recommend.
-- **My requests to edPage**: ask the support team your questions. Your queue is handled first, with an answer within 24 business hours.
+- **My requests to edPage**: ask the support team your questions. Your queue is handled first, with an answer within one business day.
 
 ## New version of your agreement
 

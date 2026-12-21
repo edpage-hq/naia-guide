@@ -77,6 +77,6 @@ The abbreviations and business words you meet in Naia and in this guide. For you
 | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
 | **N1, N2, N3**   | A ticket's handling level. N2 is edPage group's level 2 support, open to resellers; an escalation to development moves the ticket to N3. |
 | **P1 to P4**     | Priority of a level 2 support ticket: P1 blocking, P2 major, P3 minor, P4 request.                                                       |
-| **Business day** | Monday to Friday, excluding public holidays. For N2 support, business hours run from 8 a.m. to 6 p.m. (Lomé time).                       |
+| **Business day** | Monday to Friday, excluding public holidays. For support tickets, business hours run from 8:30 a.m. to 5:30 p.m. (Lomé time).            |
 | **J-7, J+15**    | 7 days before, 15 days after a date. Example: reminder 7 days before the balance date, suspension 15 days after.                         |
 | **RA, RP**       | Progress report and project report, in a client project.                                                                                 |
