@@ -108,7 +108,7 @@ La Direction fixe une **date d'effet**. Pour les propositions envoyées à parti
 
 - la remise du code partenaire ne porte que sur les licences d'ERA et d'ELEIS ;
 - le partenaire est commissionné sur le prix initial des licences, et sur le cloud ELEIS pendant 12 mois ; le commercial et l'apporteur restent commissionnés sur le prix après remise ;
-- tant qu'ELEIS n'est pas ouvert au réseau, une vente ELEIS ne donne aucune commission, à personne. La fiche de la piste, onglet des propositions, l'indique sous la vente.
+- une vente ELEIS envoyée alors qu'ELEIS n'était pas ouvert au réseau ne donne aucune commission, à personne. La fiche de la piste, onglet des propositions, l'indique sous la vente.
 
 ## Formation
 

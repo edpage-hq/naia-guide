@@ -108,7 +108,7 @@ Management sets an **effective date**. For proposals sent from that date:
 
 - the partner code's discount applies only to ERA and ELEIS licences;
 - the partner is commissioned on the initial price of licences, and on the ELEIS cloud for 12 months; the contractor and the referrer are still commissioned on the price after discount;
-- while ELEIS is not open to the network, an ELEIS sale earns no commission for anyone. The lead's page, proposals tab, says so under the sale.
+- an ELEIS sale sent while ELEIS was not open to the network earns no commission for anyone. The lead's page, proposals tab, says so under the sale.
 
 ## Training
 

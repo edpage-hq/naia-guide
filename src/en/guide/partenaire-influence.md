@@ -64,7 +64,7 @@ Videos must appear on **at least 2 channels** a month (YouTube, TikTok, Instagra
 
 - You earn a commission on the **first purchase** of each client who came through your code, calculated on what they actually paid: by default 15% on ERA and ELEIS licences, and 5% on each NEXTBOXX instalment of an admitted learner.
 - **New rules** (proposals sent from the date set by Management): on licences, your commission is calculated on the **initial price**, before your code's discount. Example: a school pole at 1,700,000 FCFA, paid in two parts (60% then 40%): the client pays 1,615,000 FCFA and you earn 153,000 then 102,000 FCFA. On the ELEIS cloud you earn 15% of each payment for 12 months. A proposal sent before that date keeps the former computation.
-- **ELEIS** is not open to the network yet: under the new rules, an ELEIS sale earns no commission until Management opens it.
+- **ELEIS** is not open to the network yet: under the new rules, an ELEIS sale sent while ELEIS was not open earns no commission, even if it opens later.
 - A client whose discount is refused earns you nothing. If the refusal comes afterwards (check or fraud found), what's left of your share on that client is taken back on your next statement.
 
 **Two payment regimes, depending on a switchover date.** The administrator sets the switchover date (setting "Per-payment commissions: switchover date"), on the Direction's decision.
