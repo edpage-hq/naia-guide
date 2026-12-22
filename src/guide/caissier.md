@@ -75,7 +75,7 @@ Après la date de bascule, chaque encaissement client crée **un ordre de paieme
 Quand un jalon facturable est validé sur un projet, vous êtes prévenu dans l'application et par e-mail. La page **Impayés et échéances** liste, sous **Jalons facturables signalés**, les jalons à suivre avec le montant signalé. Pour chacun, choisissez le **Statut de paiement** (**À jour** ou **En retard**), puis **Enregistrer le statut**.
 
 - Un jalon reste dans la liste tant qu'il n'est pas **à jour** : vous pouvez signaler un retard, puis le retour à jour.
-- **En retard** prévient la Direction et l'administrateur, qui décident de bloquer ou non le projet. Rien n'est bloqué automatiquement.
+- **En retard** prévient la Direction, qui décide de bloquer ou non le projet (les administrateurs reçoivent aussi l'alerte). Rien n'est bloqué automatiquement.
 - Encaisser en entier la facture du jalon le passe à jour tout seul.
 - L'administrateur et la Direction voient la liste sans pouvoir la modifier.
 

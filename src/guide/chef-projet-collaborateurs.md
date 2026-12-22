@@ -27,7 +27,7 @@ Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un ra
 ### Créer et piloter un projet
 
 - Créez un projet depuis **Projets > Nouveau projet** : client, chef de projet et **type de projet**. Le type choisi pré-remplit les phases et jalons de la méthodologie correspondante (huit types : Site web / présence digitale, Application ou plateforme sur mesure, Conseil en transformation numérique, Architecture des systèmes d'information, Cloud & Infrastructures, Cybersécurité, Intelligence artificielle & données, Formation).
-- Un projet peut aussi naître d'une demande du pôle Commercial validée par l'administrateur, ou, pour un **projet de déploiement**, de la première vente payée d'ERA ou d'ELEIS (il est alors confié au chargé de déploiement, et rien n'y est facturé).
+- Un projet peut aussi naître d'une demande du pôle Commercial validée par la Direction, ou, pour un **projet de déploiement**, de la première vente payée d'ERA ou d'ELEIS (il est alors confié au chargé de déploiement, et rien n'y est facturé).
 - Ajustez les phases et jalons pré-remplis si besoin (renommage, ordre, pourcentage de facturation de chaque jalon facturable) depuis l'onglet **Phases** de la fiche projet (groupe **Suivi** du menu de gauche).
 - Chaque projet porte une référence unique (par exemple `NAIA-0142`), utilisée par les pôles pour le désigner.
 - Constituez l'équipe depuis l'onglet **Équipe** et affectez les tâches, y compris à des prestataires externes. Précisez leur mode de rémunération (forfait, pourcentage de jalon ou taux journalier). Un partenaire ne peut rejoindre son premier projet qu'après avoir validé une formation « Partenaires et experts ».
@@ -38,7 +38,7 @@ Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un ra
 
 ### Échéances et priorités des tâches
 
-- En ajoutant ou en modifiant une tâche, donnez-lui une **échéance** (facultative) et une **priorité** : basse, normale, haute ou urgente. Elle est normale par défaut. Vous seul, comme chef de projet, et l'administrateur pouvez les changer : l'assigné les voit sans pouvoir les modifier.
+- En ajoutant ou en modifiant une tâche, donnez-lui une **échéance** (facultative) et une **priorité** : basse, normale, haute ou urgente. Elle est normale par défaut. Vous seul, comme chef de projet, et la Direction pouvez les changer : l'assigné les voit sans pouvoir les modifier.
 - Les badges de chaque tâche montrent sa priorité et son échéance : **En retard**, **Échéance aujourd'hui**, **Échéance demain** ou la date. Dans l'onglet **Tâches**, filtrez par priorité ou par échéance (en retard, sous 2 jours, sans échéance), en liste comme en Kanban.
 - Si une tâche est due avant une tâche dont elle dépend, un avertissement s'affiche sous la tâche. Rien n'est bloqué : à vous d'ajuster les dates.
 - La veille de l'échéance, l'assigné reçoit un rappel. Le lendemain de l'échéance, si la tâche n'est pas terminée, vous et l'assigné êtes prévenus de son retard, une seule fois. Repousser l'échéance ou terminer la tâche ferme l'alerte. Un projet bloqué pour impayé ne déclenche ni rappel ni alerte.
@@ -48,7 +48,7 @@ Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un ra
 
 - À la validation d'un jalon **non facturable**, ajoutez un compte rendu visible par le client et, quand c'est utile, un lien de démo.
 - La validation d'un jalon **facturable** déclenche sa facture : la Caisse l'émet elle-même, avec le pourcentage du jalon, et l'envoie au client. Le premier jalon facturable donne l'acompte, le dernier le solde.
-- Une facture en retard vous est signalée à titre d'information. Seul un retard de paiement signalé par le caissier peut mener au blocage du projet, sur décision de la Direction ou de l'administrateur : vous ne pouvez ni bloquer ni débloquer un projet.
+- Une facture en retard vous est signalée à titre d'information. Seul un retard de paiement signalé par le caissier peut mener au blocage du projet, sur décision de la Direction : vous ne pouvez ni bloquer ni débloquer un projet.
 - Sur un projet **bloqué pour impayé**, les tâches déjà démarrées peuvent se terminer, mais personne ne peut démarrer de nouvelle tâche ni valider de jalon avant le déblocage. Vous pouvez toujours planifier, échanger et déposer des documents.
 
 ### Factures des prestataires
@@ -59,7 +59,7 @@ Quand un prestataire dépose sa facture dans l'onglet **Paiements des prestatair
 
 - Dans l'onglet **Rapports**, créez un rapport à partir de l'un des 12 modèles (RA-01 à RA-04, RP-01 à RP-08) : les sections sont préremplies, vous les complétez, puis vous l'envoyez en signature. Le client et edPage signent avec un code ; chaque document reçoit un numéro (RAI pour un RA, RAP pour un RP).
 - Dans l'onglet **Documents de projet**, rédigez les documents edPage-ICO (les documents types d'edPage group pour les projets) à partir d'un modèle : note de cadrage, cahier des charges, spécifications techniques, proposition de contenus, maquettes, guide du développeur, plan de test et recette, dossier d'exploitation. Le brouillon n'a pas de numéro et l'**aperçu PDF** non plus. **Émettre** donne le numéro (NDC, CDC, STE, PCN, MQE, GDV, CRT, DEX) et fige le texte ; une **nouvelle version** garde le numéro (1.1, 1.2…).
-- Le client valide la note de cadrage, le cahier des charges, la proposition de contenus et les maquettes par signature avec un code. Les autres documents se valident dans Naia (bouton **Valider**) par vous ou l'administrateur. Les spécifications techniques et le guide du développeur sont internes par défaut : le client ne les voit pas, sauf si vous les ouvrez à l'émission.
+- Le client valide la note de cadrage, le cahier des charges, la proposition de contenus et les maquettes par signature avec un code. Les autres documents se valident dans Naia (bouton **Valider**) par vous ou la Direction. Les spécifications techniques et le guide du développeur sont internes par défaut : le client ne les voit pas, sauf si vous les ouvrez à l'émission.
 - Sur un plan de test émis, **Créer le rapport de recette depuis ce plan** prépare le rapport RP-02 avec les cas de test.
 - Les documents de projet sont numérotés PF (pro forma), AVT (avenant), ATT (attestation, créée à la clôture du projet) ; les nouveaux projets sont PRJ-AAAA-NNN. Les numéros déjà émis sont conservés.
 - Un document edPage-ICO émis a aussi sa ligne parmi les **documents du projet** (numéro et modèle, mention « edPage-ICO », sans fichier copié). Un fichier rangé sous ce numéro s'y rattache ; les documents repris de l'archive sont internes jusqu'à ce que la Direction les diffuse.
@@ -73,7 +73,7 @@ Le menu **Documents** a aussi **Hors Naia**, la liste des fiches de référence 
 
 ### Avenants et clôture
 
-- Demandez un avenant depuis l'onglet **Avenants** si le périmètre, le délai ou le budget du projet doit changer. L'administrateur prépare le document, que le client signe ; l'impact budgétaire ne s'applique qu'une fois l'avenant signé.
+- Demandez un avenant depuis l'onglet **Avenants** si le périmètre, le délai ou le budget du projet doit changer. La Direction prépare le document, que le client signe ; l'impact budgétaire ne s'applique qu'une fois l'avenant signé.
 - À la clôture du projet, cochez l'éventuelle éligibilité **NextBoxx** et ajoutez une note libre si le projet peut servir de cas réel pour les formations.
 
 ## Partie B — Collaborateurs / Consultants

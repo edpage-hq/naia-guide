@@ -69,7 +69,7 @@ A commission is paid under one of two regimes. A **switchover date**, set by the
 - Each month Naia draws up your **statement** ("Monthly statements", in **Commissions**): the lines of the past month with their state, the take-backs and the net. It is a **document**: there is **nothing to validate**.
 - You can **contest a payment** from the paid line ("Contest this payment" button, next to its receipt), with a reason, **within 5 working days of the receipt date**; the last day counts, and the button disappears afterwards. Your referent and the Direction are notified, and the Direction answers with a reason **within 10 working days**: payment stands, complement to pay (a new line, paid like the others) or overpayment to take back (deducted from your next order). The paid line itself is never changed.
 
-Since V3, you no longer earn anything on edPage group's projects and services. Commissions already calculated on older projects remain due and still appear in your history.
+Since V3, you no longer earn anything on edPage group's projects and services. Commissions already calculated on older projects remain due and still appear in your history. The page of a project you had referred no longer opens.
 
 ## Inviting a client
 

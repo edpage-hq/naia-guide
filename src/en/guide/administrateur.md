@@ -8,7 +8,7 @@ Manage accounts, billing and settings, and validate Cash operations.
 
 The codes and acronyms on this page (ERA, SEDVER, BCA, RV-02, N2…) are explained in the [glossary](./glossaire). Your first sign-in is described in the [introduction](./introduction).
 
-As Administrator, you have access to almost the whole platform. Three things stay closed to you: HR files and payroll (HR manager and Management), the settings only Management sees (expense approval thresholds, partner-code discount rate, SEDVER payment details, SEDVER project manager) and the **decision** on a commission payment contest (only Management rules on it). Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)).
+As Administrator, you have access to almost the whole platform. Four things stay closed to you: **projects** (and all they hold: tasks, milestones, amendments, project documents), the **client** directory and project requests, which belong to [Management](./direction#projects-and-clients); HR files and payroll (HR manager and Management), the settings only Management sees (expense approval thresholds, partner-code discount rate, SEDVER payment details, SEDVER project manager) and the **decision** on a commission payment contest (only Management rules on it). Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)).
 
 ## Every day
 
@@ -18,19 +18,18 @@ You hold many roles: Naia warns you through the **Today** list, through notifica
 
 - **Expenses to approve**, **Register transfers to approve** and **Register closings to approve**: other people's operations, which you validate (never your own, unless you are the only administrator);
 - **Expenses to pay**, **Payment orders to settle** and **Bank transfers to confirm**: what Cash still has to do, like the cashier;
-- **Account requests** (sent by the HR manager) and **Submissions to approve** (sent by the poles);
+- **Account requests** (sent by the HR manager);
 - **Quote prices to set** (GED, modules).
 
 **What only arrives by notification.** Open your notifications every morning:
 
-- an **overdue** payment on a project: you decide whether to block it (see [Blocking for non-payment](#blocking-for-non-payment-and-security));
 - a SEDVER renewal moved to "Cut off" (cut-off to do by hand) or paid after the cut-off (service to restore);
 - licence alerts: "Key not verified" (only when "Daily verification enforced" is set to "Yes") and a key used on two servers;
 - a paid activation that is **late**.
 
 **What Naia does by itself.** A database backup around 1:30 am; unpaid reminders, task deadline reminders and the preparation of SEDVER renewals around 8 am; the release of payment orders after their pause, every 5 minutes; the release of held commissions around 6 am; the monthly lead report on the 1st of the month.
 
-**Every morning.** Open Today and handle the Cash validations, then the account requests and the submissions. Read your notifications. If a message to or from a product failed, resend it from **Exchanges with the products**.
+**Every morning.** Open Today and handle the Cash validations, then the account requests. Read your notifications. If a message to or from a product failed, resend it from **Exchanges with the products**.
 
 **Every month.** Review the active accounts and their roles (suspend those no longer needed), the WHMCS products waiting to be sorted, failed messages, SEDVER hostings whose renewal date is near, and the recent history of **Settings**. Read the **Audit log** if something surprised you.
 
@@ -61,13 +60,11 @@ In the menu's **Team** section:
 
 The **Administration** section gathers:
 
-- **Organizations**: clients and external contractors;
 - **Project types**: each type's default phases, milestones and billing percentages, which pre-fill a new project;
 - **Currencies**;
 - **Settings**: the back-office values, grouped by tab (see [Back-office settings](#back-office-settings));
 - **Letterhead**: the footer text of every issued document. Each change creates a new dated version; a document keeps the version in force when it was issued;
 - **Legal templates**: the independent sales agent contract, referrer agreement, influence partner charter, product agreements. A published version is never edited: publish a new one, with a reason. The signatories concerned then sign it again;
-- **Pole submissions**: see below;
 - **Exchanges with the products**: the messages exchanged with ERA, ELEIS, Kura and SEDVER. A failed or pending message can be resent from here;
 - **WHMCS products**: the mapping between WHMCS products and the grid's offers. An unknown product waits to be sorted here;
 - **Series**: the read-only register of document series and number prefixes (FAC for an invoice, ANT for a document from before 2026, CCI, CAA…). For each: what it stands for, an example, whether Naia manages it or it is only a reference card, its confidentiality level (public, client, internal or restricted) and the next number of the year, shown without being used up. The Direction can open it too. Documents from before 2026 carry an earlier reference `ANT-AAAA-NNN`.
@@ -305,7 +302,7 @@ In the **Billing** section:
 - **Delivery notes**: generate the delivery note and the certificate of completion, then send them to the client for signature;
 - **Project commissions**: the former referrer commissions on projects, still to be paid. From now on, a referrer earns nothing on a project.
 
-Also prepare the **amendment** document requested by a project manager, and follow its signature by the client.
+**Amendments** are prepared from the project's page, by Management. You still sign quotes and delivery notes for edPage group.
 
 ## Cash
 
@@ -333,14 +330,6 @@ You keep **Resellers** (Commercial section of the menu) and **Administration > R
 
 **White label and N2 support** (level-2 support takes over what the reseller cannot solve alone). You keep the white label follow-up on the reseller's file (brand elements received, version built and signed, acceptance test; see [the Direction guide](./direction.md#approved-resellers)) and you provide the **N2 support**: **Commercial > Resellers' support**. Open a ticket, **Take in charge**, answer, then choose the status after sending. An **internal note** stays between you. For a white label institution, the reseller forwards the answer as it is: name neither edPage, nor Naia, nor a brand (Naia refuses to send it), and never contact the institution.
 
-## Pole submissions
-
-The **Pole submissions** page gathers the requests that need your intervention:
-
-- **Project requests** (Commercial pole): pick the client (existing, or to create if new), appoint the project manager, adjust the name if needed, then click **Create the project**. The project is created with its reference and the project manager is notified.
-- **Development needs to sort** (Support and Commercial poles): a need sent without a known project waits here for you to pick the project. **Create the task** adds it to the project, with a badge showing its origin.
-- **Dismiss** removes an invalid submission; the audit log keeps a trace.
-
 ## SEDVER hostings
 
 SEDVER is edPage's website hosting activity. **Platforms > SEDVER** (administrator and Direction) lists the hostings of SEDVER's clients, by renewal date: client, domain, renewal date, yearly amount, **source and date of reception** (WHMCS, reprise or entry by hand) and state (active, suspended, ended). Filter by state or source, or search a domain or a client.
@@ -348,7 +337,7 @@ SEDVER is edPage's website hosting activity. **Platforms > SEDVER** (administrat
 - **A hosting's card**: domain, server, SSL certificate, backups, physical infrastructure, last invoice, and where the information comes from. The history below keeps the receptions and corrections, with the value before and after.
 - **Correct** a received value: the correction is written to the log (who, when, before, after). The source and the date of reception stay those of the last message received.
 - **Enter a hosting**: for a hosting SEDVER did not send (source "Entered by hand"). A client cannot have the same domain twice; a line can carry several domains, as the client is invoiced.
-- The **client's record** (Administration > Organizations) lists its hostings and their renewal date. A client with hostings cannot be deleted.
+- The **client's record**, kept by Management, lists its hostings and their renewal date. A client with hostings cannot be deleted.
 - New hostings do not arrive on their own yet: WHMCS sends no domain or renewal date, a flow on SEDVER's side is needed (see the API). Until then, enter them by hand. The renewal cycle starts from the renewal date: see **SEDVER renewals** below.
 
 ## SEDVER renewals
@@ -400,10 +389,8 @@ Menu **Documents > Off-Naia**: the reference sheets of the documents Naia does n
 
 You see and validate every document received, and you can share with the client like the Direction.
 
-## Blocking for non-payment and security
+## Security
 
-- When the cashier reports an **overdue** payment, you're alerted, like Management. From the project's page, decide to **Block the project** or **Don't block**. Once the payment is back up to date, **unblock the project**.
-- Blocking is a "soft" lock: tasks already started finish, but no one can start a new task or validate a milestone. Everything else stays possible, including paying. Only the project concerned is blocked.
 - The **Audit log** (Management section of the menu) traces the actions done on the platform.
 
 ## First-level support

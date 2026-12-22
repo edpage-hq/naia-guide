@@ -112,7 +112,7 @@ Chaque lecture est enregistrée au journal, à votre nom. Ne lisez ces paramètr
 
 Vous n'avez pas accès aux tickets. Votre travail passe par les projets et le registre des installations :
 
-- **Projets** : la première vente payée d'ERA ou d'ELEIS ouvre un **projet de mise en service** ou de prise en main. Il vous est confié ; vous le pilotez comme un projet ordinaire (voir le [guide Chef de projet](./chef-projet-collaborateurs)). Rien n'y est facturé : c'est compris dans la vente. Les sessions de formation des utilisateurs du client s'y rattachent, et le client y inscrit ses participants depuis son espace client ;
+- **Projets** : la première vente payée d'ERA ou d'ELEIS ouvre un **projet de mise en service** ou de prise en main. Il vous est confié et vous le consultez ; pour le modifier (jalons, tâches), votre compte doit aussi avoir le rôle Ingénierie et projets (voir le [guide Chef de projet](./chef-projet-collaborateurs)). Rien n'y est facturé : c'est compris dans la vente. Les sessions de formation des utilisateurs du client s'y rattachent, et le client y inscrit ses participants depuis son espace client ;
 - **Mes tâches** : les tâches de ces projets qui vous sont attribuées ;
 - **Installations** (lien du menu de gauche) : le registre et la lecture des paramètres d'accès, comme pour l'agent support (voir [Installations ERA](#installations-era)). Lisez-les pour mettre un serveur en service ou le dépanner, jamais par curiosité.
 

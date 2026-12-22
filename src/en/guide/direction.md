@@ -42,6 +42,16 @@ Naia tells you what needs you in three ways: the **To decide** list, notificatio
 
 **Every month.** Read **Indicators** and the **monthly report**, the commissions **Overview** (lines to pay, suspended, contested), the payroll batch to validate, **Brands** and, every quarter, the resellers' support indicators. Also review the SEDVER renewals of the next three months.
 
+## Projects and clients {#projects-and-clients}
+
+Since 22 December 2026, projects and clients are yours: the administrator no longer has access to them.
+
+- **Projects**: you see them all; you create, edit, delete and block them, manage phases, milestones, tasks and team, sign and validate for edPage group, start and **generate amendments**, approve external contractors' invoices.
+- **Clients**: **Administration > Organizations** (clients and external contractors), with their SEDVER hostings.
+- **Pole submissions**: **project requests** (pick or create the client, appoint the project manager, **Create the project**) and **development needs to sort** (pick the project, **Create the task**). **Dismiss** removes an invalid submission; the audit log keeps a trace.
+
+Under a **delegation**, the appointed person has these rights only within the areas entrusted; elsewhere, their own roles apply.
+
 ## To decide
 
 **To decide** gathers what is waiting for your decision. Each line opens the screen where it's taken:
@@ -136,7 +146,7 @@ The **Settings** screen is reserved to the administrator. For the settings below
 
 ## Blocking for non-payment
 
-When the cashier reports an **overdue** payment on a billable milestone, you're alerted in the app and by e-mail. Nothing is blocked automatically: you (or the administrator) decide, from the project's page.
+When the cashier reports an **overdue** payment on a billable milestone, you're alerted in the app and by e-mail. Nothing is blocked automatically: you decide, from the project's page.
 
 - **Block the project**: tasks already started can finish, but no one can start a new task or validate a milestone. The client can still view, talk and pay.
 - **Don't block**: the project goes on normally; the report is considered handled.
