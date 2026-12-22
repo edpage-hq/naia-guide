@@ -26,7 +26,6 @@ Ce guide est organisé par rôle. Chaque compte ne voit que ce qui le concerne :
 | **Commercial indépendant** | Vend les produits qui lui sont confiés avec son code `ED-`, suit ses pistes               | [Guide Commercial indépendant](./commercial-independant) |
 | **Partenaire d'influence** | Publie des vidéos avec son code `EDI-`, suit les clients venus par son code               | [Guide Partenaire d'influence](./partenaire-influence)   |
 | **Revendeur agréé**        | Revend les licences ERA à ses établissements, passe ses commandes, suit ses installations | [Guide Revendeur agréé](./revendeur-agree)               |
-| **Contributeur externe**   | Membre d'un pôle qui transmet ses demandes à Naia depuis un écran unique                  | [Guide Contributeur externe](./contributeur-externe)     |
 
 ### Équipe edPage group
 
@@ -46,7 +45,7 @@ Ce guide est organisé par rôle. Chaque compte ne voit que ce qui le concerne :
 
 Un membre de l'équipe edPage group peut cumuler plusieurs rôles internes, par exemple Ingénierie et projets et collaborateur, ou administrateur et caissier. Ses droits sont alors l'addition de ceux de chaque rôle, et son menu regroupe toutes les rubriques correspondantes.
 
-Les rôles externes (client, prestataire externe, apporteur, commercial indépendant, partenaire d'influence, revendeur agréé, contributeur externe) restent seuls sur leur compte.
+Les rôles externes (client, prestataire externe, apporteur, commercial indépendant, partenaire d'influence, revendeur agréé) restent seuls sur leur compte.
 
 ### Responsable d'Unité et titres {#responsable-unite}
 

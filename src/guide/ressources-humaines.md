@@ -15,11 +15,12 @@ Première connexion (code reçu par e-mail, conditions générales, document à 
 Ouvrez **Aujourd'hui**. Le gestionnaire RH y voit, dans **À traiter** :
 
 - **Congés à décider** : les demandes en attente (hors les vôtres) ;
-- **Paies en brouillon** : les lots de paie que vous n'avez pas encore envoyés à la Direction.
+- **Paies en brouillon** : les lots de paie que vous n'avez pas encore envoyés à la Direction ;
+- **Besoins de renfort à pourvoir** : les renforts demandés par les chefs de projet.
 
 Un salarié responsable hiérarchique y voit **Congés de mon équipe**, les demandes de ses subordonnés à décider.
 
-Surveillez aussi les notifications : nouvelle demande de congé, lot de paie renvoyé par la Direction, fin de période d'essai ou de CDD à venir (30 jours avant, par défaut).
+Surveillez aussi les notifications : nouveau besoin de renfort, nouvelle demande de congé, lot de paie renvoyé par la Direction, fin de période d'essai ou de CDD à venir (30 jours avant, par défaut).
 
 Une demande de congé reste en attente tant qu'elle n'est pas décidée. Un lot de paie non envoyé retarde les bulletins et les paiements du mois.
 
@@ -44,6 +45,12 @@ Chaque ouverture de dossier et chaque lecture de pièce sont inscrites au journa
 - Onglet **Congés** : les demandes et le calendrier des absences des deux mois à venir. Une demande est validée par le responsable hiérarchique du salarié ; à défaut, par vous ou la Direction. Vous pouvez annuler un congé déjà validé.
 - Le décompte se fait en jours ouvrés, sans les week-ends ni les jours fériés.
 - Sur le dossier d'un salarié, la section **Congés et absences** montre ses soldes. Vous pouvez y **saisir un congé à sa place** (formulaire de demande) et y **fixer son solde d'ouverture** : choisissez le type de congé et l'année, saisissez le **Solde d'ouverture** en jours, puis **Fixer le solde**. Faites-le pour un salarié qui arrive avec des jours déjà acquis.
+
+### Besoins de renfort
+
+Quand un chef de projet demande un renfort, vous êtes prévenu dans l'application et par e-mail. L'onglet **Besoins de renfort** liste les demandes en attente : projet, profil demandé, précisions et date. Choisissez une **Personne** (collaborateur ou prestataire externe qui n'est pas déjà dans l'équipe), puis **Confirmer l'affectation** : elle rejoint l'équipe du projet et le chef de projet est prévenu. La ligne disparaît pour tous les gestionnaires RH. La Direction voit la liste sans pouvoir confirmer.
+
+Si la personne retenue n'a pas encore de compte Naia (un expert externe, par exemple), demandez d'abord à l'administrateur de le créer.
 
 ### Demandes de comptes
 

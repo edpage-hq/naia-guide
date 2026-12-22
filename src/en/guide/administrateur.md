@@ -44,7 +44,7 @@ In the menu's **Team** section:
 - **Status**: **Suspend** blocks sign-in (web and mobile) and keeps the roles; **Close** blocks and withdraws the roles (a reactivated account needs new approvals); **Reactivate** reopens the account. Never on your own account. The last active Direction account and the last administrator cannot be revoked, suspended, closed or deleted.
 - **Direction accounts**: for an account that holds or awaits the Direction role, only a member of the Direction can change the e-mail address or password, or copy the invitation link; you can resend the invitation to its address, and the person changes the rest from their profile. An account requested with this role is created **by invitation** only, and requesting the role on an existing account cannot come with a change of e-mail or password.
 - **No Direction account**: a banner on **Users** says so, and nobody can then approve. On the server, run `php artisan roles:appoint-direction account@address` (an existing, active, internal account); the command asks for confirmation and only acts when there is no Direction.
-- Also create from **Users** the accounts of the poles' **external contributors**, and those of external experts the HR pole must be able to assign to a project.
+- Also create from **Users** the accounts of external experts the HR manager must be able to assign to a project.
 - **Invite**: a user only sees **Invite** in the Team menu if you tick, on their account, "Can invite users (delegate account creation for their own team)". This is optional: without it, they ask for an account through an account request. An invitation can only give the roles planned for their role (for example an Engineering and projects account invites external contractors and collaborators).
 - **Account requests**: handle the creation or removal requests sent by the HR manager. Create the account (form or invitation), then mark the request handled; a removal **closes** the account and takes away its roles.
 - For an independent sales agent or a referrer, choose the **products entrusted** on their page (with the country and poles when creating). Under a reseller's exclusivity for that country, brand and poles, the creation is refused with a message. A product is withdrawn after 15 days' notice; entrusting it again during the notice cancels the withdrawal.
@@ -327,7 +327,7 @@ You keep **Resellers** (Commercial section of the menu) and **Administration > R
 
 ## Pole submissions
 
-The **Pole submissions** page gathers what external contributors send that needs your intervention:
+The **Pole submissions** page gathers the requests that need your intervention:
 
 - **Project requests** (Commercial pole): pick the client (existing, or to create if new), appoint the project manager, adjust the name if needed, then click **Create the project**. The project is created with its reference and the project manager is notified.
 - **Development needs to sort** (Support and Commercial poles): a need sent without a known project waits here for you to pick the project. **Create the task** adds it to the project, with a badge showing its origin.
@@ -394,7 +394,7 @@ You see and validate every document received, and you can share with the client 
 
 ## Blocking for non-payment and security
 
-- When the Billing pole reports an **overdue** payment, you're alerted, like Management. From the project's page, decide to **Block the project** or **Don't block**. Once the payment is back up to date, **unblock the project**.
+- When the cashier reports an **overdue** payment, you're alerted, like Management. From the project's page, decide to **Block the project** or **Don't block**. Once the payment is back up to date, **unblock the project**.
 - Blocking is a "soft" lock: tasks already started finish, but no one can start a new task or validate a milestone. Everything else stays possible, including paying. Only the project concerned is blocked.
 - The **Audit log** (Management section of the menu) traces the actions done on the platform.
 

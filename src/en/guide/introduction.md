@@ -26,7 +26,6 @@ This guide is organized by role. Each account only sees what concerns it: each p
 | **Independent sales agent** | Sells the products entrusted to them with their `ED-` code, follows leads              | [Independent sales agent guide](./commercial-independant) |
 | **Influence partner**       | Publishes videos with their `EDI-` code, follows the clients it brings                 | [Influence partner guide](./partenaire-influence)         |
 | **Approved reseller**       | Resells ERA licences to its institutions, places its orders, follows its installations | [Approved reseller guide](./revendeur-agree)              |
-| **External contributor**    | A pole member who sends their requests to Naia from a single screen                    | [External contributor guide](./contributeur-externe)      |
 
 ### edPage group team
 
@@ -61,7 +60,7 @@ Depending on the trade role and the Unit, Naia shows a **title** in the list of 
 
 **Project manager** is not a role: it is what a person is on a given project. The role that lets someone hold it is called **Engineering and projects**.
 
-External roles (client, external contractor, referrer, independent sales agent, influence partner, approved reseller, external contributor) stay alone on their account.
+External roles (client, external contractor, referrer, independent sales agent, influence partner, approved reseller) stay alone on their account.
 
 Some roles can't be held by the same person for the same operation: for instance, whoever validates an expense doesn't pay it. Naia tells you when an action is refused for that reason.
 

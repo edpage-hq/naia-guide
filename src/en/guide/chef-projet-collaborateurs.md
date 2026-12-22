@@ -32,7 +32,7 @@ Due dates: the day before a task's due date, the assignee gets a reminder; the d
 - Each project carries a unique reference (e.g. `NAIA-0142`), which the poles use to refer to it.
 - Build the team from the **Team** tab and assign tasks, including to external contractors. Specify how they're paid (flat fee, milestone percentage or daily rate). A partner can only join their first project after passing a "Partners and experts" training.
 - If the administrator gave you the right, the **Invite** entry (**Team** menu) lets you invite an external contractor or a collaborator to Naia. You can only invite those two roles; without the right, the entry doesn't appear.
-- Need reinforcement? In the **Team** tab, **Request reinforcement**: describe the required profile (e.g. "Senior Vue developer") and add details if needed. The request goes to the HR pole; the person they pick joins the team, and you're notified.
+- Need reinforcement? In the **Team** tab, **Request reinforcement**: describe the required profile (e.g. "Senior Vue developer") and add details if needed. The request goes to the HR manager; the person they pick joins the team, and you're notified.
 - The Support and Commercial poles can report a development need on your project: it becomes a task, with a **Support** or **Commercial** badge showing its origin, and you're notified.
 - Track overall progress with the **Gantt** view (by phase and milestone) or the **Kanban** view (by task status).
 
@@ -48,7 +48,7 @@ Due dates: the day before a task's due date, the assignee gets a reminder; the d
 
 - When you validate a **non-billable** milestone, add a report visible to the client and, when useful, a demo link.
 - Validating a **billable** milestone triggers its invoice: the Cash module issues it itself, with the milestone's percentage, and sends it to the client. The first billable milestone gives the deposit, the last one the balance.
-- An overdue invoice is flagged to you for information. Only an overdue payment reported by the Billing pole can lead to the project being blocked, on the decision of Management or the administrator: you can neither block nor unblock a project.
+- An overdue invoice is flagged to you for information. Only an overdue payment reported by the cashier can lead to the project being blocked, on the decision of Management or the administrator: you can neither block nor unblock a project.
 - On a project **blocked for non-payment**, tasks already started can finish, but no one can start a new task or validate a milestone until it's unblocked. You can still plan, talk and upload documents.
 
 ### Contractor invoices
