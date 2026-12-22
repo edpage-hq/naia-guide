@@ -49,6 +49,14 @@ Dans la section **Équipe** du menu :
 - **Demandes de comptes** : traitez les demandes de création ou de retrait envoyées par le gestionnaire RH. Créez le compte (formulaire ou invitation), puis marquez la demande traitée ; un retrait **clôture** le compte et lui ôte ses rôles.
 - Pour un commercial indépendant ou un apporteur, choisissez les **produits confiés** sur sa fiche (avec le pays et les pôles, à la création). Sous l'exclusivité d'un revendeur pour ce pays, cette marque et ces pôles, la création est refusée avec un message. Un produit retiré l'est après un préavis de 15 jours ; le reconfier pendant le préavis l'annule.
 
+## Droits d'accès {#droits-acces}
+
+**Administration > Droits d'accès** montre qui peut faire quoi : une ligne par écran du back-office, une colonne par profil. Dans chaque case : **V** voir tout, **v** voir les siens, **C** créer, **c** créer pour soi, **M** modifier, **m** modifier le sien, **A** valider, **X** exporter, **—** aucun droit. Une personne qui a plusieurs rôles additionne leurs droits.
+
+- **Préparer un changement** : cliquez sur une case, cochez les droits voulus et envoyez. Le changement n'a **aucun effet** tant que la Direction ne l'a pas validé. Il est visible dans l'onglet **À valider**. Un second changement sur la même case remplace le premier ; recocher les droits en vigueur retire la demande.
+- **Ce qui ne change pas** : la ligne des paramètres sensibles (10.4) n'est pas modifiable, et la Direction garde toujours la main sur les utilisateurs et rôles (10.1).
+- **Pour l'instant, la grille ne bloque personne** : les accès restent ceux décrits dans ce guide. Naia note seulement les cas où la grille répondrait autrement, pour les corriger avant de la mettre en service.
+
 ## Administration
 
 La rubrique **Administration** regroupe :

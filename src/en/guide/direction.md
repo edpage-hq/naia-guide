@@ -73,6 +73,14 @@ A requested role opens nothing until you approve it. **Team > Users**, **To appr
 
 From the same list you can **suspend** (roles kept), **close** (roles withdrawn) or **reactivate** an account, never your own.
 
+## Access rights {#access-rights}
+
+**Administration > Access rights** shows who may do what: one row per back-office screen, one column per profile. **V** view all, **v** view one's own, **C** create, **c** create for oneself, **M** change, **m** change one's own, **A** approve, **X** export. The administrator prepares the changes, you decide them.
+
+- **Approving or refusing**: the **To approve** tab shows, for each cell, the rights before and after, and who asks. Nothing changes without your approval, which is written to the Audit log with the before and after.
+- You must be a **permanent** member of the Direction: a delegate cannot approve. You never approve your own request.
+- **Disagreements**: for now the grid blocks nobody. The **Disagreements** tab lists the cases where it would answer differently from the application today (which roles, which screen, which right, how many times), with no name. Look at them: if the grid is wrong, the administrator prepares the fix; then **mark them as reviewed**. The grid is only switched on after that.
+
 ## Sessions
 
 The **Direction** decides the invitations to presentation sessions like the sales manager (Commercial menu, **Sessions**). Each session lists the schools assessed in the field, best score first, with the decision the grid proposes: you choose **Invited**, **Waiting** or **Not retained**, with a note, or **Apply the proposed decision** in one go. Every decision is in the audit log (who, when, before, after), and Naia warns when the invitations exceed the seats. **Export the invited schools** gives the Excel list of the invited schools. See [the sales manager's guide](./responsable-commercial.md#sessions).
