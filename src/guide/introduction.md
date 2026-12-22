@@ -50,7 +50,7 @@ Les rôles externes (client, prestataire externe, apporteur, commercial indépen
 
 ### Responsable d'Unité et titres {#responsable-unite}
 
-**Responsable d'Unité** est un rôle : il désigne la personne qui dirige une des trois Unités. Il se cumule avec les autres rôles internes, demande une Unité sur le compte et exige la double authentification. L'administrateur le demande, la Direction le valide. Pour l'instant, il n'ouvre à lui seul ni menu ni donnée.
+**Responsable d'Unité** est un rôle : il désigne la personne qui dirige une des trois Unités. Il se cumule avec les autres rôles internes, demande une Unité sur le compte et exige la double authentification. L'administrateur le demande, la Direction le valide. Une fois le rôle actif, seul un membre permanent de la Direction change l'Unité de la personne (jamais la sienne) ; sinon, on retire le rôle puis on le redemande avec la nouvelle Unité. Pour l'instant, il n'ouvre à lui seul ni menu ni donnée.
 
 Selon le rôle de métier et l'Unité, Naia affiche un **titre** dans la liste des utilisateurs et sur le dossier du personnel. Un titre n'est pas un rôle et n'ouvre aucun droit :
 

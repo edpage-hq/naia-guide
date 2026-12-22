@@ -48,7 +48,7 @@ A member of the edPage group team can hold several internal roles, for instance 
 
 ### Unit manager and titles {#unit-manager}
 
-**Unit manager** is a role: it marks who heads one of the three Units. It combines with the other internal roles, needs a Unit on the account and requires two-factor authentication. The administrator asks for it, the Direction approves it. For now, on its own it opens no menu and no data.
+**Unit manager** is a role: it marks who heads one of the three Units. It combines with the other internal roles, needs a Unit on the account and requires two-factor authentication. The administrator asks for it, the Direction approves it. Once the role is active, only a permanent member of the Direction changes the person's Unit (never their own); otherwise, the role is removed and asked for again with the new Unit. For now, on its own it opens no menu and no data.
 
 Depending on the trade role and the Unit, Naia shows a **title** in the list of users and on the staff file. A title is not a role and gives no rights:
 
