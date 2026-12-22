@@ -39,7 +39,7 @@ Tout devient un ticket dans **Support** :
 Les tickets sont rangés en **files** :
 
 - **Clients** ;
-- **Réseau commercial** : commerciaux indépendants, apporteurs et partenaires d'influence, avec une réponse sous 24 h ouvrées ;
+- **Réseau commercial** : commerciaux indépendants, apporteurs et partenaires d'influence, avec une réponse sous un jour ouvré ;
 - **NEXTBOXX** : questions pédagogiques et décisions d'admission, routées à l'équipe NEXTBOXX.
 
 Les revendeurs agréés n'écrivent pas dans ces files : leurs demandes techniques passent par leur propre espace, et c'est l'administrateur qui les traite.
@@ -60,7 +60,7 @@ Sur la fiche d'un ticket, la conversation est à gauche, et le panneau **Suivi**
 
 ### Délais {#delais}
 
-Les délais sont comptés en heures ouvrées. Selon la gravité (**Critique**, **Majeure** ou **Mineure**), 4 h, 24 h ou 72 h pour une licence ELEIS ; 5 jours ouvrés pour une visite d'évaluation ; 24 h ouvrées pour le reste. Vous êtes alerté avant le dépassement, la Direction au dépassement. Un ticket requalifié recalcule son délai.
+Les délais sont comptés en heures ouvrées : les jours ouvrés, hors jours fériés, de 8 h 30 à 17 h 30 (heure de Lomé). Un délai de 24 h vaut un jour ouvré : un ticket créé le mardi à 17 h 15 est dû le mercredi à 17 h 15, un ticket créé le dimanche, le lundi à 17 h 30. Selon la gravité (**Critique**, **Majeure** ou **Mineure**), 4 h, 24 h ou 72 h pour une licence ELEIS ; 5 jours ouvrés pour une visite d'évaluation ; 24 h pour le reste. Exception : la gravité critique se compte jour et nuit, les jours ouvrés. Vous êtes alerté avant le dépassement, la Direction au dépassement. Un ticket requalifié recalcule son délai.
 
 ## Espace client
 

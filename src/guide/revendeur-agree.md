@@ -151,7 +151,7 @@ La mise au nom d'un établissement et les packs SMS ou WhatsApp à votre marque 
 | P3 Mineur   | anomalie avec contournement simple                        | 1 jour ouvré    | prochain correctif mensuel |
 | P4 Demande  | question, évolution, adaptation                           | 2 jours ouvrés  | réponse ou devis           |
 
-Si la maintenance d'un établissement est impayée depuis plus de 15 jours, le support N2 est suspendu pour lui : le ticket est refusé et le motif s'affiche. Il reprend dès l'encaissement. Les heures ouvrées vont de 8 h à 18 h (heure de Lomé), hors week-ends et jours fériés ; un jour ouvré compte 10 h. Pour un établissement en marque blanche, les réponses sont rédigées sans mention d'edPage ni de la marque : vous pouvez les transmettre telles quelles.
+Si la maintenance d'un établissement est impayée depuis plus de 15 jours, le support N2 est suspendu pour lui : le ticket est refusé et le motif s'affiche. Il reprend dès l'encaissement. Les heures ouvrées vont de 8 h 30 à 17 h 30 (heure de Lomé), hors week-ends et jours fériés ; un jour ouvré compte 9 h. Pour un établissement en marque blanche, les réponses sont rédigées sans mention d'edPage ni de la marque : vous pouvez les transmettre telles quelles.
 
 ## Publication sur le site de la marque
 

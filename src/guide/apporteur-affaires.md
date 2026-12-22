@@ -78,7 +78,7 @@ Si l'administrateur vous en a donné le droit, l'entrée **Inviter** apparaît d
 ## Grille de prix et support
 
 - **Grille de prix** : consultez les offres de chaque produit et leur prix en vigueur, pour renseigner les clients que vous recommandez.
-- **Mes demandes à edPage** : posez vos questions au support. Votre file est traitée en priorité, avec une réponse sous 24 h ouvrées.
+- **Mes demandes à edPage** : posez vos questions au support. Votre file est traitée en priorité, avec une réponse sous un jour ouvré.
 
 ## Nouvelle version de votre convention
 

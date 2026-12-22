@@ -60,7 +60,7 @@ On a ticket's page, the conversation is on the left, and the **Follow-up** panel
 
 ### Deadlines
 
-Deadlines are counted in business hours. Depending on severity (**Critical**, **Major** or **Minor**), 4 h, 24 h or 72 h for an ELEIS licence; 5 business days for an evaluation visit; 24 business hours for the rest. You're alerted before the deadline passes, Management when it does. A requalified ticket recalculates its deadline.
+Deadlines are counted in business hours: working days, excluding public holidays, from 8:30 a.m. to 5:30 p.m. (Lomé time). A 24 h deadline is one business day: a ticket opened on Tuesday at 5:15 p.m. is due on Wednesday at 5:15 p.m., a ticket opened on Sunday is due on Monday at 5:30 p.m. Depending on severity (**Critical**, **Major** or **Minor**), 4 h, 24 h or 72 h for an ELEIS licence; 5 business days for an evaluation visit; 24 h for the rest. Exception: critical severity is counted day and night, on working days. You're alerted before the deadline passes, Management when it does. A requalified ticket recalculates its deadline.
 
 ## Customer area
 
