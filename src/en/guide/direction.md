@@ -10,7 +10,7 @@ Decide what is yours to decide and follow all activity.
 
 You read everything that happens on Naia: projects, sales, Cash, support, human resources and payroll. You act on the decisions that are yours, gathered in **To decide**. Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)).
 
-Managing accounts, roles and the back-office **Settings** stays with the administrator: you do not open that screen. When one of your decisions is set in Settings, you take the decision and **ask the administrator** to apply it (see [Settings you decide](#settings-you-decide)).
+Creating and editing accounts, and the back-office **Settings**, stay with the administrator. You do open the **Users** list to [approve roles](#role-approval) and change an account's status. When one of your decisions is set in Settings, you take the decision and **ask the administrator** to apply it (see [Settings you decide](#settings-you-decide)).
 
 The codes and abbreviations on this page (BCA, RV-02, N2, ERA…) are explained in the [glossary](./glossaire). Your first sign-in (code received by e-mail, terms of use) is described in the [introduction](./introduction).
 
@@ -46,6 +46,7 @@ Naia tells you what needs you in three ways: the **To decide** list, notificatio
 
 **To decide** gathers what is waiting for your decision. Each line opens the screen where it's taken:
 
+- **Roles to approve**: the roles requested for accounts (see [Role approval](#role-approval));
 - **Disputes**: contested commission sheets;
 - **Assignments**: leads left without a sales agent;
 - **Discounts**: partner code discounts to settle, discount requests (as long as no other sales manager is appointed), appeals against a refusal;
@@ -57,6 +58,17 @@ Naia tells you what needs you in three ways: the **To decide** list, notificatio
 - depending on the settings, the **countersignature** of documents signed by sales actors and clients.
 
 Whoever prepared or validated an operation can't validate it again at your level, even if they also hold the Management role.
+
+## Role approval {#role-approval}
+
+A requested role opens nothing until you approve it. **Team > Users**, **To approve** tab, lists each request: the person, the role, the Unit, who asked and when. **Approve** opens the role at once; **Refuse** asks for a reason. The person and whoever asked are told.
+
+- You never decide a role for yourself, nor a request you made, unless you are the only active Direction account (and always for someone else).
+- Your delegate only decides if the delegation covers **Accounts and roles**, and never grants the Direction role.
+- An administrator without the Direction role approves nothing.
+- When a role requiring two-factor authentication takes effect, the person's other sessions and mobile sign-ins are ended.
+
+From the same list you can **suspend** (roles kept), **close** (roles withdrawn) or **reactivate** an account, never your own.
 
 ## Sessions
 
@@ -134,7 +146,7 @@ When the Billing pole reports an **overdue** payment on a billable milestone, yo
 
 ## Delegation
 
-From **Delegation**, delegate your decisions to an internal account during your absence: choose the period, the scope (disputes, sales, expenses and payments, blocks, contracts, prices on quote, payroll) and the reason.
+From **Delegation**, delegate your decisions to an internal account during your absence: choose the period, the scope (disputes, sales, expenses and payments, blocks, contracts, prices on quote, payroll, accounts and roles) and the reason.
 
 - During the period, your delegate holds the Management role for that scope only, and their "To decide" list only shows that scope.
 - The delegation starts and ends at the planned time. You can revoke it at any time.

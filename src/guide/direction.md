@@ -10,7 +10,7 @@ Décider de ce qui vous revient et suivre toute l'activité.
 
 Vous lisez tout ce qui se passe sur Naia : projets, commercial, Caisse, support, ressources humaines et paie. Vous agissez sur les décisions qui vous reviennent, rassemblées dans **À décider**. La double authentification est obligatoire pour vous (voir [Sécurité du compte](./introduction#double-authentification)).
 
-La gestion des comptes, des rôles et des **Paramètres** du back-office reste réservée à l'administrateur : vous n'ouvrez pas cet écran. Quand une de vos décisions se règle dans Paramètres, vous la prenez et vous **demandez à l'administrateur** de l'appliquer (voir [Réglages que vous décidez](#reglages-que-vous-decidez)). <!-- markdownlint-disable-line MD051 -->
+La création et la modification des comptes et les **Paramètres** du back-office restent réservés à l'administrateur. Vous ouvrez en revanche la liste **Utilisateurs** pour [valider les rôles](#validation-des-roles) et changer le statut d'un compte. Quand une de vos décisions se règle dans Paramètres, vous la prenez et vous **demandez à l'administrateur** de l'appliquer (voir [Réglages que vous décidez](#reglages-que-vous-decidez)). <!-- markdownlint-disable-line MD051 -->
 
 Les codes et sigles de cette page (BCA, RV-02, N2, ERA…) sont expliqués dans le [glossaire](./glossaire). Votre première connexion (code reçu par e-mail, conditions d'utilisation) est décrite dans l'[introduction](./introduction).
 
@@ -46,6 +46,7 @@ Naia vous prévient de trois façons : la liste **À décider**, les notificatio
 
 **À décider** rassemble ce qui attend votre décision. Chaque ligne ouvre l'écran où elle se prend :
 
+- **Rôles à valider** : les rôles demandés pour des comptes (voir [Validation des rôles](#validation-des-roles)) ;
 - **Litiges** : fiches de commissions contestées ;
 - **Attributions** : pistes restées sans commercial ;
 - **Remises** : remises de code partenaire à trancher, demandes de remise (tant qu'aucun autre responsable commercial n'est désigné), recours sur un refus ;
@@ -57,6 +58,17 @@ Naia vous prévient de trois façons : la liste **À décider**, les notificatio
 - selon le paramétrage, la **contre-signature** des documents signés par les acteurs commerciaux et les clients.
 
 Celui qui a préparé ou validé une opération ne peut pas la valider à nouveau à votre niveau, même s'il a aussi le rôle Direction.
+
+## Validation des rôles {#validation-des-roles}
+
+Un rôle demandé n'ouvre aucun accès tant que vous ne l'avez pas validé. **Équipe > Utilisateurs**, onglet **À valider**, liste chaque demande : la personne, le rôle, l'Unité, le demandeur et la date. **Valider** ouvre le rôle aussitôt ; **Refuser** demande un motif. La personne et le demandeur sont prévenus.
+
+- Vous ne décidez jamais d'un rôle pour vous-même, ni d'une demande que vous avez faite, sauf si vous êtes le seul compte Direction actif (et toujours pour quelqu'un d'autre).
+- Votre suppléant ne décide que si la délégation couvre **Comptes et rôles**, et n'attribue jamais le rôle Direction.
+- L'administrateur sans le rôle Direction ne valide rien.
+- Quand un rôle qui exige la double authentification prend effet, les autres sessions et connexions mobiles de la personne sont fermées.
+
+Depuis la même liste, vous pouvez **suspendre** (les rôles sont gardés), **clôturer** (les rôles sont retirés) ou **réactiver** un compte, jamais le vôtre.
 
 ## Séances
 
@@ -134,7 +146,7 @@ Quand le pôle Facturation signale un paiement **en retard** sur un jalon factur
 
 ## Suppléance
 
-Depuis **Suppléance**, déléguez vos décisions à un compte interne pendant votre absence : choisissez la période, le périmètre (litiges, commercial, dépenses et paiements, blocages, contrats, prix sur devis, paie) et le motif.
+Depuis **Suppléance**, déléguez vos décisions à un compte interne pendant votre absence : choisissez la période, le périmètre (litiges, commercial, dépenses et paiements, blocages, contrats, prix sur devis, paie, comptes et rôles) et le motif.
 
 - Pendant la période, votre suppléant a le rôle Direction pour ce périmètre seulement, et sa liste « À décider » ne montre que ce périmètre.
 - La délégation démarre et se termine à l'heure prévue. Vous pouvez la révoquer à tout moment.

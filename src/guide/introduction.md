@@ -66,6 +66,10 @@ Il n'y a pas d'inscription libre sur Naia. Votre compte est ouvert de l'une de c
 
 Un lien d'invitation expire, ou est remplacé si une nouvelle invitation vous est envoyée : le message **Lien d'invitation expiré** s'affiche alors. Demandez une nouvelle invitation à la personne qui vous a invité.
 
+### Des accès en attente de validation
+
+Certains rôles doivent être validés par la Direction. Tant qu'aucun rôle n'est actif, vous pouvez vous connecter et accepter les conditions, mais vous ne voyez que **Mon tableau**, avec un message, votre profil et la sécurité du compte. Vous êtes prévenu à la décision.
+
 ### Se connecter ensuite
 
 Depuis la page de connexion, utilisez votre adresse e-mail et votre mot de passe, ou **Se connecter avec une clé d'accès** si vous en avez enregistré une, ou Google ou Apple si votre compte y est lié.

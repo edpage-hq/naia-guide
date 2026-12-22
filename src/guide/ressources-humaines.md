@@ -31,7 +31,7 @@ La double authentification est obligatoire pour vous (voir [Sécurité du compte
 
 Dans **Ressources humaines**, onglet **Personnel** :
 
-- ouvrez un dossier pour un compte interne (jamais pour un client, un partenaire ou un acteur commercial) : poste, contrat, responsable hiérarchique, salaire, coordonnées de paiement ;
+- ouvrez un dossier pour un compte interne (jamais pour un client, un partenaire ou un acteur commercial) : poste, Unité, contrat, responsable hiérarchique, salaire, coordonnées de paiement ;
 - joignez les pièces : contrat, identité, diplôme, médical… Elles sont stockées chiffrées et lisibles par vous, la Direction et le salarié concerné ;
 - la fin d'une période d'essai ou d'un CDD vous est signalée 30 jours avant (par défaut) ; la liste affiche alors un badge d'échéance ;
 - quand un salarié part, renseignez sa **date de départ** : la liste affiche **Parti le** suivi de la date, et **Conservation échue** une fois la durée de conservation passée.
