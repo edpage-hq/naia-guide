@@ -65,7 +65,8 @@ A requested role opens nothing until you approve it. **Team > Users**, **To appr
 
 - You never decide a role for yourself, nor a request you made, unless you are the only active Direction account (and always for someone else).
 - Your delegate only decides if the delegation covers **Accounts and roles**, and never grants the Direction role.
-- An administrator without the Direction role approves nothing.
+- An administrator without the Direction role approves nothing, and can change neither the e-mail nor the password of a Direction account.
+- Your delegate cannot suspend, close or reactivate a Direction account, yours included.
 - When a role requiring two-factor authentication takes effect, the person's other sessions and mobile sign-ins are ended.
 
 From the same list you can **suspend** (roles kept), **close** (roles withdrawn) or **reactivate** an account, never your own.

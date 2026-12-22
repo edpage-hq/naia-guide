@@ -65,7 +65,8 @@ Un rôle demandé n'ouvre aucun accès tant que vous ne l'avez pas validé. **É
 
 - Vous ne décidez jamais d'un rôle pour vous-même, ni d'une demande que vous avez faite, sauf si vous êtes le seul compte Direction actif (et toujours pour quelqu'un d'autre).
 - Votre suppléant ne décide que si la délégation couvre **Comptes et rôles**, et n'attribue jamais le rôle Direction.
-- L'administrateur sans le rôle Direction ne valide rien.
+- L'administrateur sans le rôle Direction ne valide rien, et ne peut changer ni l'adresse ni le mot de passe d'un compte Direction.
+- Votre suppléant ne peut ni suspendre, ni clôturer, ni réactiver un compte Direction, le vôtre compris.
 - Quand un rôle qui exige la double authentification prend effet, les autres sessions et connexions mobiles de la personne sont fermées.
 
 Depuis la même liste, vous pouvez **suspendre** (les rôles sont gardés), **clôturer** (les rôles sont retirés) ou **réactiver** un compte, jamais le vôtre.
