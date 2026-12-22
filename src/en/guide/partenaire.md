@@ -41,7 +41,7 @@ Your **Today** page and **My Tasks** gather the assignments given to you, across
 How you're paid (flat fee, percentage of a milestone or daily rate) is agreed with the project manager for each project. See your service contract for the details.
 
 1. Upload your invoice for the agreed pay from the project's **Contractor payments** tab.
-2. The project manager (or the administrator) validates it. This validation creates a payment order in edPage group's Cash module. Until it's validated, you can withdraw your invoice.
+2. The project manager (or Management) validates it. This validation creates a payment order in edPage group's Cash module. Until it's validated, you can withdraw your invoice.
 3. After a review period (48 h by default), the cashier pays you with the method saved in your profile.
 4. Your invoice switches to "paid" on its own. You receive a **payment receipt** by e-mail, which you can also download.
 

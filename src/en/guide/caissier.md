@@ -75,7 +75,7 @@ After the switchover date, each client payment creates **one payment order per c
 When a billable milestone is validated on a project, you're notified in the app and by e-mail. The **Unpaid and due** page lists, under **Signalled billable milestones**, the milestones to follow with their signalled amount. For each one, choose the **Payment status** (**Up to date** or **Overdue**), then **Save the status**.
 
 - A milestone stays in the list until it is **up to date**: you can report it overdue, then back up to date.
-- **Overdue** warns Management and the administrator, who decide whether to block the project. Nothing is blocked automatically.
+- **Overdue** warns Management, who decides whether to block the project (administrators get the alert too). Nothing is blocked automatically.
 - Collecting the milestone's invoice in full marks it up to date by itself.
 - The administrator and Management see the list without being able to change it.
 

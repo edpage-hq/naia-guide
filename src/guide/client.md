@@ -16,7 +16,7 @@ Ouvrez **Aujourd'hui** : regardez d'abord les **Documents à valider**, puis vos
 
 Les délais à connaître :
 
-- **Facture impayée** : vous êtes relancé après l'échéance. Si le retard persiste, la Direction ou l'administrateur peut bloquer votre projet : vous gardez l'accès, mais la progression du projet est suspendue jusqu'au déblocage ;
+- **Facture impayée** : vous êtes relancé après l'échéance. Si le retard persiste, la Direction peut bloquer votre projet : vous gardez l'accès, mais la progression du projet est suspendue jusqu'au déblocage ;
 - **Devis** : un devis non signé au bout de 30 jours expire ;
 - **Document à signer** : un document non signé à temps expire, et il faut en demander un nouveau.
 
@@ -55,7 +55,7 @@ Certains documents demandent votre signature, depuis l'onglet **Signatures** :
 
 - le **bon de livraison**, à la remise d'un livrable ou d'un équipement ;
 - l'**attestation de bonne fin d'exécution**, à la clôture du projet ;
-- un éventuel **avenant**, une fois qu'il a été préparé par l'administrateur. L'onglet n'apparaît qu'à ce moment-là ;
+- un éventuel **avenant**, une fois qu'il a été préparé par edPage group. L'onglet n'apparaît qu'à ce moment-là ;
 - le **devis** et les **rapports** : le **rapport d'avancement** (RA) et le **rapport de projet** (RP).
 
 Vous signez avec un code reçu par e-mail : ouvrez le document, lisez-le jusqu'au bout, cliquez sur **Recevoir mon code de signature**, saisissez le code puis **Signer**. Vous pouvez aussi **Refuser** en indiquant un motif. Quand edPage a aussi signé, vous recevez par e-mail l'exemplaire scellé en PDF. Un rapport d'avancement (RA) signé valide le jalon concerné. Un devis non signé au bout de 30 jours expire.
@@ -72,7 +72,7 @@ Depuis l'onglet **Facturation** :
 - téléchargez le **reçu** de chaque paiement confirmé. Il vous est aussi envoyé par e-mail.
 
 ::: warning Facture impayée
-Si un paiement reste en retard, la Direction ou l'administrateur peut bloquer votre projet jusqu'à régularisation. Vous gardez l'accès au projet : vous pouvez toujours consulter, échanger, signer et régler vos factures. Seule la progression du projet (démarrage de nouvelles tâches, validation de jalons) est suspendue jusqu'au déblocage.
+Si un paiement reste en retard, la Direction peut bloquer votre projet jusqu'à régularisation. Vous gardez l'accès au projet : vous pouvez toujours consulter, échanger, signer et régler vos factures. Seule la progression du projet (démarrage de nouvelles tâches, validation de jalons) est suspendue jusqu'au déblocage.
 :::
 
 ## Communication

@@ -41,7 +41,7 @@ Votre page **Aujourd'hui** et **Mes tâches** regroupent les missions qui vous s
 Les modalités de votre rémunération (forfait, pourcentage d'un jalon ou taux journalier) sont convenues avec le chef de projet pour chaque projet. Reportez-vous à votre contrat de prestation pour le détail.
 
 1. Déposez votre facture pour la rémunération convenue depuis l'onglet **Paiements des prestataires** du projet.
-2. Le chef de projet (ou l'administrateur) la valide. Cette validation crée un ordre de paiement dans la Caisse d'edPage group. Tant qu'elle n'est pas validée, vous pouvez retirer votre facture.
+2. Le chef de projet (ou la Direction) la valide. Cette validation crée un ordre de paiement dans la Caisse d'edPage group. Tant qu'elle n'est pas validée, vous pouvez retirer votre facture.
 3. Après un délai de contrôle (48 h par défaut), le caissier vous paie avec le mode enregistré dans votre profil.
 4. Votre facture passe « payée » d'elle-même. Vous recevez un **reçu de paiement** par e-mail, que vous pouvez aussi télécharger.
 

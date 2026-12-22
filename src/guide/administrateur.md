@@ -8,7 +8,7 @@ Gérer les comptes, la facturation et les paramètres, et valider les opération
 
 Les sigles de cette page (ERA, SEDVER, BCA, RV-02, N2…) sont expliqués dans le [glossaire](./glossaire). Votre première connexion est décrite dans l'[introduction](./introduction).
 
-En tant qu'Administrateur, vous avez accès à presque toute la plateforme. Trois choses vous restent fermées : les dossiers RH et la paie (gestionnaire RH et Direction), les réglages que seule la Direction voit (seuils de validation des dépenses, taux de la remise du code partenaire, coordonnées de paiement SEDVER, compte responsable des projets SEDVER) et la **décision** sur une contestation de paiement de commission (la Direction seule tranche). La double authentification est obligatoire pour vous (voir [Sécurité du compte](./introduction#double-authentification)).
+En tant qu'Administrateur, vous avez accès à presque toute la plateforme. Quatre choses vous restent fermées : les **projets** (et tout ce qu'ils contiennent : tâches, jalons, avenants, documents de projet), l'annuaire des **clients** et les demandes de projet, qui reviennent à la [Direction](./direction#projets-et-clients) ; les dossiers RH et la paie (gestionnaire RH et Direction), les réglages que seule la Direction voit (seuils de validation des dépenses, taux de la remise du code partenaire, coordonnées de paiement SEDVER, compte responsable des projets SEDVER) et la **décision** sur une contestation de paiement de commission (la Direction seule tranche). La double authentification est obligatoire pour vous (voir [Sécurité du compte](./introduction#double-authentification)).
 
 ## Chaque jour
 
@@ -18,19 +18,18 @@ Vous avez beaucoup de rôles : Naia vous prévient par la liste **Aujourd'hui**,
 
 - **Dépenses à approuver**, **Transferts entre caisses à valider** et **Clôtures de caisse à valider** : les opérations des autres, que vous validez (jamais les vôtres, sauf si vous êtes le seul administrateur) ;
 - **Dépenses à payer**, **Ordres de paiement à régler** et **Virements à confirmer** : ce que la Caisse doit encore faire, comme le caissier ;
-- **Demandes de compte** (envoyées par le gestionnaire RH) et **Soumissions à valider** (envoyées par les pôles) ;
+- **Demandes de compte** (envoyées par le gestionnaire RH) ;
 - **Prix de devis à fixer** (GED, modules).
 
 **Ce qui n'arrive que par notification.** Ouvrez vos notifications chaque matin :
 
-- un paiement **en retard** sur un projet : à vous de décider de bloquer ou non (voir [Blocage pour impayé](#blocage-pour-impaye-et-securite)) ; <!-- markdownlint-disable-line MD051 -->
 - un renouvellement SEDVER passé à « Coupé » (coupure à faire à la main) ou payé après coupure (service à rétablir) ;
 - les alertes de licence : « Clé non vérifiée » (seulement quand « Vérification quotidienne exigée » est sur « Oui ») et clé utilisée sur deux serveurs ;
 - une activation payée mais **en retard**.
 
 **Ce que Naia fait seule.** Une sauvegarde de la base vers 1 h 30 ; les relances d'impayés, les rappels d'échéances de tâches et la préparation des renouvellements SEDVER vers 8 h ; la libération des ordres de paiement après leur pause toutes les 5 minutes ; la libération des commissions retenues vers 6 h ; le bilan mensuel des pistes le 1er du mois.
 
-**Chaque matin.** Ouvrez Aujourd'hui et traitez les validations de la Caisse, puis les demandes de compte et les soumissions. Lisez vos notifications. Si un envoi ou un échange avec un produit a échoué, renvoyez-le depuis **Échanges avec les produits**.
+**Chaque matin.** Ouvrez Aujourd'hui et traitez les validations de la Caisse, puis les demandes de compte. Lisez vos notifications. Si un envoi ou un échange avec un produit a échoué, renvoyez-le depuis **Échanges avec les produits**.
 
 **Chaque mois.** Passez en revue les comptes actifs et leurs rôles (suspendez ceux qui ne servent plus), les produits WHMCS à classer, les messages en échec, les hébergements SEDVER dont l'échéance approche et l'historique récent des **Paramètres**. Relisez le **Journal d'audit** si quelque chose vous a surpris.
 
@@ -61,13 +60,11 @@ Dans la section **Équipe** du menu :
 
 La rubrique **Administration** regroupe :
 
-- **Organisations** : clients et prestataires externes ;
 - **Types de projet** : phases, jalons et pourcentages de facturation par défaut de chaque type, qui pré-remplissent un nouveau projet ;
 - **Devises** ;
 - **Paramètres** : les réglages du back-office, rangés par onglet (voir [Réglages du back-office](#reglages-du-back-office)) ; <!-- markdownlint-disable-line MD051 -->
 - **Papier en-tête** : le texte du pied de page de tous les documents émis. Chaque modification crée une nouvelle version datée ; un document garde la version en vigueur à son émission ;
 - **Modèles juridiques** : contrat du commercial indépendant, convention d'apport, charte du partenaire d'influence, conventions des produits. Une version publiée ne se modifie jamais : publiez-en une nouvelle, avec un motif. Les signataires concernés la signent alors de nouveau ;
-- **Soumissions des pôles** : voir ci-dessous ;
 - **Échanges avec les produits** : les messages échangés avec ERA, ELEIS, Kura et SEDVER. Un message en échec ou en attente se renvoie d'ici ;
 - **Produits WHMCS** : la correspondance entre les produits WHMCS et les offres de la grille. Un produit inconnu attend d'être classé ici ;
 - **Séries** : le registre des séries de documents et des préfixes de numéros (FAC pour une facture, ANT pour un document d'avant 2026, CCI, CAA…), en lecture seule. Pour chacun : ce qu'il désigne, un exemple, s'il est géré dans Naia ou seulement une fiche de référence, son niveau de confidentialité (public, client, interne ou restreint) et le prochain numéro de l'année, affiché sans être consommé. La Direction y a aussi accès. Les pièces hors 2026 portent une référence antérieure `ANT-AAAA-NNN`.
@@ -305,7 +302,7 @@ Dans la section **Facturation** :
 - **Bons de livraison** : générez le bon de livraison et l'attestation de bonne fin d'exécution, puis envoyez-les en signature au client ;
 - **Commissions projets** : les anciennes commissions d'apporteurs sur les projets, qui restent à payer. Désormais, un apporteur ne touche plus rien sur un projet.
 
-Préparez aussi le document d'**avenant** demandé par un chef de projet, et suivez sa signature par le client.
+Les **avenants** se préparent depuis la fiche du projet, par la Direction. Vous signez toujours pour edPage group les devis et les bons de livraison.
 
 ## Caisse
 
@@ -333,14 +330,6 @@ Vous tenez **Revendeurs** (section Commercial du menu) et **Administration > Bar
 
 **Marque blanche et support N2** (le support de niveau 2 reprend ce que le revendeur ne résout pas seul). Vous tenez le suivi de la marque blanche sur la fiche du revendeur (éléments de marque reçus, version fabriquée et signée, recette ; voir [le guide de la Direction](./direction.md#revendeurs-agrees)) et vous assurez le **support N2** : **Commercial > Support des revendeurs**. Ouvrez un ticket, **Prendre en charge**, répondez, puis choisissez le statut après envoi. Une **note interne** reste entre vous. Pour un établissement en marque blanche, la réponse est transmise telle quelle par le revendeur : n'y nommez ni edPage, ni Naia, ni une marque (Naia refuse l'envoi), et ne contactez jamais l'établissement.
 
-## Soumissions des pôles
-
-La page **Soumissions des pôles** rassemble les demandes qui attendent votre intervention :
-
-- **Demandes de projet** (pôle Commercial) : choisissez le client (existant, ou à créer s'il est nouveau), désignez le chef de projet, ajustez le nom si besoin, puis cliquez sur **Créer le projet**. Le projet est créé avec sa référence et le chef de projet est notifié.
-- **Besoins de développement à trier** (pôles Support et Commercial) : un besoin envoyé sans projet connu attend ici que vous choisissiez le projet. **Créer la tâche** l'ajoute au projet, avec un badge qui indique son origine.
-- **Écarter** retire une soumission invalide ; le journal d'audit en garde la trace.
-
 ## Hébergements SEDVER
 
 SEDVER est l'activité d'hébergement de sites d'edPage. **Plateformes > SEDVER** (administrateur et Direction) liste les hébergements des clients de SEDVER, par échéance : client, domaine, échéance, montant annuel, **source et date de réception** (WHMCS, reprise ou saisie à la main) et état (actif, suspendu, terminé). Filtrez par état ou par source, ou cherchez un domaine ou un client.
@@ -348,7 +337,7 @@ SEDVER est l'activité d'hébergement de sites d'edPage. **Plateformes > SEDVER*
 - **Fiche d'un hébergement** : domaine, serveur, certificat SSL, sauvegardes, infrastructure physique, dernière facture, et l'origine de l'information. L'historique dessous garde les réceptions et les corrections, avec la valeur avant et après.
 - **Corriger** une donnée reçue : la correction est enregistrée au journal (qui, quand, avant, après). La source et la date de réception restent celles du dernier message reçu.
 - **Saisir un hébergement** : pour un hébergement que SEDVER n'a pas envoyé (source « Saisie à la main »). Un client ne peut pas avoir deux fois le même domaine ; une ligne peut porter plusieurs domaines, tels que le client est facturé.
-- La **fiche du client** (Administration > Organisations) liste ses hébergements et leur échéance. Un client qui a des hébergements ne peut pas être supprimé.
+- La **fiche du client**, tenue par la Direction, liste ses hébergements et leur échéance. Un client qui a des hébergements ne peut pas être supprimé.
 - Les hébergements nouveaux n'arrivent pas encore tout seuls : WHMCS n'envoie ni domaine ni échéance, il faut un flux côté SEDVER (voir l'API). D'ici là, saisissez-les à la main. Le cycle de renouvellement part de l'échéance : voir **Renouvellements SEDVER** ci-dessous.
 
 ## Renouvellements SEDVER
@@ -400,10 +389,8 @@ Menu **Documents > Hors Naia** : les fiches de référence des documents que Nai
 
 Vous voyez et validez tous les documents reçus, et vous pouvez diffuser au client comme la Direction.
 
-## Blocage pour impayé et sécurité
+## Sécurité
 
-- Quand le caissier signale un paiement **en retard**, vous êtes alerté, comme la Direction. Depuis la fiche du projet, décidez de **Bloquer le projet** ou de **Ne pas bloquer**. Quand le paiement est revenu à jour, **débloquez le projet**.
-- Le blocage est un verrou « doux » : les tâches déjà démarrées se terminent, mais personne ne peut démarrer une nouvelle tâche ni valider un jalon. Tout le reste reste possible, y compris payer. Seul le projet concerné est bloqué.
 - Le **Journal d'audit** (section Direction du menu) retrace les actions faites sur la plateforme.
 
 ## Support de premier niveau

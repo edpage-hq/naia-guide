@@ -27,7 +27,7 @@ Due dates: the day before a task's due date, the assignee gets a reminder; the d
 ### Creating and running a project
 
 - Create a project from **Projects > New project**: client, project manager and **project type**. The chosen type pre-fills the phases and milestones of the matching methodology (eight types: Website / digital presence, Custom application or platform, Digital transformation consulting, Information systems architecture, Cloud & infrastructure, Cybersecurity, AI & data, Training).
-- A project can also come from a Commercial pole request validated by the administrator, or, for a **deployment project**, from the first paid sale of ERA or ELEIS (it's then given to the deployment officer, and nothing is invoiced on it).
+- A project can also come from a Commercial pole request validated by Management, or, for a **deployment project**, from the first paid sale of ERA or ELEIS (it's then given to the deployment officer, and nothing is invoiced on it).
 - Adjust the pre-filled phases and milestones if needed (rename, reorder, set each billable milestone's billing percentage) from the project page's **Phases** tab (in the **Tracking** group of the left menu).
 - Each project carries a unique reference (e.g. `NAIA-0142`), which the poles use to refer to it.
 - Build the team from the **Team** tab and assign tasks, including to external contractors. Specify how they're paid (flat fee, milestone percentage or daily rate). A partner can only join their first project after passing a "Partners and experts" training.
@@ -38,7 +38,7 @@ Due dates: the day before a task's due date, the assignee gets a reminder; the d
 
 ### Task due dates and priorities
 
-- When you add or edit a task, give it a **due date** (optional) and a **priority**: low, normal, high or urgent. It's normal by default. Only you, as project manager, and the administrator can change them: the assignee sees them but can't edit them.
+- When you add or edit a task, give it a **due date** (optional) and a **priority**: low, normal, high or urgent. It's normal by default. Only you, as project manager, and Management can change them: the assignee sees them but can't edit them.
 - Each task's badges show its priority and due date: **Overdue**, **Due today**, **Due tomorrow** or the date. In the **Tasks** tab, filter by priority or by due date (overdue, within 2 days, no due date), in the list as in the Kanban.
 - If a task is due before a task it depends on, a warning shows under the task. Nothing is blocked: it's up to you to adjust the dates.
 - The day before the due date, the assignee gets a reminder. The day after the due date, if the task isn't done, you and the assignee are told it's overdue, once. Moving the due date or finishing the task closes the alert. A project blocked for non-payment raises no reminder and no alert.
@@ -48,7 +48,7 @@ Due dates: the day before a task's due date, the assignee gets a reminder; the d
 
 - When you validate a **non-billable** milestone, add a report visible to the client and, when useful, a demo link.
 - Validating a **billable** milestone triggers its invoice: the Cash module issues it itself, with the milestone's percentage, and sends it to the client. The first billable milestone gives the deposit, the last one the balance.
-- An overdue invoice is flagged to you for information. Only an overdue payment reported by the cashier can lead to the project being blocked, on the decision of Management or the administrator: you can neither block nor unblock a project.
+- An overdue invoice is flagged to you for information. Only an overdue payment reported by the cashier can lead to the project being blocked, on the decision of Management: you can neither block nor unblock a project.
 - On a project **blocked for non-payment**, tasks already started can finish, but no one can start a new task or validate a milestone until it's unblocked. You can still plan, talk and upload documents.
 
 ### Contractor invoices
@@ -60,7 +60,7 @@ When an external contractor uploads their invoice in the **Contractor payments**
 - In the **Reports** tab, create a report from one of the 12 templates (RA-01 to RA-04, RP-01 to RP-08): the sections are pre-filled, you complete them, then send it for signature. The client and edPage sign with a code; each document gets a number (RAI for an RA, RAP for an RP).
 - In the **Project documents** tab, write the edPage-ICO documents (edPage group's standard project documents) from a template: framing note, functional specification, technical specification, content proposal, mock-ups, developer guide, test plan, operations file. A draft has no number, and neither does the **PDF preview**. **Issue** gives the number (NDC, CDC, STE, PCN, MQE, GDV, CRT, DEX) and freezes the text; a **new version** keeps the number (1.1, 1.2…).
 - An issued edPage-ICO document also has its row among the **project documents** (number and model, an « edPage-ICO » mention, no file copied). A file filed under that number joins it; archive documents brought into Naia are internal until the Direction shares them.
-- The client validates the framing note, the functional specification, the content proposal and the mock-ups by signing with a code. The other documents are validated in Naia (**Validate** button) by you or the administrator. The technical specification and the developer guide are internal by default: the client does not see them unless you open them when issuing.
+- The client validates the framing note, the functional specification, the content proposal and the mock-ups by signing with a code. The other documents are validated in Naia (**Validate** button) by you or Management. The technical specification and the developer guide are internal by default: the client does not see them unless you open them when issuing.
 - On an issued test plan, **Create the test report from this plan** prepares the RP-02 report with the test cases.
 - Project documents are numbered PF (pro forma), AVT (amendment), ATT (certificate, created when the project closes); new projects are PRJ-YYYY-NNN. Numbers already issued are kept.
 - Before adding an external contractor to a project, they must have signed the **framework contract (CT-01)** and the **confidentiality agreement (CT-02)**: the **Team** tab offers to send them. To give them tasks, send their **mission sheet (CT-03)** (scope, dates, expenses, conditions) and wait for their signature. The refusal message always names the missing document.
@@ -73,7 +73,7 @@ The **Documents** menu also has **Off-Naia**, the list of reference sheets of th
 
 ### Amendments and closing
 
-- Request an amendment from the **Amendments** tab if the project's scope, timeline or budget must change. The administrator prepares the document, which the client signs; the budget impact only applies once the amendment is signed.
+- Request an amendment from the **Amendments** tab if the project's scope, timeline or budget must change. Management prepares the document, which the client signs; the budget impact only applies once the amendment is signed.
 - When closing the project, tick its possible **NextBoxx** eligibility and add a free note if the project can serve as a real case for trainings.
 
 ## Part B — Collaborators / Consultants

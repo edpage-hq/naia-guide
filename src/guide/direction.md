@@ -42,6 +42,16 @@ Naia vous prévient de trois façons : la liste **À décider**, les notificatio
 
 **Chaque mois.** Lisez **Indicateurs** et le **bilan mensuel**, la **Vue d'ensemble** des commissions (lignes à payer, suspendues, contestées), le lot de paie à valider, **Marques** et, tous les trimestres, les indicateurs du support des revendeurs. Passez aussi en revue les renouvellements SEDVER des trois mois à venir.
 
+## Projets et clients {#projets-et-clients}
+
+Depuis le 22 décembre 2026, les projets et les clients vous reviennent : l'administrateur n'y a plus accès.
+
+- **Projets** : vous les voyez tous ; vous les créez, les modifiez, les supprimez et les bloquez, gérez phases, jalons, tâches et équipe, signez et validez pour edPage group, initiez et **générez les avenants**, validez les factures des prestataires externes.
+- **Clients** : **Administration > Organisations** (clients et prestataires externes), avec leurs hébergements SEDVER.
+- **Soumissions des pôles** : les **demandes de projet** (choisissez ou créez le client, désignez le chef de projet, **Créer le projet**) et les **besoins de développement à trier** (choisissez le projet, **Créer la tâche**). **Écarter** retire une soumission invalide ; le journal d'audit en garde la trace.
+
+En **suppléance**, la personne désignée n'a ces droits que dans les domaines confiés ; ailleurs, ses propres rôles s'appliquent.
+
 ## À décider
 
 **À décider** rassemble ce qui attend votre décision. Chaque ligne ouvre l'écran où elle se prend :
@@ -136,7 +146,7 @@ L'écran **Paramètres** est réservé à l'administrateur. Pour les réglages c
 
 ## Blocage pour impayé
 
-Quand le caissier signale un paiement **en retard** sur un jalon facturable, vous êtes alerté dans l'application et par e-mail. Rien n'est bloqué automatiquement : vous (ou l'administrateur) décidez, depuis la fiche du projet.
+Quand le caissier signale un paiement **en retard** sur un jalon facturable, vous êtes alerté dans l'application et par e-mail. Rien n'est bloqué automatiquement : vous décidez, depuis la fiche du projet.
 
 - **Bloquer le projet** : les tâches déjà démarrées peuvent se terminer, mais personne ne peut démarrer de nouvelle tâche ni valider de jalon. Le client peut toujours consulter, échanger et payer.
 - **Ne pas bloquer** : le projet continue normalement ; le signalement est considéré comme traité.

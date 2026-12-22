@@ -16,7 +16,7 @@ Open **Today**: look first at the **Documents to validate**, then at your billin
 
 The deadlines to know:
 
-- **Unpaid invoice**: you're reminded after the due date. If the delay persists, the Direction or the administrator can block your project: you keep access, but the project's progress is suspended until it's unblocked;
+- **Unpaid invoice**: you're reminded after the due date. If the delay persists, the Direction can block your project: you keep access, but the project's progress is suspended until it's unblocked;
 - **Quote**: a quote not signed after 30 days expires;
 - **Document to sign**: a document not signed in time expires, and you have to ask for a new one.
 
@@ -55,7 +55,7 @@ Some documents need your signature, from the **Signatures** tab:
 
 - the **delivery note**, when a deliverable or equipment is handed over;
 - the **certificate of completion**, when the project closes;
-- an **amendment**, if any, once the administrator has prepared it. The tab only appears then;
+- an **amendment**, if any, once edPage group has prepared it. The tab only appears then;
 - the **quote** and the **reports**: the **progress report** (RA) and the **project report** (RP).
 
 You sign with a code sent by e-mail: open the document, read it to the end, click **Get my signing code**, enter the code, then **Sign**. You can also **Refuse** with a reason. Once edPage has signed too, you receive the sealed PDF copy by e-mail. A signed progress report (RA) validates its milestone. A quote not signed after 30 days expires.
@@ -72,7 +72,7 @@ From the **Billing** tab:
 - download the **receipt** for each confirmed payment. It's also sent to you by e-mail.
 
 ::: warning Unpaid invoice
-If a payment stays overdue, Management or the administrator can block your project until it's settled. You keep access to the project: you can still view, talk, sign and pay your invoices. Only the project's progress (starting new tasks, validating milestones) is paused until it's unblocked.
+If a payment stays overdue, Management can block your project until it's settled. You keep access to the project: you can still view, talk, sign and pay your invoices. Only the project's progress (starting new tasks, validating milestones) is paused until it's unblocked.
 :::
 
 ## Communication
