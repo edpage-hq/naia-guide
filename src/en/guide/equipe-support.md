@@ -112,7 +112,7 @@ Whom to ask: the **administrator** for a key, a server to register or change, a 
 
 You have no access to tickets. Your work goes through projects and the installations register:
 
-- **Projects**: the first paid sale of ERA or ELEIS opens a **set-up** or onboarding **project**. It's given to you and you can read it; to change it (milestones, tasks), your account also needs the Engineering and projects role (see the [Project manager guide](./chef-projet-collaborateurs)). Nothing is invoiced on it: it's included in the sale. The client's user training sessions are attached to it, and the client enrols their participants from their customer area;
+- **Projects**: the first paid sale of ERA or ELEIS opens a **set-up** or onboarding **project**. It's given to you; you run it like an ordinary project (see the [Project manager guide](./chef-projet-collaborateurs)). Nothing is invoiced on it: it's included in the sale. The client's user training sessions are attached to it, and the client enrols their participants from their customer area;
 - **My Tasks**: the tasks of these projects assigned to you;
 - **Installations** (a link in the left menu): the register and the reading of access settings, as for the support agent (see [ERA installations](#era-installations)). Read them to put a server in service or fix it, never out of curiosity.
 
