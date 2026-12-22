@@ -5,7 +5,7 @@ layout: home
 hero:
   name: Naia Guide
   text: Naia's user guide
-  tagline: Get up to speed on the platform, one guide per role — clients, sales network, partners, project teams, Cash, support, HR, administration and Management.
+  tagline: Get up to speed on the platform, one guide per role — clients, sales network, external contractors, project teams, Cash, support, HR, administration and Management.
   image:
     src: /images/icon.svg
     alt: Naia
@@ -37,7 +37,7 @@ features:
     <span>Project tracking, deliverables, payment, customer area</span>
   </a>
   <a class="role-card" href="/en/guide/partenaire">
-    <strong>Partner</strong>
+    <strong>External contractor</strong>
     <span>Assigned tasks, invoices, payment</span>
   </a>
   <a class="role-card" href="/en/guide/commercial-independant">
@@ -53,7 +53,7 @@ features:
     <span>EDI- code, videos, statements</span>
   </a>
   <a class="role-card" href="/en/guide/chef-projet-collaborateurs">
-    <strong>Project manager & Collaborators</strong>
+    <strong>Engineering and projects & Collaborators</strong>
     <span>Project steering, assignments, deliverables</span>
   </a>
   <a class="role-card" href="/en/guide/responsable-commercial">

@@ -21,7 +21,7 @@ Ce guide est organisé par rôle. Chaque compte ne voit que ce qui le concerne :
 | Rôle                       | Ce qu'il fait sur Naia                                                                    | Guide                                                    |
 | -------------------------- | ----------------------------------------------------------------------------------------- | -------------------------------------------------------- |
 | **Client**                 | Suit son projet, valide les livrables, signe et règle ses factures                        | [Guide Client](./client)                                 |
-| **Partenaire**             | Réalise les tâches qu'un chef de projet lui confie, dépose ses factures                   | [Guide Partenaire](./partenaire)                         |
+| **Prestataire externe**    | Réalise les tâches qu'un chef de projet lui confie, dépose ses factures                   | [Guide Prestataire externe](./partenaire)                |
 | **Apporteur d'affaires**   | Recommande des clients avec son code `EDA-`, suit ses commissions                         | [Guide Apporteur d'affaires](./apporteur-affaires)       |
 | **Commercial indépendant** | Vend les produits qui lui sont confiés avec son code `ED-`, suit ses pistes               | [Guide Commercial indépendant](./commercial-independant) |
 | **Partenaire d'influence** | Publie des vidéos avec son code `EDI-`, suit les clients venus par son code               | [Guide Partenaire d'influence](./partenaire-influence)   |
@@ -30,23 +30,38 @@ Ce guide est organisé par rôle. Chaque compte ne voit que ce qui le concerne :
 
 ### Équipe edPage group
 
-| Rôle                                                      | Ce qu'il fait sur Naia                                                                                         | Guide                                                                 |
-| --------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| **Chef de projet**                                        | Pilote un ou plusieurs projets de bout en bout                                                                 | [Guide Chef de projet & Collaborateurs](./chef-projet-collaborateurs) |
-| **Collaborateur**                                         | Réalise les missions techniques (développement, conseil, cybersécurité…)                                       | [Guide Chef de projet & Collaborateurs](./chef-projet-collaborateurs) |
-| **Responsable commercial**                                | Anime le réseau de vente : pistes, remises, candidatures, contrats, commissions                                | [Guide Responsable commercial](./responsable-commercial)              |
-| **Caissier**                                              | Tient la Caisse : encaissements, reçus, paiements, clôtures                                                    | [Guide Caissier](./caissier)                                          |
-| **Agent support, chargé de déploiement, équipe NEXTBOXX** | Traite les tickets des clients, met en service les produits vendus, répond aux questions pédagogiques NEXTBOXX | [Guide Équipe support](./equipe-support)                              |
-| **Gestionnaire RH, salarié**                              | Tient les dossiers du personnel, les congés et la paie ; chaque salarié voit son dossier                       | [Guide Ressources humaines](./ressources-humaines)                    |
-| **Gestionnaire formation, formateur**                     | Tient le catalogue, les sessions et la validation des formations                                               | [Guide Formation](./formation)                                        |
-| **Administrateur**                                        | Gère les comptes, la facturation, les paramètres et valide les opérations de la Caisse                         | [Guide Administrateur](./administrateur)                              |
-| **Direction**                                             | Décide de ce qui lui revient (« À décider ») et suit les indicateurs de toute l'activité                       | [Guide Direction](./direction)                                        |
+| Rôle                                                      | Ce qu'il fait sur Naia                                                                                         | Guide                                                                        |
+| --------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| **Ingénierie et projets**                                 | Pilote un ou plusieurs projets de bout en bout                                                                 | [Guide Ingénierie et projets & Collaborateurs](./chef-projet-collaborateurs) |
+| **Collaborateur**                                         | Réalise les missions techniques (développement, conseil, cybersécurité…)                                       | [Guide Ingénierie et projets & Collaborateurs](./chef-projet-collaborateurs) |
+| **Responsable commercial**                                | Anime le réseau de vente : pistes, remises, candidatures, contrats, commissions                                | [Guide Responsable commercial](./responsable-commercial)                     |
+| **Caissier**                                              | Tient la Caisse : encaissements, reçus, paiements, clôtures                                                    | [Guide Caissier](./caissier)                                                 |
+| **Agent support, chargé de déploiement, équipe NEXTBOXX** | Traite les tickets des clients, met en service les produits vendus, répond aux questions pédagogiques NEXTBOXX | [Guide Équipe support](./equipe-support)                                     |
+| **Gestionnaire RH, employé**                              | Tient les dossiers du personnel, les congés et la paie ; chaque employé voit son dossier                       | [Guide Ressources humaines](./ressources-humaines)                           |
+| **Gestionnaire formation, formateur**                     | Tient le catalogue, les sessions et la validation des formations                                               | [Guide Formation](./formation)                                               |
+| **Administrateur**                                        | Gère les comptes, la facturation, les paramètres et valide les opérations de la Caisse                         | [Guide Administrateur](./administrateur)                                     |
+| **Direction**                                             | Décide de ce qui lui revient (« À décider ») et suit les indicateurs de toute l'activité                       | [Guide Direction](./direction)                                               |
 
 ### Plusieurs rôles sur un même compte
 
-Un membre de l'équipe edPage group peut cumuler plusieurs rôles internes, par exemple chef de projet et collaborateur, ou administrateur et caissier. Ses droits sont alors l'addition de ceux de chaque rôle, et son menu regroupe toutes les rubriques correspondantes.
+Un membre de l'équipe edPage group peut cumuler plusieurs rôles internes, par exemple Ingénierie et projets et collaborateur, ou administrateur et caissier. Ses droits sont alors l'addition de ceux de chaque rôle, et son menu regroupe toutes les rubriques correspondantes.
 
-Les rôles externes (client, partenaire, apporteur, commercial indépendant, partenaire d'influence, revendeur agréé, contributeur externe) restent seuls sur leur compte.
+Les rôles externes (client, prestataire externe, apporteur, commercial indépendant, partenaire d'influence, revendeur agréé, contributeur externe) restent seuls sur leur compte.
+
+### Responsable d'Unité et titres {#responsable-unite}
+
+**Responsable d'Unité** est un rôle : il désigne la personne qui dirige une des trois Unités. Il se cumule avec les autres rôles internes, demande une Unité sur le compte et exige la double authentification. L'administrateur le demande, la Direction le valide. Une fois le rôle actif, seul un membre permanent de la Direction change l'Unité de la personne (jamais la sienne) ; sinon, on retire le rôle puis on le redemande avec la nouvelle Unité. Pour l'instant, il n'ouvre à lui seul ni menu ni donnée.
+
+Selon le rôle de métier et l'Unité, Naia affiche un **titre** dans la liste des utilisateurs et sur le dossier du personnel. Un titre n'est pas un rôle et n'ouvre aucun droit :
+
+| Rôles de la personne                          | Unité                                          | Titre affiché                      |
+| --------------------------------------------- | ---------------------------------------------- | ---------------------------------- |
+| Responsable d'Unité et Ingénierie et projets  | Ingénierie & Conseil (U1)                      | Responsable Ingénierie & projets   |
+| Responsable d'Unité et Responsable commercial | Administration & Développement commercial (U2) | Responsable commercial & marketing |
+| Responsable d'Unité et Agent support          | Support & Opérations (U3)                      | Responsable support & opérations   |
+| Responsable d'Unité, toute autre combinaison  | U1, U2 ou U3                                   | Responsable d'Unité (avec le code) |
+
+**Chef de projet** n'est pas un rôle : c'est la fonction d'une personne sur un projet donné. Le rôle qui permet de la tenir s'appelle **Ingénierie et projets**.
 
 Certains rôles ne peuvent pas être tenus par la même personne pour une même opération : par exemple, celui qui valide une dépense ne la paie pas. Naia vous l'indique quand une action vous est refusée pour cette raison.
 
@@ -108,7 +123,7 @@ Le menu de votre compte contient aussi **Mes documents** : les documents que edP
 
 ### Double authentification
 
-Si votre rôle l'exige (administrateur, Direction, responsable commercial, caissier, gestionnaire RH), Naia vous demande un second code à chaque connexion, après votre mot de passe :
+Si votre rôle l'exige (administrateur, Direction, responsable commercial, caissier, gestionnaire RH, responsable d'Unité), Naia vous demande un second code à chaque connexion, après votre mot de passe :
 
 - **par défaut, un code à 6 chiffres vous est envoyé par e-mail.** Saisissez-le sur l'écran qui s'affiche. Il est valable 15 minutes et ne sert qu'une fois. Après 5 saisies erronées, il est annulé : demandez-en un nouveau ; si vous ne le recevez pas, cliquez sur **Renvoyer un code** (au plus une fois par minute) et vérifiez vos courriers indésirables ;
 - cochez **Se souvenir de cet appareil** pour ne plus recevoir de code sur ce navigateur pendant 30 jours. Ne le faites pas sur un ordinateur partagé ;
@@ -129,7 +144,7 @@ Depuis **Paramètres > Mon historique**, vous retrouvez les actions que vous ave
 
 ### Coordonnées de paiement {#coordonnees-de-paiement}
 
-Si edPage group vous paie (partenaire, apporteur, commercial indépendant, partenaire d'influence), enregistrez dans votre profil votre mode de paiement préféré (mobile money ou virement) et votre numéro ou compte. Ces informations sont chiffrées ; le caissier les lit au moment de vous payer.
+Si edPage group vous paie (prestataire externe, apporteur, commercial indépendant, partenaire d'influence), enregistrez dans votre profil votre mode de paiement préféré (mobile money ou virement) et votre numéro ou compte. Ces informations sont chiffrées ; le caissier les lit au moment de vous payer.
 
 ## Notifications et messagerie
 

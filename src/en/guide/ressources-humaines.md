@@ -31,7 +31,7 @@ Two-factor authentication is mandatory for you (see [Account security](./introdu
 
 In **Human resources**, **Staff** tab:
 
-- open a file for an internal account (never for a client, a partner or a sales actor): position, Unit, contract, line manager, salary, payment details;
+- open a file for an internal account (never for a client, an external contractor or a sales actor): position, Unit, contract, line manager, salary, payment details;
 - attach documents: contract, ID, diploma, medical… They're stored encrypted and readable by you, Management and the employee concerned;
 - the end of a trial period or a fixed-term contract is flagged to you 30 days before (by default); the list then shows a deadline badge;
 - when an employee leaves, enter their **leaving date**: the list shows **Left on** followed by the date, and **Retention over** once the retention period has passed.

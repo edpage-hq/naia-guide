@@ -8,16 +8,23 @@ The abbreviations and business words you meet in Naia and in this guide. For you
 
 ## Brands, products and platforms
 
-| Term           | What it is                                                                                                                             |
-| -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| **ERA**        | An edPage group brand. Its licence offer is organised in poles (for instance the school pole). It is the only brand open to resellers. |
-| **ELEIS**      | An edPage group brand.                                                                                                                 |
-| **NEXTBOXX**   | An edPage group brand. Its sales are paid in installments, collected in Kura.                                                          |
-| **SEDVER**     | An edPage group product (hosting). It is not a brand of the sales network.                                                             |
-| **Kura**       | The account where NEXTBOXX installments are paid. The Cash module keeps a separate line for it.                                        |
-| **WHMCS**      | SEDVER's billing platform, where its orders and payments come from.                                                                    |
-| **edPage-ICO** | edPage group's standard documents for projects: framing note, specifications… See [Project manager](./chef-projet-collaborateurs).     |
-| **SYSCOHADA**  | The accounting framework used by the accountant. Naia can produce the Cash module's export in this format.                             |
+| Term           | What it is                                                                                                                                  |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| **ERA**        | An edPage group brand. Its licence offer is organised in poles (for instance the school pole). It is the only brand open to resellers.      |
+| **ELEIS**      | An edPage group brand.                                                                                                                      |
+| **NEXTBOXX**   | An edPage group brand. Its sales are paid in installments, collected in Kura.                                                               |
+| **SEDVER**     | An edPage group product (hosting). It is not a brand of the sales network.                                                                  |
+| **Kura**       | The account where NEXTBOXX installments are paid. The Cash module keeps a separate line for it.                                             |
+| **WHMCS**      | SEDVER's billing platform, where its orders and payments come from.                                                                         |
+| **edPage-ICO** | edPage group's standard documents for projects: framing note, specifications… See [Engineering and projects](./chef-projet-collaborateurs). |
+| **SYSCOHADA**  | The accounting framework used by the accountant. Naia can produce the Cash module's export in this format.                                  |
+
+## Roles, titles and functions
+
+| Term                | Meaning                                                                                                              |
+| ------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| **Unit manager**    | The role of who heads a Unit. It gives the [titles](./introduction#unit-manager) Naia shows.                         |
+| **Project manager** | What a person is on a given project, not a role. The role that lets someone hold it is **Engineering and projects**. |
 
 ## Network codes
 
@@ -30,19 +37,19 @@ The abbreviations and business words you meet in Naia and in this guide. For you
 
 ## Documents to sign
 
-| Code                | Document                                                                                       |
-| ------------------- | ---------------------------------------------------------------------------------------------- |
-| **CT-01**           | A partner's framework contract (signed once, with confidentiality agreement CT-02).            |
-| **CT-02**           | A partner's confidentiality agreement.                                                         |
-| **CT-03**           | A partner's assignment sheet, specific to a project: scope, dates, expenses.                   |
-| **CT-04**           | Former referrer contract (5 to 15 % commission). The referrer now signs agreement AA-03.       |
-| **AA-03**           | The referrer's business-referral agreement: 10 % on licences by default.                       |
-| **CI-07**           | A reseller's technical training (preparing the server and set-up), validated by edPage group.  |
-| **CI-08**           | Confidentiality undertaking that a sales agent has an institution sign for ancillary services. |
-| **RV-01**           | A brand's reseller offer: the prices and discounts of each formula.                            |
-| **RV-02**           | Approved reseller contract. Its number looks like `CRV-YYYY-NNN`.                              |
-| **RV-03**           | A reseller's exclusivity amendment. Its number looks like `AEX-YYYY-NNN`.                      |
-| **"Draft" version** | Text published while waiting for the legal counsel's validation. It can still be signed.       |
+| Code                | Document                                                                                         |
+| ------------------- | ------------------------------------------------------------------------------------------------ |
+| **CT-01**           | An external contractor's framework contract (signed once, with confidentiality agreement CT-02). |
+| **CT-02**           | An external contractor's confidentiality agreement.                                              |
+| **CT-03**           | An external contractor's assignment sheet, specific to a project: scope, dates, expenses.        |
+| **CT-04**           | Former referrer contract (5 to 15 % commission). The referrer now signs agreement AA-03.         |
+| **AA-03**           | The referrer's business-referral agreement: 10 % on licences by default.                         |
+| **CI-07**           | A reseller's technical training (preparing the server and set-up), validated by edPage group.    |
+| **CI-08**           | Confidentiality undertaking that a sales agent has an institution sign for ancillary services.   |
+| **RV-01**           | A brand's reseller offer: the prices and discounts of each formula.                              |
+| **RV-02**           | Approved reseller contract. Its number looks like `CRV-YYYY-NNN`.                                |
+| **RV-03**           | A reseller's exclusivity amendment. Its number looks like `AEX-YYYY-NNN`.                        |
+| **"Draft" version** | Text published while waiting for the legal counsel's validation. It can still be signed.         |
 
 ## Sales and resellers
 

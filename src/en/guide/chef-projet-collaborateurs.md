@@ -2,11 +2,11 @@
 layout: doc
 ---
 
-# Guide — Project manager & Collaborators
+# Guide — Engineering and projects & Collaborators
 
 Run and execute projects day to day.
 
-This guide covers two closely related profiles: the **Project manager**, who runs a project end to end, and **Collaborators / Consultants** (7 job types), who carry out the technical work assigned to them.
+This guide covers two closely related profiles: the **Engineering and projects** role, held by the project manager who runs a project end to end, and **Collaborators / Consultants** (7 job types), who carry out the technical work assigned to them.
 
 First sign-in (code sent by e-mail, general terms, document to sign): see the [introduction](./introduction#first-sign-in). The abbreviations (RA, RP, CT-01, NEXTBOXX…) are in the [glossary](./glossaire).
 
@@ -18,11 +18,11 @@ Open **Today**, under **To do**:
 - **Tasks of my projects coming due** (project manager): the tasks of your projects that are overdue or due within 2 days, whoever carries them;
 - **Documents to validate** (project manager): the documents waiting on your projects.
 
-Watch your notifications (the bell): milestone reached, deliverable submitted, partner invoice to validate, delay reported, reinforcement request handled.
+Watch your notifications (the bell): milestone reached, deliverable submitted, contractor invoice to validate, delay reported, reinforcement request handled.
 
 Due dates: the day before a task's due date, the assignee gets a reminder; the day after, if the task isn't done, you and the assignee are told, once. Nothing is blocked automatically: it's up to you to move the date or follow up. A project blocked for non-payment raises no reminder and no alert.
 
-## Part A — Project manager
+## Part A — Engineering and projects (project manager)
 
 ### Creating and running a project
 
@@ -30,8 +30,8 @@ Due dates: the day before a task's due date, the assignee gets a reminder; the d
 - A project can also come from a Commercial pole request validated by the administrator, or, for a **deployment project**, from the first paid sale of ERA or ELEIS (it's then given to the deployment officer, and nothing is invoiced on it).
 - Adjust the pre-filled phases and milestones if needed (rename, reorder, set each billable milestone's billing percentage) from the project page's **Phases** tab (in the **Tracking** group of the left menu).
 - Each project carries a unique reference (e.g. `NAIA-0142`), which the poles use to refer to it.
-- Build the team from the **Team** tab and assign tasks, including to external partners. Specify how they're paid (flat fee, milestone percentage or daily rate). A partner can only join their first project after passing a "Partners and experts" training.
-- If the administrator gave you the right, the **Invite** entry (**Team** menu) lets you invite a partner or a collaborator to Naia. You can only invite those two roles; without the right, the entry doesn't appear.
+- Build the team from the **Team** tab and assign tasks, including to external contractors. Specify how they're paid (flat fee, milestone percentage or daily rate). A partner can only join their first project after passing a "Partners and experts" training.
+- If the administrator gave you the right, the **Invite** entry (**Team** menu) lets you invite an external contractor or a collaborator to Naia. You can only invite those two roles; without the right, the entry doesn't appear.
 - Need reinforcement? In the **Team** tab, **Request reinforcement**: describe the required profile (e.g. "Senior Vue developer") and add details if needed. The request goes to the HR pole; the person they pick joins the team, and you're notified.
 - The Support and Commercial poles can report a development need on your project: it becomes a task, with a **Support** or **Commercial** badge showing its origin, and you're notified.
 - Track overall progress with the **Gantt** view (by phase and milestone) or the **Kanban** view (by task status).
@@ -51,11 +51,11 @@ Due dates: the day before a task's due date, the assignee gets a reminder; the d
 - An overdue invoice is flagged to you for information. Only an overdue payment reported by the Billing pole can lead to the project being blocked, on the decision of Management or the administrator: you can neither block nor unblock a project.
 - On a project **blocked for non-payment**, tasks already started can finish, but no one can start a new task or validate a milestone until it's unblocked. You can still plan, talk and upload documents.
 
-### Partner invoices
+### Contractor invoices
 
-When a partner uploads their invoice in the **Partner payments** tab, check it and validate it. Validation creates a payment order in the Cash module; the invoice switches to "paid" on its own once the cashier has paid the order. The partner can withdraw their invoice until it's validated; after that, it's the payment order that gets cancelled.
+When an external contractor uploads their invoice in the **Contractor payments** tab, check it and validate it. Validation creates a payment order in the Cash module; the invoice switches to "paid" on its own once the cashier has paid the order. The partner can withdraw their invoice until it's validated; after that, it's the payment order that gets cancelled.
 
-### Reports, signatures and partner contracts
+### Reports, signatures and contractor contracts
 
 - In the **Reports** tab, create a report from one of the 12 templates (RA-01 to RA-04, RP-01 to RP-08): the sections are pre-filled, you complete them, then send it for signature. The client and edPage sign with a code; each document gets a number (RAI for an RA, RAP for an RP).
 - In the **Project documents** tab, write the edPage-ICO documents (edPage group's standard project documents) from a template: framing note, functional specification, technical specification, content proposal, mock-ups, developer guide, test plan, operations file. A draft has no number, and neither does the **PDF preview**. **Issue** gives the number (NDC, CDC, STE, PCN, MQE, GDV, CRT, DEX) and freezes the text; a **new version** keeps the number (1.1, 1.2…).
@@ -63,7 +63,7 @@ When a partner uploads their invoice in the **Partner payments** tab, check it a
 - The client validates the framing note, the functional specification, the content proposal and the mock-ups by signing with a code. The other documents are validated in Naia (**Validate** button) by you or the administrator. The technical specification and the developer guide are internal by default: the client does not see them unless you open them when issuing.
 - On an issued test plan, **Create the test report from this plan** prepares the RP-02 report with the test cases.
 - Project documents are numbered PF (pro forma), AVT (amendment), ATT (certificate, created when the project closes); new projects are PRJ-YYYY-NNN. Numbers already issued are kept.
-- Before adding a partner to a project, they must have signed the **framework contract (CT-01)** and the **confidentiality agreement (CT-02)**: the **Team** tab offers to send them. To give them tasks, send their **mission sheet (CT-03)** (scope, dates, expenses, conditions) and wait for their signature. The refusal message always names the missing document.
+- Before adding an external contractor to a project, they must have signed the **framework contract (CT-01)** and the **confidentiality agreement (CT-02)**: the **Team** tab offers to send them. To give them tasks, send their **mission sheet (CT-03)** (scope, dates, expenses, conditions) and wait for their signature. The refusal message always names the missing document.
 
 ### Deposit and classify a document
 

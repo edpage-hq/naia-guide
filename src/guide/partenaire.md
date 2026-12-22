@@ -2,7 +2,7 @@
 layout: doc
 ---
 
-# Guide — Partenaire
+# Guide — Prestataire externe
 
 Réaliser vos tâches et suivre votre rémunération.
 
@@ -11,7 +11,7 @@ Réaliser vos tâches et suivre votre rémunération.
 Un chef de projet vous a invité à intervenir sur un ou plusieurs projets. Votre accès est limité aux tâches qui vous concernent : vous ne voyez pas l'ensemble du projet comme le client ou le chef de projet.
 
 ::: info Formation avant le premier projet
-Avant de rejoindre un premier projet, vous devez avoir validé une formation du parcours « Partenaires et experts ». Vous y êtes inscrit depuis **Ma formation**. Un partenaire déjà affecté à un projet avant cette règle reste affectable.
+Avant de rejoindre un premier projet, vous devez avoir validé une formation du parcours « Prestataires externes et experts ». Vous y êtes inscrit depuis **Ma formation**. Un prestataire déjà affecté à un projet avant cette règle reste affectable.
 :::
 
 ## Première connexion
@@ -40,7 +40,7 @@ Votre page **Aujourd'hui** et **Mes tâches** regroupent les missions qui vous s
 
 Les modalités de votre rémunération (forfait, pourcentage d'un jalon ou taux journalier) sont convenues avec le chef de projet pour chaque projet. Reportez-vous à votre contrat de prestation pour le détail.
 
-1. Déposez votre facture pour la rémunération convenue depuis l'onglet **Paiements partenaires** du projet.
+1. Déposez votre facture pour la rémunération convenue depuis l'onglet **Paiements des prestataires** du projet.
 2. Le chef de projet (ou l'administrateur) la valide. Cette validation crée un ordre de paiement dans la Caisse d'edPage group. Tant qu'elle n'est pas validée, vous pouvez retirer votre facture.
 3. Après un délai de contrôle (48 h par défaut), le caissier vous paie avec le mode enregistré dans votre profil.
 4. Votre facture passe « payée » d'elle-même. Vous recevez un **reçu de paiement** par e-mail, que vous pouvez aussi télécharger.

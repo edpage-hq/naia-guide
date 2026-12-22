@@ -5,7 +5,7 @@ layout: home
 hero:
   name: Guide Naia
   text: Le guide utilisateur de Naia
-  tagline: Prise en main de la plateforme, un guide par rôle — clients, réseau commercial, partenaires, équipes projet, Caisse, support, RH, administration et Direction.
+  tagline: Prise en main de la plateforme, un guide par rôle — clients, réseau commercial, prestataires externes, équipes projet, Caisse, support, RH, administration et Direction.
   image:
     src: /images/icon.svg
     alt: Naia
@@ -37,7 +37,7 @@ features:
     <span>Suivi de projet, livrables, paiement, espace client</span>
   </a>
   <a class="role-card" href="/guide/partenaire">
-    <strong>Partenaire</strong>
+    <strong>Prestataire externe</strong>
     <span>Tâches confiées, factures, paiement</span>
   </a>
   <a class="role-card" href="/guide/commercial-independant">
@@ -53,7 +53,7 @@ features:
     <span>Code EDI-, vidéos, relevés</span>
   </a>
   <a class="role-card" href="/guide/chef-projet-collaborateurs">
-    <strong>Chef de projet & Collaborateurs</strong>
+    <strong>Ingénierie et projets & Collaborateurs</strong>
     <span>Pilotage de projet, missions, livrables</span>
   </a>
   <a class="role-card" href="/guide/responsable-commercial">

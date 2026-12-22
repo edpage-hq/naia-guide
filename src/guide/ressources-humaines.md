@@ -6,7 +6,7 @@ layout: doc
 
 Tenir les dossiers du personnel, les congés et la paie ; consulter son propre dossier.
 
-Ce guide couvre deux profils : le **gestionnaire RH**, qui tient le module, et le **salarié**, qui consulte son dossier.
+Ce guide couvre deux profils : le **gestionnaire RH**, qui tient le module, et l'**employé**, qui consulte son dossier.
 
 Première connexion (code reçu par e-mail, conditions générales, document à signer) : voir l'[introduction](./introduction#premiere-connexion). Les sigles sont dans le [glossaire](./glossaire).
 
@@ -31,7 +31,7 @@ La double authentification est obligatoire pour vous (voir [Sécurité du compte
 
 Dans **Ressources humaines**, onglet **Personnel** :
 
-- ouvrez un dossier pour un compte interne (jamais pour un client, un partenaire ou un acteur commercial) : poste, Unité, contrat, responsable hiérarchique, salaire, coordonnées de paiement ;
+- ouvrez un dossier pour un compte interne (jamais pour un client, un prestataire externe ou un acteur commercial) : poste, Unité, contrat, responsable hiérarchique, salaire, coordonnées de paiement ;
 - joignez les pièces : contrat, identité, diplôme, médical… Elles sont stockées chiffrées et lisibles par vous, la Direction et le salarié concerné ;
 - la fin d'une période d'essai ou d'un CDD vous est signalée 30 jours avant (par défaut) ; la liste affiche alors un badge d'échéance ;
 - quand un salarié part, renseignez sa **date de départ** : la liste affiche **Parti le** suivi de la date, et **Conservation échue** une fois la durée de conservation passée.
@@ -63,7 +63,7 @@ Un lot passe par trois états : **En préparation** (vous le complétez), **À v
 
 Naia produit aussi les états à déclarer en Excel (CNSS et IRPP du mois, état annuel) et l'**attestation de travail** (PDF), disponible sur le dossier du salarié. La télédéclaration se fait hors de Naia. Pour un salarié qui arrive en cours d'année, saisissez ses **cumuls de paie d'ouverture** sur son dossier : choisissez l'année, saisissez les cumuls, puis **Enregistrer les cumuls**.
 
-## Partie B — Salarié {#partie-b-salarie}
+## Partie B — Employé {#partie-b-salarie}
 
 **Mon dossier RH** vous donne accès, et à vous seul :
 
