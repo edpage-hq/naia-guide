@@ -66,6 +66,10 @@ There is no open sign-up on Naia. Your account is opened in one of three ways:
 
 An invitation link expires, or is replaced if a new invitation is sent to you: the message **Invitation link no longer valid** then appears. Ask the person who invited you for a new invitation.
 
+### Access awaiting approval
+
+Some roles must be approved by the Direction. While no role is active, you can sign in and accept the terms, but you only see **My dashboard**, with a message, your profile and account security. You are told of the decision.
+
 ### Signing in afterwards
 
 From the sign-in page, use your e-mail address and password, or **Sign in with a passkey** if you saved one, or Google or Apple if your account is linked to them.
