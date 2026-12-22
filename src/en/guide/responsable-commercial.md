@@ -102,6 +102,14 @@ Sales agents request their discounts in Naia; you decide, from **Discounts to de
 - **New regime: one line per payment.** Each client payment creates a commission line, paid 3 working days later. A line has a status: **To pay**, **Held** (three reasons: country legal validation pending, NEXTBOXX withdrawal period, project completion certificate), **Suspended** (written dispute from the institution), **Paid**, **Contested** or **Cancelled**. The beneficiary no longer has a sheet to validate: they receive a **monthly statement**, a document with no validation.
 - **A member contesting a payment**: it shows in the "Payment contests" section and in your Today, but **Management decides** (payment stands, complement or overpayment).
 
+### Influence partner rules and ELEIS
+
+Management sets an **effective date**. For proposals sent from that date:
+
+- the partner code's discount applies only to ERA and ELEIS licences;
+- the partner is commissioned on the initial price of licences, and on the ELEIS cloud for 12 months; the contractor and the referrer are still commissioned on the price after discount;
+- an ELEIS sale sent while ELEIS was not open to the network earns no commission for anyone. The lead's page, proposals tab, says so under the sale.
+
 ## Training
 
 You can be the trainer of a session and validate sales actors' trainings (see the [Training guide](./formation)).

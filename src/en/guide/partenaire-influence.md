@@ -48,6 +48,7 @@ Remember to save your [payment details](./introduction#payment-details) in your 
 Your code is in the form `EDI-NAME`. It's **public**: you share it in your videos.
 
 - It gives the client a **5% discount** on their first purchase, once. This discount is reserved for clients edPage group has never known: Naia checks it, and refuses it to a known client ("This code is reserved for new clients").
+- **New rules, from a date set by Management** (for proposals sent from that date): the 5% discount applies only to ERA and ELEIS **licences** (poles and modules included), not to the cloud, maintenance or hosting, nor to NEXTBOXX. Management tells you the date.
 - The first active code a client gives is linked to them for good. A client already linked to another code can't use yours, and you can't use your own code.
 - Your space gives one **personal link** per product (ERA Admissions, ELEIS CRM, Kura pre-registration, sedver.com order) that pre-fills your code in the form. Copy the link of the product you want from your space and put it in your video's description: the client who opens it finds your code already filled in.
 
@@ -62,6 +63,8 @@ Videos must appear on **at least 2 channels** a month (YouTube, TikTok, Instagra
 ## Your commissions
 
 - You earn a commission on the **first purchase** of each client who came through your code, calculated on what they actually paid: by default 15% on ERA and ELEIS licences, and 5% on each NEXTBOXX instalment of an admitted learner.
+- **New rules** (proposals sent from the date set by Management): on licences, your commission is calculated on the **initial price**, before your code's discount. Example: a school pole at 1,700,000 FCFA, paid in two parts (60% then 40%): the client pays 1,615,000 FCFA and you earn 153,000 then 102,000 FCFA. On the ELEIS cloud you earn 15% of each payment for 12 months. A proposal sent before that date keeps the former computation.
+- **ELEIS** is not open to the network yet: under the new rules, an ELEIS sale sent while ELEIS was not open earns no commission, even if it opens later.
 - A client whose discount is refused earns you nothing. If the refusal comes afterwards (check or fraud found), what's left of your share on that client is taken back on your next statement.
 
 **Two payment regimes, depending on a switchover date.** The administrator sets the switchover date (setting "Per-payment commissions: switchover date"), on the Direction's decision.

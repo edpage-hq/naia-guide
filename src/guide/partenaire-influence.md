@@ -48,6 +48,7 @@ Pensez à enregistrer vos [coordonnées de paiement](./introduction#coordonnees-
 Votre code est de la forme `EDI-NOM`. Il est **public** : vous le diffusez dans vos vidéos.
 
 - Il donne au client une **remise de 5 %** sur son premier achat, une seule fois. Cette remise est réservée aux clients qu'edPage group n'a jamais connus : Naia le vérifie, et la refuse à un client déjà connu (« Ce code est réservé aux nouveaux clients »).
+- **Nouvelles règles, à partir d'une date fixée par la Direction** (pour les propositions envoyées à partir de cette date) : la remise de 5 % ne porte plus que sur les **licences** d'ERA et d'ELEIS (pôles et modules compris), pas sur le cloud, la maintenance ou l'hébergement, ni sur NEXTBOXX. La Direction vous prévient de la date.
 - Le premier code actif qu'un client donne lui est rattaché pour de bon. Un client déjà rattaché à un autre code ne peut pas utiliser le vôtre, et vous ne pouvez pas utiliser votre propre code.
 - Votre espace donne un **lien personnel** par produit (ERA Admissions, ELEIS CRM, pré-inscription Kura, commande sedver.com) qui pré-remplit votre code dans le formulaire. Copiez le lien du produit voulu depuis votre espace et placez-le dans la description de votre vidéo : le client qui l'ouvre trouve votre code déjà saisi.
 
@@ -62,6 +63,8 @@ Les vidéos doivent être publiées sur **au moins 2 canaux** par mois (YouTube,
 ## Vos commissions
 
 - Vous touchez une commission sur le **premier achat** de chaque client venu par votre code, calculée sur ce qu'il a réellement payé : par défaut 15 % sur les licences ERA et ELEIS, et 5 % sur chaque tranche NEXTBOXX d'un apprenant admis.
+- **Nouvelles règles** (propositions envoyées à partir de la date fixée par la Direction) : sur les licences, votre commission est calculée sur le **prix initial**, avant la remise de votre code. Exemple : un pôle scolaire à 1 700 000 FCFA, payé en deux fois (60 % puis 40 %) : le client paie 1 615 000 FCFA et vous touchez 153 000 puis 102 000 FCFA. Sur le cloud ELEIS, vous touchez 15 % de chaque paiement pendant 12 mois. Une proposition envoyée avant cette date garde l'ancien calcul.
+- **ELEIS** n'est pas encore ouvert au réseau : sous les nouvelles règles, une vente ELEIS envoyée alors qu'ELEIS n'était pas ouvert ne donne aucune commission, même s'il est ouvert ensuite.
 - Un client dont la remise est refusée ne vous rapporte rien. Si le refus intervient après coup (contrôle ou fraude constatée), ce qui reste de votre part sur ce client est repris sur votre relevé suivant.
 
 **Deux régimes de paiement, selon une date de bascule.** La date de bascule est fixée par l'administrateur (réglage « Paiement des commissions à l'encaissement : date de bascule »), sur décision de la Direction.
