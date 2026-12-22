@@ -73,6 +73,14 @@ Un rôle demandé n'ouvre aucun accès tant que vous ne l'avez pas validé. **É
 
 Depuis la même liste, vous pouvez **suspendre** (les rôles sont gardés), **clôturer** (les rôles sont retirés) ou **réactiver** un compte, jamais le vôtre.
 
+## Droits d'accès {#droits-acces}
+
+**Administration > Droits d'accès** montre qui peut faire quoi : une ligne par écran du back-office, une colonne par profil. **V** voir tout, **v** voir les siens, **C** créer, **c** créer pour soi, **M** modifier, **m** modifier le sien, **A** valider, **X** exporter. L'administrateur prépare les changements, vous les décidez.
+
+- **Valider ou refuser** : l'onglet **À valider** montre, pour chaque case, les droits d'avant et d'après, et qui les demande. Rien ne change sans votre validation, qui est inscrite au Journal avec l'avant et l'après.
+- Il faut être membre **permanent** de la Direction : un suppléant ne valide pas. Vous ne validez jamais votre propre demande.
+- **Désaccords** : pour l'instant la grille ne bloque personne. L'onglet **Désaccords** liste les cas où elle répondrait autrement que l'application aujourd'hui (quels rôles, quel écran, quel droit, combien de fois), sans aucun nom. Regardez-les : si la grille a tort, l'administrateur prépare la correction ; puis **marquez-les examinés**. La grille ne sera mise en service qu'ensuite.
+
 ## Séances
 
 La **Direction** décide des invitations aux séances de présentation comme le responsable commercial (menu Commercial, **Séances**). Chaque séance liste les écoles évaluées sur le terrain, la meilleure note d'abord, avec la décision proposée par la grille : vous choisissez **Invitée**, **Attente** ou **Non retenue**, avec une note, ou **Appliquer la décision proposée** en une fois. Chaque décision est au journal d'audit (qui, quand, avant, après), et Naia prévient si les invitées dépassent les places. **Exporter les invitées** donne la liste Excel des écoles invitées. Voir [le guide du responsable commercial](./responsable-commercial.md#seances).
