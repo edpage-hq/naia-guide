@@ -53,7 +53,7 @@ Joignez le justificatif à la demande, au paiement ou après. Une dépense payé
 
 ## Ordres de paiement
 
-Les **Ordres de paiement** (`OP-AAAA-XXX`) naissent d'un événement validé : facture d'un partenaire, fiche de commissions, remboursement approuvé, bulletin de paie.
+Les **Ordres de paiement** (`OP-AAAA-XXX`) naissent d'un événement validé : facture d'un prestataire externe, fiche de commissions, remboursement approuvé, bulletin de paie.
 
 - L'ordre reste en pause pendant le délai de contrôle (48 h par défaut), puis il est prêt.
 - Payez-le avec le mode de votre choix. Le mode préféré du bénéficiaire est présélectionné, et ses coordonnées s'affichent.

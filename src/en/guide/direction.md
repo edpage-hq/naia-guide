@@ -63,6 +63,7 @@ Whoever prepared or validated an operation can't validate it again at your level
 
 A requested role opens nothing until you approve it. **Team > Users**, **To approve** tab, lists each request: the person, the role, the Unit, who asked and when. **Approve** opens the role at once; **Refuse** asks for a reason. The person and whoever asked are told.
 
+- The **Unit manager** role can only be approved when the account has a Unit (see [Unit manager and titles](./introduction#unit-manager)).
 - You never decide a role for yourself, nor a request you made, unless you are the only active Direction account (and always for someone else).
 - Your delegate only decides if the delegation covers **Accounts and roles**, and never grants the Direction role.
 - An administrator without the Direction role approves nothing, and can change neither the e-mail nor the password of a Direction account.

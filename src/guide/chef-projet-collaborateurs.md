@@ -2,11 +2,11 @@
 layout: doc
 ---
 
-# Guide — Chef de projet & Collaborateurs
+# Guide — Ingénierie et projets & Collaborateurs
 
 Piloter et exécuter les projets au quotidien.
 
-Ce guide couvre deux profils proches : le **Chef de projet**, qui pilote un projet de bout en bout, et les **Collaborateurs / Consultants** (7 métiers), qui réalisent les missions techniques qui leur sont confiées.
+Ce guide couvre deux profils proches : le rôle **Ingénierie et projets**, tenu par le chef de projet qui pilote un projet de bout en bout, et les **Collaborateurs / Consultants** (7 métiers), qui réalisent les missions techniques qui leur sont confiées.
 
 Première connexion (code reçu par e-mail, conditions générales, document à signer) : voir l'[introduction](./introduction#premiere-connexion). Les sigles (RA, RP, CT-01, NEXTBOXX…) sont dans le [glossaire](./glossaire).
 
@@ -18,11 +18,11 @@ Ouvrez **Aujourd'hui**, dans **À traiter** :
 - **Tâches de mes projets à échéance** (chef de projet) : les tâches de vos projets en retard ou à rendre dans les 2 jours, quel que soit leur assigné ;
 - **Documents à valider** (chef de projet) : les documents en attente sur vos projets.
 
-Surveillez les notifications (la cloche) : jalon atteint, livrable soumis, facture de partenaire à valider, retard signalé, demande de renfort traitée.
+Surveillez les notifications (la cloche) : jalon atteint, livrable soumis, facture de prestataire à valider, retard signalé, demande de renfort traitée.
 
 Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un rappel ; le lendemain, si la tâche n'est pas terminée, vous et l'assigné êtes prévenus, une seule fois. Rien n'est bloqué automatiquement : c'est à vous de décaler la date ou de relancer. Un projet bloqué pour impayé ne déclenche ni rappel ni alerte.
 
-## Partie A — Chef de projet
+## Partie A — Ingénierie et projets (chef de projet)
 
 ### Créer et piloter un projet
 
@@ -30,8 +30,8 @@ Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un ra
 - Un projet peut aussi naître d'une demande du pôle Commercial validée par l'administrateur, ou, pour un **projet de déploiement**, de la première vente payée d'ERA ou d'ELEIS (il est alors confié au chargé de déploiement, et rien n'y est facturé).
 - Ajustez les phases et jalons pré-remplis si besoin (renommage, ordre, pourcentage de facturation de chaque jalon facturable) depuis l'onglet **Phases** de la fiche projet (groupe **Suivi** du menu de gauche).
 - Chaque projet porte une référence unique (par exemple `NAIA-0142`), utilisée par les pôles pour le désigner.
-- Constituez l'équipe depuis l'onglet **Équipe** et affectez les tâches, y compris à des partenaires externes. Précisez leur mode de rémunération (forfait, pourcentage de jalon ou taux journalier). Un partenaire ne peut rejoindre son premier projet qu'après avoir validé une formation « Partenaires et experts ».
-- Si l'administrateur vous en a donné le droit, l'entrée **Inviter** (menu **Équipe**) vous permet d'inviter un partenaire ou un collaborateur sur Naia. Vous ne pouvez inviter que ces deux rôles ; sans ce droit, l'entrée n'apparaît pas.
+- Constituez l'équipe depuis l'onglet **Équipe** et affectez les tâches, y compris à des prestataires externes. Précisez leur mode de rémunération (forfait, pourcentage de jalon ou taux journalier). Un partenaire ne peut rejoindre son premier projet qu'après avoir validé une formation « Partenaires et experts ».
+- Si l'administrateur vous en a donné le droit, l'entrée **Inviter** (menu **Équipe**) vous permet d'inviter un prestataire externe ou un collaborateur sur Naia. Vous ne pouvez inviter que ces deux rôles ; sans ce droit, l'entrée n'apparaît pas.
 - Besoin d'un renfort ? Dans l'onglet **Équipe**, **Demander un renfort** : décrivez le profil requis (par exemple « Dev Vue senior ») et ajoutez des précisions si besoin. La demande part au pôle RH ; la personne retenue rejoint l'équipe, et vous en êtes notifié.
 - Les pôles Support et Commercial peuvent signaler un besoin de développement sur votre projet : il devient une tâche, avec un badge **Support** ou **Commercial** qui en indique l'origine, et vous êtes notifié.
 - Suivez l'avancement global avec les vues **Gantt** (par phase et jalon) ou **Kanban** (par statut de tâche).
@@ -51,11 +51,11 @@ Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un ra
 - Une facture en retard vous est signalée à titre d'information. Seul un retard de paiement signalé par le pôle Facturation peut mener au blocage du projet, sur décision de la Direction ou de l'administrateur : vous ne pouvez ni bloquer ni débloquer un projet.
 - Sur un projet **bloqué pour impayé**, les tâches déjà démarrées peuvent se terminer, mais personne ne peut démarrer de nouvelle tâche ni valider de jalon avant le déblocage. Vous pouvez toujours planifier, échanger et déposer des documents.
 
-### Factures des partenaires
+### Factures des prestataires
 
-Quand un partenaire dépose sa facture dans l'onglet **Paiements partenaires**, vérifiez-la puis validez-la. La validation crée un ordre de paiement dans la Caisse ; la facture passe « payée » d'elle-même quand le caissier a payé l'ordre. Le partenaire peut retirer sa facture tant qu'elle n'est pas validée ; après, c'est l'ordre de paiement qui s'annule.
+Quand un prestataire dépose sa facture dans l'onglet **Paiements des prestataires**, vérifiez-la puis validez-la. La validation crée un ordre de paiement dans la Caisse ; la facture passe « payée » d'elle-même quand le caissier a payé l'ordre. Le partenaire peut retirer sa facture tant qu'elle n'est pas validée ; après, c'est l'ordre de paiement qui s'annule.
 
-### Rapports, signatures et contrats des partenaires
+### Rapports, signatures et contrats des prestataires
 
 - Dans l'onglet **Rapports**, créez un rapport à partir de l'un des 12 modèles (RA-01 à RA-04, RP-01 à RP-08) : les sections sont préremplies, vous les complétez, puis vous l'envoyez en signature. Le client et edPage signent avec un code ; chaque document reçoit un numéro (RAI pour un RA, RAP pour un RP).
 - Dans l'onglet **Documents de projet**, rédigez les documents edPage-ICO (les documents types d'edPage group pour les projets) à partir d'un modèle : note de cadrage, cahier des charges, spécifications techniques, proposition de contenus, maquettes, guide du développeur, plan de test et recette, dossier d'exploitation. Le brouillon n'a pas de numéro et l'**aperçu PDF** non plus. **Émettre** donne le numéro (NDC, CDC, STE, PCN, MQE, GDV, CRT, DEX) et fige le texte ; une **nouvelle version** garde le numéro (1.1, 1.2…).
@@ -63,7 +63,7 @@ Quand un partenaire dépose sa facture dans l'onglet **Paiements partenaires**, 
 - Sur un plan de test émis, **Créer le rapport de recette depuis ce plan** prépare le rapport RP-02 avec les cas de test.
 - Les documents de projet sont numérotés PF (pro forma), AVT (avenant), ATT (attestation, créée à la clôture du projet) ; les nouveaux projets sont PRJ-AAAA-NNN. Les numéros déjà émis sont conservés.
 - Un document edPage-ICO émis a aussi sa ligne parmi les **documents du projet** (numéro et modèle, mention « edPage-ICO », sans fichier copié). Un fichier rangé sous ce numéro s'y rattache ; les documents repris de l'archive sont internes jusqu'à ce que la Direction les diffuse.
-- Avant d'ajouter un partenaire à un projet, il doit avoir signé le **contrat-cadre (CT-01)** et la **convention de confidentialité (CT-02)** : l'onglet **Équipe** propose de les envoyer. Pour lui confier des tâches, envoyez-lui sa **fiche de mission (CT-03)** (périmètre, dates, frais, conditions) et attendez sa signature. Le message de refus nomme toujours le document manquant.
+- Avant d'ajouter un prestataire externe à un projet, il doit avoir signé le **contrat-cadre (CT-01)** et la **convention de confidentialité (CT-02)** : l'onglet **Équipe** propose de les envoyer. Pour lui confier des tâches, envoyez-lui sa **fiche de mission (CT-03)** (périmètre, dates, frais, conditions) et attendez sa signature. Le message de refus nomme toujours le document manquant.
 
 ### Déposer et classer un document
 

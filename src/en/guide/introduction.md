@@ -21,7 +21,7 @@ This guide is organized by role. Each account only sees what concerns it: each p
 | Role                        | What they do on Naia                                                                   | Guide                                                     |
 | --------------------------- | -------------------------------------------------------------------------------------- | --------------------------------------------------------- |
 | **Client**                  | Follows their project, approves deliverables, signs and pays their invoices            | [Client guide](./client)                                  |
-| **Partner**                 | Carries out the tasks a project manager gives them, uploads their invoices             | [Partner guide](./partenaire)                             |
+| **External contractor**     | Carries out the tasks a project manager gives them, uploads their invoices             | [External contractor guide](./partenaire)                 |
 | **Referrer**                | Recommends clients with their `EDA-` code, follows their commissions                   | [Referrer guide](./apporteur-affaires)                    |
 | **Independent sales agent** | Sells the products entrusted to them with their `ED-` code, follows leads              | [Independent sales agent guide](./commercial-independant) |
 | **Influence partner**       | Publishes videos with their `EDI-` code, follows the clients it brings                 | [Influence partner guide](./partenaire-influence)         |
@@ -30,23 +30,38 @@ This guide is organized by role. Each account only sees what concerns it: each p
 
 ### edPage group team
 
-| Role                                                 | What they do on Naia                                                                   | Guide                                                                 |
-| ---------------------------------------------------- | -------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| **Project manager**                                  | Runs one or more projects end to end                                                   | [Project manager & Collaborators guide](./chef-projet-collaborateurs) |
-| **Collaborator**                                     | Carries out technical assignments (development, consulting, cybersecurity…)            | [Project manager & Collaborators guide](./chef-projet-collaborateurs) |
-| **Sales manager**                                    | Runs the sales network: leads, discounts, applications, contracts, commissions         | [Sales manager guide](./responsable-commercial)                       |
-| **Cashier**                                          | Keeps the Cash module: receipts, payments, closings                                    | [Cashier guide](./caissier)                                           |
-| **Support agent, deployment officer, NEXTBOXX team** | Handles client tickets, sets up the products sold, answers NEXTBOXX teaching questions | [Support team guide](./equipe-support)                                |
-| **HR manager, employee**                             | Keeps staff files, leaves and payroll; each employee sees their own file               | [Human resources guide](./ressources-humaines)                        |
-| **Training manager, trainer**                        | Keeps the training catalogue, sessions and validations                                 | [Training guide](./formation)                                         |
-| **Administrator**                                    | Manages accounts, billing and settings, and validates Cash operations                  | [Administrator guide](./administrateur)                               |
-| **Management**                                       | Decides what is theirs to decide ("To decide") and follows indicators for all work     | [Management guide](./direction)                                       |
+| Role                                                 | What they do on Naia                                                                   | Guide                                                                          |
+| ---------------------------------------------------- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| **Engineering and projects**                         | Runs one or more projects end to end                                                   | [Engineering and projects & Collaborators guide](./chef-projet-collaborateurs) |
+| **Collaborator**                                     | Carries out technical assignments (development, consulting, cybersecurity…)            | [Engineering and projects & Collaborators guide](./chef-projet-collaborateurs) |
+| **Sales manager**                                    | Runs the sales network: leads, discounts, applications, contracts, commissions         | [Sales manager guide](./responsable-commercial)                                |
+| **Cashier**                                          | Keeps the Cash module: receipts, payments, closings                                    | [Cashier guide](./caissier)                                                    |
+| **Support agent, deployment officer, NEXTBOXX team** | Handles client tickets, sets up the products sold, answers NEXTBOXX teaching questions | [Support team guide](./equipe-support)                                         |
+| **HR manager, employee**                             | Keeps staff files, leaves and payroll; each employee sees their own file               | [Human resources guide](./ressources-humaines)                                 |
+| **Training manager, trainer**                        | Keeps the training catalogue, sessions and validations                                 | [Training guide](./formation)                                                  |
+| **Administrator**                                    | Manages accounts, billing and settings, and validates Cash operations                  | [Administrator guide](./administrateur)                                        |
+| **Management**                                       | Decides what is theirs to decide ("To decide") and follows indicators for all work     | [Management guide](./direction)                                                |
 
 ### Several roles on one account
 
-A member of the edPage group team can hold several internal roles, for instance project manager and collaborator, or administrator and cashier. Their rights are then the sum of each role's rights, and their menu gathers all the matching sections.
+A member of the edPage group team can hold several internal roles, for instance Engineering and projects and collaborator, or administrator and cashier. Their rights are then the sum of each role's rights, and their menu gathers all the matching sections.
 
-External roles (client, partner, referrer, independent sales agent, influence partner, approved reseller, external contributor) stay alone on their account.
+### Unit manager and titles {#unit-manager}
+
+**Unit manager** is a role: it marks who heads one of the three Units. It combines with the other internal roles, needs a Unit on the account and requires two-factor authentication. The administrator asks for it, the Direction approves it. For now, on its own it opens no menu and no data.
+
+Depending on the trade role and the Unit, Naia shows a **title** in the list of users and on the staff file. A title is not a role and gives no rights:
+
+| The person's roles                        | Unit                                       | Title shown                    |
+| ----------------------------------------- | ------------------------------------------ | ------------------------------ |
+| Unit manager and Engineering and projects | Engineering & Consulting (U1)              | Head of Engineering & projects |
+| Unit manager and Sales manager            | Administration & Business development (U2) | Head of Sales & marketing      |
+| Unit manager and Support agent            | Support & Operations (U3)                  | Head of Support & operations   |
+| Unit manager, any other combination       | U1, U2 or U3                               | Unit manager (with the code)   |
+
+**Project manager** is not a role: it is what a person is on a given project. The role that lets someone hold it is called **Engineering and projects**.
+
+External roles (client, external contractor, referrer, independent sales agent, influence partner, approved reseller, external contributor) stay alone on their account.
 
 Some roles can't be held by the same person for the same operation: for instance, whoever validates an expense doesn't pay it. Naia tells you when an action is refused for that reason.
 
@@ -108,7 +123,7 @@ Your account menu also holds **My documents**: the documents edPage group sends 
 
 ### Two-factor authentication
 
-If your role requires it (administrator, Management, sales manager, cashier, HR manager), Naia asks you for a second code at every sign-in, after your password:
+If your role requires it (administrator, Management, sales manager, cashier, HR manager, Unit manager), Naia asks you for a second code at every sign-in, after your password:
 
 - **by default, a 6-digit code is sent to you by e-mail.** Enter it on the screen that appears. It's valid for 15 minutes and works once. After 5 wrong entries it is cancelled: ask for a new one. If you don't receive it, click **Send a new code** (at most once a minute) and check your spam folder;
 - tick **Remember this device for 30 days** to stop receiving a code on this browser for 30 days. Don't do it on a shared computer;
@@ -129,7 +144,7 @@ From **Settings > My activity**, you find the actions you've done on Naia and yo
 
 ### Payment details
 
-If edPage group pays you (partner, referrer, independent sales agent, influence partner), save your preferred payment method (mobile money or transfer) and your number or account in your profile. This information is encrypted; the cashier reads it when paying you.
+If edPage group pays you (external contractor, referrer, independent sales agent, influence partner), save your preferred payment method (mobile money or transfer) and your number or account in your profile. This information is encrypted; the cashier reads it when paying you.
 
 ## Notifications and messaging
 

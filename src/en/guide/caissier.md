@@ -53,7 +53,7 @@ Attach the supporting document to the request, to the payment or afterwards. An 
 
 ## Payment orders
 
-**Payment orders** (`OP-AAAA-XXX`) come from a validated event: a partner invoice, a commission sheet, an approved refund, a payslip.
+**Payment orders** (`OP-AAAA-XXX`) come from a validated event: an external contractor's invoice, a commission sheet, an approved refund, a payslip.
 
 - The order stays paused during the review period (48 h by default), then it's ready.
 - Pay it with the method of your choice. The beneficiary's preferred method is pre-selected, and their details are shown.

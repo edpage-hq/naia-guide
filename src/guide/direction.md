@@ -63,6 +63,7 @@ Celui qui a préparé ou validé une opération ne peut pas la valider à nouvea
 
 Un rôle demandé n'ouvre aucun accès tant que vous ne l'avez pas validé. **Équipe > Utilisateurs**, onglet **À valider**, liste chaque demande : la personne, le rôle, l'Unité, le demandeur et la date. **Valider** ouvre le rôle aussitôt ; **Refuser** demande un motif. La personne et le demandeur sont prévenus.
 
+- Le rôle **Responsable d'Unité** ne se valide que si le compte a une Unité (voir [Responsable d'Unité et titres](./introduction#responsable-unite)).
 - Vous ne décidez jamais d'un rôle pour vous-même, ni d'une demande que vous avez faite, sauf si vous êtes le seul compte Direction actif (et toujours pour quelqu'un d'autre).
 - Votre suppléant ne décide que si la délégation couvre **Comptes et rôles**, et n'attribue jamais le rôle Direction.
 - L'administrateur sans le rôle Direction ne valide rien, et ne peut changer ni l'adresse ni le mot de passe d'un compte Direction.

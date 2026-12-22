@@ -27,7 +27,7 @@ The codes (CI-07…) are explained in the [glossary](./glossaire).
 
 ## Catalogue and sessions
 
-- Each training has a title, an audience (sales actors, partners and experts, clients, employees…), an optional product, a duration and a format.
+- Each training has a title, an audience (sales actors, external contractors and experts, clients, employees…), an optional product, a duration and a format.
 - Create its **sessions**: dates, place or video link, trainer and number of seats.
 - Upload the training's **materials**. They're versioned and readable by participants.
 
@@ -47,14 +47,14 @@ Validation has effects elsewhere in Naia:
 
 - a sales actor who has passed all their trainings gets their **code activated** and their products opened. The independent sales agent must do so within 10 days of their account's creation (after that, only an alert is raised);
 - an independent sales agent outside Togo can only declare a server preparation after passing a course marked **Habilitation: server preparation** (course setting);
-- a partner can only join a first project after passing a "Partners and experts" training.
+- an external contractor can only join a first project after passing a "External contractors and experts" training.
 
 ## Online quiz
 
 The quiz for independent sales agents (20 questions), referrers (10) and influence partners (10) is taken online, in **My training**. You prepare it in **Training > Quiz** (administrator and training manager):
 
 1. **Import** Management's JSON file. One bank is created per audience; importing the same version again changes nothing, and a new version is added without erasing past attempts.
-2. Check that each training is **attached to its bank** (automatic for the referrer, partner and ERA sales agent trainings). A training with no imported bank is validated by hand, like the CI-07 technical training until a technical bank exists.
+2. Check that each training is **attached to its bank** (automatic for the referrer, influence partner and ERA sales agent trainings). A training with no imported bank is validated by hand, like the CI-07 technical training until a technical bank exists.
 3. Upload the training course, the role-play grid and the technical training (PDF) as the training's **materials**.
 
 For a training with an online quiz, the **Validate** button is gone: passing the quiz (80%) validates the training and activates the code. The participant takes the quiz from **My training**: **Take the quiz**, then **Start the quiz**, then **Send my answers**. If Management waives the quiz for a participant ("Waive the quiz and activate"), their enrolment shows "Quiz waived by the Direction". For an independent sales agent, the **role-play** is still to be validated (**Validate the role-play** button on the enrolment) by the trainer, the sales manager or Management; the code turns active when the quiz and the role-play are both validated, in either order.

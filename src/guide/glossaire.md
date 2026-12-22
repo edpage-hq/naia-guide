@@ -8,16 +8,23 @@ Les sigles et les mots du métier que vous croisez dans Naia et dans ce guide. P
 
 ## Marques, produits et plateformes
 
-| Terme          | Ce que c'est                                                                                                                                                    |
-| -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **ERA**        | Une marque d'edPage group. Son offre de licences est organisée en pôles (par exemple le pôle scolaire). C'est la seule marque ouverte aux revendeurs.           |
-| **ELEIS**      | Une marque d'edPage group.                                                                                                                                      |
-| **NEXTBOXX**   | Une marque d'edPage group. Ses ventes se paient par tranches, encaissées dans Kura.                                                                             |
-| **SEDVER**     | Un produit d'edPage group (hébergement). Ce n'est pas une marque du réseau de vente.                                                                            |
-| **Kura**       | Le compte où sont payées les tranches NEXTBOXX. La Caisse en garde une ligne à part.                                                                            |
-| **WHMCS**      | La plateforme de facturation de SEDVER, d'où arrivent ses commandes et ses paiements.                                                                           |
-| **edPage-ICO** | Les documents types d'edPage group pour les projets : note de cadrage, cahier des charges, spécifications… Voir [Chef de projet](./chef-projet-collaborateurs). |
-| **SYSCOHADA**  | Le référentiel comptable utilisé par le comptable. Naia sait produire l'export de la Caisse dans ce format.                                                     |
+| Terme          | Ce que c'est                                                                                                                                                           |
+| -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **ERA**        | Une marque d'edPage group. Son offre de licences est organisée en pôles (par exemple le pôle scolaire). C'est la seule marque ouverte aux revendeurs.                  |
+| **ELEIS**      | Une marque d'edPage group.                                                                                                                                             |
+| **NEXTBOXX**   | Une marque d'edPage group. Ses ventes se paient par tranches, encaissées dans Kura.                                                                                    |
+| **SEDVER**     | Un produit d'edPage group (hébergement). Ce n'est pas une marque du réseau de vente.                                                                                   |
+| **Kura**       | Le compte où sont payées les tranches NEXTBOXX. La Caisse en garde une ligne à part.                                                                                   |
+| **WHMCS**      | La plateforme de facturation de SEDVER, d'où arrivent ses commandes et ses paiements.                                                                                  |
+| **edPage-ICO** | Les documents types d'edPage group pour les projets : note de cadrage, cahier des charges, spécifications… Voir [Ingénierie et projets](./chef-projet-collaborateurs). |
+| **SYSCOHADA**  | Le référentiel comptable utilisé par le comptable. Naia sait produire l'export de la Caisse dans ce format.                                                            |
+
+## Rôles, titres et fonctions
+
+| Terme                   | Sens                                                                                                                       |
+| ----------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| **Responsable d'Unité** | Rôle de la personne qui dirige une Unité. Il donne les [titres](./introduction#responsable-unite) affichés par Naia.       |
+| **Chef de projet**      | Fonction d'une personne sur un projet donné, et non un rôle. Le rôle qui permet de la tenir est **Ingénierie et projets**. |
 
 ## Codes de réseau
 
@@ -32,9 +39,9 @@ Les sigles et les mots du métier que vous croisez dans Naia et dans ce guide. P
 
 | Sigle                  | Document                                                                                                    |
 | ---------------------- | ----------------------------------------------------------------------------------------------------------- |
-| **CT-01**              | Contrat-cadre d'un partenaire (avec la convention CT-02, signé une seule fois).                             |
-| **CT-02**              | Convention de confidentialité d'un partenaire.                                                              |
-| **CT-03**              | Fiche de mission d'un partenaire, propre à un projet : périmètre, dates, frais.                             |
+| **CT-01**              | Contrat-cadre d'un prestataire externe (avec la convention CT-02, signé une seule fois).                    |
+| **CT-02**              | Convention de confidentialité d'un prestataire externe.                                                     |
+| **CT-03**              | Fiche de mission d'un prestataire externe, propre à un projet : périmètre, dates, frais.                    |
 | **CT-04**              | Ancien contrat d'apporteur (commission de 5 à 15 %). L'apporteur signe désormais la convention AA-03.       |
 | **AA-03**              | Convention d'apport d'affaires de l'apporteur : 10 % sur les licences par défaut.                           |
 | **CI-07**              | Formation technique du revendeur (préparation du serveur et paramétrage), validée par edPage group.         |
