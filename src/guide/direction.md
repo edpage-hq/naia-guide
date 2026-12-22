@@ -88,7 +88,7 @@ La **Direction** décide des invitations aux séances de présentation comme le 
 - les tickets ouverts, en dépassement et résolus, avec la satisfaction ;
 - les remises de code partenaire refusées et les recours en cours.
 
-Votre page **Aujourd'hui** montre aussi les projets à risque : ceux dont le pôle Facturation a signalé un retard de paiement en attente de décision, et ceux déjà bloqués.
+Votre page **Aujourd'hui** montre aussi les projets à risque : ceux dont le caissier a signalé un retard de paiement en attente de décision, et ceux déjà bloqués.
 
 ## Bilan mensuel des pistes
 
@@ -128,11 +128,11 @@ L'écran **Paramètres** est réservé à l'administrateur. Pour les réglages c
 
 ## Blocage pour impayé
 
-Quand le pôle Facturation signale un paiement **en retard** sur un jalon facturable, vous êtes alerté dans l'application et par e-mail. Rien n'est bloqué automatiquement : vous (ou l'administrateur) décidez, depuis la fiche du projet.
+Quand le caissier signale un paiement **en retard** sur un jalon facturable, vous êtes alerté dans l'application et par e-mail. Rien n'est bloqué automatiquement : vous (ou l'administrateur) décidez, depuis la fiche du projet.
 
 - **Bloquer le projet** : les tâches déjà démarrées peuvent se terminer, mais personne ne peut démarrer de nouvelle tâche ni valider de jalon. Le client peut toujours consulter, échanger et payer.
 - **Ne pas bloquer** : le projet continue normalement ; le signalement est considéré comme traité.
-- Quand le pôle Facturation signale le retour **à jour**, **débloquez le projet** depuis sa fiche.
+- Quand le caissier signale le retour **à jour**, **débloquez le projet** depuis sa fiche.
 
 ## Paiement en deux tranches
 

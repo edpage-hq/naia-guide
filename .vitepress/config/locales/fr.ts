@@ -92,7 +92,6 @@ function sidebarGuide(): SidebarItemType[] {
         { text: "Apporteur d'affaires", link: 'apporteur-affaires' },
         { text: "Partenaire d'influence", link: 'partenaire-influence' },
         { text: 'Revendeur agréé', link: 'revendeur-agree' },
-        { text: 'Contributeur externe', link: 'contributeur-externe' },
         { text: 'Ingénierie et projets & Collaborateurs', link: 'chef-projet-collaborateurs' },
         { text: 'Responsable commercial', link: 'responsable-commercial' },
         { text: 'Caissier', link: 'caissier' },

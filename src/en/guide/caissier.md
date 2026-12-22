@@ -10,7 +10,7 @@ The Cash module is edPage group's cash journal, in FCFA, split across several ca
 
 ## Every day
 
-**In Today** ("To process" block), three groups: **Expenses to pay** (approved, that you did not approve yourself), **Payment orders to settle** (ready, same rule) and **Bank transfers to confirm** (transfers declared by clients).
+**In Today** ("To process" block), four groups: **Expenses to pay** (approved, that you did not approve yourself), **Payment orders to settle** (ready, same rule) and **Bank transfers to confirm** (transfers declared by clients) and **Milestones awaiting a payment status** (see [Milestone payment status](#milestone-status)).
 
 **What Naia does by itself.** A payment order leaves its pause and becomes ready, checked every 5 minutes; held commissions are released every morning around 6 am; reminders before the due date and follow-ups after it go out every day at 8 am. **What only arrives by notification**: the alert for a released commission order still unpaid at the end of its due day, the alert for an unpaid licence balance 15 days after its date, and the reminder and alert of a reseller paying in two installments.
 
@@ -69,6 +69,15 @@ After the switchover date, each client payment creates **one payment order per c
 - The beneficiary's disbursement receipt details the gross commission, withholding, take-backs deducted and the original payment.
 - A **released** commission order (due on working day 3) that is **still unpaid** at the end of its due day raises an **alert** for the Cashier and the Direction, once per order; it closes when the order is paid.
 - When a **member** contests a commission payment, **Management** decides; you have nothing to rule on. A **complement** that is decided arrives as a new order, to be paid like the others; the payment already made is never changed.
+
+## Milestone payment status {#milestone-status}
+
+When a billable milestone is validated on a project, you're notified in the app and by e-mail. The **Unpaid and due** page lists, under **Signalled billable milestones**, the milestones to follow with their signalled amount. For each one, choose the **Payment status** (**Up to date** or **Overdue**), then **Save the status**.
+
+- A milestone stays in the list until it is **up to date**: you can report it overdue, then back up to date.
+- **Overdue** warns Management and the administrator, who decide whether to block the project. Nothing is blocked automatically.
+- Collecting the milestone's invoice in full marks it up to date by itself.
+- The administrator and Management see the list without being able to change it.
 
 ## Licence paid in two installments
 

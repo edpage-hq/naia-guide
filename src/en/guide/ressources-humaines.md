@@ -15,11 +15,12 @@ First sign-in (code sent by e-mail, general terms, document to sign): see the [i
 Open **Today**. The HR manager sees, under **To do**:
 
 - **Leave requests to decide**: the pending requests (other than your own);
-- **Draft payrolls**: the payroll batches you haven't yet sent to Management.
+- **Draft payrolls**: the payroll batches you haven't yet sent to Management;
+- **Reinforcement needs to staff**: the reinforcements asked for by project managers.
 
 An employee who is a line manager sees **My team's leave requests**, the requests of their reports to decide.
 
-Also watch your notifications: new leave request, payroll batch sent back by Management, end of a trial period or fixed-term contract coming up (30 days before, by default).
+Also watch your notifications: new reinforcement need, new leave request, payroll batch sent back by Management, end of a trial period or fixed-term contract coming up (30 days before, by default).
 
 A leave request stays pending until it's decided. A payroll batch that isn't sent delays the month's payslips and payments.
 
@@ -44,6 +45,12 @@ Each file opening and each document read is recorded in the audit log. Once the 
 - **Leaves** tab: the requests and the calendar of absences for the next two months. A request is validated by the employee's line manager; failing that, by you or Management. You can cancel a leave already validated.
 - Leave is counted in business days, without weekends or public holidays.
 - On an employee's file, the **Leaves and absences** section shows their balances. You can **enter a leave on their behalf** (request form) and **set their opening balance** there: choose the leave type and the year, enter the **Opening balance** in days, then **Set balance**. Do it for an employee who joins with days already earned.
+
+### Reinforcement needs
+
+When a project manager asks for reinforcement, you're notified in the app and by e-mail. The **Reinforcement needs** tab lists the pending requests: project, profile needed, details and date. Choose a **Person** (a collaborator or external contractor not already on the team), then **Confirm the assignment**: they join the project team and the project manager is notified. The line disappears for every HR manager. Management sees the list without being able to confirm.
+
+If the person you pick has no Naia account yet (an external expert, for instance), first ask the administrator to create it.
 
 ### Account requests
 

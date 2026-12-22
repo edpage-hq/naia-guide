@@ -44,7 +44,7 @@ Dans la section **Équipe** du menu :
 - **Statut** : **Suspendre** bloque la connexion (web et mobile) et garde les rôles ; **Clôturer** bloque et retire les rôles (un compte réactivé redemande une validation) ; **Réactiver** rouvre le compte. Jamais sur votre propre compte. Le dernier compte Direction actif et le dernier administrateur ne peuvent être ni retirés, ni suspendus, ni clôturés, ni supprimés.
 - **Comptes Direction** : pour un compte qui détient ou attend le rôle Direction, seul un membre de la Direction peut changer l'adresse e-mail ou le mot de passe, ou copier le lien d'invitation ; vous pouvez renvoyer l'invitation à son adresse, et la personne change le reste depuis son profil. Un compte demandé avec ce rôle est créé **par invitation** uniquement, et la demande du rôle sur un compte existant ne s'accompagne pas d'un changement d'adresse ou de mot de passe.
 - **Aucun compte Direction** : un bandeau vous le signale sur **Utilisateurs**, et personne ne peut alors valider. Sur le serveur, lancez `php artisan roles:appoint-direction adresse@du.compte` (compte existant, actif et interne) ; la commande demande confirmation et n'agit que s'il n'y a aucune Direction.
-- Créez aussi depuis **Utilisateurs** les comptes des **contributeurs externes** des pôles, et ceux des experts externes que le pôle RH doit pouvoir affecter à un projet.
+- Créez aussi depuis **Utilisateurs** les comptes des experts externes que le gestionnaire RH doit pouvoir affecter à un projet.
 - **Inviter** : un utilisateur ne voit l'entrée **Inviter** dans le menu Équipe que si vous cochez, sur son compte, « Peut inviter des utilisateurs (délègue la création de comptes pour son équipe) ». C'est facultatif : sans cette case, il demande un compte par une demande de compte. Une invitation ne peut donner que les rôles prévus pour son rôle (par exemple un compte Ingénierie et projets invite des prestataires externes et des collaborateurs).
 - **Demandes de comptes** : traitez les demandes de création ou de retrait envoyées par le gestionnaire RH. Créez le compte (formulaire ou invitation), puis marquez la demande traitée ; un retrait **clôture** le compte et lui ôte ses rôles.
 - Pour un commercial indépendant ou un apporteur, choisissez les **produits confiés** sur sa fiche (avec le pays et les pôles, à la création). Sous l'exclusivité d'un revendeur pour ce pays, cette marque et ces pôles, la création est refusée avec un message. Un produit retiré l'est après un préavis de 15 jours ; le reconfier pendant le préavis l'annule.
@@ -327,7 +327,7 @@ Vous tenez **Revendeurs** (section Commercial du menu) et **Administration > Bar
 
 ## Soumissions des pôles
 
-La page **Soumissions des pôles** rassemble ce que les contributeurs externes envoient et qui attend votre intervention :
+La page **Soumissions des pôles** rassemble les demandes qui attendent votre intervention :
 
 - **Demandes de projet** (pôle Commercial) : choisissez le client (existant, ou à créer s'il est nouveau), désignez le chef de projet, ajustez le nom si besoin, puis cliquez sur **Créer le projet**. Le projet est créé avec sa référence et le chef de projet est notifié.
 - **Besoins de développement à trier** (pôles Support et Commercial) : un besoin envoyé sans projet connu attend ici que vous choisissiez le projet. **Créer la tâche** l'ajoute au projet, avec un badge qui indique son origine.
@@ -394,7 +394,7 @@ Vous voyez et validez tous les documents reçus, et vous pouvez diffuser au clie
 
 ## Blocage pour impayé et sécurité
 
-- Quand le pôle Facturation signale un paiement **en retard**, vous êtes alerté, comme la Direction. Depuis la fiche du projet, décidez de **Bloquer le projet** ou de **Ne pas bloquer**. Quand le paiement est revenu à jour, **débloquez le projet**.
+- Quand le caissier signale un paiement **en retard**, vous êtes alerté, comme la Direction. Depuis la fiche du projet, décidez de **Bloquer le projet** ou de **Ne pas bloquer**. Quand le paiement est revenu à jour, **débloquez le projet**.
 - Le blocage est un verrou « doux » : les tâches déjà démarrées se terminent, mais personne ne peut démarrer une nouvelle tâche ni valider un jalon. Tout le reste reste possible, y compris payer. Seul le projet concerné est bloqué.
 - Le **Journal d'audit** (section Direction du menu) retrace les actions faites sur la plateforme.
 

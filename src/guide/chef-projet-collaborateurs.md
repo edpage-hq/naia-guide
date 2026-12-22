@@ -32,7 +32,7 @@ Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un ra
 - Chaque projet porte une référence unique (par exemple `NAIA-0142`), utilisée par les pôles pour le désigner.
 - Constituez l'équipe depuis l'onglet **Équipe** et affectez les tâches, y compris à des prestataires externes. Précisez leur mode de rémunération (forfait, pourcentage de jalon ou taux journalier). Un partenaire ne peut rejoindre son premier projet qu'après avoir validé une formation « Partenaires et experts ».
 - Si l'administrateur vous en a donné le droit, l'entrée **Inviter** (menu **Équipe**) vous permet d'inviter un prestataire externe ou un collaborateur sur Naia. Vous ne pouvez inviter que ces deux rôles ; sans ce droit, l'entrée n'apparaît pas.
-- Besoin d'un renfort ? Dans l'onglet **Équipe**, **Demander un renfort** : décrivez le profil requis (par exemple « Dev Vue senior ») et ajoutez des précisions si besoin. La demande part au pôle RH ; la personne retenue rejoint l'équipe, et vous en êtes notifié.
+- Besoin d'un renfort ? Dans l'onglet **Équipe**, **Demander un renfort** : décrivez le profil requis (par exemple « Dev Vue senior ») et ajoutez des précisions si besoin. La demande part au gestionnaire RH ; la personne retenue rejoint l'équipe, et vous en êtes notifié.
 - Les pôles Support et Commercial peuvent signaler un besoin de développement sur votre projet : il devient une tâche, avec un badge **Support** ou **Commercial** qui en indique l'origine, et vous êtes notifié.
 - Suivez l'avancement global avec les vues **Gantt** (par phase et jalon) ou **Kanban** (par statut de tâche).
 
@@ -48,7 +48,7 @@ Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un ra
 
 - À la validation d'un jalon **non facturable**, ajoutez un compte rendu visible par le client et, quand c'est utile, un lien de démo.
 - La validation d'un jalon **facturable** déclenche sa facture : la Caisse l'émet elle-même, avec le pourcentage du jalon, et l'envoie au client. Le premier jalon facturable donne l'acompte, le dernier le solde.
-- Une facture en retard vous est signalée à titre d'information. Seul un retard de paiement signalé par le pôle Facturation peut mener au blocage du projet, sur décision de la Direction ou de l'administrateur : vous ne pouvez ni bloquer ni débloquer un projet.
+- Une facture en retard vous est signalée à titre d'information. Seul un retard de paiement signalé par le caissier peut mener au blocage du projet, sur décision de la Direction ou de l'administrateur : vous ne pouvez ni bloquer ni débloquer un projet.
 - Sur un projet **bloqué pour impayé**, les tâches déjà démarrées peuvent se terminer, mais personne ne peut démarrer de nouvelle tâche ni valider de jalon avant le déblocage. Vous pouvez toujours planifier, échanger et déposer des documents.
 
 ### Factures des prestataires

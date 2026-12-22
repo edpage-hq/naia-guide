@@ -10,7 +10,7 @@ La Caisse est le journal de trésorerie d'edPage group, en FCFA, réparti sur pl
 
 ## Chaque jour
 
-**Dans Aujourd'hui** (bloc « À traiter »), trois groupes : **Dépenses à payer** (validées, que vous n'avez pas validées vous-même), **Ordres de paiement à régler** (prêts, même règle) et **Virements à confirmer** (virements déclarés par des clients).
+**Dans Aujourd'hui** (bloc « À traiter »), quatre groupes : **Dépenses à payer** (validées, que vous n'avez pas validées vous-même), **Ordres de paiement à régler** (prêts, même règle) et **Virements à confirmer** (virements déclarés par des clients) et **Jalons en attente d'un statut de paiement** (voir [Statut de paiement des jalons](#statut-jalons)).
 
 **Ce que Naia fait seule.** Un ordre de paiement sort de sa pause et devient prêt, vérifié toutes les 5 minutes ; les commissions retenues sont libérées chaque matin vers 6 h ; les rappels avant échéance et les relances après échéance partent chaque jour à 8 h. **Ce qui n'arrive que par notification** : l'alerte d'un ordre de commission libéré mais toujours impayé en fin de jour d'échéance, l'alerte de solde de licence impayé 15 jours après la date, et le rappel et l'alerte d'un revendeur payant en deux tranches.
 
@@ -69,6 +69,15 @@ Après la date de bascule, chaque encaissement client crée **un ordre de paieme
 - Le reçu de décaissement du bénéficiaire détaille commission brute, retenue, reprises déduites et encaissement d'origine.
 - Un ordre de commission **libéré** (échéance J+3 ouvrés) et **toujours impayé** à la fin de son jour d'échéance déclenche une **alerte** pour la Caisse et la Direction, une seule fois par ordre ; elle se referme quand l'ordre est payé.
 - Quand un **membre** conteste un paiement de commission, la **Direction** décide ; vous n'avez rien à trancher. Un **complément** décidé arrive comme un nouvel ordre, à payer comme les autres ; le paiement déjà fait n'est jamais modifié.
+
+## Statut de paiement des jalons {#statut-jalons}
+
+Quand un jalon facturable est validé sur un projet, vous êtes prévenu dans l'application et par e-mail. La page **Impayés et échéances** liste, sous **Jalons facturables signalés**, les jalons à suivre avec le montant signalé. Pour chacun, choisissez le **Statut de paiement** (**À jour** ou **En retard**), puis **Enregistrer le statut**.
+
+- Un jalon reste dans la liste tant qu'il n'est pas **à jour** : vous pouvez signaler un retard, puis le retour à jour.
+- **En retard** prévient la Direction et l'administrateur, qui décident de bloquer ou non le projet. Rien n'est bloqué automatiquement.
+- Encaisser en entier la facture du jalon le passe à jour tout seul.
+- L'administrateur et la Direction voient la liste sans pouvoir la modifier.
 
 ## Licence payée en deux tranches
 

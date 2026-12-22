@@ -88,7 +88,7 @@ The **Direction** decides the invitations to presentation sessions like the sale
 - tickets open, overdue and resolved, with satisfaction;
 - refused partner code discounts and appeals in progress.
 
-Your **Today** page also shows projects at risk: those for which the Billing pole reported an overdue payment awaiting a decision, and those already blocked.
+Your **Today** page also shows projects at risk: those for which the cashier reported an overdue payment awaiting a decision, and those already blocked.
 
 ## Monthly lead report
 
@@ -128,11 +128,11 @@ The **Settings** screen is reserved to the administrator. For the settings below
 
 ## Blocking for non-payment
 
-When the Billing pole reports an **overdue** payment on a billable milestone, you're alerted in the app and by e-mail. Nothing is blocked automatically: you (or the administrator) decide, from the project's page.
+When the cashier reports an **overdue** payment on a billable milestone, you're alerted in the app and by e-mail. Nothing is blocked automatically: you (or the administrator) decide, from the project's page.
 
 - **Block the project**: tasks already started can finish, but no one can start a new task or validate a milestone. The client can still view, talk and pay.
 - **Don't block**: the project goes on normally; the report is considered handled.
-- When the Billing pole reports it **up to date**, **unblock the project** from its page.
+- When the cashier reports it **up to date**, **unblock the project** from its page.
 
 ## Payment in two installments
 
