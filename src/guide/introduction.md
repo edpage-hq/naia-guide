@@ -23,7 +23,7 @@ Ce guide est organisé par rôle. Chaque compte ne voit que ce qui le concerne :
 | **Client**                 | Suit son projet, valide les livrables, signe et règle ses factures                        | [Guide Client](./client)                                 |
 | **Prestataire externe**    | Réalise les tâches qu'un chef de projet lui confie, dépose ses factures                   | [Guide Prestataire externe](./partenaire)                |
 | **Apporteur d'affaires**   | Recommande des clients avec son code `EDA-`, suit ses commissions                         | [Guide Apporteur d'affaires](./apporteur-affaires)       |
-| **Commercial indépendant** | Vend les produits qui lui sont confiés avec son code `ED-`, suit ses pistes               | [Guide Commercial indépendant](./commercial-independant) |
+| **Commercial indépendant** | Vend les marques qui lui sont confiées avec son code `ED-`, suit ses pistes               | [Guide Commercial indépendant](./commercial-independant) |
 | **Partenaire d'influence** | Publie des vidéos avec son code `EDI-`, suit les clients venus par son code               | [Guide Partenaire d'influence](./partenaire-influence)   |
 | **Revendeur agréé**        | Revend les licences ERA à ses établissements, passe ses commandes, suit ses installations | [Guide Revendeur agréé](./revendeur-agree)               |
 
@@ -70,7 +70,7 @@ Il n'y a pas d'inscription libre sur Naia. Votre compte est ouvert de l'une de c
 
 - **par invitation** : vous recevez un e-mail avec un lien pour activer votre compte et choisir votre mot de passe ;
 - **par l'administrateur**, qui crée votre compte et vous communique vos identifiants ;
-- **par candidature**, pour rejoindre le réseau commercial (commercial indépendant, apporteur d'affaires ou partenaire d'influence) : depuis la page de connexion, suivez le lien **Déposer une candidature**, puis remplissez le formulaire. Si votre candidature est acceptée, vous recevez un lien pour signer votre document et créer votre compte.
+- **par candidature**, pour rejoindre le réseau commercial (commercial indépendant, apporteur d'affaires ou partenaire d'influence) : ouvrez la page « Rejoindre le réseau edPage » (l'adresse de Naia suivie de `/rejoindre`) ou le formulaire du site d'une marque, puis remplissez-le. La page de connexion ne propose pas ce lien. Si votre candidature est acceptée, vous recevez un lien pour signer votre document et créer votre compte.
 
 ### Accepter une invitation
 

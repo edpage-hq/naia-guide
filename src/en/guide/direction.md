@@ -63,6 +63,8 @@ Whoever prepared or validated an operation can't validate it again at your level
 
 A requested role opens nothing until you approve it. **Settings and access > Users and roles > Users**, **To approve** tab, lists each request: the person, the role, the Unit, who asked and when. **Approve** opens the role at once; **Refuse** asks for a reason. The person and whoever asked are told.
 
+The **Accounts** tab is browsed by family (**All**, **Internal team**, **Sales network**, **Resellers**, **Clients**, **Contractors**); the **Internal team** is arranged by Unit. To suspend, close or reactivate an account, open the actions menu (⋯) of its row.
+
 - Only the Direction changes the Unit of a person who holds the **Unit manager** role (never your own), from their user page or their staff file, if you also have the role that opens that form. The change is in the audit log.
 - The **Unit manager** role can only be approved when the account has a Unit (see [Unit manager and titles](./introduction#unit-manager)).
 - You never decide a role for yourself, nor a request you made, unless you are the only active Direction account (and always for someone else).
@@ -89,24 +91,24 @@ The **Direction** decides the invitations to presentation sessions like the sale
 
 **Indicators** shows, month by month:
 
-- receipts by product, outflows and cash by desk;
+- receipts by brand, outflows and cash by desk;
 - unpaid items;
 - commissions to pay and to validate;
 - leads and conversion by sales agent;
 - tickets open, overdue and resolved, with satisfaction;
 - refused partner code discounts and appeals in progress.
 
-Your **Home > My board** page also shows projects at risk: those for which the cashier reported an overdue payment awaiting a decision, and those already blocked.
+The page also shows the **at-risk projects**: those for which the cashier reported an overdue payment awaiting a decision, and those already blocked. If there are any, they are at the top of the page; otherwise the section is at the bottom.
 
 ## Monthly lead report
 
-**Monthly report** (**Sales & marketing > Sales results**; also open to the administrator and the sales manager) shows the report of the month gone by, product by product and member by member, drawn up on its own on the 1st of the month. You read it and export it to Excel; you enter nothing. Without a sales manager, you are the one told when it is ready.
+**Monthly report** (**Sales & marketing > Sales results**; also open to the administrator and the sales manager) shows the report of the month gone by, brand by brand and member by member, drawn up on its own on the 1st of the month. You read it and export it to Excel; you enter nothing. Without a sales manager, you are the one told when it is ready.
 
 ## Decisions reserved for you
 
 - **Codes**: change the code locked on a client, or link a code to a client who has none within 7 days of their sign-up, from their lead's page, **Assignment** tab. Always with a reason.
 - **Partner code discount**: grant it as an exception or refuse it (fraud found), from the lead's page, **Assignment** tab.
-- **Contractor objectives**: **Settings and access > General settings** (contractor objectives) sets the objectives copied to each new independent contractor contract (one per product, month and indicator), like the administrator; contracts already opened keep theirs. The trial length ("Contractor trial length") is decided by you and applied by the administrator.
+- **Contractor objectives**: **Settings and access > General settings** (contractor objectives) sets the objectives copied to each new independent contractor contract (one per brand, month and indicator), like the administrator; contracts already opened keep theirs. The trial length ("Contractor trial length") is decided by you and applied by the administrator.
 - **Territory**: give the written approval that lets an independent sales agent send a proposal to a client outside their country of practice: a box at the top of the lead's page reports it, with **Approve the sale outside the territory**.
 - **Country of practice**: change a network member's country, with **Change country** at the top of their commercial contract page (**Sales & marketing > Network management > Contracts**, **Open**). A country other than Togo needs the "outside Togo" document: Naia sends it to the member to sign and the country changes once it is signed, or you record a document signed outside Naia (title, signing date, signatory). You also accept applications from outside Togo, choosing the country. The member receives a new code in that country and keeps their clients; their former number is never given again. The "outside Togo" authorisations can be read in the contract's **Documents and authorisations** tab.
 - **Legal validation of a country**: from **Sales & marketing > Network management > Countries**, on the country's row, **Record the validation** (date, counsel's reference, mandatory attachment). **Edit the points** keeps its currency, withholding, support hours and language. Until it is recorded, the commission sheets of that country are blocked; they restart with a new 5-working-day delay as soon as it is recorded.
@@ -230,9 +232,9 @@ The **administrator** keeps the list of SEDVER clients' hostings (**Settings and
 
 - **Validate and send** (you alone, not the administrator): review the PDF, then validate. The invoice gets its number and goes to the client with its PDF. **No invoice goes out without your validation.**
 - Then, while it is unpaid: reminders at one month, two weeks (e-mail and WhatsApp), three days and on the renewal date, when the hosting moves to "Cut off" and the administrator is told to cut it off by hand in SEDVER. A payment stops the reminders and moves the renewal date a year on. WhatsApp is not connected yet: the attempt is noted "not sent" and the e-mail goes.
-- **SEDVER messages** (Platforms section): you edit the texts (subject and body, with variables such as `{domaine}` or `{date_renouvellement}`) and the **account in charge of the "Hébergement SEDVER" projects**, to set before the first preparation.
+- **SEDVER messages** (Platforms section): the page has two tabs. **Message texts**: you edit the subject and body, with variables such as `{domaine}` or `{date_renouvellement}`. **Manager and payment**: the **account in charge of the "Hébergement SEDVER" projects**, to set before the first preparation, and the payment details.
 - **Invoice not validated**: if it is still not validated one month, two weeks and three days before the renewal date, you get an alert (one per date). Until it is validated, nothing goes to the client.
-- **Payment details**: on the Messages screen, enter the details (bank, IBAN, Mobile Money): they are printed on the renewal invoice, under "Payment terms". Empty, nothing is printed.
+- **Payment details**: on the Messages screen, **Manager and payment** tab, enter the details (bank, IBAN, Mobile Money): they are printed on the renewal invoice, under "Payment terms". Empty, nothing is printed.
 - The **neutral** texts (white label reseller) are marked "Written by Naia, to be reviewed by the Direction" until you have saved them.
 - For a reseller's establishment, everything goes to the **reseller alone**; in white label, the text is neutral and the invoice attached.
 
@@ -241,7 +243,7 @@ The **administrator** keeps the list of SEDVER clients' hostings (**Settings and
 **Settings and access > Brands > Brands** (you only) shows, for ERA, ELEIS and NEXTBOXX, the brand's network, sales, subscriptions and licences. The three cards at the top sum up each brand; click one to read its four tables. **Every total is the sum of the rows of its table** (the "Total" line at the bottom).
 
 - **Filters**: a month, a country, a sales channel (direct, contractor, referrer, influence partner, standard reseller, white-label reseller). "Reset" shows everything again.
-- **Brand network**: the independent contractors who carry the product and the resellers approved for the brand, as they stand today (the month filter does not touch them).
+- **Brand network**: the independent contractors who carry the brand and the resellers approved for it, as they stand today (the month filter does not touch them).
 - **Sales**: one row per paid proposal, at its first payment, with its country and channel. For NEXTBOXX, one row per learner's file, with the installments read in Kura for the month, net of refunds.
 - **Subscriptions**: paid proposals with a monthly or yearly line, as long as their recurrences are not stopped; the monthly and yearly totals stay apart. NEXTBOXX is paid in installments, with no subscription.
 - **Licences**: the resellers' installations and the licences sold on proposals.
