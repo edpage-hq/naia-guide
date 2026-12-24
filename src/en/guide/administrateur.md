@@ -57,6 +57,15 @@ Under **Settings and access > Users and roles**:
 - **What does not change**: the sensitive settings row (10.4) cannot be edited, and the Direction always keeps control of users and roles (10.1).
 - **For now, the grid blocks nobody**: access stays as described in this guide. Naia only notes the cases where the grid would answer differently, so that they can be fixed before it is switched on.
 
+## Brand list {#brand-list}
+
+**Settings and access > Brands > Brand list** shows the brands of the group: order, name, code, type, management (Naia or Kura), number of offers, activation and approval.
+
+- **Adding**: **New brand**, then code, name, type, management and order, and **Send to the Direction**. The code (lower-case letters, digits, hyphen) cannot be changed afterwards. The brand appears nowhere else until the Direction has approved it.
+- **Changing**: **Edit** on the row. The values in force stay until approval. Sending the values in force again withdraws the request.
+- **Deactivating**: **Edit**, then set **Activation** to **Inactive**. The brand is no longer offered for new records; the history stays readable and existing records can still be changed. A brand is never deleted.
+- **What a new brand allows**: leads, offers, proposals, training courses and tickets. It gives no commission, no discount, no reseller and no presentation session. Only a **Network brand** can be entrusted to a sales agent.
+
 ## Settings and registers {#settings-and-registers}
 
 These screens are spread over the menus:

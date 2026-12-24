@@ -57,6 +57,15 @@ Dans **Paramétrage et accès > Utilisateurs et rôles** :
 - **Ce qui ne change pas** : la ligne des paramètres sensibles (10.4) n'est pas modifiable, et la Direction garde toujours la main sur les utilisateurs et rôles (10.1).
 - **Pour l'instant, la grille ne bloque personne** : les accès restent ceux décrits dans ce guide. Naia note seulement les cas où la grille répondrait autrement, pour les corriger avant de la mettre en service.
 
+## Liste des marques {#liste-des-marques}
+
+**Paramétrage et accès > Marques > Liste des marques** montre les marques du groupe : ordre, nom, code, type, gestion (Naia ou Kura), nombre d'offres, activation et validation.
+
+- **Ajouter** : **Nouvelle marque**, puis code, nom, type, gestion et ordre, et **Envoyer à la Direction**. Le code (lettres minuscules, chiffres, tiret) ne peut plus être modifié ensuite. La marque n'apparaît nulle part ailleurs tant que la Direction ne l'a pas validée.
+- **Modifier** : **Modifier** sur la ligne. Les valeurs en vigueur restent jusqu'à la validation. Renvoyer les valeurs en vigueur retire la demande.
+- **Désactiver** : **Modifier**, puis **Activation** sur **Inactive**. La marque n'est plus proposée pour les nouveaux dossiers ; l'historique reste lisible et les dossiers existants restent modifiables. Une marque ne se supprime pas.
+- **Ce qu'une marque nouvelle permet** : des pistes, des offres, des propositions, des formations et des tickets. Elle ne donne ni commission, ni remise, ni revendeur, ni séance de présentation. Seule une **Marque du réseau** se confie à un commercial.
+
 ## Réglages et registres {#reglages-et-registres}
 
 Ces écrans sont répartis dans les menus :

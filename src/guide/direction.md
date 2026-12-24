@@ -248,6 +248,12 @@ L'**administrateur** tient la liste des hébergements des clients de SEDVER (**P
 - **Abonnements** : les propositions payées qui ont une ligne mensuelle ou annuelle, tant que leurs récurrences ne sont pas arrêtées ; les totaux par mois et par an restent séparés. NEXTBOXX se paie par tranches, sans abonnement.
 - **Licences** : les installations des revendeurs et les licences vendues sur proposition.
 
+## Liste des marques {#liste-des-marques}
+
+**Paramétrage et accès > Marques > Liste des marques** : l'administrateur prépare les marques et leurs changements, vous les validez. Une ligne en attente porte **Création à valider** ou **Modification à valider**, avec les valeurs demandées. Cliquez sur **Valider** ou **Refuser**. Refuser une création la retire de la liste ; refuser une modification garde les valeurs en vigueur.
+
+Vous ne pouvez pas valider votre propre demande, et la validation est réservée aux membres permanents de la Direction (pas à une suppléance).
+
 ## Kura et Sève
 
 **Paramétrage et accès > Plateformes > Kura et Sève** (administrateur et Direction, en lecture) montre ce que Kura envoie à Naia sur NEXTBOXX. Kura est la plateforme de NEXTBOXX, qui encaisse les tranches des apprenants. Sève, qui fait vivre l'apprentissage, n'envoie rien : seul Kura est lu.

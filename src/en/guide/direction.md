@@ -248,6 +248,12 @@ The **administrator** keeps the list of SEDVER clients' hostings (**Settings and
 - **Subscriptions**: paid proposals with a monthly or yearly line, as long as their recurrences are not stopped; the monthly and yearly totals stay apart. NEXTBOXX is paid in installments, with no subscription.
 - **Licences**: the resellers' installations and the licences sold on proposals.
 
+## Brand list {#brand-list}
+
+**Settings and access > Brands > Brand list**: the administrator prepares brands and their changes, you approve them. A waiting row shows **Creation to approve** or **Change to approve**, with the requested values. Click **Approve** or **Refuse**. Refusing a creation removes it from the list; refusing a change keeps the values in force.
+
+You cannot approve your own request, and approval is reserved for permanent members of the Direction (not a stand-in).
+
 ## Kura and Sève
 
 **Settings and access > Platforms > Kura and Sève** (administrator and Management, read only) shows what Kura sends Naia about NEXTBOXX. Kura is NEXTBOXX's platform, which collects the learners' installments. Sève, which runs the learning, sends nothing: only Kura is read.
