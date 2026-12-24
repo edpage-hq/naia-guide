@@ -298,6 +298,7 @@ Les codes cités dans les libellés (EDI-, CI-08, BCA…) sont expliqués dans l
 Dans **Finances > Facturation** :
 
 - **Devis**, **Factures pro forma**, **Factures**, **Bons de livraison** et **Avoirs** : vous les préparez, la **Direction les valide**. Tant qu'une pièce est un brouillon, elle n'a pas de numéro et vous pouvez la modifier ou la supprimer. La validation lui donne son numéro et la fige : elle ne se modifie plus et ne se supprime plus ;
+- **Modèle de facture** : à la saisie d'une facture, choisissez **Projet**, **Licence**, **Abonnement**, **SEDVER Web** ou **SEDVER Connect** ; il décide de la présentation du PDF ;
 - **Envoyer** : sur une pièce validée, **Marquer comme envoyée** note l'envoi au client. Le client ne voit une facture qu'une fois envoyée. Seule une facture validée reçoit un paiement ;
 - **Réponse à un devis** : sur un devis validé, **Marquer accepté** ou **Marquer refusé** ;
 - **Pièce suivante**, sans rien ressaisir : depuis un devis rattaché à un projet, **Créer la pro forma** ou **Créer la facture** ; depuis une pro forma, **Convertir en facture** ; depuis une facture validée, **Générer un bon de livraison**. Les lignes sont reprises sur la facture quand son montant est celui de la pièce d'origine ;

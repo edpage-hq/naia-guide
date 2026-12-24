@@ -298,6 +298,7 @@ The codes quoted in the labels (EDI-, CI-08, BCA…) are explained in the [gloss
 Under **Finance > Billing**:
 
 - **Quotes**, **Proforma invoices**, **Invoices**, **Delivery notes** and **Credit notes**: you prepare them, **Management validates them**. While a document is a draft, it has no number and you can edit or delete it. Validation gives it its number and freezes it: it is no longer edited nor deleted;
+- **Invoice model**: when entering an invoice, choose **Project**, **Licence**, **Subscription**, **SEDVER Web** or **SEDVER Connect**; it sets the layout of the PDF;
 - **Sending**: on a validated document, **Mark as sent** records that it went to the client. The client only sees an invoice once it is sent. Only a validated invoice takes a payment;
 - **Answer to a quote**: on a validated quote, **Mark accepted** or **Mark refused**;
 - **Next document**, with nothing typed again: from a quote linked to a project, **Create the pro forma** or **Create the invoice**; from a pro forma, **Convert to invoice**; from a validated invoice, **Generate delivery note**. The lines are copied to the invoice when its amount is that of the original document;

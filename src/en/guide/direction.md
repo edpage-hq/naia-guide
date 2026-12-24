@@ -142,8 +142,17 @@ You validate the quotes, proforma invoices, invoices, delivery notes and credit 
 
 - **Validate**: the document gets its number and is no longer edited. A milestone invoice then goes to the client, and its payment period starts.
 - You don't validate a document you prepared, unless yours is the only Management account.
-- A delegate does not validate sales documents. The SEDVER renewal invoice is still validated from **Renewals**.
+- Your deputy validates sales documents if you give them the **Validating sales pieces** scope. The document carries their name. They don't validate what they prepared, and they don't cancel. The SEDVER renewal invoice is still validated from **Renewals**.
 - **Cancel the piece**: with a reason; the number is kept. An invoice with a payment, a credit note or a delivery note, and a signed delivery note, are not cancelled. A validated credit note is not cancelled.
+
+### Signature and stamp {#signature-and-stamp}
+
+Under **Finance > Finance settings**, **Signature and stamp** tab, **Load a file** takes a PNG or JPEG image (1 MB and 2000 pixels at most) for the **Signature** and for the **Stamp**. Only a permanent Management member loads them. The images are not shown anywhere on screen; every version is kept.
+
+- A draft says "Brouillon", with no signature or stamp.
+- A document validated afterwards carries the stamp. It carries the signature only if you validate it with the account that loaded it.
+- A document validated by a deputy carries their name and the stamp, without the signature.
+- Loading a new image does not change documents already validated.
 
 ## Blocking for non-payment
 
@@ -169,11 +178,12 @@ When the cashier reports an **overdue** payment on a billable milestone, you're 
 
 ## Delegation
 
-From **Settings and access > Users and roles > Delegations**, delegate your decisions to an internal account during your absence: choose the period, the scope (disputes, sales, expenses and payments, blocks, contracts, prices on quote, payroll, accounts and roles) and the reason.
+From **Settings and access > Users and roles > Delegations**, appoint an internal account during your absence. Choose **Deputy of** (**Director** or **Administration (finance)**), the **From** and **To** dates and the **Reason**. The end date is required.
 
-- During the period, your delegate holds the Management role for that scope only, and their "To decide" list only shows that scope.
-- The delegation starts and ends at the planned time. You can revoke it at any time.
-- You can't delegate to yourself, to another Management member, or to an external account.
+- **Director**: also choose the **Scope** (disputes, sales, expenses and payments, blocks, contracts, prices on quote, payroll, accounts and roles, validating sales pieces). Your deputy holds the Management role for that scope only, and their "To decide" list only shows that scope.
+- **Administration (finance)**: the account holds the Cashier role for the period.
+- The appointment starts and ends at the planned time. You can revoke it at any time.
+- You can't appoint yourself, another Management member, or an external account.
 
 ## Approved resellers
 
@@ -265,14 +275,26 @@ You cannot approve your own request, and approval is reserved for permanent memb
 
 ## Accounts, means and lists {#accounts-means-lists}
 
-**Finance > Finance settings**: only Management has access. Four tabs:
+**Finance > Finance settings**: only Management has access. Six tabs:
 
 - **Accounts**: the cash desks of edPage group. **Add an account** asks for a **Name**, a **Type** and, if you wish, a **Number**, which only Management and the cashier see. Accounts are in FCFA.
 - **Payment means**: **Add a means** asks for a **Label**, a **Type** (bank transfer, mobile money, card or cash) and a **Receiving account**. The means is offered when collecting and paying.
 - **Budget posts**: the income and expense lines of the annual budget. A post can sit under another one of the same side.
 - **Payment schedules**: **Comptant**, **60/40** and **30/40/30** to start with. Type the **Parts** separated by “/”; they must add up to 100.
+- **Signature and stamp**: see [Signature and stamp](#signature-and-stamp).
+- **Models**: see [Word models](#word-models).
 
 **Deactivate** removes an element from the choices without erasing anything; **Reactivate** puts it back. **Delete** only appears on an element that was never used.
+
+## Word models {#word-models}
+
+Under **Finance > Finance settings**, **Models** tab, **Import a model** takes a Word document (.docx, 5 MB at most) whose fields are between braces, such as `{date}` or `{montant_total}`. Enter the **Reference**, the **Title**, the **Number prefix** (2 to 6 capital letters, not one Naia already uses) and, if you wish, the **Signatories**.
+
+- Only the fields of the Finance module forms are accepted. An unknown field gets the file refused, and so does a document with macros.
+- Importing the same reference again makes a new version; the old one is deactivated. A model is not deleted.
+- **Generate** gives a numbered document, such as `RCT-2026-001`; the counter restarts at 001 each year. Naia fills in the date, the number and the amount in words; choosing a customer fills in their name, address and phone.
+- Under **Generated documents**, **Word** downloads the document. Make its PDF yourself, then **Deposit the PDF** (10 MB at most): it cannot be replaced.
+- A generated document has no effect on the cash desk and carries no signature or stamp.
 
 ## Offers and prices {#offers-and-prices}
 

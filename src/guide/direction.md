@@ -142,8 +142,17 @@ Vous validez les devis, les factures pro forma, les factures, les bons de livrai
 
 - **Valider** : la pièce reçoit son numéro et ne se modifie plus. La facture d'un jalon part alors au client, et son délai de paiement commence.
 - Vous ne validez pas une pièce que vous avez préparée, sauf si vous êtes le seul compte Direction.
-- Un délégué ne valide pas les pièces de vente. La facture de renouvellement SEDVER reste validée depuis les **Renouvellements**.
+- Votre suppléant valide les pièces de vente si vous lui confiez le périmètre **Validation des pièces de vente**. La pièce porte son nom. Il ne valide pas ce qu'il a préparé et n'annule pas. La facture de renouvellement SEDVER reste validée depuis les **Renouvellements**.
 - **Annuler la pièce** : avec un motif ; le numéro reste. Une facture qui a un paiement, un avoir ou un bon de livraison, et un bon de livraison signé, ne s'annulent pas. Un avoir validé ne s'annule pas.
+
+### Signature et cachet {#signature-et-cachet}
+
+Dans **Finances > Paramètres**, onglet **Signature et cachet**, **Charger un fichier** reçoit une image PNG ou JPEG (1 Mo et 2000 pixels au plus) pour la **Signature** et pour le **Cachet**. Seul un membre permanent de la Direction les charge. Les images ne s'affichent nulle part à l'écran ; chaque version est gardée.
+
+- Un brouillon porte « Brouillon », sans signature ni cachet.
+- Une pièce validée ensuite porte le cachet. Elle porte la signature seulement si vous la validez avec le compte qui l'a chargée.
+- Une pièce validée par un suppléant porte son nom et le cachet, sans la signature.
+- Charger une nouvelle image ne change pas les pièces déjà validées.
 
 ## Blocage pour impayé
 
@@ -169,11 +178,12 @@ Quand le caissier signale un paiement **en retard** sur un jalon facturable, vou
 
 ## Suppléance
 
-Depuis **Paramétrage et accès > Utilisateurs et rôles > Délégations** (suppléance), déléguez vos décisions à un compte interne pendant votre absence : choisissez la période, le périmètre (litiges, commercial, dépenses et paiements, blocages, contrats, prix sur devis, paie, comptes et rôles) et le motif.
+Depuis **Paramétrage et accès > Utilisateurs et rôles > Délégations** (suppléance), désignez un compte interne pendant votre absence. Choisissez **Suppléant de** (**Directeur** ou **Administration (finances)**), les dates **Du** et **Au** et le **Motif**. La date de fin est obligatoire.
 
-- Pendant la période, votre suppléant a le rôle Direction pour ce périmètre seulement, et sa liste « À décider » ne montre que ce périmètre.
-- La délégation démarre et se termine à l'heure prévue. Vous pouvez la révoquer à tout moment.
-- Vous ne pouvez déléguer ni à vous-même, ni à un autre membre de la Direction, ni à un compte externe.
+- **Directeur** : choisissez aussi le **Périmètre** (litiges, commercial, dépenses et paiements, blocages, contrats, prix sur devis, paie, comptes et rôles, validation des pièces de vente). Votre suppléant a le rôle Direction pour ce périmètre seulement, et sa liste « À décider » ne montre que ce périmètre.
+- **Administration (finances)** : le compte a le rôle Caisse pendant la période.
+- La suppléance démarre et se termine à l'heure prévue. Vous pouvez la révoquer à tout moment.
+- Vous ne pouvez désigner ni vous-même, ni un autre membre de la Direction, ni un compte externe.
 
 ## Revendeurs agréés
 
@@ -265,14 +275,26 @@ Vous ne pouvez pas valider votre propre demande, et la validation est réservée
 
 ## Comptes, moyens et listes {#comptes-moyens-listes}
 
-**Finances > Paramètres** : seule la Direction y accède. L'écran **Comptes, moyens et listes** a quatre onglets :
+**Finances > Paramètres** : seule la Direction y accède. L'écran **Comptes, moyens et listes** a six onglets :
 
 - **Comptes** : les caisses d'edPage group. **Ajouter un compte** demande un **Nom**, un **Type** et, si vous voulez, un **Numéro**, que seuls la Direction et le caissier voient. Les comptes sont en FCFA.
 - **Moyens de paiement** : **Ajouter un moyen** demande un **Libellé**, un **Type** (virement, mobile money, carte ou espèces) et un **Compte d'arrivée**. Le moyen est proposé à l'encaissement et au paiement.
 - **Postes du budget** : les recettes et les dépenses du budget annuel. Un poste peut être rattaché à un autre, du même sens.
 - **Échéanciers** : **Comptant**, **60/40** et **30/40/30** au départ. Saisissez les **Tranches** séparées par « / » ; leur total doit faire 100.
+- **Signature et cachet** : voir [Signature et cachet](#signature-et-cachet).
+- **Modèles** : voir [Modèles Word](#modeles-word).
 
 **Désactiver** retire un élément des choix sans rien effacer ; **Réactiver** le remet. **Supprimer** n'apparaît que sur un élément qui n'a jamais servi.
+
+## Modèles Word {#modeles-word}
+
+Dans **Finances > Paramètres**, onglet **Modèles**, **Importer un modèle** reçoit un document Word (.docx, 5 Mo au plus) dont les champs sont entre accolades, par exemple `{date}` ou `{montant_total}`. Saisissez la **Référence**, l'**Intitulé**, le **Préfixe du numéro** (2 à 6 lettres majuscules, hors de ceux que Naia utilise) et, si vous voulez, les **Signataires**.
+
+- Seuls les champs des formulaires du module Finances sont acceptés. Un champ inconnu fait refuser le fichier, ainsi qu'un document avec des macros.
+- Importer à nouveau la même référence crée une nouvelle version ; l'ancienne est désactivée. Un modèle ne se supprime pas.
+- **Produire** donne un document numéroté, par exemple `RCT-2026-001` ; le compteur repart à 001 chaque année. Naia remplit la date, le numéro et le montant en lettres ; choisir un client remplit son nom, son adresse et son téléphone.
+- Dans **Documents produits**, **Word** télécharge le document. Faites son PDF vous-même, puis **Déposer le PDF** (10 Mo au plus) : il ne se remplace pas.
+- Un document produit n'a aucun effet sur la caisse et ne porte ni signature ni cachet.
 
 ## Offres et prix {#offres-et-prix}
 
