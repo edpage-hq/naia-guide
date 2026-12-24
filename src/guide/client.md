@@ -67,7 +67,7 @@ Chaque jalon facturable validé par votre chef de projet donne une facture : l'a
 Depuis l'onglet **Facturation** :
 
 - consultez l'échéancier de votre projet et le statut de chaque échéance (à venir, due, réglée) ;
-- téléchargez vos factures. Vous êtes prévenu par e-mail à leur envoi, puis relancé si une facture reste impayée après son échéance ;
+- téléchargez vos factures. Une facture apparaît dans votre espace une fois qu'edPage l'a validée et envoyée ; vous êtes relancé si elle reste impayée après son échéance ;
 - réglez une facture en ligne par Mobile Money, ou déclarez un virement bancaire en joignant sa preuve (PDF ou image, 5 Mo au plus). Le caissier vérifie le virement sur le relevé, puis le valide ; s'il le refuse, vous voyez le motif ;
 - téléchargez le **reçu** de chaque paiement confirmé. Il vous est aussi envoyé par e-mail.
 
@@ -91,4 +91,4 @@ Si vous avez acheté ERA, ELEIS ou un service SEDVER, vous n'avez pas forcément
 - **Infrastructure physique** : l'infrastructure installée chez vous (serveur, réseau…) figure sur une ligne à part de la proposition.
 - **Espace client** : l'équipe support vous envoie un lien personnel vers votre espace client edPage. Vous y créez et suivez vos demandes, donnez ou retirez votre accord pour une intervention à distance, retrouvez vos propositions, leur lien de paiement et vos reçus, et notez une demande résolue.
 - **Support** : écrivez à <support@edpage.net>. Chaque e-mail devient un ticket, et votre réponse à un e-mail du support complète le même ticket.
-- **Formation de mise en service** : depuis votre espace client, inscrivez vos participants aux sessions prévues pour votre établissement, dans la limite des places.
+- **Formation de mise en service** : depuis votre espace client, inscrivez vos participants aux sessions prévues pour votre établissement, dans la limite des places. Un participant dont vous indiquez l'adresse e-mail reçoit les informations de la session, puis ses changements ou son annulation.

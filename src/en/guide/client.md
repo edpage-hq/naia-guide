@@ -67,7 +67,7 @@ Each billable milestone validated by your project manager produces an invoice: t
 From the **Billing** tab:
 
 - view your project's payment schedule and the status of each due date (upcoming, due, paid);
-- download your invoices. You're told by e-mail when they're sent, then reminded if an invoice is still unpaid after its due date;
+- download your invoices. An invoice appears in your space once edPage has validated and sent it; you're reminded if it is still unpaid after its due date;
 - pay an invoice online by Mobile Money, or declare a bank transfer by attaching its proof (PDF or image, 5 MB at most). The cashier checks the transfer on the statement, then validates it; if they refuse it, you see the reason;
 - download the **receipt** for each confirmed payment. It's also sent to you by e-mail.
 

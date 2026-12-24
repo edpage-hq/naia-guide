@@ -22,7 +22,7 @@ Your **Home** page shows your code and its status, the clients you've brought, y
 
 ## Joining the network
 
-1. Apply from the **Apply** link on the sign-in page ("Want to join the edPage network?"), choosing "Referrer".
+1. Apply from the "Join the edPage network" page (Naia's address followed by `/rejoindre`) or from the form of a brand's site, choosing "Referrer".
 2. If your application is accepted, you receive a personal link by e-mail, valid for 7 days. There you confirm your address with a code, read the referrer agreement to the end, enter your details and sign with a second code. You can change your code's name there.
 3. Once edPage group has countersigned the agreement, you create your account. Your code exists, but it's still **not active**.
 4. Take your training (about 1 hour) from **Sales network > My training** and pass its quiz (80% correct answers). Your code then becomes active.
@@ -42,7 +42,7 @@ You signed the **business referral agreement (AA-03)** when you applied. It sets
 
 ## Your code
 
-- A client who gives your code at their first sign-up or first quote is linked to you for good, on every product. A client has only one code.
+- A client who gives your code at their first sign-up or first quote is linked to you for good, on every brand. A client has only one code.
 - A client already linked to another code can't be linked to you. A code that is not active or suspended links no one.
 - If a client forgot your code, Management can link it within 7 days of their sign-up, provided you recorded a contact with that client. After that, it's no longer possible.
 - Your code gives the client no discount.
@@ -56,7 +56,7 @@ You signed the **business referral agreement (AA-03)** when you applied. It sets
 
 A commission is paid under one of two regimes. A **switchover date**, set by the administrator on the Direction's decision (setting "Per-payment commissions: switchover date"), separates them. Sheets already issued before that date run their course normally.
 
-**Before the switchover date (old regime).** On the 1st of each month, Naia draws up your **commission sheet** for the previous month, by product. From **Commissions**, validate or contest it within 5 business days; without an answer, it's deemed validated. A validated sheet is paid by the Cash module, with the method saved in your profile, and you receive its receipt.
+**Before the switchover date (old regime).** On the 1st of each month, Naia draws up your **commission sheet** for the previous month, by brand. From **Commissions**, validate or contest it within 5 business days; without an answer, it's deemed validated. A validated sheet is paid by the Cash module, with the method saved in your profile, and you receive its receipt.
 
 **From the switchover date.** A commission no longer waits for the monthly sheet: **each payment collected from your client creates its own commission line and its own payment order**.
 
@@ -83,4 +83,4 @@ If the administrator gave you the right, the **Invite** page appears in the **Se
 
 ## New version of your agreement
 
-The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents**. The products entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.
+The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents**. The brands entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.
