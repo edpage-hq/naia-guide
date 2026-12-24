@@ -63,6 +63,8 @@ Celui qui a préparé ou validé une opération ne peut pas la valider à nouvea
 
 Un rôle demandé n'ouvre aucun accès tant que vous ne l'avez pas validé. **Paramétrage et accès > Utilisateurs et rôles > Utilisateurs**, onglet **À valider**, liste chaque demande : la personne, le rôle, l'Unité, le demandeur et la date. **Valider** ouvre le rôle aussitôt ; **Refuser** demande un motif. La personne et le demandeur sont prévenus.
 
+L'onglet **Comptes** se parcourt par famille (**Tous**, **Équipe interne**, **Réseau commercial**, **Revendeurs**, **Clients**, **Prestataires**) ; l'**Équipe interne** est rangée par Unité. Pour suspendre, clôturer ou réactiver un compte, ouvrez le menu d'actions (⋯) de sa ligne.
+
 - Seule la Direction peut changer l'Unité d'une personne qui détient le rôle **Responsable d'Unité** (jamais la vôtre), depuis sa fiche Utilisateurs ou son dossier RH, si vous avez aussi le rôle qui ouvre ce formulaire. Le changement est au Journal.
 - Le rôle **Responsable d'Unité** ne se valide que si le compte a une Unité (voir [Responsable d'Unité et titres](./introduction#responsable-unite)).
 - Vous ne décidez jamais d'un rôle pour vous-même, ni d'une demande que vous avez faite, sauf si vous êtes le seul compte Direction actif (et toujours pour quelqu'un d'autre).
@@ -96,7 +98,7 @@ La **Direction** décide des invitations aux séances de présentation comme le 
 - les tickets ouverts, en dépassement et résolus, avec la satisfaction ;
 - les remises de code partenaire refusées et les recours en cours.
 
-Votre page **Accueil > Mon tableau** montre aussi les projets à risque : ceux dont le caissier a signalé un retard de paiement en attente de décision, et ceux déjà bloqués.
+La page montre aussi les **projets à risque** : ceux dont le caissier a signalé un retard de paiement en attente de décision, et ceux déjà bloqués. S'il y en a, ils sont en tête de la page ; sinon, la section est en bas.
 
 ## Bilan mensuel des pistes
 
@@ -230,9 +232,9 @@ L'**administrateur** tient la liste des hébergements des clients de SEDVER (**P
 
 - **Valider et envoyer** (vous seul, pas l'administrateur) : relisez le PDF, puis validez. La facture reçoit son numéro et part au client avec son PDF. **Aucune facture ne part sans votre validation.**
 - Ensuite, tant qu'elle n'est pas payée : rappels à un mois, à deux semaines (e-mail et WhatsApp), à trois jours et le jour de l'échéance, où l'hébergement passe à « Coupé » et l'administrateur est prévenu de couper à la main dans SEDVER. Un paiement arrête les rappels et repousse l'échéance d'un an. WhatsApp n'est pas encore branché : l'envoi y est noté « non envoyé » et l'e-mail part.
-- **Paramétrage et accès > Plateformes > Messages SEDVER** : vous modifiez les textes (objet et corps, avec les variables comme `{domaine}` ou `{date_renouvellement}`) et le **compte responsable des projets « Hébergement SEDVER »**, à désigner avant la première préparation.
+- **Paramétrage et accès > Plateformes > Messages SEDVER** : la page a deux onglets. **Textes des messages** : vous modifiez l'objet et le corps, avec les variables comme `{domaine}` ou `{date_renouvellement}`. **Gestionnaire et paiement** : le **compte responsable des projets « Hébergement SEDVER »**, à désigner avant la première préparation, et les coordonnées de paiement.
 - **Facture non validée** : si elle ne l'est toujours pas à un mois, deux semaines et trois jours de l'échéance, vous recevez une alerte (une par date). Tant qu'elle n'est pas validée, rien ne part au client.
-- **Coordonnées de paiement** : sur l'écran Messages, saisissez les coordonnées (banque, IBAN, Mobile Money) : elles sont imprimées sur la facture de renouvellement, dans « Modalités de paiement ». Vide, rien n'est imprimé.
+- **Coordonnées de paiement** : sur l'écran Messages, onglet **Gestionnaire et paiement**, saisissez les coordonnées (banque, IBAN, Mobile Money) : elles sont imprimées sur la facture de renouvellement, dans « Modalités de paiement ». Vide, rien n'est imprimé.
 - Les textes **neutres** (revendeur en marque blanche) sont marqués « Rédigé par Naia, à relire par la Direction » tant que vous ne les avez pas enregistrés.
 - Pour l'hébergement d'un établissement d'un revendeur, tout va au **revendeur seul** ; en marque blanche, le texte est neutre et la facture jointe.
 
