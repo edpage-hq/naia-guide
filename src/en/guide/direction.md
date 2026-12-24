@@ -119,7 +119,7 @@ The page also shows the **at-risk projects**: those for which the cashier report
 - **Quiz waiver**: a code is activated only after a passed quiz (and, for a sales agent, the role-play validated). Only Management can waive this: from **Codes** (**Waive the quiz and activate** button) or from the application (**Applications**, **Handle**, reason field next to **Validate the training and activate**). The reason is mandatory and goes in the audit log.
 - **70/30 commission split**: on a lead's page, **Assignment** tab, record the decision (two active codes, reference, date). It applies to later sales by proposal, not to NEXTBOXX.
 - **Contractual notices**: the sales manager prepares the draft; you send it from the member's contract, **Documents and authorisations** tab (**Sign and send**). It is counter-signed in your name and the member receives it with its PDF.
-- **Influence partner rules**: in **Sales & marketing > Leads, prospects and discounts > Prices**, at the bottom of the page, under **Influence partner rules**, click **Edit** and enter the **effective date** (empty: nothing changes), the ELEIS cloud rate (15% by default) and whether ELEIS is open to the network. The effective date must be after today; once reached, it can no longer be changed or emptied, while the other settings still can. Opening or closing ELEIS applies to proposals sent afterwards, not to past sales. Tell the influence partners. Commissions already created are not recalculated.
+- **Influence partner rules**: in **Sales & marketing > Leads, prospects and discounts > Prices**, at the bottom of the page, under **Influence partner rules**, click **Edit** and enter the **effective date** (empty: nothing changes) and whether ELEIS is open to the network. The effective date must be after today; once reached, it can no longer be changed or emptied, while the other settings still can. Opening or closing ELEIS applies to proposals sent afterwards, not to past sales. Tell the influence partners. Commissions already created are not recalculated.
 - **Prices** (**Price grid** page): prices come first, one table per brand, with **New offer** and, on each offer, **New price**, **Edit** and **History**. Only you enter a promotional period (**New price**, then **Promotion (Direction)**). Your settings come after the tables: the partner code discount rate (**Edit**) and the influence partner rules.
 - **Expense validation thresholds**, by type, which you set yourself from **Finance > Expenses and payments > Expenses** (the administrator does not see them).
 - **Refunds**: approve or refuse them.
@@ -132,7 +132,7 @@ The **Settings** screen is reserved to the administrator. For the settings below
 - **Commission switchover date**: "Per-payment commissions: switchover date" (Commissions tab). Empty until you have chosen the date.
 - **Payment in two installments** (Payments tab): the "Payment in two installments" setting stays **off** until the ERA team has confirmed that ERA reads the key's expiry date. The other settings of the group (first installment, balance delay, reminder, grace days) are set the same way.
 - **Daily licence verification** (Licences tab): "Daily verification enforced" stays on **No** until ERA has put the daily call into service; no alert goes out before. The alert and read-only delays are set in the same tab.
-- **Other network delays and rates**: contractor trial length, quiz threshold and delays, commission rates, contest windows, reseller delays, lead protection. All are listed, with their default value, in the [back-office settings](./administrateur#back-office-settings).
+- **Other network delays and rates**: contractor trial length, quiz threshold and delays, contest windows, reseller delays, lead protection. All are listed, with their default value, in the [back-office settings](./administrateur#back-office-settings).
 
 **What you set yourself, without the administrator** (these settings do not appear in Settings): the expense validation thresholds (**Expenses**), the partner code discount rate (**Prices**), the payment details printed on the SEDVER renewal invoice and the account in charge of the "Hébergement SEDVER" projects (**SEDVER messages**).
 
@@ -253,6 +253,19 @@ The **administrator** keeps the list of SEDVER clients' hostings (**Settings and
 **Settings and access > Brands > Brand list**: the administrator prepares brands and their changes, you approve them. A waiting row shows **Creation to approve** or **Change to approve**, with the requested values. Click **Approve** or **Refuse**. Refusing a creation removes it from the list; refusing a change keeps the values in force.
 
 You cannot approve your own request, and approval is reserved for permanent members of the Direction (not a stand-in).
+
+## Commission rates {#commission-rates}
+
+Only you set the commission rates, brand by brand and role by role: **Settings and access > Brands > Brand list**, then **Commission rates** on the brand's row. The administrator does not see them. The page shows the values **To approve**, those **In force and scheduled** and the **History**.
+
+- **Sale**: licences, poles and modules; cloud subscription; training; addition outside Togo (paid once or recurring); maintenance outside Togo; hosting outside Togo; reseller activation order.
+- **Add a value**: **New value**, then the sale, the role, the **Rate (%)** from 0 to 50, the **Duration (months)** when asked, the **Effective date** (today or later) and the **Reason**, then **Save**. An empty rate stops the commission from the effective date. Two values cannot have the same date for the same sale and role.
+- **Base** (influence partner, licences): **Price invoiced, after discount** or **Price before the code's discount**. The second applies only to sales sent from the effective date of the partner rules.
+- **Approve** or **Refuse**: a value has no effect before it is approved. If another permanent member of Management exists, they decide on your request; otherwise you approve it yourself. A deputy does not decide. A value approved after its effective date applies from the approval.
+- **What a new value changes**: the commissions worked out from its date, including on payments still to come of a sale already sent. Commission lines already written are not recalculated.
+- **New brand**: it has no rate and earns no commission until you have approved one.
+
+The texts of the agreements and charters state their own rates: they do not follow this page.
 
 ## Kura and Sève
 

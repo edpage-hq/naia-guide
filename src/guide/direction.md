@@ -119,7 +119,7 @@ La page montre aussi les **projets à risque** : ceux dont le caissier a signal�
 - **Dérogation au quiz** : un code ne s'active qu'après un quiz réussi (et, pour un commercial, la mise en situation validée). Seule la Direction peut y déroger : depuis **Codes** (bouton **Lever le quiz et activer**) ou depuis la candidature (**Candidatures**, **Traiter**, champ de motif à côté de **Valider la formation et activer**). Le motif est obligatoire et inscrit au journal d'audit.
 - **Partage de commission 70/30** : sur la fiche d'une piste, onglet **Attribution**, enregistrez la décision (deux codes actifs, référence, date). Elle vaut pour les ventes par proposition suivantes, pas pour NEXTBOXX.
 - **Notifications contractuelles** : le responsable commercial en prépare le brouillon ; vous l'envoyez depuis le contrat du membre, onglet **Documents et habilitations** (**Signer et envoyer**). Elle est contre-signée en votre nom et le membre la reçoit avec son PDF.
-- **Règles du partenaire d'influence** : dans **Ventes et marketing > Pistes, prospects et remises > Tarifs**, en bas de la page, sous **Règles du partenaire d'influence**, cliquez sur **Modifier** et saisissez la **date d'effet** (vide : rien ne change), le taux du cloud ELEIS (15 % par défaut) et si ELEIS est ouvert au réseau. La date d'effet doit être postérieure à aujourd'hui ; une fois atteinte, elle ne peut plus être modifiée ni vidée, les autres réglages restent modifiables. L'ouverture ou la fermeture d'ELEIS vaut pour les propositions envoyées ensuite, pas pour les ventes passées. Prévenez les partenaires d'influence. Les commissions déjà créées ne sont pas recalculées.
+- **Règles du partenaire d'influence** : dans **Ventes et marketing > Pistes, prospects et remises > Tarifs**, en bas de la page, sous **Règles du partenaire d'influence**, cliquez sur **Modifier** et saisissez la **date d'effet** (vide : rien ne change) et si ELEIS est ouvert au réseau. La date d'effet doit être postérieure à aujourd'hui ; une fois atteinte, elle ne peut plus être modifiée ni vidée, les autres réglages restent modifiables. L'ouverture ou la fermeture d'ELEIS vaut pour les propositions envoyées ensuite, pas pour les ventes passées. Prévenez les partenaires d'influence. Les commissions déjà créées ne sont pas recalculées.
 - **Tarifs** (page **Grille de prix**) : les prix viennent d'abord, une table par marque, avec **Nouvelle offre** et, sur chaque offre, **Nouveau prix**, **Modifier** et **Historique**. Vous seul saisissez une période promotionnelle (**Nouveau prix**, puis **Promotion (Direction)**). Vos réglages sont après les tables : le taux de la remise du code partenaire (**Modifier**) et les règles du partenaire d'influence.
 - **Seuils de validation des dépenses**, par type, que vous réglez vous-même depuis **Finances > Dépenses et paiements > Dépenses** (l'administrateur ne les voit pas).
 - **Remboursements** : les approuver ou les refuser.
@@ -132,7 +132,7 @@ L'écran **Paramètres** est réservé à l'administrateur. Pour les réglages c
 - **Date de bascule des commissions** : « Paiement des commissions à l'encaissement : date de bascule » (onglet Commissions). Vide tant que vous n'avez pas choisi la date.
 - **Paiement en deux tranches** (onglet Paiements) : le réglage « Paiement en deux tranches » reste **éteint** tant que l'équipe ERA n'a pas confirmé qu'ERA lit la date d'expiration de la clé. Les autres réglages du groupe (première tranche, délai du solde, rappel, jours de grâce) se règlent de la même façon.
 - **Vérification quotidienne de la licence** (onglet Licences) : « Vérification quotidienne exigée » reste sur **Non** tant qu'ERA n'a pas mis l'appel quotidien en service ; aucune alerte ne part avant. Les délais d'alerte et de passage en lecture seule se règlent dans le même onglet.
-- **Autres délais et taux du réseau** : durée de l'essai d'un contractant, seuil et délais du quiz, taux de commission, délais de contestation, délais des revendeurs, protection d'une piste. Tous sont listés, avec leur valeur par défaut, dans les [réglages du back-office](./administrateur#reglages-du-back-office).
+- **Autres délais et taux du réseau** : durée de l'essai d'un contractant, seuil et délais du quiz, délais de contestation, délais des revendeurs, protection d'une piste. Tous sont listés, avec leur valeur par défaut, dans les [réglages du back-office](./administrateur#reglages-du-back-office).
 
 **Ce que vous réglez vous-même, sans passer par l'administrateur** (ces réglages n'apparaissent pas dans Paramètres) : les seuils de validation des dépenses (**Dépenses**), le taux de la remise du code partenaire (**Tarifs**), les coordonnées de paiement imprimées sur la facture de renouvellement SEDVER et le compte responsable des projets « Hébergement SEDVER » (**Messages SEDVER**).
 
@@ -253,6 +253,19 @@ L'**administrateur** tient la liste des hébergements des clients de SEDVER (**P
 **Paramétrage et accès > Marques > Liste des marques** : l'administrateur prépare les marques et leurs changements, vous les validez. Une ligne en attente porte **Création à valider** ou **Modification à valider**, avec les valeurs demandées. Cliquez sur **Valider** ou **Refuser**. Refuser une création la retire de la liste ; refuser une modification garde les valeurs en vigueur.
 
 Vous ne pouvez pas valider votre propre demande, et la validation est réservée aux membres permanents de la Direction (pas à une suppléance).
+
+## Taux de commission {#taux-de-commission}
+
+Vous seul réglez les taux de commission, marque par marque et rôle par rôle : **Paramétrage et accès > Marques > Liste des marques**, puis **Taux de commission** sur la ligne de la marque. L'administrateur ne les voit pas. La page présente les valeurs **À valider**, celles **En vigueur et programmés** et l'**Historique**.
+
+- **Vente concernée** : licences, pôles et modules ; abonnement cloud ; formation ; ajout hors Togo (paiement unique ou récurrent) ; maintenance hors Togo ; hébergement hors Togo ; commande d'activation d'un revendeur.
+- **Ajouter une valeur** : **Nouvelle valeur**, puis la vente, le rôle, le **Taux (%)** de 0 à 50, la **Durée (mois)** quand elle est demandée, la **Date d'effet** (aujourd'hui ou plus tard) et le **Motif**, puis **Enregistrer**. Un taux vide arrête la commission à partir de la date d'effet. Deux valeurs ne peuvent pas avoir la même date pour la même vente et le même rôle.
+- **Base** (partenaire d'influence, licences) : **Prix facturé, après remise** ou **Prix avant la remise du code**. Le second ne vaut que pour les ventes envoyées à partir de la date d'effet des règles du partenaire.
+- **Valider** ou **Refuser** : la valeur n'a aucun effet avant sa validation. Si un autre membre permanent de la Direction existe, c'est à lui de décider de votre demande ; s'il n'y en a pas, vous la validez vous-même. Une suppléance ne décide pas. Une valeur validée après sa date d'effet s'applique à partir de la validation.
+- **Ce que change une nouvelle valeur** : les commissions calculées à partir de sa date, y compris sur les paiements encore à venir d'une vente déjà envoyée. Les lignes de commission déjà créées ne sont pas recalculées.
+- **Nouvelle marque** : elle n'a aucun taux et ne donne aucune commission tant que vous n'en avez pas validé.
+
+Les textes des conventions et des chartes citent leurs propres taux : ils ne suivent pas cette page.
 
 ## Kura et Sève
 
