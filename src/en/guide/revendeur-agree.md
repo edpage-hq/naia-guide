@@ -143,7 +143,7 @@ Setting up in the name of an institution and SMS or WhatsApp packs under your br
 
 ## N2 support
 
-**Support and operations** (**N2 support** page) opens your level 2 tickets. You remain the institution's contact (level 1); edPage never contacts it. **New ticket**: choose the institution and the priority, then give the description, the steps to reproduce, the level 1 checks already done and the impact.
+**Support and operations** (**N2 support** page) opens your level 2 tickets. You remain the institution's contact (level 1); edPage never contacts it. **New request**: choose the institution and the priority, then give the description, the steps to reproduce, the level 1 checks already done and the impact. The list marks as **Late** a ticket whose time to be taken in charge has passed. On its page, **Follow-up** shows when it is due to be taken in charge, then when it was, and when the solution is due.
 
 | Priority    | Example                                                    | Taken in charge | Solution         |
 | ----------- | ---------------------------------------------------------- | --------------- | ---------------- |

@@ -28,13 +28,12 @@ Two-factor authentication is mandatory for you (see [Account security](./introdu
 
 ## Leads
 
-In **Sales & marketing > Leads, prospects and discounts > Leads**, you see and work all leads, for every product.
+In **Sales & marketing > Leads, prospects and discounts > Leads**, you see and work all leads, for every product. The list starts with four figures: **Open leads**, **Actions due**, **Won leads** and **To assign**. On a lead's page, you change the status at the top (**Change status**) and the contacts are in the **Contacts** tab. The **Assignment** tab gathers the territory, the commission split, the tied code and the participants.
 
-- **Assign**: a lead with no code is assigned according to the "Assignment of leads without a code" setting (balanced distribution, or waiting for a manual assignment). A lead left without a sales agent is flagged to you; assign or reassign it from its sheet, with a reason.
+- **Assign**: a lead with no code is assigned according to the "Assignment of leads without a code" setting (balanced distribution, or waiting for a manual assignment). A lead left without a sales agent is flagged to you; assign or reassign it with **Assign**, at the top of its page, with a reason.
 - **Leads linked to a referrer or influence partner**: they never go to an independent sales agent. They stay in your pool: edPage group sells, and the commission goes to the code's holder.
-- **Notify a member**: on the contract page, the **Documents** section lists the member's documents and their status. **Notify** prepares a draft (trial review, notice, formal notice, immediate termination, product or country withdrawal, suspension of an influence partner's code) from a signed document; the Direction sends it. It has no automatic effect on the contract.
 - **Leads that come back to you**: an open lead with no contact for 60 days, and the leads of a sales agent whose product is withdrawn or whose contract has ended.
-- **Requests to take part**: when a member declares an institution already followed for the same product, they may ask to take part; you are told (the Direction if none is designated). On the lead's page, **Participants** section, **Accept** or **Refuse** (once, traced). The first declarant stays the holder: neither the code nor the commissions change.
+- **Requests to take part**: when a member declares an institution already followed for the same product, they may ask to take part; you are told (the Direction if none is designated). The lead's page announces it above the tabs (**See**); in the **Assignment** tab, **Participants** section, choose **Accept** or **Refuse** (once, traced). The first declarant stays the holder: neither the code nor the commissions change.
 - **Leads of approved resellers**: they appear in the list with the **Approved reseller** marker and the reseller's company name; their code is never shown. They protect the institution like members' leads (a contractor who declares it is refused, with no request to take part possible: a reseller earns no commission) and are released after 60 days without contact. The reseller follows them itself: you cannot assign them while they belong to it, only once released.
 - **Deadlines**: you're alerted of each deadline passed by a sales agent (first contact, proposal, follow-up). The list can be filtered on overdue leads.
 
@@ -46,7 +45,7 @@ You can draw up a proposal yourself from a lead. A lead you follow needs no terr
 
 ## Sessions
 
-**Sales & marketing > Sales actions > Sessions** lists the presentation sessions by brand (ERA, ELEIS, NEXTBOXX). To create one, **New session**: brand, title, date, time, place and number of seats (25 by default). You can change it at any time (every change is logged), set it to "Held" or "Cancelled", and stop taking field sheets with **Accepts field sheets**.
+**Sales & marketing > Sales actions > Sessions** lists the presentation sessions by brand (ERA, ELEIS, NEXTBOXX). To create one, **New session**: brand, title, date, time, place and number of seats (25 by default). You can change it at any time with **Edit**, in the list or on its page (every change is logged), set it to "Held" or "Cancelled", and stop taking field sheets with **Accepts field sheets**.
 
 A session only takes sheets if it is **planned**, **upcoming**, open to sheets and its brand has an assessment grid (ERA today). Each sheet sent by your agents, or by you from **Field sheet**, adds the school to the session's list and creates or updates its lead. If the school is already followed by another agent, the sheet is saved without touching the lead and you are **notified** of the conflict.
 
@@ -65,28 +64,30 @@ A session never changes a lead's status: the demo, the quote and the signature f
 
 These screens are under **Sales & marketing > Network management**.
 
-- **Codes**: a code is activated once the training is validated: the **quiz** passed and, for an independent sales agent, the **role-play** validated. You suspend and reactivate a code, each time with a reason. Only **Management** can waive the quiz ("Waive the quiz and activate"). Codes start with `ED-` (independent sales agent), `EDA-` (referrer), `EDI-` (influence partner) or `EDR-` (reseller).
+- **Codes**: the list starts with the active codes, those to activate and the suspended ones. A code is activated once the training is validated: the **quiz** passed and, for an independent sales agent, the **role-play** validated. You suspend and reactivate a code, each time with a reason. Only **Management** can waive the quiz ("Waive the quiz and activate"). Codes start with `ED-` (independent sales agent), `EDA-` (referrer), `EDI-` (influence partner) or `EDR-` (reseller).
 - **Publications** (partner videos): follow, month by month, each influence partner's number of videos and late proofs. A shortfall raises an alert; suspending the code remains your decision.
 
 ## Resellers
 
-**Sales & marketing > Reseller management** is read-only for you: the list of approved resellers outside Togo and their file (brands, formulas, where the entry stands, maintenance schedule, volume over 12 months and exclusivities). When a reseller holds an exclusivity for a country, brand and pole, validating an application aimed at them is refused; the other pole stays open. Creating them, the contract, the approval and the price lists are kept by the administrator and the Direction. The **Installations** register (**Clients and contracts** menu) lists the institutions equipped by the resellers, without their licence keys. A reseller's `EDR-` code is never in the **Codes** list, and a reseller's sale earns no commission for a sales agent, a referrer or an influence partner, even if the school was attached to them.
+**Sales & marketing > Reseller management** is read-only for you: the list of approved resellers outside Togo and their file. The file shows the reseller's identity and contact, then four tabs: **Brands and prices**, **Orders**, **Installations and maintenance** and **Exclusivities**. When a reseller holds an exclusivity for a country, brand and pole, validating an application aimed at them is refused; the other pole stays open. Creating them, the contract, the approval and the price lists are kept by the administrator and the Direction. The **Installations** register (**Clients and contracts** menu) lists the institutions equipped by the resellers, without their licence keys. A reseller's `EDR-` code is never in the **Codes** list, and a reseller's sale earns no commission for a sales agent, a referrer or an influence partner, even if the school was attached to them.
 
 **Website requests under an exclusivity.** A website request carrying an influence partner code (EDI-), in a country where a reseller holds a white label exclusivity, arrives as an unassigned lead with the list of members in place: open it and **Assign** it to one of them (only the members on the list are offered). With no member left the request goes to the reseller and you do not see it. A removed commercial, or one who is not on the list, can no longer be given a lead on these poles.
 
 ### Terminated reseller: direct follow-up
 
-The establishments of a terminated reseller are followed by edPage. When their maintenance falls due, you receive an alert: propose the yearly maintenance to them (20 % of the catalogue price). When the establishment accepts, open the reseller's page and click **Maintenance renewal accepted**: for a white-label installation, this asks the ERA team to switch it to the edPage brand. **Write to the establishment** sends an e-mail to its contact and records it in the audit log.
+The establishments of a terminated reseller are followed by edPage. When their maintenance falls due, you receive an alert: propose the yearly maintenance to them (20 % of the catalogue price). When the establishment accepts, open the reseller's page, **Installations and maintenance** tab, and click **Maintenance renewal accepted**: for a white-label installation, this asks the ERA team to switch it to the edPage brand. **Write to the establishment** sends an e-mail to its contact and records it in the audit log.
 
 ## Requests from the brands' websites
 
-A quotation or contact request sent from a brand's website becomes a lead (source "Brand website request"), attributed to the representative the visitor chose; with no choice it stays **unassigned** and you assign it like the others. An application sent from a website arrives in **Applications** with the role asked for. For a reseller, "Create a reseller" opens **Resellers**; the application moves to "Reseller created" with a link to the file; you can also decline it.
+A quotation or contact request sent from a brand's website becomes a lead (source "Brand website request"), attributed to the representative the visitor chose; with no choice it stays **unassigned** and you assign it like the others. An application sent from a website arrives in **Applications** with the role asked for. A reseller's application is not validated: the administrator or the Direction creates the reseller; it then moves to "Reseller created", with a link to the file. You can decline it.
 
 ## Discounts to decide
 
 Sales agents request their discounts in Naia; you decide, from **Sales & marketing > Leads, prospects and discounts > Discounts**. You're told of each request, and you have **24 h** to answer.
 
-- Validate: the proposal is recalculated and its PDF shows "discount granted".
+Each waiting request has a **View the proposal** link and the **Approve** and **Refuse** buttons.
+
+- Approve: the proposal is recalculated and its PDF shows "discount granted".
 - Refuse: a reason is required, and the author sees it.
 - You never decide on a request you made yourself.
 
@@ -94,9 +95,10 @@ Sales agents request their discounts in Naia; you decide, from **Sales & marketi
 
 Both screens are under **Sales & marketing > Network management**.
 
-- **Applications**: the applications submitted from the "Join the edPage network" page. Accept one by confirming or correcting the role and choosing the entrusted products and at least one **target pole** (school, higher education with or without Structure & admissions): the applicant receives their signing link. Or decline it with an internal reason; the applicant receives a neutral e-mail, without the reason.
-- **Commercial contracts** (the 70% / 30% commission split between two codes is decided by Management alone): start the contract of a sales agent, referrer or influence partner, adjust their monthly objectives, read their reviews. 15 days before the end of a sales agent's trial period, you're asked to decide: renew once, or don't renew. You can also end a contract early, with 15 days' notice or immediately for serious misconduct.
-- **Make a referrer**: on a sales agent's contract page, this button makes them a referrer, with a reason. They keep their number (`ED-…` becomes `EDA-…`), their clients and their leads; their sales agent contract is closed and a referrer contract starts the same day. Their products are withdrawn: reassign their leads if needed. Naia sends the member the amendment and the referral agreement, which they sign with a single code: the change applies once both are signed, and a refusal is reported to you. You can also record a change already signed outside Naia. The other way round takes a new training and a new contract.
+- **Applications**: the applications submitted from the "Join the edPage network" page. Open one with **Handle**. To accept it, click **Validate**, confirm or correct the role, choose the entrusted products and at least one **target pole** (school, higher education with or without Structure & admissions; nothing to choose for an influence partner), then **Validate the application**. Then send the applicant their signing link with **Send the invitation**. Or click **Decline**, with an internal reason; the applicant receives a neutral e-mail, without the reason.
+- **Commercial contracts** (the 70% / 30% commission split between two codes is decided by Management alone): the list starts with the active contracts, those in notice period and the actors without an active contract. Start the contract of a sales agent, referrer or influence partner with **Start a contract**, or open it with **Open**. The contract page shows its dates and the member's code, then the tabs **Follow-up** (current month and monthly reviews), **Objectives** (sales agent only) and **Documents and authorisations**. The actions are at the top of the page. 15 days before the end of a sales agent's trial period, you're asked to decide with **End-of-trial decision**: renew once, or don't renew. **End the contract** stops it early, with 15 days' notice or immediately for serious misconduct.
+- **Make a referrer**: at the top of a sales agent's contract page, this button makes them a referrer, with a reason. They keep their number (`ED-…` becomes `EDA-…`), their clients and their leads; their sales agent contract is closed and a referrer contract starts the same day. Their products are withdrawn: reassign their leads if needed. Naia sends the member the amendment and the referral agreement, which they sign with a single code: the change applies once both are signed, and a refusal is reported to you. You can also record a change already signed outside Naia. The other way round takes a new training and a new contract.
+- **Notify a member**: on the contract page, **Documents and authorisations** tab, the **Documents** section lists the member's documents and their status. **Notify** prepares a draft (trial review, notice, formal notice, immediate termination, product or country withdrawal, suspension of an influence partner's code) from a signed document; the Direction sends it. It has no automatic effect on the contract.
 
 ## Sales commissions
 
@@ -112,7 +114,7 @@ Management sets an **effective date**. For proposals sent from that date:
 
 - the partner code's discount applies only to ERA and ELEIS licences;
 - the partner is commissioned on the initial price of licences, and on the ELEIS cloud for 12 months; the contractor and the referrer are still commissioned on the price after discount;
-- an ELEIS sale sent while ELEIS was not open to the network earns no commission for anyone. The lead's page, proposals tab, says so under the sale.
+- an ELEIS sale sent while ELEIS was not open to the network earns no commission for anyone. The lead's page, **Proposals** tab, says so under the sale.
 
 ## Training
 

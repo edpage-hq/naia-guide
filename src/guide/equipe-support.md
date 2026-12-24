@@ -46,9 +46,11 @@ Les revendeurs agréés n'écrivent pas dans ces files : leurs demandes techniqu
 
 ## Traiter un ticket
 
-Sur la fiche d'un ticket, la conversation est à gauche, et le panneau **Suivi** à droite.
+Dans **Support et opérations**, la liste montre les **Tickets ouverts**. Un filtre affiche les **Tickets clos** ou **Tous les tickets**, un autre choisit la file. Les tickets en **Délai dépassé** (échéance passée sans réponse) viennent en tête, puis les tickets **Critique**, puis les autres par échéance. Les tickets clos sont rangés par échéance. Le bouton **Nouveau ticket** enregistre une demande reçue par téléphone ou de vive voix.
 
-1. **Prenez-le en charge** : choisissez l'agent, puis le statut, le niveau (N1 à N3) et la catégorie (incident, demande, question, bug produit, visite, pédagogique, recours sur un refus de remise). Le niveau (N1 à N3) situe le ticket dans le traitement ; l'escalade en développement le passe d'office en N3.
+Sur la fiche d'un ticket, le panneau **Suivi** montre l'échéance, l'agent, le niveau, la gravité (quand le ticket en a une) et la catégorie. Il est à droite de la conversation sur ordinateur, au-dessus sur téléphone.
+
+1. **Prenez-le en charge** : cliquez sur **Modifier le suivi**, puis choisissez l'agent, puis le statut, le niveau (N1 à N3) et la catégorie (incident, demande, question, bug produit, visite, pédagogique, recours sur un refus de remise). Le niveau (N1 à N3) situe le ticket dans le traitement ; l'escalade en développement le passe d'office en N3.
 2. **Vérifiez le droit au support**, affiché sur le ticket. Il suit le paiement du client :
    - **Support complet** : licence et maintenance à jour, ou abonnement à jour ;
    - **En démo : support complet** ;
@@ -64,15 +66,15 @@ Les délais sont comptés en heures ouvrées : les jours ouvrés, hors jours fé
 
 ## Espace client
 
-Depuis le ticket, envoyez au client un **lien personnel** vers son espace client edPage. Sans compte, il y crée et suit ses demandes, retrouve ses propositions et ses reçus, et donne ou retire son **accord d'intervention à distance** : un accord vaut pour un ticket, pour une durée limitée, et il est tracé.
+Depuis le ticket, **Envoyer au client le lien de son espace** lui adresse un **lien personnel** vers son espace client edPage. Sans compte, il y crée et suit ses demandes, retrouve ses propositions et ses reçus, et donne ou retire son **accord d'intervention à distance** : un accord vaut pour un ticket, pour une durée limitée, et il est tracé.
 
 ## Visites d'évaluation
 
-Planifiez une visite depuis le ticket, puis rédigez son compte rendu et son chiffrage, frais de déplacement inclus.
+**Planifier une visite**, sur la fiche du ticket, fixe la date ; ensuite rédigez son compte rendu et son chiffrage, frais de déplacement inclus.
 
 ## Escalade et recours
 
-- **Escalader en développement** : un bug produit qui demande du développement devient une tâche du projet choisi, avec le badge **Support**. Le ticket passe en N3.
+- **Escalader en développement** : un bug produit qui demande du développement devient, avec le bouton **Escalader**, une tâche du projet choisi, avec le badge **Support**. Le ticket passe en N3.
 - **Recours sur un refus de remise** : la Direction décide. Accordé, la remise s'applique à la proposition encore en brouillon.
 
 ## Installations ERA

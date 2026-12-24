@@ -143,7 +143,7 @@ La mise au nom d'un établissement et les packs SMS ou WhatsApp à votre marque 
 
 ## Support N2
 
-**Support et opérations** (page **Support N2**) ouvre vos tickets de niveau 2. Vous restez l'interlocuteur de l'établissement (niveau 1) ; edPage ne le contacte jamais. **Nouveau ticket** : choisissez l'établissement et la priorité, puis donnez la description, les étapes pour reproduire, les vérifications de niveau 1 déjà faites et l'impact.
+**Support et opérations** (page **Support N2**) ouvre vos tickets de niveau 2. Vous restez l'interlocuteur de l'établissement (niveau 1) ; edPage ne le contacte jamais. **Nouvelle demande** : choisissez l'établissement et la priorité, puis donnez la description, les étapes pour reproduire, les vérifications de niveau 1 déjà faites et l'impact. La liste marque **En retard** un ticket dont le délai de prise en charge est dépassé. Sur sa fiche, **Suivi** montre la prise en charge attendue puis faite, et la solution attendue.
 
 | Priorité    | Exemple                                                   | Prise en charge | Solution                   |
 | ----------- | --------------------------------------------------------- | --------------- | -------------------------- |

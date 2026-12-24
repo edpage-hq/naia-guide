@@ -46,9 +46,11 @@ Approved resellers don't write in these queues: their technical requests go thro
 
 ## Handling a ticket
 
-On a ticket's page, the conversation is on the left, and the **Follow-up** panel on the right.
+In **Support and operations**, the list shows the **Open tickets**. One filter shows the **Closed tickets** or **All tickets**, another chooses the queue. Tickets **Past its deadline** (deadline passed with no answer) come first, then the **Critical** ones, then the others by deadline. Closed tickets are ordered by deadline. The **New ticket** button records a request received by phone or in person.
 
-1. **Take it on**: choose the agent, then the status, the level (N1 to N3) and the category (incident, request, question, product bug, visit, teaching, appeal against a refused discount). The level (N1 to N3) places the ticket in the handling; escalating to development moves it to N3 automatically.
+On a ticket's page, the **Follow-up** panel shows the deadline, the agent, the level, the severity (when the ticket has one) and the category. It is on the right of the conversation on a computer, above it on a phone.
+
+1. **Take it on**: click **Edit the follow-up**, then choose the agent, then the status, the level (N1 to N3) and the category (incident, request, question, product bug, visit, teaching, appeal against a refused discount). The level (N1 to N3) places the ticket in the handling; escalating to development moves it to N3 automatically.
 2. **Check the support entitlement**, shown on the ticket. It follows the client's payment:
    - **Full support**: licence and maintenance up to date, or subscription up to date;
    - **In demo: full support**;
@@ -64,15 +66,15 @@ Deadlines are counted in business hours: working days, excluding public holidays
 
 ## Customer area
 
-From the ticket, send the client a **personal link** to their edPage customer area. Without an account, they create and follow their requests there, find their proposals and receipts, and give or withdraw their **consent to a remote intervention**: a consent covers one ticket, for a limited time, and it's traced.
+From the ticket, **Send the customer the link to their area** sends the client a **personal link** to their edPage customer area. Without an account, they create and follow their requests there, find their proposals and receipts, and give or withdraw their **consent to a remote intervention**: a consent covers one ticket, for a limited time, and it's traced.
 
 ## Evaluation visits
 
-Plan a visit from the ticket, then write its report and costing, travel costs included.
+**Plan a visit**, on the ticket's page, sets the date; then write its report and costing, travel costs included.
 
 ## Escalation and appeals
 
-- **Escalate to development**: a product bug that needs development becomes a task on the chosen project, with the **Support** badge. The ticket moves to N3.
+- **Escalate to development**: a product bug that needs development becomes, with the **Escalate** button, a task on the chosen project, with the **Support** badge. The ticket moves to N3.
 - **Appeal against a refused discount**: Management decides. If granted, the discount applies to the proposal still in draft.
 
 ## ERA installations

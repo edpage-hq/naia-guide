@@ -10,7 +10,7 @@ First sign-in (code sent by e-mail, general terms, signing your contract): see t
 
 ## Every day
 
-Your account has no **Home** menu: you land in the **Commercial space**. Check your overdue leads there (the list flags them and can be filtered on them), then the follow-ups due today.
+Your account has no **Home** menu: you land in the **Commercial space**. At the top, **To do** counts the leads waiting for an action, today or late; **See the leads** opens the list. The list also flags missed deadlines and can be filtered on them with **Overdue**.
 
 Watch your notifications: demo about to end (7 days before), deadline missed, commission sheet to validate (before the switchover, see [Commissions](#commissions)), monthly report ready, new version of your contract to sign.
 
@@ -20,11 +20,11 @@ If a deadline is missed (see [Deadlines to meet](#deadlines-to-meet)), you and t
 
 You work in the **Commercial space**, which gathers everything you need. Your menu contains:
 
-- **Sales network > My activity > My activity** (**Commercial space** page): your network code and its status, your entrusted products, your leads and your contacts;
+- **Sales network > My activity > My activity** (**Commercial space** page): what is **To do**, your network code and its status, the number of your **Open leads** and **Won leads**, then your entrusted products;
 - **Sales network > My leads > My leads**: your clients in progress, product by product;
 - **Sales network > My activity > Monthly report**: your report for the month gone by;
 - **Sales network > My leads > Field sheet**: the assessment of the schools you visit (see [Field sheet](#field-sheet)), present as soon as a product is entrusted to you;
-- **Sales network > My leads > Prices**: your products' active offers and their current price;
+- **Sales network > My leads > Prices** (**Price grid** page): one table per brand, with your products' active offers and their price in force;
 - **Sales network > My commissions**: your commissions, your monthly sheets or statements (see [Commissions](#commissions));
 - **Sales network > My contracts and entrusted brands** (from your first contract): your contract, your targets and your monthly reviews;
 - **Sales network > My training**: the trainings to pass;
@@ -70,11 +70,18 @@ A lead follows a client on a product. Each product has its own steps:
 
 "Lost" closes a lead, with its reason; a lost lead can be reopened.
 
-- **Create a lead**: for your direct prospects, on your products. Naia tells you, for information, about an existing client with the same name, phone or e-mail. Enter the client's country (Togo by default).
+- **Create a lead**: with **New lead**, at the top of the list, for your direct prospects, on your products. Naia tells you, for information, about an existing client with the same name, phone or e-mail. Enter the client's country (Togo by default).
 - **First declarant**: for an institution and a product, the **first code registered** keeps the lead, for one year at most after its declaration and as long as it has not been released (60 days without contact). If the institution is already followed by another member for that product, Naia refuses the new lead and offers **Ask to take part**: the sales manager accepts or refuses. Taking part changes neither the lead's holder nor the commissions, which follow the code. Approved resellers follow the same rule, both ways: if an approved reseller already follows the institution for that product, Naia refuses your lead ("already followed by an approved reseller") and does **not** offer a request to take part, because a reseller earns no commission. You see neither its code nor its name.
-- **Follow-up sheet**: qualification, discovery, demo, objections and next action. Change the step from the sheet's header.
-- **Contact journal**: record each call, message, e-mail, meeting or visit. A contact is never edited or deleted.
+- **Follow-up sheet** (**Follow-up** tab): qualification, discovery, demo, objections and next action.
+- **Status**: change it at the top of the lead's page, with **Change status**.
+- **Contact log** (**Contacts** tab): with **Add a contact**, record each call, message, e-mail, meeting or visit. A contact is never edited or deleted.
 - **Demo**: a demo lasts 60 days from the switch to "demo done". The sheet shows its end date, and you're warned 7 days before.
+
+### The list and a lead's page
+
+The leads list starts with three figures: **Open leads**, **Actions due** (next action planned today or earlier) and **Won leads**. Show it as a **List** or a **Board**.
+
+On a lead's page, the **Summary** and the **Deadlines** come first on a phone, on the right on a computer. What needs your attention is announced above the tabs. The tabs are **Follow-up**, **Contacts**, **Proposals** (when the lead allows it) and **Assignment**: the client's territory, the tied code, participants, activity signals and other products followed for this customer, depending on the lead.
 
 ### Deadlines to meet
 
@@ -102,7 +109,7 @@ When a presentation session is planned (for example the ERA session of 30 Januar
 2. The last screen shows the **score out of 10** and the proposed decision. Tap **Send the sheet**. You can also **Copy the summary** to send it by WhatsApp, **Edit the sheet** or start a **New sheet**.
 3. Sending creates or updates the school's lead in your leads, with a contact in the journal. Sending the same sheet again updates it without creating a duplicate. The sheets you sent are in **My sheets**.
 
-Your **My sheets** list also shows, for the schools you follow, the **decision taken** by the sales manager once made (invited, waiting, not retained), never the one for another member's schools. For an invited school, tap **Confirm** when it has confirmed it is coming (tap again to undo).
+Your **My sheets** list also shows, for the schools you follow, the **decision taken** by the sales manager once made (invited, waiting, not retained), never the one for another member's schools. For an invited school, tap **Confirm** when it has confirmed it is coming (**Cancel confirmation** undoes it).
 
 What the score means: six notes (size up to 2, need up to 3, equipment 1, influence 1, attendance at the session up to 2, follow-up 1). At **7 or more** (the default threshold, set by the administrator), the school is proposed for an invitation; at **5 or 6** (the default waiting-list threshold), for the waiting list; below that, it is not invited to this session. A single mandatory criterion at "No" (teaching establishment, active, decision maker identified, WhatsApp number verified) is enough not to invite it, whatever the score. The score and the decision are a **proposal**: the sales manager decides the invitations.
 
@@ -127,7 +134,7 @@ Do it once, before leaving for your visits, then check that the page opens with 
 
 ## Proposals
 
-From an ERA or ELEIS lead's sheet, draw up a **proposal**:
+From an ERA or ELEIS lead, **Proposals** tab, draw up a **proposal** with **New proposal**:
 
 - pick active offers from the grid and their quantity. Prices aren't typed: each line takes the current price;
 - choose the payment: in one go, or in 2 to 6 instalments;

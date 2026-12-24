@@ -78,7 +78,7 @@ Si l'administrateur vous en a donné le droit, la page **Inviter** apparaît dan
 
 ## Tarifs et support
 
-- **Réseau commercial > Mes pistes** (vos tarifs) : consultez les offres de chaque produit et leur prix en vigueur, pour renseigner les clients que vous recommandez.
+- **Réseau commercial > Mes pistes > Tarifs** (page **Grille de prix**) : un tableau par marque, avec chaque offre et son prix en vigueur, pour renseigner les clients que vous recommandez.
 - **Support et opérations** (vos demandes à edPage) : posez vos questions au support. Votre file est traitée en priorité, avec une réponse sous un jour ouvré.
 
 ## Nouvelle version de votre convention

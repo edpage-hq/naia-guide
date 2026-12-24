@@ -12,7 +12,7 @@ Après l'activation de votre compte, voir l'[introduction](./introduction#premie
 
 ## Chaque jour
 
-Votre compte n'a pas de menu **Accueil** : vous arrivez dans l'**Espace partenaire d'influence**. Regardez-y le compteur de vidéos du mois et les dernières utilisations de votre code. Surveillez les notifications : code mis en pause, nouvelle version de votre charte à signer.
+Votre compte n'a pas de menu **Accueil** : vous arrivez dans l'**Espace partenaire d'influence**. S'il vous manque des vidéos ce mois-ci, **À faire** le rappelle en haut, avec **Enregistrer une vidéo**. Regardez aussi les chiffres **Utilisations du code ce mois-ci** et **Vidéos ce mois-ci**. Surveillez les notifications : code mis en pause, nouvelle version de votre charte à signer.
 
 Les délais : 3 vidéos par mois au minimum, enregistrées sous 3 jours ouvrés. Sans vidéo pendant 60 jours, votre code est mis en pause jusqu'à la prochaine vidéo. Une charte à re-signer bloque l'application tant qu'elle n'est pas signée.
 
@@ -50,13 +50,13 @@ Votre code est de la forme `EDI-NOM`. Il est **public** : vous le diffusez dans 
 - Il donne au client une **remise de 5 %** sur son premier achat, une seule fois. Cette remise est réservée aux clients qu'edPage group n'a jamais connus : Naia le vérifie, et la refuse à un client déjà connu (« Ce code est réservé aux nouveaux clients »).
 - **Nouvelles règles, à partir d'une date fixée par la Direction** (pour les propositions envoyées à partir de cette date) : la remise de 5 % ne porte plus que sur les **licences** d'ERA et d'ELEIS (pôles et modules compris), pas sur le cloud, la maintenance ou l'hébergement, ni sur NEXTBOXX. La Direction vous prévient de la date.
 - Le premier code actif qu'un client donne lui est rattaché pour de bon. Un client déjà rattaché à un autre code ne peut pas utiliser le vôtre, et vous ne pouvez pas utiliser votre propre code.
-- Votre espace donne un **lien personnel** par produit (ERA Admissions, ELEIS CRM, pré-inscription Kura, commande sedver.com) qui pré-remplit votre code dans le formulaire. Copiez le lien du produit voulu depuis votre espace et placez-le dans la description de votre vidéo : le client qui l'ouvre trouve votre code déjà saisi.
+- Votre espace donne un **lien personnel** par produit (ERA Admissions, ELEIS CRM, pré-inscription Kura, commande sedver.com) qui pré-remplit votre code dans le formulaire. Copiez le lien du produit voulu dans le cadre **Mon code partenaire** de votre espace et placez-le dans la description de votre vidéo : le client qui l'ouvre trouve votre code déjà saisi.
 
 ## Vos vidéos
 
 Publiez au moins **3 vidéos par mois** avec la mention « Code partenaire EDI-… : je touche une commission ».
 
-Dans **Mes vidéos**, enregistrez chaque vidéo (lien et date de publication) : c'est la preuve demandée. Enregistrez-la dans les 3 jours ouvrés qui suivent la publication ; au-delà, elle est marquée « en retard » mais compte quand même. Le compteur du mois vous indique où vous en êtes. Si vous démarrez en cours de mois, le minimum complet ne s'applique pas ce mois-là.
+Dans **Mes vidéos**, enregistrez chaque vidéo (lien et date de publication) : c'est la preuve demandée. Enregistrez-la dans les 3 jours ouvrés qui suivent la publication ; au-delà, elle est marquée « En retard » mais compte quand même. Le chiffre **Vidéos ce mois-ci** vous indique où vous en êtes, et la liste montre pour chaque vidéo sa preuve : **Dans le délai** ou **En retard**. Si vous démarrez en cours de mois, le minimum complet ne s'applique pas ce mois-là.
 
 Les vidéos doivent être publiées sur **au moins 2 canaux** par mois (YouTube, TikTok, Instagram…) : Naia déduit le canal du lien. Si vous restez **60 jours sans enregistrer de vidéo**, votre code est **mis en pause** : il n'est plus partageable (un client qui le saisit voit « Code non actif ») et vous en êtes prévenu ainsi que le responsable commercial. Il redevient actif dès votre prochaine vidéo enregistrée.
 
