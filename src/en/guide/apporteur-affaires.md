@@ -14,18 +14,18 @@ First sign-in (code sent by e-mail, general terms, signing your agreement): see 
 
 ## Every day
 
-Open **Today**: your code and its status, the clients you've brought, your commissions. Watch your notifications: commission sheet to validate (before the switchover date), new version of your agreement to sign.
+Open **Home**: your code and its status, the clients you've brought, your commissions. Watch your notifications: commission sheet to validate (before the switchover date), new version of your agreement to sign.
 
 Deadlines: a commission sheet is validated or contested within 5 business days (without an answer it's validated); a payment is contested within 5 business days of its receipt date (see [Your commissions](#your-commissions)). An agreement to sign again blocks the application until it's signed.
 
-Your **Today** page shows your code and its status, the clients you've brought, your commissions and your invitations. It shows no projects, milestones or tasks: following them isn't your role.
+Your **Home** page shows your code and its status, the clients you've brought, your commissions and your invitations. It shows no projects, milestones or tasks: following them isn't your role.
 
 ## Joining the network
 
 1. Apply from the **Apply** link on the sign-in page ("Want to join the edPage network?"), choosing "Referrer".
 2. If your application is accepted, you receive a personal link by e-mail, valid for 7 days. There you confirm your address with a code, read the referrer agreement to the end, enter your details and sign with a second code. You can change your code's name there.
 3. Once edPage group has countersigned the agreement, you create your account. Your code exists, but it's still **not active**.
-4. Take your training (about 1 hour) from **My training** and pass its quiz (80% correct answers). Your code then becomes active.
+4. Take your training (about 1 hour) from **Sales network > My training** and pass its quiz (80% correct answers). Your code then becomes active.
 
 ### Taking the quiz
 
@@ -66,19 +66,19 @@ A commission is paid under one of two regimes. A **switchover date**, set by the
 - Some lines are **held**, with the reason shown: the country's legal validation is not recorded yet, the NEXTBOXX withdrawal period has not elapsed, or the end-of-project attestation is missing. They are released automatically.
 - If the client **disputes the payment in writing**, the matching lines and orders are **suspended** until the Cashier or the Direction settles it. A dispute made after payment changes nothing.
 - A line can also be **Contested**: you contested its payment and the Direction has to decide (see below).
-- Each month Naia draws up your **statement** ("Monthly statements", in **Commissions**): the lines of the past month with their state, the take-backs and the net. It is a **document**: there is **nothing to validate**.
+- Each month Naia draws up your **statement** ("Monthly statements", in **Sales network > My commissions**): the lines of the past month with their state, the take-backs and the net. It is a **document**: there is **nothing to validate**.
 - You can **contest a payment** from the paid line ("Contest this payment" button, next to its receipt), with a reason, **within 5 working days of the receipt date**; the last day counts, and the button disappears afterwards. Your referent and the Direction are notified, and the Direction answers with a reason **within 10 working days**: payment stands, complement to pay (a new line, paid like the others) or overpayment to take back (deducted from your next order). The paid line itself is never changed.
 
 Since V3, you no longer earn anything on edPage group's projects and services. Commissions already calculated on older projects remain due and still appear in your history.
 
 ## Inviting a client
 
-If the administrator gave you the right, the **Invite** entry appears in your menu: it lets you invite a client to Naia and follow the activation of their access. It's the only type of account you can invite. Without that right, the entry doesn't appear.
+If the administrator gave you the right, the **Invite** page appears in the **Settings and access** menu: it lets you invite a client to Naia and follow the activation of their access. It's the only type of account you can invite. Without that right, the page doesn't appear.
 
-## Price grid and support
+## Prices and support
 
-- **Price grid**: view each product's offers and their current price, to inform the clients you recommend.
-- **My requests to edPage**: ask the support team your questions. Your queue is handled first, with an answer within one business day.
+- **Sales network > My leads** (your prices): view each product's offers and their current price, to inform the clients you recommend.
+- **Support and operations** (your requests to edPage): ask the support team your questions. Your queue is handled first, with an answer within one business day.
 
 ## New version of your agreement
 

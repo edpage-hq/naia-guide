@@ -12,7 +12,7 @@ Première connexion (code reçu par e-mail, conditions générales, document à 
 
 ## Chaque jour
 
-Ouvrez **Aujourd'hui**, dans **À traiter** :
+Ouvrez **Accueil**, dans **À traiter** :
 
 - **Mes tâches en cours** : vos tâches, celles en retard en tête ;
 - **Tâches de mes projets à échéance** (chef de projet) : les tâches de vos projets en retard ou à rendre dans les 2 jours, quel que soit leur assigné ;
@@ -26,12 +26,12 @@ Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un ra
 
 ### Créer et piloter un projet
 
-- Créez un projet depuis **Projets > Nouveau projet** : client, chef de projet et **type de projet**. Le type choisi pré-remplit les phases et jalons de la méthodologie correspondante (huit types : Site web / présence digitale, Application ou plateforme sur mesure, Conseil en transformation numérique, Architecture des systèmes d'information, Cloud & Infrastructures, Cybersécurité, Intelligence artificielle & données, Formation).
+- Créez un projet depuis **Projets > Projets**, avec **Nouveau projet** : client, chef de projet et **type de projet**. Le type choisi pré-remplit les phases et jalons de la méthodologie correspondante (huit types : Site web / présence digitale, Application ou plateforme sur mesure, Conseil en transformation numérique, Architecture des systèmes d'information, Cloud & Infrastructures, Cybersécurité, Intelligence artificielle & données, Formation).
 - Un projet peut aussi naître d'une demande du pôle Commercial validée par l'administrateur, ou, pour un **projet de déploiement**, de la première vente payée d'ERA ou d'ELEIS (il est alors confié au chargé de déploiement, et rien n'y est facturé).
 - Ajustez les phases et jalons pré-remplis si besoin (renommage, ordre, pourcentage de facturation de chaque jalon facturable) depuis l'onglet **Phases** de la fiche projet (groupe **Suivi** du menu de gauche).
 - Chaque projet porte une référence unique (par exemple `NAIA-0142`), utilisée par les pôles pour le désigner.
 - Constituez l'équipe depuis l'onglet **Équipe** et affectez les tâches, y compris à des prestataires externes. Précisez leur mode de rémunération (forfait, pourcentage de jalon ou taux journalier). Un partenaire ne peut rejoindre son premier projet qu'après avoir validé une formation « Partenaires et experts ».
-- Si l'administrateur vous en a donné le droit, l'entrée **Inviter** (menu **Équipe**) vous permet d'inviter un prestataire externe ou un collaborateur sur Naia. Vous ne pouvez inviter que ces deux rôles ; sans ce droit, l'entrée n'apparaît pas.
+- Si l'administrateur vous en a donné le droit, la page **Inviter** (menu **Paramétrage et accès**) vous permet d'inviter un prestataire externe ou un collaborateur sur Naia. Vous ne pouvez inviter que ces deux rôles ; sans ce droit, la page n'apparaît pas.
 - Besoin d'un renfort ? Dans l'onglet **Équipe**, **Demander un renfort** : décrivez le profil requis (par exemple « Dev Vue senior ») et ajoutez des précisions si besoin. La demande part au gestionnaire RH ; la personne retenue rejoint l'équipe, et vous en êtes notifié.
 - Les pôles Support et Commercial peuvent signaler un besoin de développement sur votre projet : il devient une tâche, avec un badge **Support** ou **Commercial** qui en indique l'origine, et vous êtes notifié.
 - Suivez l'avancement global avec les vues **Gantt** (par phase et jalon) ou **Kanban** (par statut de tâche).
@@ -42,7 +42,7 @@ Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un ra
 - Les badges de chaque tâche montrent sa priorité et son échéance : **En retard**, **Échéance aujourd'hui**, **Échéance demain** ou la date. Dans l'onglet **Tâches**, filtrez par priorité ou par échéance (en retard, sous 2 jours, sans échéance), en liste comme en Kanban.
 - Si une tâche est due avant une tâche dont elle dépend, un avertissement s'affiche sous la tâche. Rien n'est bloqué : à vous d'ajuster les dates.
 - La veille de l'échéance, l'assigné reçoit un rappel. Le lendemain de l'échéance, si la tâche n'est pas terminée, vous et l'assigné êtes prévenus de son retard, une seule fois. Repousser l'échéance ou terminer la tâche ferme l'alerte. Un projet bloqué pour impayé ne déclenche ni rappel ni alerte.
-- Sur votre page **Aujourd'hui**, le bloc **Tâches de mes projets à échéance** liste les tâches de vos projets en retard ou à rendre dans les 2 jours.
+- Sur votre page **Accueil**, le bloc **Tâches de mes projets à échéance** liste les tâches de vos projets en retard ou à rendre dans les 2 jours.
 
 ### Jalons et facturation
 
@@ -67,9 +67,9 @@ Quand un prestataire dépose sa facture dans l'onglet **Paiements des prestatair
 
 ### Déposer et classer un document
 
-Le menu **Documents** (Déposer, À classer) sert à ranger les fichiers reçus : Naia lit le fichier, propose le projet, la série, le numéro d'émission, le dossier et la confidentialité ; vous corrigez et **validez**. Vous voyez ce que vous avez déposé et ce qui est proposé ou rangé sur vos projets, et vous ne rangez que sur vos projets. Une version plus ancienne que celle déjà rangée demande une confirmation explicite. La **diffusion au client** est faite par la Direction ou l'administrateur : tant qu'un document n'est pas diffusé, le client ne le voit pas (la page **Documents** de votre projet indique « Pas encore diffusé »). Les documents déposés depuis la page du projet restent à votre main : un livrable ou un rapport est visible du client pour qu'il le valide, les autres types sont internes.
+**Documents > Archives** (**Déposer**, **Documents reçus**) sert à ranger les fichiers reçus : Naia lit le fichier, propose le projet, la série, le numéro d'émission, le dossier et la confidentialité ; vous corrigez et **validez**. Vous voyez ce que vous avez déposé et ce qui est proposé ou rangé sur vos projets, et vous ne rangez que sur vos projets. Une version plus ancienne que celle déjà rangée demande une confirmation explicite. La **diffusion au client** est faite par la Direction ou l'administrateur : tant qu'un document n'est pas diffusé, le client ne le voit pas (la page **Documents** de votre projet indique « Pas encore diffusé »). Les documents déposés depuis la page du projet restent à votre main : un livrable ou un rapport est visible du client pour qu'il le valide, les autres types sont internes.
 
-Le menu **Documents** a aussi **Hors Naia**, la liste des fiches de référence des documents que Naia ne stocke pas (communication, concours, séances, événements) : recherche par code, création et modification (tracées). À la lecture, Naia vous **avertit** (sans bloquer) si un document de communication contient « edPage group », le RCCM ou le NIF, ou si un document interne ne porte pas la mention « Confidentiel ». Un document daté d'avant 2026 reçoit un numéro **ANT-AAAA-NNN** à la validation ; vérifiez la **Date du document** que Naia a lue.
+**Documents > Registre de codification** contient les documents hors Naia : la liste des fiches de référence des documents que Naia ne stocke pas (communication, concours, séances, événements) : recherche par code, création et modification (tracées). À la lecture, Naia vous **avertit** (sans bloquer) si un document de communication contient « edPage group », le RCCM ou le NIF, ou si un document interne ne porte pas la mention « Confidentiel ». Un document daté d'avant 2026 reçoit un numéro **ANT-AAAA-NNN** à la validation ; vérifiez la **Date du document** que Naia a lue.
 
 ### Avenants et clôture
 
@@ -82,7 +82,7 @@ Le parcours est le même quel que soit votre métier (Consultant en transformati
 
 ### Vos missions
 
-- Consultez les tâches qui vous sont assignées, tous projets confondus, depuis **Mes tâches** ou l'onglet **Tâches** d'un projet.
+- Consultez les tâches qui vous sont assignées, tous projets confondus, depuis **Projets > Jalons et tâches** ou l'onglet **Tâches** d'un projet.
 - Mettez à jour leur avancement depuis **Mes tâches** : **Commencer** une tâche à faire, **Terminer** une tâche en cours, **Rouvrir** une tâche terminée. Une tâche ne peut commencer qu'après celles dont elle dépend, et pas sur un projet bloqué pour impayé.
 - Avec **Temps passé**, indiquez le total des heures passées sur la tâche depuis son début, par quarts d'heure (1,25 pour 1 h 15). Déposez vos livrables depuis la fiche de la tâche.
 - **Mes tâches** place en tête les tâches en retard, puis les classe par échéance et par priorité. L'échéance et la priorité sont fixées par le chef de projet. Vous recevez un rappel la veille de chaque échéance, et une alerte si elle est dépassée.
@@ -90,4 +90,4 @@ Le parcours est le même quel que soit votre métier (Consultant en transformati
 
 ### Votre dossier
 
-Si vous êtes salarié d'edPage group, **Mon dossier RH** vous donne accès à votre dossier, vos congés et vos bulletins de paie (voir le [guide Ressources humaines](./ressources-humaines#partie-b-salarie)).
+Si vous êtes salarié d'edPage group, le menu **Personnel** (page **Mon dossier RH**) vous donne accès à votre dossier, vos congés et vos bulletins de paie (voir le [guide Ressources humaines](./ressources-humaines#partie-b-salarie)).

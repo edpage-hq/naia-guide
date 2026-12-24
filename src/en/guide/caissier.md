@@ -10,11 +10,11 @@ The Cash module is edPage group's cash journal, in FCFA, split across several ca
 
 ## Every day
 
-**In Today** ("To process" block), four groups: **Expenses to pay** (approved, that you did not approve yourself), **Payment orders to settle** (ready, same rule) and **Bank transfers to confirm** (transfers declared by clients) and **Milestones awaiting a payment status** (see [Milestone payment status](#milestone-status)).
+**On Home** ("To process" block), four groups: **Expenses to pay** (approved, that you did not approve yourself), **Payment orders to settle** (ready, same rule) and **Bank transfers to confirm** (transfers declared by clients) and **Milestones awaiting a payment status** (see [Milestone payment status](#milestone-status)).
 
 **What Naia does by itself.** A payment order leaves its pause and becomes ready, checked every 5 minutes; held commissions are released every morning around 6 am; reminders before the due date and follow-ups after it go out every day at 8 am. **What only arrives by notification**: the alert for a released commission order still unpaid at the end of its due day, the alert for an unpaid licence balance 15 days after its date, and the reminder and alert of a reseller paying in two installments.
 
-**Every morning.** Open Today: confirm the transfers after checking the statement, pay the expenses and the ready orders, then look at the **Suspense account**. **Every evening**: count the cash and request the **daily closing**.
+**Every morning.** Open **Home**: confirm the transfers after checking the statement, pay the expenses and the ready orders, then look at the **Suspense account**. **Every evening**: count the cash and request the **daily closing**.
 
 **Every month.** Run the month's **cash statement** (PDF and Excel) and the journal; check **Unpaid and due**; check the NEXTBOXX instalments and their daily reconciliations; hand the **SYSCOHADA accounting** export (CSV or Excel) to the accountant.
 
@@ -26,7 +26,7 @@ The Cash module is edPage group's cash journal, in FCFA, split across several ca
 
 ## Collecting a payment
 
-From a cash desk's page, **Collect** a payment: amount, method, date, reference (transaction, Kura receipt…), and what it pays:
+From a cash desk's page (**Finance > Cash desk > Cash desk**), **Collect** a payment: amount, method, date, reference (transaction, Kura receipt…), and what it pays:
 
 - an open project invoice: it switches to "paid" once settled. A payment never exceeds what's left to pay;
 - a sent proposal;
@@ -43,7 +43,7 @@ Each identified payment gets its **receipt** (`REC-AAAA-XXX`), sent as a PDF to 
 
 ## Expenses
 
-In **Expenses**:
+In **Finance > Expenses and payments > Expenses**:
 
 1. Request an expense (`DEP-AAAA-XXX`): type (commission, expert, payroll, refund, taxes and charges, costs), beneficiary, purpose, amount and, if you have it, the supporting document.
 2. The administrator validates or refuses it. Above its type's threshold, Management validates next.
@@ -53,7 +53,7 @@ Attach the supporting document to the request, to the payment or afterwards. An 
 
 ## Payment orders
 
-**Payment orders** (`OP-AAAA-XXX`) come from a validated event: an external contractor's invoice, a commission sheet, an approved refund, a payslip.
+**Payment orders** (`OP-AAAA-XXX`, **Finance > Expenses and payments > Payment orders**) come from a validated event: an external contractor's invoice, a commission sheet, an approved refund, a payslip.
 
 - The order stays paused during the review period (48 h by default), then it's ready.
 - Pay it with the method of your choice. The beneficiary's preferred method is pre-selected, and their details are shown.
@@ -72,7 +72,7 @@ After the switchover date, each client payment creates **one payment order per c
 
 ## Milestone payment status {#milestone-status}
 
-When a billable milestone is validated on a project, you're notified in the app and by e-mail. The **Unpaid and due** page lists, under **Signalled billable milestones**, the milestones to follow with their signalled amount. For each one, choose the **Payment status** (**Up to date** or **Overdue**), then **Save the status**.
+When a billable milestone is validated on a project, you're notified in the app and by e-mail. The **Finance > Billing > Unpaid invoices** page lists, under **Signalled billable milestones**, the milestones to follow with their signalled amount. For each one, choose the **Payment status** (**Up to date** or **Overdue**), then **Save the status**.
 
 - A milestone stays in the list until it is **up to date**: you can report it overdue, then back up to date.
 - **Overdue** warns Management and the administrator, who decide whether to block the project. Nothing is blocked automatically.
@@ -99,13 +99,13 @@ When the Direction has accepted the two installments of a reseller (BCA or entry
 
 ## Refunds
 
-In **Refunds**, request the refund of all or part of a confirmed payment, with the amount, reason and beneficiary. Management approves or refuses; approval creates a payment order. Once the order is paid, the credit note is issued and the commission calculated on that payment is taken back.
+In **Finance > Cash desk > Refunds**, request the refund of all or part of a confirmed payment, with the amount, reason and beneficiary. Management approves or refuses; approval creates a payment order. Once the order is paid, the credit note is issued and the commission calculated on that payment is taken back.
 
 NEXTBOXX and SEDVER (WHMCS) refund in Kura and in WHMCS, and Naia records it.
 
 ## Follow-up
 
-- **Unpaid and due**: everything owed, with the reminders sent. Naia sends reminders before the due date and follow-ups after it on its own, every day at 8 am.
-- **Cash statements**: for a period and a desk (or all), opening and closing balances, inflows and outflows by nature and by method, income by product and by client, expenses by type, commissions to pay and unpaid items. The statement exports to PDF and Excel, the journal to PDF, Excel and CSV, and, in **Reports**, the **SYSCOHADA accounting (CSV)** and **SYSCOHADA accounting (Excel)** exports are for the accountant.
-- **NEXTBOXX (Kura)**: the instalments paid in Kura, with their source: "Read in Kura" or "Manual entry". Until the reading of Kura is connected (the page header says so), enter each instalment by hand, with the Kura receipt reference; once connected, Naia reads Kura every hour. An instalment entered by hand is corrected with **Correct**: "Refunded in Kura" (with the refunded amount) or "Cancelled in Kura". An instalment read from Kura is not corrected in Naia: Kura corrects it itself.
-- **Sales commissions**, **Invoices** and **Credit notes**: read-only.
+- **Finance > Billing > Unpaid invoices**: everything owed, with the reminders sent. Naia sends reminders before the due date and follow-ups after it on its own, every day at 8 am.
+- **Finance > Financial statements** (cash statements): for a period and a desk (or all), opening and closing balances, inflows and outflows by nature and by method, income by product and by client, expenses by type, commissions to pay and unpaid items. The statement exports to PDF and Excel, the journal to PDF, Excel and CSV, and, in **Reports**, the **SYSCOHADA accounting (CSV)** and **SYSCOHADA accounting (Excel)** exports are for the accountant.
+- **Finance > Cash desk > NEXTBOXX** (Kura): the instalments paid in Kura, with their source: "Read in Kura" or "Manual entry". Until the reading of Kura is connected (the page header says so), enter each instalment by hand, with the Kura receipt reference; once connected, Naia reads Kura every hour. An instalment entered by hand is corrected with **Correct**: "Refunded in Kura" (with the refunded amount) or "Cancelled in Kura". An instalment read from Kura is not corrected in Naia: Kura corrects it itself.
+- **Finance > Commissions** (sales commissions), then **Invoices** and **Credit notes** under **Finance > Billing**: read-only.

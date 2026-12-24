@@ -12,9 +12,9 @@ En tant qu'Administrateur, vous avez accès à presque toute la plateforme. Troi
 
 ## Chaque jour
 
-Vous avez beaucoup de rôles : Naia vous prévient par la liste **Aujourd'hui**, par des notifications, et par ce qu'elle fait seule chaque nuit.
+Vous avez beaucoup de rôles : Naia vous prévient par la page **Accueil**, par des notifications, et par ce qu'elle fait seule chaque nuit.
 
-**Dans Aujourd'hui** (bloc « À traiter »). Chaque groupe montre les plus anciens éléments et leur total :
+**Sur Accueil** (bloc « À traiter »). Chaque groupe montre les plus anciens éléments et leur total :
 
 - **Dépenses à approuver**, **Transferts entre caisses à valider** et **Clôtures de caisse à valider** : les opérations des autres, que vous validez (jamais les vôtres, sauf si vous êtes le seul administrateur) ;
 - **Dépenses à payer**, **Ordres de paiement à régler** et **Virements à confirmer** : ce que la Caisse doit encore faire, comme le caissier ;
@@ -30,13 +30,13 @@ Vous avez beaucoup de rôles : Naia vous prévient par la liste **Aujourd'hui**,
 
 **Ce que Naia fait seule.** Une sauvegarde de la base vers 1 h 30 ; les relances d'impayés, les rappels d'échéances de tâches et la préparation des renouvellements SEDVER vers 8 h ; la libération des ordres de paiement après leur pause toutes les 5 minutes ; la libération des commissions retenues vers 6 h ; le bilan mensuel des pistes le 1er du mois.
 
-**Chaque matin.** Ouvrez Aujourd'hui et traitez les validations de la Caisse, puis les demandes de compte et les soumissions. Lisez vos notifications. Si un envoi ou un échange avec un produit a échoué, renvoyez-le depuis **Échanges avec les produits**.
+**Chaque matin.** Ouvrez **Accueil** et traitez les validations de la Caisse, puis les demandes de compte et les soumissions. Lisez vos notifications. Si un envoi ou un échange avec un produit a échoué, renvoyez-le depuis **Paramétrage et accès > Plateformes > Échanges**.
 
-**Chaque mois.** Passez en revue les comptes actifs et leurs rôles (suspendez ceux qui ne servent plus), les produits WHMCS à classer, les messages en échec, les hébergements SEDVER dont l'échéance approche et l'historique récent des **Paramètres**. Relisez le **Journal d'audit** si quelque chose vous a surpris.
+**Chaque mois.** Passez en revue les comptes actifs et leurs rôles (suspendez ceux qui ne servent plus), les produits WHMCS à classer, les messages en échec, les hébergements SEDVER dont l'échéance approche et l'historique récent des **Paramètres**. Relisez le journal d'audit (**Paramétrage et accès > Journal d’activité**) si quelque chose vous a surpris.
 
 ## Comptes et accès
 
-Dans la section **Équipe** du menu :
+Dans **Paramétrage et accès > Utilisateurs et rôles** :
 
 - **Utilisateurs** : créez et gérez les comptes, demandez un ou plusieurs rôles internes, ou un rôle externe, et choisissez l'**Unité** (Ingénierie & Conseil, Administration & Développement commercial, Support & Opérations). Sous chaque rôle, le formulaire indique la colonne de la grille des droits qu'il suivra. La liste montre la famille (interne ou externe), les rôles, ceux **à valider**, l'Unité, le statut et le dernier accès, avec des filtres par famille, rôle, statut et Unité.
 - **Validation des rôles** : un rôle que vous ajoutez depuis le formulaire **n'ouvre aucun accès tant que la Direction ne l'a pas validé**. Il en va de même d'un prestataire externe ou d'un collaborateur invité depuis un compte **Ingénierie et projets**. Ce qui dépend du rôle (code commercial, produits confiés, taux, métier, organisation, pôles, droit d'inviter) ne s'applique qu'à la validation. Un rôle que vous **retirez** l'est aussitôt. Prennent effet sans validation : le client invité par un apporteur, la création d'un revendeur, l'accueil d'un membre accepté, le passage en apporteur et le rôle Employé à la création d'un dossier RH.
@@ -45,38 +45,38 @@ Dans la section **Équipe** du menu :
 - **Comptes Direction** : pour un compte qui détient ou attend le rôle Direction, seul un membre de la Direction peut changer l'adresse e-mail ou le mot de passe, ou copier le lien d'invitation ; vous pouvez renvoyer l'invitation à son adresse, et la personne change le reste depuis son profil. Un compte demandé avec ce rôle est créé **par invitation** uniquement, et la demande du rôle sur un compte existant ne s'accompagne pas d'un changement d'adresse ou de mot de passe.
 - **Aucun compte Direction** : un bandeau vous le signale sur **Utilisateurs**, et personne ne peut alors valider. Sur le serveur, lancez `php artisan roles:appoint-direction adresse@du.compte` (compte existant, actif et interne) ; la commande demande confirmation et n'agit que s'il n'y a aucune Direction.
 - Créez aussi depuis **Utilisateurs** les comptes des experts externes que le gestionnaire RH doit pouvoir affecter à un projet.
-- **Inviter** : un utilisateur ne voit l'entrée **Inviter** dans le menu Équipe que si vous cochez, sur son compte, « Peut inviter des utilisateurs (délègue la création de comptes pour son équipe) ». C'est facultatif : sans cette case, il demande un compte par une demande de compte. Une invitation ne peut donner que les rôles prévus pour son rôle (par exemple un compte Ingénierie et projets invite des prestataires externes et des collaborateurs).
-- **Demandes de comptes** : traitez les demandes de création ou de retrait envoyées par le gestionnaire RH. Créez le compte (formulaire ou invitation), puis marquez la demande traitée ; un retrait **clôture** le compte et lui ôte ses rôles.
+- **Inviter** : un utilisateur ne voit la page **Inviter** (menu **Paramétrage et accès**) que si vous cochez, sur son compte, « Peut inviter des utilisateurs (délègue la création de comptes pour son équipe) ». C'est facultatif : sans cette case, il demande un compte par une demande de compte. Une invitation ne peut donner que les rôles prévus pour son rôle (par exemple un compte Ingénierie et projets invite des prestataires externes et des collaborateurs).
+- **Demandes de compte** : traitez les demandes de création ou de retrait envoyées par le gestionnaire RH. Créez le compte (formulaire ou invitation), puis marquez la demande traitée ; un retrait **clôture** le compte et lui ôte ses rôles.
 - Pour un commercial indépendant ou un apporteur, choisissez les **produits confiés** sur sa fiche (avec le pays et les pôles, à la création). Sous l'exclusivité d'un revendeur pour ce pays, cette marque et ces pôles, la création est refusée avec un message. Un produit retiré l'est après un préavis de 15 jours ; le reconfier pendant le préavis l'annule.
 
 ## Droits d'accès {#droits-acces}
 
-**Administration > Droits d'accès** montre qui peut faire quoi : une ligne par écran du back-office, une colonne par profil. Dans chaque case : **V** voir tout, **v** voir les siens, **C** créer, **c** créer pour soi, **M** modifier, **m** modifier le sien, **A** valider, **X** exporter, **—** aucun droit. Une personne qui a plusieurs rôles additionne leurs droits.
+**Paramétrage et accès > Utilisateurs et rôles > Droits** montre qui peut faire quoi : une ligne par écran du back-office, une colonne par profil. Dans chaque case : **V** voir tout, **v** voir les siens, **C** créer, **c** créer pour soi, **M** modifier, **m** modifier le sien, **A** valider, **X** exporter, **—** aucun droit. Une personne qui a plusieurs rôles additionne leurs droits.
 
 - **Préparer un changement** : cliquez sur une case, cochez les droits voulus et envoyez. Le changement n'a **aucun effet** tant que la Direction ne l'a pas validé. Il est visible dans l'onglet **À valider**. Un second changement sur la même case remplace le premier ; recocher les droits en vigueur retire la demande.
 - **Ce qui ne change pas** : la ligne des paramètres sensibles (10.4) n'est pas modifiable, et la Direction garde toujours la main sur les utilisateurs et rôles (10.1).
 - **Pour l'instant, la grille ne bloque personne** : les accès restent ceux décrits dans ce guide. Naia note seulement les cas où la grille répondrait autrement, pour les corriger avant de la mettre en service.
 
-## Administration
+## Réglages et registres {#reglages-et-registres}
 
-La rubrique **Administration** regroupe :
+Ces écrans sont répartis dans les menus :
 
-- **Organisations** : clients et prestataires externes ;
-- **Types de projet** : phases, jalons et pourcentages de facturation par défaut de chaque type, qui pré-remplissent un nouveau projet ;
-- **Devises** ;
-- **Paramètres** : les réglages du back-office, rangés par onglet (voir [Réglages du back-office](#reglages-du-back-office)) ; <!-- markdownlint-disable-line MD051 -->
-- **Papier en-tête** : le texte du pied de page de tous les documents émis. Chaque modification crée une nouvelle version datée ; un document garde la version en vigueur à son émission ;
-- **Modèles juridiques** : contrat du commercial indépendant, convention d'apport, charte du partenaire d'influence, conventions des produits. Une version publiée ne se modifie jamais : publiez-en une nouvelle, avec un motif. Les signataires concernés la signent alors de nouveau ;
-- **Soumissions des pôles** : voir ci-dessous ;
-- **Échanges avec les produits** : les messages échangés avec ERA, ELEIS, Kura et SEDVER. Un message en échec ou en attente se renvoie d'ici ;
-- **Produits WHMCS** : la correspondance entre les produits WHMCS et les offres de la grille. Un produit inconnu attend d'être classé ici ;
-- **Séries** : le registre des séries de documents et des préfixes de numéros (FAC pour une facture, ANT pour un document d'avant 2026, CCI, CAA…), en lecture seule. Pour chacun : ce qu'il désigne, un exemple, s'il est géré dans Naia ou seulement une fiche de référence, son niveau de confidentialité (public, client, interne ou restreint) et le prochain numéro de l'année, affiché sans être consommé. La Direction y a aussi accès. Les pièces hors 2026 portent une référence antérieure `ANT-AAAA-NNN`.
+- **Clients et contrats > Clients > Clients** : clients et prestataires externes ;
+- **Paramétrage et accès > Paramètres généraux > Types de projet** : phases, jalons et pourcentages de facturation par défaut de chaque type, qui pré-remplissent un nouveau projet ;
+- **Paramétrage et accès > Paramètres généraux > Devises** ;
+- **Paramétrage et accès > Paramètres généraux > Réglages** : les réglages du back-office, rangés par onglet (voir [Réglages du back-office](#reglages-du-back-office)) ; <!-- markdownlint-disable-line MD051 -->
+- **Paramétrage et accès > Paramètres généraux > Papier à en-tête** : le texte du pied de page de tous les documents émis. Chaque modification crée une nouvelle version datée ; un document garde la version en vigueur à son émission ;
+- **Documents > Modèles** (modèles juridiques) : contrat du commercial indépendant, convention d'apport, charte du partenaire d'influence, conventions des produits. Une version publiée ne se modifie jamais : publiez-en une nouvelle, avec un motif. Les signataires concernés la signent alors de nouveau ;
+- **Projets > Projets > Soumissions** (soumissions des pôles) : voir ci-dessous ;
+- **Paramétrage et accès > Plateformes > Échanges** : les messages échangés avec ERA, ELEIS, Kura et SEDVER. Un message en échec ou en attente se renvoie d'ici ;
+- **Paramétrage et accès > Plateformes > Produits WHMCS** : la correspondance entre les produits WHMCS et les offres de la grille. Un produit inconnu attend d'être classé ici ;
+- **Documents > Registre de codification > Séries** : le registre des séries de documents et des préfixes de numéros (FAC pour une facture, ANT pour un document d'avant 2026, CCI, CAA…), en lecture seule. Pour chacun : ce qu'il désigne, un exemple, s'il est géré dans Naia ou seulement une fiche de référence, son niveau de confidentialité (public, client, interne ou restreint) et le prochain numéro de l'année, affiché sans être consommé. La Direction y a aussi accès. Les pièces hors 2026 portent une référence antérieure `ANT-AAAA-NNN`.
 
-**Objectifs des contractants.** Les objectifs recopiés dans chaque nouveau contrat de commercial indépendant se règlent dans **Administration > Objectifs des contractants** (administrateur et Direction) : une ligne par produit, mois et indicateur, avec un motif facultatif ; chaque modification garde son historique. Un mois sans ligne n'a pas d'objectif, seulement le bilan mensuel, et les mois au-delà de la durée de l'essai ne sont pas recopiés. Les contrats déjà ouverts gardent leurs objectifs : modifiez-les contrat par contrat.
+**Objectifs des contractants.** Les objectifs recopiés dans chaque nouveau contrat de commercial indépendant se règlent dans **Paramétrage et accès > Paramètres généraux > Objectifs des contractants** (administrateur et Direction) : une ligne par produit, mois et indicateur, avec un motif facultatif ; chaque modification garde son historique. Un mois sans ligne n'a pas d'objectif, seulement le bilan mensuel, et les mois au-delà de la durée de l'essai ne sont pas recopiés. Les contrats déjà ouverts gardent leurs objectifs : modifiez-les contrat par contrat.
 
 ## Réglages du back-office
 
-L'écran **Paramètres** (Administration > Paramètres) est réservé à l'administrateur. Les valeurs sont rangées par onglet. Un changement prend effet tout de suite ou à une date future, jamais dans le passé ; vous indiquez un motif, et l'ancienne valeur reste dans l'historique avec son auteur. Les écrans et messages qui citent un réglage affichent la valeur en vigueur.
+L'écran **Paramètres** (**Paramétrage et accès > Paramètres généraux > Réglages**) est réservé à l'administrateur. Les valeurs sont rangées par onglet. Un changement prend effet tout de suite ou à une date future, jamais dans le passé ; vous indiquez un motif, et l'ancienne valeur reste dans l'historique avec son auteur. Les écrans et messages qui citent un réglage affichent la valeur en vigueur.
 
 **Qui décide.** Beaucoup de réglages engagent le réseau et l'argent : c'est la **Direction** qui décide, et **vous les saisissez** quand elle vous le demande. Ne changez pas ces valeurs de votre propre initiative. Deux interrupteurs doivent **rester éteints jusqu'à ce que l'équipe ERA confirme** que son côté est prêt (décision déjà prise par la Direction) :
 
@@ -85,7 +85,7 @@ L'écran **Paramètres** (Administration > Paramètres) est réservé à l'admin
 
 La **date de bascule** « Paiement des commissions à l'encaissement : date de bascule » (onglet Commissions) se fixe aussi sur décision de la Direction : elle est vide tant que la Direction n'a pas choisi la date.
 
-**Ce que vous ne voyez pas.** Les seuils de validation des dépenses, le taux de la remise du code partenaire, les coordonnées de paiement SEDVER et le compte responsable des projets SEDVER ne sont pas dans Paramètres : la Direction les règle depuis **Dépenses**, **Grille de prix** et **Messages SEDVER**. Quelques réglages ont leur propre écran, comme les objectifs des contractants (voir [Administration](#administration)).
+**Ce que vous ne voyez pas.** Les seuils de validation des dépenses, le taux de la remise du code partenaire, les coordonnées de paiement SEDVER et le compte responsable des projets SEDVER ne sont pas dans Paramètres : la Direction les règle depuis **Dépenses**, **Tarifs** et **Messages SEDVER**. Quelques réglages ont leur propre écran, comme les objectifs des contractants (voir [Réglages et registres](#reglages-et-registres)).
 
 Les défauts ci-dessous sont les valeurs d'avant. Les textes signés des contrats (préavis de 15 jours, partage 70 % / 30 % et période d'essai de six mois du contrat de contractant) gardent leur valeur : changer un de ces réglages demande à la Direction de publier une nouvelle version du modèle. Les textes des messages de renouvellement SEDVER restent modifiables par la Direction : si l'échelle change, elle ajuste les durées citées dans leur texte.
 
@@ -273,9 +273,9 @@ Les codes cités dans les libellés (EDI-, CI-08, BCA…) sont expliqués dans l
 
 ### Projets
 
-| Réglage                                | Défaut  | Effet                                                                                                                                                                                    |
-| -------------------------------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Tâches à échéance dans « Aujourd'hui » | 2 jours | Les tâches des projets d'un chef de projet qui arrivent à échéance dans ce nombre de jours (ou déjà en retard) apparaissent dans sa liste « Aujourd'hui ». 0 : seulement celles du jour. |
+| Réglage                                | Défaut  | Effet                                                                                                                                                                            |
+| -------------------------------------- | ------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Tâches à échéance dans « Aujourd'hui » | 2 jours | Les tâches des projets d'un chef de projet qui arrivent à échéance dans ce nombre de jours (ou déjà en retard) apparaissent sur sa page d'accueil. 0 : seulement celles du jour. |
 
 ### RH
 
@@ -298,12 +298,12 @@ Les codes cités dans les libellés (EDI-, CI-08, BCA…) sont expliqués dans l
 
 ## Facturation
 
-Dans la section **Facturation** :
+Dans **Finances > Facturation** :
 
 - **Devis** et **Factures pro forma** : créez-les librement, y compris avant tout projet ;
 - **Factures** : les factures des jalons facturables sont émises automatiquement par la Caisse à la validation du jalon. Une facture reçoit son numéro à l'émission ; tant qu'elle est en brouillon, elle peut être supprimée. Une facture émise ne se supprime pas : elle se corrige par un **avoir** ;
 - **Bons de livraison** : générez le bon de livraison et l'attestation de bonne fin d'exécution, puis envoyez-les en signature au client ;
-- **Commissions projets** : les anciennes commissions d'apporteurs sur les projets, qui restent à payer. Désormais, un apporteur ne touche plus rien sur un projet.
+- **Commissions projets** (**Finances > Commissions > Projets**) : les anciennes commissions d'apporteurs sur les projets, qui restent à payer. Désormais, un apporteur ne touche plus rien sur un projet.
 
 Préparez aussi le document d'**avenant** demandé par un chef de projet, et suivez sa signature par le client.
 
@@ -315,27 +315,29 @@ Vous avez dans la Caisse les mêmes droits que le caissier (voir le [guide Caiss
 - vous **validez ou refusez les dépenses** (sauf vos propres demandes, à moins d'être le seul administrateur), les **transferts entre caisses** et les **clôtures journalières** ;
 - vous pouvez suspendre, reprendre ou annuler un **ordre de paiement**, avec un motif ;
 - vous arrêtez les récurrences d'une proposition, avec un motif ;
-- vous fixez le **prix sur devis** d'une offre (GED, modules ERA) depuis **Prix sur devis**.
+- vous fixez le **prix sur devis** d'une offre (GED, modules ERA) depuis **Paramétrage et accès > Marques > Prix sur devis**.
 
 Celui qui valide une opération ne la paie pas : Naia l'empêche.
 
 ## Commercial
 
-Vous voyez et travaillez toutes les **Pistes**, attribuez-les avec un motif, gérez les **Codes** (activation, suspension, réactivation, chaque fois avec un motif), tenez la **Grille de prix** (offres et prix publics) et suivez les **Vidéos des partenaires**, les **Candidatures**, les **Contrats commerciaux** et les **Commissions ventes**. Les **Remises à valider** se lisent, mais ce sont les responsables commerciaux qui décident.
+Ces écrans sont dans **Ventes et marketing > Pistes, prospects et remises** (**Pistes**, **Remises**, **Tarifs**), dans **Ventes et marketing > Gestion du réseau** (**Codes**, **Candidatures**, **Contrats**, **Publications**) et dans **Finances > Commissions > Ventes**.
+
+Vous voyez et travaillez toutes les **Pistes**, attribuez-les avec un motif, gérez les **Codes** (activation, suspension, réactivation, chaque fois avec un motif), tenez les **Tarifs** (offres et prix publics) et suivez les vidéos des partenaires (**Publications**), les **Candidatures**, les **Contrats commerciaux** et les **Commissions ventes**. Les **Remises à valider** se lisent, mais ce sont les responsables commerciaux qui décident.
 
 ## Revendeurs agréés
 
-Vous tenez **Revendeurs** (section Commercial du menu) et **Administration > Barèmes revendeurs** comme la Direction (voir [le guide de la Direction](./direction.md#revendeurs-agrees)), dont le **catalogue des licences** et les remises (le prix revendeur est calculé, jamais saisi) : création d'un revendeur (hors Togo), autorisation d'une marque, envoi du contrat du revendeur (RV-02), agrément. Vous validez aussi la **formation technique** du revendeur sur sa fiche. Un bon de commande d'activation (**BCA**) porte des **lignes de licences** (pôle complet ou licences à l'unité) soumises aux règles de commande ; **Ajouter des licences** sur une installation commande des licences sans nouvelle clé, et le **code partenaire** saisi par le revendeur donne 15 % au partenaire à l'encaissement (voir [le guide de la Direction](./direction.md#revendeurs-agrees)). La **dérogation** au type de licence scolaire reste à la Direction. Vous activez aussi les **commandes d'activation payées** (fiche du revendeur, **Activer et créer la clé**), suivez le registre **Commercial > Installations** et recevez les alertes d'activation en retard et de clé sur deux serveurs. Vous enregistrez aussi les **exclusivités** (avenant d'exclusivité RV-03) sur la fiche du revendeur et suivez l'échéancier de maintenance ; **lever** une exclusivité ou **passer en standard** une marque blanche sous son minimum reste à la Direction. À la création d'un commercial ou d'un apporteur, choisissez ses **pôles visés** : la création est refusée si un revendeur exclusif couvre ce pays, cette marque et ces pôles. Le rôle « Revendeur agréé » ne se donne pas depuis **Utilisateurs** : il n'existe que par la création d'un revendeur.
+Vous tenez **Ventes et marketing > Gestion des revendeurs** et **Paramétrage et accès > Marques > Prix revendeurs** comme la Direction (voir [le guide de la Direction](./direction.md#revendeurs-agrees)), dont le **catalogue des licences** et les remises (le prix revendeur est calculé, jamais saisi) : création d'un revendeur (hors Togo), autorisation d'une marque, envoi du contrat du revendeur (RV-02), agrément. Vous validez aussi la **formation technique** du revendeur sur sa fiche. Un bon de commande d'activation (**BCA**) porte des **lignes de licences** (pôle complet ou licences à l'unité) soumises aux règles de commande ; **Ajouter des licences** sur une installation commande des licences sans nouvelle clé, et le **code partenaire** saisi par le revendeur donne 15 % au partenaire à l'encaissement (voir [le guide de la Direction](./direction.md#revendeurs-agrees)). La **dérogation** au type de licence scolaire reste à la Direction. Vous activez aussi les **commandes d'activation payées** (fiche du revendeur, **Activer et créer la clé**), suivez le registre **Clients et contrats > Installations** et recevez les alertes d'activation en retard et de clé sur deux serveurs. Vous enregistrez aussi les **exclusivités** (avenant d'exclusivité RV-03) sur la fiche du revendeur et suivez l'échéancier de maintenance ; **lever** une exclusivité ou **passer en standard** une marque blanche sous son minimum reste à la Direction. À la création d'un commercial ou d'un apporteur, choisissez ses **pôles visés** : la création est refusée si un revendeur exclusif couvre ce pays, cette marque et ces pôles. Le rôle « Revendeur agréé » ne se donne pas depuis **Utilisateurs** : il n'existe que par la création d'un revendeur.
 
-**Registre des installations et paramètres d'accès.** Le registre **Commercial > Installations** liste **toutes** les installations ERA, quel que soit le vendeur (edPage, réseau ou revendeur), avec le vendeur, l'hébergement, le domaine, la dernière vérification et le statut (filtre par statut). Une vente directe d'ERA activée y crée l'installation du client. Vous pouvez **Renseigner le serveur** (mode d'hébergement, domaine, paramètres d'accès) : les paramètres sont chiffrés et vous **ne pouvez pas les relire**, car seules la Direction et l'équipe Support et Opérations les lisent, avec une ligne au journal à chaque lecture. Le service annexe s'appelle **préparation du serveur de l'établissement**.
+**Registre des installations et paramètres d'accès.** Le registre **Clients et contrats > Installations** liste **toutes** les installations ERA, quel que soit le vendeur (edPage, réseau ou revendeur), avec le vendeur, l'hébergement, le domaine, la dernière vérification et le statut (filtre par statut). Une vente directe d'ERA activée y crée l'installation du client. Vous pouvez **Renseigner le serveur** (mode d'hébergement, domaine, paramètres d'accès) : les paramètres sont chiffrés et vous **ne pouvez pas les relire**, car seules la Direction et l'équipe Support et Opérations les lisent, avec une ligne au journal à chaque lecture. Le service annexe s'appelle **préparation du serveur de l'établissement**.
 
-**Clés de licence signées.** Sur la fiche d'une installation (**Commercial > Installations**), seuls l'administrateur et la Direction voient la clé de licence ; **Enregistrer le serveur** et **Changer de serveur** sont réservés à l'administrateur. Quand l'équipe ERA vous donne le **domaine** et l'**empreinte** de son serveur, utilisez **Enregistrer le serveur** : Naia émet la clé signée, vous la copiez (bouton **Copier la clé**, relisible plus tard) et la remettez à l'équipe ERA. Cela vaut pour une vente directe comme pour un revendeur qui n'a pas encore d'empreinte. Si le serveur ou l'adresse change, **Changer de serveur** (motif obligatoire) émet une nouvelle clé et révoque les anciennes. Chaque jour ERA vérifie sa clé auprès de Naia : sans vérification depuis 3 jours, vous et le revendeur recevez l'alerte « Clé non vérifiée » ; à 7 jours, l'installation passe en **Lecture seule**, puis revient à **Active** à la vérification suivante. Ces alertes ne partent qu'une fois **Vérification quotidienne exigée** passée à « Oui » (Paramètres > Licences). Laissez « Non » jusqu'à ce que l'équipe ERA confirme que l'appel quotidien est en service.
+**Clés de licence signées.** Sur la fiche d'une installation (**Clients et contrats > Installations**), seuls l'administrateur et la Direction voient la clé de licence ; **Enregistrer le serveur** et **Changer de serveur** sont réservés à l'administrateur. Quand l'équipe ERA vous donne le **domaine** et l'**empreinte** de son serveur, utilisez **Enregistrer le serveur** : Naia émet la clé signée, vous la copiez (bouton **Copier la clé**, relisible plus tard) et la remettez à l'équipe ERA. Cela vaut pour une vente directe comme pour un revendeur qui n'a pas encore d'empreinte. Si le serveur ou l'adresse change, **Changer de serveur** (motif obligatoire) émet une nouvelle clé et révoque les anciennes. Chaque jour ERA vérifie sa clé auprès de Naia : sans vérification depuis 3 jours, vous et le revendeur recevez l'alerte « Clé non vérifiée » ; à 7 jours, l'installation passe en **Lecture seule**, puis revient à **Active** à la vérification suivante. Ces alertes ne partent qu'une fois **Vérification quotidienne exigée** passée à « Oui » (Paramètres > Licences). Laissez « Non » jusqu'à ce que l'équipe ERA confirme que l'appel quotidien est en service.
 
-**Marque blanche et support N2** (le support de niveau 2 reprend ce que le revendeur ne résout pas seul). Vous tenez le suivi de la marque blanche sur la fiche du revendeur (éléments de marque reçus, version fabriquée et signée, recette ; voir [le guide de la Direction](./direction.md#revendeurs-agrees)) et vous assurez le **support N2** : **Commercial > Support des revendeurs**. Ouvrez un ticket, **Prendre en charge**, répondez, puis choisissez le statut après envoi. Une **note interne** reste entre vous. Pour un établissement en marque blanche, la réponse est transmise telle quelle par le revendeur : n'y nommez ni edPage, ni Naia, ni une marque (Naia refuse l'envoi), et ne contactez jamais l'établissement.
+**Marque blanche et support N2** (le support de niveau 2 reprend ce que le revendeur ne résout pas seul). Vous tenez le suivi de la marque blanche sur la fiche du revendeur (éléments de marque reçus, version fabriquée et signée, recette ; voir [le guide de la Direction](./direction.md#revendeurs-agrees)) et vous assurez le **support N2** : **Support et opérations > Revendeurs**. Ouvrez un ticket, **Prendre en charge**, répondez, puis choisissez le statut après envoi. Une **note interne** reste entre vous. Pour un établissement en marque blanche, la réponse est transmise telle quelle par le revendeur : n'y nommez ni edPage, ni Naia, ni une marque (Naia refuse l'envoi), et ne contactez jamais l'établissement.
 
 ## Soumissions des pôles
 
-La page **Soumissions des pôles** rassemble les demandes qui attendent votre intervention :
+La page **Projets > Projets > Soumissions** rassemble les demandes qui attendent votre intervention :
 
 - **Demandes de projet** (pôle Commercial) : choisissez le client (existant, ou à créer s'il est nouveau), désignez le chef de projet, ajustez le nom si besoin, puis cliquez sur **Créer le projet**. Le projet est créé avec sa référence et le chef de projet est notifié.
 - **Besoins de développement à trier** (pôles Support et Commercial) : un besoin envoyé sans projet connu attend ici que vous choisissiez le projet. **Créer la tâche** l'ajoute au projet, avec un badge qui indique son origine.
@@ -343,25 +345,25 @@ La page **Soumissions des pôles** rassemble les demandes qui attendent votre in
 
 ## Hébergements SEDVER
 
-SEDVER est l'activité d'hébergement de sites d'edPage. **Plateformes > SEDVER** (administrateur et Direction) liste les hébergements des clients de SEDVER, par échéance : client, domaine, échéance, montant annuel, **source et date de réception** (WHMCS, reprise ou saisie à la main) et état (actif, suspendu, terminé). Filtrez par état ou par source, ou cherchez un domaine ou un client.
+SEDVER est l'activité d'hébergement de sites d'edPage. **Paramétrage et accès > Plateformes > SEDVER** (administrateur et Direction) liste les hébergements des clients de SEDVER, par échéance : client, domaine, échéance, montant annuel, **source et date de réception** (WHMCS, reprise ou saisie à la main) et état (actif, suspendu, terminé). Filtrez par état ou par source, ou cherchez un domaine ou un client.
 
 - **Fiche d'un hébergement** : domaine, serveur, certificat SSL, sauvegardes, infrastructure physique, dernière facture, et l'origine de l'information. L'historique dessous garde les réceptions et les corrections, avec la valeur avant et après.
 - **Corriger** une donnée reçue : la correction est enregistrée au journal (qui, quand, avant, après). La source et la date de réception restent celles du dernier message reçu.
 - **Saisir un hébergement** : pour un hébergement que SEDVER n'a pas envoyé (source « Saisie à la main »). Un client ne peut pas avoir deux fois le même domaine ; une ligne peut porter plusieurs domaines, tels que le client est facturé.
-- La **fiche du client** (Administration > Organisations) liste ses hébergements et leur échéance. Un client qui a des hébergements ne peut pas être supprimé.
+- La **fiche du client** (**Clients et contrats > Clients > Clients**) liste ses hébergements et leur échéance. Un client qui a des hébergements ne peut pas être supprimé.
 - Les hébergements nouveaux n'arrivent pas encore tout seuls : WHMCS n'envoie ni domaine ni échéance, il faut un flux côté SEDVER (voir l'API). D'ici là, saisissez-les à la main. Le cycle de renouvellement part de l'échéance : voir **Renouvellements SEDVER** ci-dessous.
 
 ## Renouvellements SEDVER
 
-La **Direction** valide les factures de renouvellement SEDVER ; vous les lisez (**Plateformes > SEDVER > Renouvellements**) et vous traitez ce qui vous revient : quand une facture impayée passe le renouvellement à « Coupé » le jour de l'échéance, **vous êtes notifié** (ainsi que l'adresse de l'équipe SEDVER, si elle est réglée) et la coupure technique reste à faire à la main dans SEDVER. Au paiement, l'hébergement redevient actif et vous êtes prévenu de rétablir le service.
+La **Direction** valide les factures de renouvellement SEDVER ; vous les lisez (**Paramétrage et accès > Plateformes > Renouvellements**) et vous traitez ce qui vous revient : quand une facture impayée passe le renouvellement à « Coupé » le jour de l'échéance, **vous êtes notifié** (ainsi que l'adresse de l'équipe SEDVER, si elle est réglée) et la coupure technique reste à faire à la main dans SEDVER. Au paiement, l'hébergement redevient actif et vous êtes prévenu de rétablir le service.
 
-Les textes des messages et le compte responsable des projets « Hébergement SEDVER » sont modifiés par la Direction seule (**Plateformes > SEDVER > Messages**) ; vous les lisez. Le détail du cycle (alerte à trois mois, validation, rappels, revendeurs) est dans [le guide de la Direction](./direction#renouvellements-sedver).
+Les textes des messages et le compte responsable des projets « Hébergement SEDVER » sont modifiés par la Direction seule (**Paramétrage et accès > Plateformes > Messages SEDVER**) ; vous les lisez. Le détail du cycle (alerte à trois mois, validation, rappels, revendeurs) est dans [le guide de la Direction](./direction#renouvellements-sedver).
 
-**Plateformes > Kura et Sève** est en lecture pour vous comme pour la Direction (voir [Kura et Sève](./direction#kura-et-seve)) ; les messages échangés avec Kura se renvoient depuis **Échanges avec les produits**.
+**Paramétrage et accès > Plateformes > Kura et Sève** est en lecture pour vous comme pour la Direction (voir [Kura et Sève](./direction#kura-et-seve)) ; les messages échangés avec Kura se renvoient depuis **Paramétrage et accès > Plateformes > Échanges**.
 
 ## Importer des clients
 
-**Direction > Importer des clients** reprend ce qui précède Naia, en cinq étapes : les **clients**, puis les **projets**, les **factures**, les **renouvellements SEDVER** et les **documents**, chacune depuis son fichier CSV (point-virgule, UTF-8, 2 Mo au plus). Une étape reste fermée tant que la précédente n'a pas été importée (les renouvellements ne demandent que les clients).
+**Clients et contrats > Clients > Reprise** reprend ce qui précède Naia, en cinq étapes : les **clients**, puis les **projets**, les **factures**, les **renouvellements SEDVER** et les **documents**, chacune depuis son fichier CSV (point-virgule, UTF-8, 2 Mo au plus). Une étape reste fermée tant que la précédente n'a pas été importée (les renouvellements ne demandent que les clients).
 
 - **Simuler** fait le même traitement que **Importer**, puis l'annule : le rapport dit, ligne par ligne, ce qui serait créé, mis à jour, laissé inchangé, écarté (avec le motif) ou refusé (avec le motif). Cochez « Erreurs seulement » pour ne voir que les lignes à corriger, et **Télécharger le rapport (CSV)** pour le garder.
 - Un fichier peut être relancé : rien n'est créé en double. Une ligne en erreur n'arrête pas les autres. Un fichier auquel il manque une colonne est refusé en entier.
@@ -378,10 +380,10 @@ Les documents edPage-ICO émis dans Naia (cahier des charges, note de cadrage…
 
 ## Déposer et classer un document
 
-Menu **Documents** : **Déposer**, puis **À classer**. Le principe : _Naia propose, une personne valide, puis Naia range._ Rien n'est rangé sans validation, et le fichier d'origine n'est jamais modifié.
+**Documents > Archives** : **Déposer**, puis **Documents reçus**. Le principe : _Naia propose, une personne valide, puis Naia range._ Rien n'est rangé sans validation, et le fichier d'origine n'est jamais modifié.
 
 1. **Déposer.** Glissez un fichier ou un lot (50 au plus, 25 Mo chacun ; PDF, Word, Excel, PowerPoint, OpenDocument, PNG, JPG). Un fichier déjà reçu (même contenu) est refusé comme doublon, avec un renvoi vers l'existant.
-2. **Lire la proposition.** Dans **À classer**, ouvrez le document : l'aperçu (PDF, images), ce que Naia y a lu (référence du modèle, numéro de projet, numéro d'émission, version, date) et sa proposition : série, numéro d'émission, client, projet, dossier, confidentialité. Le numéro proposé est le prochain numéro libre ; il n'est pris qu'à la validation.
+2. **Lire la proposition.** Dans **Documents reçus**, ouvrez le document : l'aperçu (PDF, images), ce que Naia y a lu (référence du modèle, numéro de projet, numéro d'émission, version, date) et sa proposition : série, numéro d'émission, client, projet, dossier, confidentialité. Le numéro proposé est le prochain numéro libre ; il n'est pris qu'à la validation.
 3. **Corriger si besoin.** Changez la série, le projet, le client, le dossier ou la confidentialité. Toute correction est enregistrée au journal (qui, quand, avant, après).
 4. **Valider** (un clic si la proposition convient) ou **Rejeter** (avec un motif). Le document est rangé chez le client et le projet ; le fichier d'origine reste tel quel.
 5. **Diffuser au client.** Un document de niveau **client** ou **public** n'apparaît dans l'espace du client qu'une fois diffusé par la Direction ou l'administrateur : le client reçoit un e-mail avec un lien vers Naia, jamais le fichier en pièce jointe.
@@ -396,7 +398,7 @@ Documents d'avant 2026 : Naia lit la date du document (vous pouvez la corriger d
 
 ### Documents hors Naia
 
-Menu **Documents > Hors Naia** : les fiches de référence des documents que Naia ne stocke pas (guides, formations, références, communication, concours, séances, événements). Une fiche donne le **code** (ex. edPage-ADC-SE-12), le **titre**, la **version**, la **série** (COM, CO, SE, EV, CI, AA, PI, JUR, INT, REF), l'**emplacement** du document et sa **confidentialité** ; elle ne contient aucun fichier. Cherchez par code ou titre, créez une fiche (le code doit être unique et de la série choisie) ou ouvrez-en une pour la modifier : en bas de la fiche, l'**historique** montre qui a changé quoi, et quand.
+**Documents > Registre de codification > Fiches de référence** (documents hors Naia) : les fiches de référence des documents que Naia ne stocke pas (guides, formations, références, communication, concours, séances, événements). Une fiche donne le **code** (ex. edPage-ADC-SE-12), le **titre**, la **version**, la **série** (COM, CO, SE, EV, CI, AA, PI, JUR, INT, REF), l'**emplacement** du document et sa **confidentialité** ; elle ne contient aucun fichier. Cherchez par code ou titre, créez une fiche (le code doit être unique et de la série choisie) ou ouvrez-en une pour la modifier : en bas de la fiche, l'**historique** montre qui a changé quoi, et quand.
 
 Vous voyez et validez tous les documents reçus, et vous pouvez diffuser au client comme la Direction.
 
@@ -404,7 +406,7 @@ Vous voyez et validez tous les documents reçus, et vous pouvez diffuser au clie
 
 - Quand le caissier signale un paiement **en retard**, vous êtes alerté, comme la Direction. Depuis la fiche du projet, décidez de **Bloquer le projet** ou de **Ne pas bloquer**. Quand le paiement est revenu à jour, **débloquez le projet**.
 - Le blocage est un verrou « doux » : les tâches déjà démarrées se terminent, mais personne ne peut démarrer une nouvelle tâche ni valider un jalon. Tout le reste reste possible, y compris payer. Seul le projet concerné est bloqué.
-- Le **Journal d'audit** (section Direction du menu) retrace les actions faites sur la plateforme.
+- Le journal d'audit (**Paramétrage et accès > Journal d’activité**) retrace les actions faites sur la plateforme.
 
 ## Support de premier niveau
 

@@ -18,7 +18,7 @@ The three roles can be combined on one account: you then have each one's screens
 
 ## Every day
 
-Open **Today**. Under **To do** you see:
+Open **Home**. Under **To do** you see:
 
 - **Unassigned tickets**: open tickets nobody has taken, the most urgent first (support agent and NEXTBOXX team);
 - **My open tickets**: tickets assigned to you that aren't waiting for the client;
@@ -30,7 +30,7 @@ Each ticket has a deadline (see [Deadlines](#deadlines)). You're alerted before 
 
 ## Where tickets come from
 
-Everything becomes a ticket in **Support**:
+Everything becomes a ticket in **Support and operations**:
 
 - Naia's form (**My requests to edPage** for sales actors);
 - the <support@edpage.net> mailbox. A reply to a support e-mail adds to the original ticket;
@@ -77,7 +77,7 @@ Plan a visit from the ticket, then write its report and costing, travel costs in
 
 ## ERA installations
 
-The **Support > Installations** entry opens the register of every institution equipped with ERA, whoever sold it (edPage, the commercial network or an approved reseller). It's open to the support agent and the deployment officer. The deployment officer, who has no other entry in the Support section, sees it as a plain **Installations** link in the left menu, after **Today**, **My Tasks** and **Projects**. The NEXTBOXX team has no access.
+The **Clients and contracts** entry opens the register of every institution equipped with ERA, whoever sold it (edPage, the commercial network or an approved reseller). It's open to the support agent and the deployment officer. For both, it is the **Clients and contracts** menu. The NEXTBOXX team has no access.
 
 ### Reading the register
 
@@ -113,8 +113,8 @@ Whom to ask: the **administrator** for a key, a server to register or change, a 
 You have no access to tickets. Your work goes through projects and the installations register:
 
 - **Projects**: the first paid sale of ERA or ELEIS opens a **set-up** or onboarding **project**. It's given to you; you run it like an ordinary project (see the [Project manager guide](./chef-projet-collaborateurs)). Nothing is invoiced on it: it's included in the sale. The client's user training sessions are attached to it, and the client enrols their participants from their customer area;
-- **My Tasks**: the tasks of these projects assigned to you;
-- **Installations** (a link in the left menu): the register and the reading of access settings, as for the support agent (see [ERA installations](#era-installations)). Read them to put a server in service or fix it, never out of curiosity.
+- **Projects > Milestones and tasks**: the tasks of these projects assigned to you;
+- **Clients and contracts** (register of installations): the register and the reading of access settings, as for the support agent (see [ERA installations](#era-installations)). Read them to put a server in service or fix it, never out of curiosity.
 
 ## NEXTBOXX team
 

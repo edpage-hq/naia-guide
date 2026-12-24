@@ -12,16 +12,16 @@ Ce guide concerne le **revendeur agréé** : une entreprise établie **hors du T
 
 Vous travaillez dans **Mon espace revendeur**. Votre menu contient :
 
-- **Mon espace revendeur** : votre code, vos marques et formules, l'état de votre entrée, vos commandes d'activation et vos installations ;
-- **Mes pistes** : les établissements que vous avez déclarés (voir [Déclarer vos pistes](#declarer-vos-pistes)) ;
-- **Support N2** : vos tickets de support de niveau 2 ;
-- **Mes documents** : les documents qu'edPage group vous adresse, à signer ou signés. Pour vous, il figure dans ce menu ; les autres rôles le trouvent dans le menu de leur compte.
+- **Réseau commercial > Mon activité** (page **Mon espace revendeur**) : votre code, vos marques et formules, l'état de votre entrée, vos commandes d'activation et vos installations ;
+- **Réseau commercial > Mes pistes** : les établissements que vous avez déclarés (voir [Déclarer vos pistes](#declarer-vos-pistes)) ;
+- **Support et opérations** (Support N2) : vos tickets de support de niveau 2 ;
+- **Réseau commercial > Mes contrats et marques confiées** (**Mes documents**) : les documents qu'edPage group vous adresse, à signer ou signés. Pour vous, il figure dans ce menu ; les autres rôles le trouvent dans le menu de leur compte.
 
 Première connexion (code reçu par e-mail, conditions générales, signature de votre contrat) : voir l'[introduction](./introduction#premiere-connexion). Les sigles (BCA, RV-02, EDR-, N2…) sont expliqués dans le [glossaire](./glossaire).
 
 ## Chaque jour
 
-Ouvrez **Mon espace revendeur**. Il montre ce qui demande votre attention : une étape d'entrée à terminer, une commande à payer, une échéance de maintenance proche, un ticket N2 qui a reçu une réponse, un contrat ou un avenant à signer. Vos alertes arrivent en notifications et par e-mail. Votre compte n'a pas de page « Aujourd'hui » : tout part de cet espace.
+Ouvrez **Mon espace revendeur**. Il montre ce qui demande votre attention : une étape d'entrée à terminer, une commande à payer, une échéance de maintenance proche, un ticket N2 qui a reçu une réponse, un contrat ou un avenant à signer. Vos alertes arrivent en notifications et par e-mail. Votre compte n'a pas de menu **Accueil** : tout part de cet espace.
 
 Vous ne voyez rien des autres revendeurs, ni des commerciaux, apporteurs ou partenaires du réseau. Vous ne touchez aucune commission : vous achetez au prix revendeur et vous vendez au prix que vous fixez.
 
@@ -46,7 +46,7 @@ Pour chaque marque, trois étapes sont nécessaires avant l'agrément. Votre esp
 
 1. **Signer le contrat de revendeur agréé (RV-02).** edPage group vous l'envoie : un e-mail vous invite à l'ouvrir dans **Mes documents**, à le lire jusqu'en bas et à le signer avec un code reçu par e-mail. Il porte un numéro `CRV-AAAA-NNN`. Tant que le conseil juridique ne l'a pas validé, il est publié en version « projet » ;
 2. **Payer le droit d'entrée**, dû pour chaque pays couvert : 750 000 FCFA en formule standard, 1 000 000 FCFA en marque blanche (hors taxes). Il est encaissé en une fois à la Caisse d'edPage group, qui vous envoie un **reçu** numéroté ;
-3. **Suivre et réussir la formation technique** (préparation du serveur de l'établissement et paramétrage). Votre compte n'a pas de menu « Ma formation » : edPage group vous la dispense et en enregistre la validation, que votre espace affiche ensuite. Tant que vous n'êtes pas agréé, votre interlocuteur chez edPage group est la personne qui vous a envoyé votre invitation ; à défaut, voyez la page [Besoin d'aide ?](./support).
+3. **Suivre et réussir la formation technique** (préparation du serveur de l'établissement et paramétrage). Votre compte n'a pas de page « Ma formation » : edPage group vous la dispense et en enregistre la validation, que votre espace affiche ensuite. Tant que vous n'êtes pas agréé, votre interlocuteur chez edPage group est la personne qui vous a envoyé votre invitation ; à défaut, voyez la page [Besoin d'aide ?](./support).
 
 Quand les trois étapes sont faites, la Direction ou l'administrateur vous **agrée** pour la marque. Vous pouvez ensuite commander des activations (section suivante).
 
@@ -122,7 +122,7 @@ Pour pouvoir commander, il faut que la marque soit ouverte pour vous (voir ci-de
 
 ## Déclarer vos pistes {#declarer-vos-pistes}
 
-**Mes pistes** (menu de votre espace) liste les établissements que vous avez déclarés. **Déclarer une piste** : choisissez le produit, saisissez le contact et l'établissement, puis éventuellement votre prochaine action. Vous ne proposez que les produits des marques pour lesquelles vous êtes agréé.
+**Réseau commercial > Mes pistes** liste les établissements que vous avez déclarés. **Déclarer une piste** : choisissez le produit, saisissez le contact et l'établissement, puis éventuellement votre prochaine action. Vous ne proposez que les produits des marques pour lesquelles vous êtes agréé.
 
 - **Même registre que les membres du réseau.** Le premier déclarant garde l'établissement pour le produit. Si une autre piste (d'un commercial ou d'un autre revendeur) le suit déjà, votre déclaration est refusée et un message vous l'indique : il n'y a pas de demande de participation pour un revendeur, qui ne perçoit pas de commission. Inversement, un commercial ne peut pas déclarer un établissement que vous suivez : il reçoit « déjà suivi par un revendeur agréé », sans votre code ni votre nom.
 - **Suivre la piste.** Sur sa fiche, **Ajouter un contact** enregistre chaque échange et **Prochaine action** garde votre rappel. Sans contact enregistré pendant **60 jours**, la piste est libérée et un autre membre peut déclarer l'établissement ; la fiche affiche la date prévue. Vous ne voyez que vos pistes.
@@ -142,7 +142,7 @@ La mise au nom d'un établissement et les packs SMS ou WhatsApp à votre marque 
 
 ## Support N2
 
-**Support N2** (menu) ouvre vos tickets de niveau 2. Vous restez l'interlocuteur de l'établissement (niveau 1) ; edPage ne le contacte jamais. **Nouveau ticket** : choisissez l'établissement et la priorité, puis donnez la description, les étapes pour reproduire, les vérifications de niveau 1 déjà faites et l'impact.
+**Support et opérations** (page **Support N2**) ouvre vos tickets de niveau 2. Vous restez l'interlocuteur de l'établissement (niveau 1) ; edPage ne le contacte jamais. **Nouveau ticket** : choisissez l'établissement et la priorité, puis donnez la description, les étapes pour reproduire, les vérifications de niveau 1 déjà faites et l'impact.
 
 | Priorité    | Exemple                                                   | Prise en charge | Solution                   |
 | ----------- | --------------------------------------------------------- | --------------- | -------------------------- |

@@ -12,16 +12,16 @@ This guide is for the **approved reseller**: a company established **outside Tog
 
 You work in **My reseller area**. Your menu contains:
 
-- **My reseller area**: your code, your brands and formulas, where your entry stands, your activation orders and your installations;
-- **My leads**: the institutions you declared (see [Declaring your leads](#declaring-your-leads));
-- **N2 support**: your level 2 support tickets;
-- **My documents**: the documents edPage group sends you, to sign or signed. For you it is in this menu; other roles find it in their account menu.
+- **Sales network > My activity** (**My reseller area** page): your code, your brands and formulas, where your entry stands, your activation orders and your installations;
+- **Sales network > My leads**: the institutions you declared (see [Declaring your leads](#declaring-your-leads));
+- **Support and operations** (N2 support): your level 2 support tickets;
+- **Sales network > My contracts and entrusted brands** (**My documents**): the documents edPage group sends you, to sign or signed. For you it is in this menu; other roles find it in their account menu.
 
 First sign-in (code received by e-mail, general terms, signing your contract): see the [introduction](./introduction#first-sign-in). The abbreviations (BCA, RV-02, EDR-, N2…) are explained in the [glossary](./glossaire).
 
 ## Every day
 
-Open **My reseller area**. It shows what needs your attention: an entry step to finish, an order to pay, a maintenance due coming up, an N2 ticket that got an answer, a contract or amendment to sign. Your alerts arrive as notifications and by e-mail. Your account has no "Today" page: everything starts from this area.
+Open **My reseller area**. It shows what needs your attention: an entry step to finish, an order to pay, a maintenance due coming up, an N2 ticket that got an answer, a contract or amendment to sign. Your alerts arrive as notifications and by e-mail. Your account has no **Home** menu: everything starts from this area.
 
 You see nothing of other resellers, nor of the network's sales agents, referrers or partners. You earn no commission: you buy at the reseller price and sell at the price you set.
 
@@ -46,7 +46,7 @@ For each brand, three steps are needed before approval. Your area shows where yo
 
 1. **Sign the approved reseller contract (RV-02).** edPage group sends it to you: an e-mail invites you to open it in **My documents**, read it to the end and sign it with a code received by e-mail. It carries a number `CRV-YYYY-NNN`. Until the legal counsel has validated it, it is published as a "draft" version;
 2. **Pay the entry fee**, due for each country covered: 750,000 FCFA for the standard formula, 1,000,000 FCFA for white label (excluding tax). It is collected in one payment at edPage group's Caisse, which sends you a numbered **receipt**;
-3. **Follow and pass the technical training** (preparing the institution's server, and set-up). Your account has no "My training" menu: edPage group gives it to you and records its validation, which your area then shows. Until you are approved, your contact at edPage group is the person who sent your invitation; otherwise see [Need help?](./support).
+3. **Follow and pass the technical training** (preparing the institution's server, and set-up). Your account has no "My training" page: edPage group gives it to you and records its validation, which your area then shows. Until you are approved, your contact at edPage group is the person who sent your invitation; otherwise see [Need help?](./support).
 
 When the three steps are done, the Direction or the administrator **approves** you for the brand. You can then order activations (next section).
 
@@ -122,7 +122,7 @@ To order, the brand must be open for you (see above): otherwise the order button
 
 ## Declaring your leads
 
-**My leads** (menu of your space) lists the institutions you declared. **Declare a lead**: choose the product, enter the contact and the institution, then your next action if you wish. You are only offered the products of the brands you are approved for.
+**Sales network > My leads** lists the institutions you declared. **Declare a lead**: choose the product, enter the contact and the institution, then your next action if you wish. You are only offered the products of the brands you are approved for.
 
 - **Same registry as the members of the network.** The first declarant keeps the institution for the product. If another lead (a contractor's or another reseller's) already follows it, your declaration is refused with a message: there is no request to take part for a reseller, who earns no commission. Conversely, a contractor cannot declare an institution you follow: they get "already followed by an approved reseller", with neither your code nor your name.
 - **Following the lead.** On its page, **Add a contact** records each exchange and **Next action** keeps your reminder. With no contact recorded for **60 days**, the lead is released and another member may declare the institution; the page shows the expected date. You only see your own leads.
@@ -142,7 +142,7 @@ Setting up in the name of an institution and SMS or WhatsApp packs under your br
 
 ## N2 support
 
-**N2 support** (menu) opens your level 2 tickets. You remain the institution's contact (level 1); edPage never contacts it. **New ticket**: choose the institution and the priority, then give the description, the steps to reproduce, the level 1 checks already done and the impact.
+**Support and operations** (**N2 support** page) opens your level 2 tickets. You remain the institution's contact (level 1); edPage never contacts it. **New ticket**: choose the institution and the priority, then give the description, the steps to reproduce, the level 1 checks already done and the impact.
 
 | Priority    | Example                                                    | Taken in charge | Solution         |
 | ----------- | ---------------------------------------------------------- | --------------- | ---------------- |

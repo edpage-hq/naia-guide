@@ -12,7 +12,7 @@ After your account is activated, see the [introduction](./introduction#first-sig
 
 ## Every day
 
-Your account has no **Today** page: you land in the **Ambassador space**. Check the month's video counter and the latest uses of your code there. Watch your notifications: code paused, new version of your charter to sign.
+Your account has no **Home** menu: you land in the **Ambassador space**. Check the month's video counter and the latest uses of your code there. Watch your notifications: code paused, new version of your charter to sign.
 
 Deadlines: at least 3 videos a month, recorded within 3 business days. With no video for 60 days, your code is paused until the next video. A charter to sign again blocks the application until it's signed.
 
@@ -20,10 +20,10 @@ Deadlines: at least 3 videos a month, recorded within 3 business days. With no v
 
 You work in the **Ambassador space**. Your menu contains:
 
-- **Ambassador space**: your code and its status, your personal links, the uses of your code and your videos;
-- **Commissions**: your monthly statements;
-- **My training**: the training to pass;
-- **My requests to edPage**: your questions to support.
+- **Sales network > My activity** (**Ambassador space** page): your code and its status, your personal links, the uses of your code and your videos;
+- **Sales network > My commissions**: your monthly statements;
+- **Sales network > My training**: the training to pass;
+- **Support and operations** (your requests to edPage): your questions to support.
 
 You never see clients' data: only the anonymous list of your code's uses (date, product, payment status, your share) and the month's counter.
 

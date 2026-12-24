@@ -10,11 +10,11 @@ La Caisse est le journal de trésorerie d'edPage group, en FCFA, réparti sur pl
 
 ## Chaque jour
 
-**Dans Aujourd'hui** (bloc « À traiter »), quatre groupes : **Dépenses à payer** (validées, que vous n'avez pas validées vous-même), **Ordres de paiement à régler** (prêts, même règle) et **Virements à confirmer** (virements déclarés par des clients) et **Jalons en attente d'un statut de paiement** (voir [Statut de paiement des jalons](#statut-jalons)).
+**Sur Accueil** (bloc « À traiter »), quatre groupes : **Dépenses à payer** (validées, que vous n'avez pas validées vous-même), **Ordres de paiement à régler** (prêts, même règle) et **Virements à confirmer** (virements déclarés par des clients) et **Jalons en attente d'un statut de paiement** (voir [Statut de paiement des jalons](#statut-jalons)).
 
 **Ce que Naia fait seule.** Un ordre de paiement sort de sa pause et devient prêt, vérifié toutes les 5 minutes ; les commissions retenues sont libérées chaque matin vers 6 h ; les rappels avant échéance et les relances après échéance partent chaque jour à 8 h. **Ce qui n'arrive que par notification** : l'alerte d'un ordre de commission libéré mais toujours impayé en fin de jour d'échéance, l'alerte de solde de licence impayé 15 jours après la date, et le rappel et l'alerte d'un revendeur payant en deux tranches.
 
-**Chaque matin.** Ouvrez Aujourd'hui : confirmez les virements après vérification du relevé, payez les dépenses et les ordres prêts, puis regardez le **Compte d'attente**. **Chaque soir** : comptez la caisse et demandez la **clôture journalière**.
+**Chaque matin.** Ouvrez **Accueil** : confirmez les virements après vérification du relevé, payez les dépenses et les ordres prêts, puis regardez le **Compte d'attente**. **Chaque soir** : comptez la caisse et demandez la **clôture journalière**.
 
 **Chaque mois.** Tirez l'**état de caisse** du mois (PDF et Excel) et le journal ; contrôlez les **impayés et échéances** ; vérifiez les tranches NEXTBOXX et leurs rapprochements quotidiens ; remettez à la comptabilité l'export **Comptable SYSCOHADA** (CSV ou Excel).
 
@@ -26,7 +26,7 @@ La Caisse est le journal de trésorerie d'edPage group, en FCFA, réparti sur pl
 
 ## Encaisser
 
-Depuis la fiche d'une caisse, **Encaisser** un paiement : montant, mode, date, référence (transaction, reçu Kura…), et ce qu'il paie :
+Depuis la fiche d'une caisse (**Finances > Caisse > Caisse**), **Encaisser** un paiement : montant, mode, date, référence (transaction, reçu Kura…), et ce qu'il paie :
 
 - une facture de projet ouverte : elle passe « payée » une fois soldée. Un paiement ne dépasse jamais ce qui reste dû ;
 - une proposition envoyée ;
@@ -43,7 +43,7 @@ Chaque paiement identifié reçoit son **reçu** (`REC-AAAA-XXX`), envoyé en PD
 
 ## Dépenses
 
-Dans **Dépenses** :
+Dans **Finances > Dépenses et paiements > Dépenses** :
 
 1. Demandez une dépense (`DEP-AAAA-XXX`) : type (commission, expert, paie, remboursement, impôts et charges, frais), bénéficiaire, objet, montant et, si vous l'avez, le justificatif.
 2. L'administrateur la valide ou la refuse. Au-dessus du seuil de son type, la Direction valide ensuite.
@@ -53,7 +53,7 @@ Joignez le justificatif à la demande, au paiement ou après. Une dépense payé
 
 ## Ordres de paiement
 
-Les **Ordres de paiement** (`OP-AAAA-XXX`) naissent d'un événement validé : facture d'un prestataire externe, fiche de commissions, remboursement approuvé, bulletin de paie.
+Les **Ordres de paiement** (`OP-AAAA-XXX`, **Finances > Dépenses et paiements > Ordres de paiement**) naissent d'un événement validé : facture d'un prestataire externe, fiche de commissions, remboursement approuvé, bulletin de paie.
 
 - L'ordre reste en pause pendant le délai de contrôle (48 h par défaut), puis il est prêt.
 - Payez-le avec le mode de votre choix. Le mode préféré du bénéficiaire est présélectionné, et ses coordonnées s'affichent.
@@ -72,7 +72,7 @@ Après la date de bascule, chaque encaissement client crée **un ordre de paieme
 
 ## Statut de paiement des jalons {#statut-jalons}
 
-Quand un jalon facturable est validé sur un projet, vous êtes prévenu dans l'application et par e-mail. La page **Impayés et échéances** liste, sous **Jalons facturables signalés**, les jalons à suivre avec le montant signalé. Pour chacun, choisissez le **Statut de paiement** (**À jour** ou **En retard**), puis **Enregistrer le statut**.
+Quand un jalon facturable est validé sur un projet, vous êtes prévenu dans l'application et par e-mail. La page **Finances > Facturation > Impayés** liste, sous **Jalons facturables signalés**, les jalons à suivre avec le montant signalé. Pour chacun, choisissez le **Statut de paiement** (**À jour** ou **En retard**), puis **Enregistrer le statut**.
 
 - Un jalon reste dans la liste tant qu'il n'est pas **à jour** : vous pouvez signaler un retard, puis le retour à jour.
 - **En retard** prévient la Direction et l'administrateur, qui décident de bloquer ou non le projet. Rien n'est bloqué automatiquement.
@@ -99,13 +99,13 @@ Quand la Direction a accepté les deux tranches d'un revendeur (BCA ou droit d'e
 
 ## Remboursements
 
-Dans **Remboursements**, demandez le remboursement de tout ou partie d'un paiement confirmé, avec le montant, le motif et le bénéficiaire. La Direction approuve ou refuse ; l'approbation crée un ordre de paiement. Une fois l'ordre payé, l'avoir est émis et la commission calculée sur ce paiement est reprise.
+Dans **Finances > Caisse > Remboursements**, demandez le remboursement de tout ou partie d'un paiement confirmé, avec le montant, le motif et le bénéficiaire. La Direction approuve ou refuse ; l'approbation crée un ordre de paiement. Une fois l'ordre payé, l'avoir est émis et la commission calculée sur ce paiement est reprise.
 
 NEXTBOXX et SEDVER (WHMCS) remboursent dans Kura et dans WHMCS, et Naia l'enregistre.
 
 ## Suivi
 
-- **Impayés et échéances** : tout ce qui est dû, avec les rappels envoyés. Naia envoie lui-même les rappels avant échéance et les relances après échéance, chaque jour à 8 h.
-- **États de caisse** : pour une période et une caisse (ou toutes), les soldes d'ouverture et de clôture, les entrées et sorties par nature et par mode, les recettes par produit et par client, les dépenses par type, les commissions à payer et les impayés. L'état s'exporte en PDF et en Excel, le journal en PDF, Excel et CSV, et, dans **Rapports**, les exports **Comptable SYSCOHADA (CSV)** et **Comptable SYSCOHADA (Excel)** servent au comptable.
-- **NEXTBOXX (Kura)** : les tranches payées dans Kura, avec leur source : « Lue dans Kura » ou « Saisie manuelle ». Tant que la lecture de Kura n'est pas branchée (l'en-tête de la page le dit), saisissez chaque tranche à la main, avec la référence du reçu Kura ; une fois branchée, Naia lit Kura toutes les heures. Une tranche saisie à la main se corrige avec **Corriger** : « Remboursée dans Kura » (avec le montant remboursé) ou « Annulée dans Kura ». Une tranche lue dans Kura ne se corrige pas dans Naia : Kura la corrige lui-même.
-- **Commissions ventes** et **Factures**, **Avoirs** : en lecture.
+- **Finances > Facturation > Impayés** : tout ce qui est dû, avec les rappels envoyés. Naia envoie lui-même les rappels avant échéance et les relances après échéance, chaque jour à 8 h.
+- **Finances > États** (états de caisse) : pour une période et une caisse (ou toutes), les soldes d'ouverture et de clôture, les entrées et sorties par nature et par mode, les recettes par produit et par client, les dépenses par type, les commissions à payer et les impayés. L'état s'exporte en PDF et en Excel, le journal en PDF, Excel et CSV, et, dans **Rapports**, les exports **Comptable SYSCOHADA (CSV)** et **Comptable SYSCOHADA (Excel)** servent au comptable.
+- **Finances > Caisse > NEXTBOXX** (Kura) : les tranches payées dans Kura, avec leur source : « Lue dans Kura » ou « Saisie manuelle ». Tant que la lecture de Kura n'est pas branchée (l'en-tête de la page le dit), saisissez chaque tranche à la main, avec la référence du reçu Kura ; une fois branchée, Naia lit Kura toutes les heures. Une tranche saisie à la main se corrige avec **Corriger** : « Remboursée dans Kura » (avec le montant remboursé) ou « Annulée dans Kura ». Une tranche lue dans Kura ne se corrige pas dans Naia : Kura la corrige lui-même.
+- **Finances > Commissions** (commissions ventes), puis **Factures** et **Avoirs** dans **Finances > Facturation** : en lecture.

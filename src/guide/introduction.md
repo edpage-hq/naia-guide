@@ -43,7 +43,7 @@ Ce guide est organisé par rôle. Chaque compte ne voit que ce qui le concerne :
 
 ### Plusieurs rôles sur un même compte
 
-Un membre de l'équipe edPage group peut cumuler plusieurs rôles internes, par exemple Ingénierie et projets et collaborateur, ou administrateur et caissier. Ses droits sont alors l'addition de ceux de chaque rôle, et son menu regroupe toutes les rubriques correspondantes.
+Un membre de l'équipe edPage group peut cumuler plusieurs rôles internes, par exemple Ingénierie et projets et collaborateur, ou administrateur et caissier. Ses droits sont alors l'addition de ceux de chaque rôle, et ses menus regroupent tout ce qui correspond à ces rôles.
 
 Les rôles externes (client, prestataire externe, apporteur, commercial indépendant, partenaire d'influence, revendeur agréé) restent seuls sur leur compte.
 
@@ -97,20 +97,29 @@ Chaque page de rôle renvoie ici pour votre premier jour. Dans l'ordre :
 1. **Activez votre compte** (invitation) ou connectez-vous avec les identifiants reçus ;
 2. **Saisissez le code reçu par e-mail** si votre rôle l'exige (voir [Double authentification](#double-authentification)) ;
 3. **Acceptez les conditions générales** ;
-4. **Signez votre document** si on vous en adresse un (contrat, convention). Il se trouve dans **Mes documents**, dans le menu de votre compte : cliquez sur votre nom, en bas du menu de gauche, puis sur **Mes documents**. Chez le revendeur agréé, **Mes documents** est aussi dans le menu à gauche ;
+4. **Signez votre document** si on vous en adresse un (contrat, convention). Il se trouve dans **Mes documents**, dans le menu de votre compte : cliquez sur votre nom, en bas du menu de gauche, puis sur **Mes documents**. Le revendeur agréé les trouve aussi dans **Réseau commercial > Mes contrats et marques confiées** ;
 5. **Plus tard**, quand edPage group publie une nouvelle version d'un document que vous avez signé, Naia vous demande de le signer de nouveau à la connexion suivante, avant d'aller plus loin.
 
 Votre mode de paiement et vos coordonnées se renseignent dans votre profil (voir [Coordonnées de paiement](#coordonnees-de-paiement)).
 
-## Votre page « Aujourd'hui »
+## Votre page d'accueil
 
-Après connexion, vous arrivez sur **Aujourd'hui**. Cette page rassemble :
+Après connexion, vous arrivez sur votre page d'accueil. Vous y revenez par le menu **Accueil** (pour la Direction : **Accueil > Mon tableau**). Elle rassemble :
 
 - **À traiter** : ce qui attend une action de votre part, par exemple vos tâches en cours, des dépenses à approuver, des congés à décider ou des tickets sans agent. Chaque ligne ouvre l'écran où l'action se fait ;
 - **Ce mois-ci** : les quelques chiffres utiles à votre rôle ;
 - selon votre rôle, vos projets récents et vos échéances de facturation.
 
-Le menu à gauche est regroupé par domaine : Commercial, Facturation, Caisse, Équipe, Support, Direction et Administration. Vous ne voyez que les rubriques auxquelles vous avez accès.
+## Se repérer dans Naia
+
+- Les **menus** sont à gauche. Un clic sur un menu ouvre sa première page. Vous ne voyez que ce qui vous est ouvert.
+- Les **onglets**, en haut, sont les sous-menus du menu ouvert.
+- Une **deuxième rangée**, sous les onglets, montre les pages du sous-menu.
+- S'il n'y a qu'un sous-menu, il n'y a pas d'onglets. S'il n'y a qu'une page, il n'y a pas de deuxième rangée.
+- La **recherche**, en haut de l'écran, trouve une page : touches **Ctrl K** (**⌘K** sur Mac).
+- Les **compteurs** sur les menus, les onglets et les pages montrent ce qui vous attend.
+
+Dans ce guide, **Menu > Sous-menu > Page** indique le chemin. Le sous-menu ou la page est omis quand vous n'en avez qu'un seul.
 
 ## Conditions générales et vos documents
 
@@ -128,7 +137,7 @@ Si votre rôle l'exige (administrateur, Direction, responsable commercial, caiss
 - cochez **Se souvenir de cet appareil** pour ne plus recevoir de code sur ce navigateur pendant 30 jours. Ne le faites pas sur un ordinateur partagé ;
 - si vous préférez, activez une application d'authentification (Google Authenticator, Microsoft Authenticator…) depuis **Paramètres > Sécurité** : c'est elle qui vous donnera le code, et vous ne recevrez plus d'e-mail.
 
-Pour les autres comptes, la double authentification est facultative mais recommandée : un rappel s'affiche sur votre page « Aujourd'hui » tant qu'elle n'est pas activée.
+Pour les autres comptes, la double authentification est facultative mais recommandée : un rappel s'affiche sur votre page d'accueil tant qu'elle n'est pas activée.
 
 ### Paramètres de sécurité
 

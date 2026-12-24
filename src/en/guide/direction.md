@@ -18,7 +18,7 @@ The codes and abbreviations on this page (BCA, RV-02, N2, ERA…) are explained 
 
 Naia tells you what needs you in three ways: the **To decide** list, notifications, and what Naia does on its own every night and every morning.
 
-**On Today.** The "To do" block shows the "Direction decisions": the five oldest, with the total. **View all** opens **To decide** (see below). If you have appointed a delegate, they only see the scope you gave them. Further down you find your own tasks in progress.
+**On Home > My board.** The "To do" block shows the "Direction decisions": the five oldest, with the total. **View all** opens **To decide** (see below). If you have appointed a delegate, they only see the scope you gave them. Further down you find your own tasks in progress.
 
 **What only arrives as a notification** (in the app and by e-mail, never in To decide). Open your notifications every morning:
 
@@ -38,7 +38,7 @@ Naia tells you what needs you in three ways: the **To decide** list, notificatio
 - **every day from 7:00 to 8:00**: expired quotes, late activations, resellers' maintenance and volume, exclusivities, terminated resellers, SEDVER renewals, reminders of unpaid items, task due dates, licence verification, balances of licences paid in two installments;
 - **on the 1st of the month at 6:00**: the monthly lead report and the monthly commission statements.
 
-**Every morning.** Open Today, then **To decide** (oldest first), then your notifications. Look at the projects at risk. If you are away, set up a [delegation](#delegation).
+**Every morning.** Open **Home > My board**, then **To decide** (oldest first), then your notifications. Look at the projects at risk. If you are away, set up a [delegation](#delegation).
 
 **Every month.** Read **Indicators** and the **monthly report**, the commissions **Overview** (lines to pay, suspended, contested), the payroll batch to validate, **Brands** and, every quarter, the resellers' support indicators. Also review the SEDVER renewals of the next three months.
 
@@ -61,7 +61,7 @@ Whoever prepared or validated an operation can't validate it again at your level
 
 ## Role approval {#role-approval}
 
-A requested role opens nothing until you approve it. **Team > Users**, **To approve** tab, lists each request: the person, the role, the Unit, who asked and when. **Approve** opens the role at once; **Refuse** asks for a reason. The person and whoever asked are told.
+A requested role opens nothing until you approve it. **Settings and access > Users and roles > Users**, **To approve** tab, lists each request: the person, the role, the Unit, who asked and when. **Approve** opens the role at once; **Refuse** asks for a reason. The person and whoever asked are told.
 
 - Only the Direction changes the Unit of a person who holds the **Unit manager** role (never your own), from their user page or their staff file, if you also have the role that opens that form. The change is in the audit log.
 - The **Unit manager** role can only be approved when the account has a Unit (see [Unit manager and titles](./introduction#unit-manager)).
@@ -75,7 +75,7 @@ From the same list you can **suspend** (roles kept), **close** (roles withdrawn)
 
 ## Access rights {#access-rights}
 
-**Administration > Access rights** shows who may do what: one row per back-office screen, one column per profile. **V** view all, **v** view one's own, **C** create, **c** create for oneself, **M** change, **m** change one's own, **A** approve, **X** export. The administrator prepares the changes, you decide them.
+**Settings and access > Users and roles > Rights** shows who may do what: one row per back-office screen, one column per profile. **V** view all, **v** view one's own, **C** create, **c** create for oneself, **M** change, **m** change one's own, **A** approve, **X** export. The administrator prepares the changes, you decide them.
 
 - **Approving or refusing**: the **To approve** tab shows, for each cell, the rights before and after, and who asks. Nothing changes without your approval, which is written to the Audit log with the before and after.
 - You must be a **permanent** member of the Direction: a delegate cannot approve. You never approve your own request.
@@ -83,7 +83,7 @@ From the same list you can **suspend** (roles kept), **close** (roles withdrawn)
 
 ## Sessions
 
-The **Direction** decides the invitations to presentation sessions like the sales manager (Commercial menu, **Sessions**). Each session lists the schools assessed in the field, best score first, with the decision the grid proposes: you choose **Invited**, **Waiting** or **Not retained**, with a note, or **Apply the proposed decision** in one go. Every decision is in the audit log (who, when, before, after), and Naia warns when the invitations exceed the seats. **Export the invited schools** gives the Excel list of the invited schools. See [the sales manager's guide](./responsable-commercial.md#sessions).
+The **Direction** decides the invitations to presentation sessions like the sales manager (**Sales & marketing > Sales actions > Sessions**). Each session lists the schools assessed in the field, best score first, with the decision the grid proposes: you choose **Invited**, **Waiting** or **Not retained**, with a note, or **Apply the proposed decision** in one go. Every decision is in the audit log (who, when, before, after), and Naia warns when the invitations exceed the seats. **Export the invited schools** gives the Excel list of the invited schools. See [the sales manager's guide](./responsable-commercial.md#sessions).
 
 ## Indicators
 
@@ -96,30 +96,30 @@ The **Direction** decides the invitations to presentation sessions like the sale
 - tickets open, overdue and resolved, with satisfaction;
 - refused partner code discounts and appeals in progress.
 
-Your **Today** page also shows projects at risk: those for which the cashier reported an overdue payment awaiting a decision, and those already blocked.
+Your **Home > My board** page also shows projects at risk: those for which the cashier reported an overdue payment awaiting a decision, and those already blocked.
 
 ## Monthly lead report
 
-**Monthly report** (Sales section of the menu, next to **Leads**; also open to the administrator and the sales manager) shows the report of the month gone by, product by product and member by member, drawn up on its own on the 1st of the month. You read it and export it to Excel; you enter nothing. Without a sales manager, you are the one told when it is ready.
+**Monthly report** (**Sales & marketing > Sales results**; also open to the administrator and the sales manager) shows the report of the month gone by, product by product and member by member, drawn up on its own on the 1st of the month. You read it and export it to Excel; you enter nothing. Without a sales manager, you are the one told when it is ready.
 
 ## Decisions reserved for you
 
 - **Codes**: change the code locked on a client, or link a code to a client who has none within 7 days of their sign-up. Always with a reason.
 - **Partner code discount**: grant it as an exception or refuse it (fraud found), from the lead's page.
-- **Contractor objectives**: **Administration > Contractor objectives** sets the objectives copied to each new independent contractor contract (one per product, month and indicator), like the administrator; contracts already opened keep theirs. The trial length ("Contractor trial length") is decided by you and applied by the administrator.
+- **Contractor objectives**: **Settings and access > General settings** (contractor objectives) sets the objectives copied to each new independent contractor contract (one per product, month and indicator), like the administrator; contracts already opened keep theirs. The trial length ("Contractor trial length") is decided by you and applied by the administrator.
 - **Territory**: give the written approval that lets an independent sales agent send a proposal to a client outside their country of practice.
 - **Country of practice**: change a network member's country, from their commercial contract page. A country other than Togo needs the "outside Togo" document: Naia sends it to the member to sign and the country changes once it is signed, or you record a document signed outside Naia (title, signing date, signatory). You also accept applications from outside Togo, choosing the country. The member receives a new code in that country and keeps their clients; their former number is never given again.
-- **Legal validation of a country**: from **Countries**, record the validation (date, counsel's reference, mandatory attachment). Until it is recorded, the commission sheets of that country are blocked; they restart with a new 5-working-day delay as soon as it is recorded.
+- **Legal validation of a country**: from **Sales & marketing > Network management > Countries**, record the validation (date, counsel's reference, mandatory attachment). Until it is recorded, the commission sheets of that country are blocked; they restart with a new 5-working-day delay as soon as it is recorded.
 - **Tracking by country**: from **Countries**, the "Tracking by country" link shows members, leads, sales and commissions, for all countries or one, over a month or since the start. The totals are the sum of the rows.
 - **Per-payment commissions**: you decide the **switchover date**; the administrator enters it in Settings ("Per-payment commissions: switchover date", empty until the date is set). From that date each payment collected creates a commission line and its payment order (due within 3 working days, Mobile Money or bank transfer), and the beneficiary no longer has a monthly sheet to validate or contest for these lines: they receive a statement. Lines before the date stay on the **monthly sheets of the old regime** until settled; no new sheet covers later lines. _Held_ lines (country not validated, NEXTBOXX due date) are released automatically; a client's written dispute suspends unpaid lines until lifted. You can record and lift disputes like the Cashier.
-- **Payment contests** (only you decide; the cashier records them, the sales manager sees them in their Today but does not rule on them): a member can contest a commission payment from its receipt within 5 working days ("Window to contest a commission payment"). They show in **To decide** (disputes) and in the "Payment contests" section of **Commissions**: **Decide** (reason required) within 10 working days ("Window to decide a contest"), otherwise you are alerted. Decisions: payment stands, **complement** (new line and order) or **overpayment** (take-back deducted from the next order). The paid line is never changed.
+- **Payment contests** (only you decide; the cashier records them, the sales manager sees them on their home page but does not rule on them): a member can contest a commission payment from its receipt within 5 working days ("Window to contest a commission payment"). They show in **To decide** (disputes) and in the "Payment contests" section of **Commissions**: **Decide** (reason required) within 10 working days ("Window to decide a contest"), otherwise you are alerted. Decisions: payment stands, **complement** (new line and order) or **overpayment** (take-back deducted from the next order). The paid line is never changed.
 - **Monthly statements**: on the 1st of the month each beneficiary of the new regime (payment on collection) gets a statement: a document with no validation. The **Overview** counts lines to pay, suspended and contested, and the old-regime sheets still to be settled.
 - **Quiz waiver**: a code is activated only after a passed quiz (and, for a sales agent, the role-play validated). Only Management can waive this: from **Codes** (**Waive the quiz and activate** button) or from the application (reason field next to **Validate the training and activate**). The reason is mandatory and goes in the audit log.
 - **70/30 commission split**: on a lead's page, record the decision (two active codes, reference, date). It applies to later sales by proposal, not to NEXTBOXX.
 - **Contractual notices**: the sales manager prepares the draft; you send it from the member's page. It is counter-signed in your name and the member receives it with its PDF.
-- **Influence partner rules**: in **Price grid**, enter the **effective date** (empty: nothing changes), the ELEIS cloud rate (15% by default) and whether ELEIS is open to the network. The effective date must be after today; once reached, it can no longer be changed or emptied, while the other settings still can. Opening or closing ELEIS applies to proposals sent afterwards, not to past sales. Tell the influence partners. Commissions already created are not recalculated.
-- **Price grid**: promotional periods and the partner code discount rate, which you set yourself in **Price grid**.
-- **Expense validation thresholds**, by type, which you set yourself from **Expenses** (the administrator does not see them).
+- **Influence partner rules**: in **Sales & marketing > Leads, prospects and discounts > Prices**, enter the **effective date** (empty: nothing changes), the ELEIS cloud rate (15% by default) and whether ELEIS is open to the network. The effective date must be after today; once reached, it can no longer be changed or emptied, while the other settings still can. Opening or closing ELEIS applies to proposals sent afterwards, not to past sales. Tell the influence partners. Commissions already created are not recalculated.
+- **Prices**: promotional periods and the partner code discount rate, which you set yourself in **Prices**.
+- **Expense validation thresholds**, by type, which you set yourself from **Finance > Expenses and payments > Expenses** (the administrator does not see them).
 - **Refunds**: approve or refuse them.
 - **SEDVER direct clients**: create them, with a reason (SEDVER: website hosting; see the [glossary](./glossaire)).
 
@@ -132,7 +132,7 @@ The **Settings** screen is reserved to the administrator. For the settings below
 - **Daily licence verification** (Licences tab): "Daily verification enforced" stays on **No** until ERA has put the daily call into service; no alert goes out before. The alert and read-only delays are set in the same tab.
 - **Other network delays and rates**: contractor trial length, quiz threshold and delays, commission rates, contest windows, reseller delays, lead protection. All are listed, with their default value, in the [back-office settings](./administrateur#back-office-settings).
 
-**What you set yourself, without the administrator** (these settings do not appear in Settings): the expense validation thresholds (**Expenses**), the partner code discount rate (**Price grid**), the payment details printed on the SEDVER renewal invoice and the account in charge of the "Hébergement SEDVER" projects (**SEDVER messages**).
+**What you set yourself, without the administrator** (these settings do not appear in Settings): the expense validation thresholds (**Expenses**), the partner code discount rate (**Prices**), the payment details printed on the SEDVER renewal invoice and the account in charge of the "Hébergement SEDVER" projects (**SEDVER messages**).
 
 ## Blocking for non-payment
 
@@ -158,7 +158,7 @@ When the cashier reports an **overdue** payment on a billable milestone, you're 
 
 ## Delegation
 
-From **Delegation**, delegate your decisions to an internal account during your absence: choose the period, the scope (disputes, sales, expenses and payments, blocks, contracts, prices on quote, payroll, accounts and roles) and the reason.
+From **Settings and access > Users and roles > Delegations**, delegate your decisions to an internal account during your absence: choose the period, the scope (disputes, sales, expenses and payments, blocks, contracts, prices on quote, payroll, accounts and roles) and the reason.
 
 - During the period, your delegate holds the Management role for that scope only, and their "To decide" list only shows that scope.
 - The delegation starts and ends at the planned time. You can revoke it at any time.
@@ -166,11 +166,11 @@ From **Delegation**, delegate your decisions to an internal account during your 
 
 ## Approved resellers
 
-**Network > Resellers** (Sales menu) lists the approved resellers, outside Togo, by country, brand and status. You create a reseller (**New reseller**: company name, country, signatory; Togo is refused), then, on its file:
+**Sales & marketing > Reseller management** lists the approved resellers, outside Togo, by country, brand and status. You create a reseller (**New reseller**: company name, country, signatory; Togo is refused), then, on its file:
 
-**Register of installations and reading access settings.** **Network > Resellers > Installations** is the single register of ERA installations: seller (edPage, network, reseller), hosting, domain, last verification, status. The access settings of an institution's server (host, username, secret) are provided by the reseller, the contractor outside Togo or the administrator, who cannot read them back. You read them, like the support agents and deployment officers (Support & Operations team), with **Read the access settings**: one institution at a time, and every reading is written to the audit log (never their content). The same line appears under **Institution > Licence** on the customer's lead.
+**Register of installations and reading access settings.** **Clients and contracts > Installations** is the single register of ERA installations: seller (edPage, network, reseller), hosting, domain, last verification, status. The access settings of an institution's server (host, username, secret) are provided by the reseller, the contractor outside Togo or the administrator, who cannot read them back. You read them, like the support agents and deployment officers (Support & Operations team), with **Read the access settings**: one institution at a time, and every reading is written to the audit log (never their content). The same line appears under **Institution > Licence** on the customer's lead.
 
-**Daily licence verification.** Every ERA installation presents its signed key to Naia each day. With no check for 3 days, the "Key not verified" alert goes to the administrator and the reseller; at 7 days the installation is **Read only**, and returns to **Active** at the next check. A key copied to another server is refused and raises the "Duplicate key" alert. The delays (3 and 7 days) and the **Daily verification required** switch are set in Administration > Settings > Licences; it stays on "No" until ERA has put the daily call live, and no alert is sent meanwhile.
+**Daily licence verification.** Every ERA installation presents its signed key to Naia each day. With no check for 3 days, the "Key not verified" alert goes to the administrator and the reseller; at 7 days the installation is **Read only**, and returns to **Active** at the next check. A key copied to another server is refused and raises the "Duplicate key" alert. The delays (3 and 7 days) and the **Daily verification required** switch are set in **Settings and access > General settings > Settings**, Licences tab; it stays on "No" until ERA has put the daily call live, and no alert is sent meanwhile.
 
 1. **Authorize a brand** with its formula (standard or white label). A brand with no published reseller offer is refused, with the message "has no published reseller offer yet";
 2. **Send contract RV-02**: the reseller signs it in Naia (number `CRV-YYYY-NNN`, "draft" version until the legal counsel validates it);
@@ -181,7 +181,7 @@ A reseller's code is only visible on its file: it does not appear in the list of
 
 **First declarant.** A reseller cannot order for an institution that a member's protected lead follows (same register, same rules). A lead protects its institution while it is open and held, for **`commercial.lead_protection_days`** days at most (365 by default, set in **Settings > Commercial**) after its declaration.
 
-**Activation orders.** On the reseller's file, **Activation orders** lists its order forms (BCA); you can create them, send them for payment, cancel them (before payment) and, once the order is **paid** at the Caisse (full amount), **Activate and create the key**: Naia creates the licence key and enters the institution in the **Commercial > Installations** register (maintenance included for one year). Activation is expected within 5 working days (setting in **Settings > Resellers**): beyond it, you and the administrator are alerted. An alert also warns you when the same key is declared by a second server; the first fingerprint stays.
+**Activation orders.** On the reseller's file, **Activation orders** lists its order forms (BCA); you can create them, send them for payment, cancel them (before payment) and, once the order is **paid** at the Caisse (full amount), **Activate and create the key**: Naia creates the licence key and enters the institution in the **Clients and contracts > Installations** register (maintenance included for one year). Activation is expected within 5 working days (setting in **Settings > Resellers**): beyond it, you and the administrator are alerted. An alert also warns you when the same key is declared by a second server; the first fingerprint stays.
 
 **Order forms with lines, school type and partner code.** An order form carries **licence lines** (a complete pole, or unit licences) whose price is calculated from the price list and kept on the order; the amount is the sum of the lines. Naia applies the ordering rules: Structure & admissions before any unit licence, complete pole refused as soon as the institution has Structure & admissions, a licence already acquired refused. The **school licence type** (complete pole or unit) is fixed at the first school activation. On the file, **Add licences** orders licences for an existing installation (no new key, no new activation counted). Only a **new institution** counts for the minimum volume and the exclusivity objective.
 
@@ -189,7 +189,7 @@ A reseller's code is only visible on its file: it does not appear in the list of
 
 **Partner code.** The reseller may enter the `EDI-` code of an influence partner who introduced the institution. If the code exists and its attachment or lead is **earlier than the order**, a **15%** commission on the reseller price (without discount; setting **Settings > Commercial**, "Influence partner — reseller order") is created **when the order is paid**, for the partner alone. The partner must have a **contract in force** when the order is paid (same rules as its other commissions): without one, no commission is created and you are alerted. If the code is unknown, of another type or later, no commission is created and you are alerted at the order. The partner never sees the reseller or its formula.
 
-Reseller prices are kept in **Administration > Reseller price lists**, in two tabs: **Price list** (entry fee, switch to white label, the 25 % and 15 % discounts, the 20 % maintenance rate, hosting, on-site day) and **Licence catalogue** (normal price of each licence, catalogue price of the poles). The price of a complete pole is the sum of its licences and recalculates by itself. Reseller prices are **computed** and shown under the price list, never typed. A change creates a new dated line, the old one is closed on that date and stays visible; orders already paid keep their price. The amounts of the ERA **direct** catalogue (public offer) are entered separately, in the price grid.
+Reseller prices are kept in **Settings and access > Brands > Reseller prices**, in two tabs: **Price list** (entry fee, switch to white label, the 25 % and 15 % discounts, the 20 % maintenance rate, hosting, on-site day) and **Licence catalogue** (normal price of each licence, catalogue price of the poles). The price of a complete pole is the sum of its licences and recalculates by itself. Reseller prices are **computed** and shown under the price list, never typed. A change creates a new dated line, the old one is closed on that date and stays visible; orders already paid keep their price. The amounts of the ERA **direct** catalogue (public offer) are entered separately, in the price grid.
 
 **Maintenance, volume and exclusivity.** The reseller's file shows the **maintenance schedule** (due date, amount, paid or cut off), the **volume over 12 months** by pole and its **exclusivities**. Maintenance is billed to the reseller every year from the 2nd; unpaid 15 days after the due date, it is cut off and resumes when collected (delays in **Settings > Resellers**).
 
@@ -202,7 +202,7 @@ Reseller prices are kept in **Administration > Reseller price lists**, in two ta
 
 **Dedicated lines.** **Dedicated lines** (the reseller's file) keeps the quotes for setting up in the name of an institution and for SMS or WhatsApp packs: **New quote**, then **Quote accepted: attach** to attach the line to the installation (or **Cancel the quote**). Billing follows the quote, outside Naia. The **Switch to the reseller's brand** type is for an institution activated in standard: when the quote is accepted, it moves to white label (only if the acceptance test of the reseller's version is recorded).
 
-**N2 support.** **Commercial > Resellers' support** (administrator and Direction) lists the resellers' N2 tickets (`TKN-YYYY-NNN`), with the **indicators of the quarter**: tickets by priority, delays kept to take them in charge and to solve them. The delays (P1 2 h, P2 4 h, P3 1 day, P4 2 working days; solution P1 1 day, P2 2 days; a working day is 9 h, counted in working hours from 8:30 to 17:30 Lomé time, a range set in the Support tab) are set in **Settings > Resellers**. A P1 not taken in charge by its delay alerts you, once. A ticket for an institution whose maintenance is cut off is refused with its reason.
+**N2 support.** **Support and operations > Resellers** (administrator and Direction) lists the resellers' N2 tickets (`TKN-YYYY-NNN`), with the **indicators of the quarter**: tickets by priority, delays kept to take them in charge and to solve them. The delays (P1 2 h, P2 4 h, P3 1 day, P4 2 working days; solution P1 1 day, P2 2 days; a working day is 9 h, counted in working hours from 8:30 to 17:30 Lomé time, a range set in the Support tab) are set in **Settings > Resellers**. A P1 not taken in charge by its delay alerts you, once. A ticket for an institution whose maintenance is cut off is refused with its reason.
 
 ### Terminating a reseller
 
@@ -214,17 +214,17 @@ For a white-label installation, the switch to "ERA, par edPage" is planned at th
 
 ## Network publication
 
-**Management > Network publication** shows, brand by brand, what the websites publish: the approved resellers in the standard formula (with the "Exclusive ERA reseller" mention where it applies) and the independent sales representatives who gave their written agreement. It is exactly the list the websites read, with no code, no entry number, no white-label reseller and no representative without an agreement. "Export as CSV" gives a copy. Below, the representatives' agreements (date, text version, withdrawal) and whether they are published for the chosen brand.
+**Sales & marketing > Network management > Network publication** shows, brand by brand, what the websites publish: the approved resellers in the standard formula (with the "Exclusive ERA reseller" mention where it applies) and the independent sales representatives who gave their written agreement. It is exactly the list the websites read, with no code, no entry number, no white-label reseller and no representative without an agreement. "Export as CSV" gives a copy. Below, the representatives' agreements (date, text version, withdrawal) and whether they are published for the chosen brand.
 
 The requests sent from the websites arrive in the leads (source "Brand website request") and in the applications.
 
 ## SEDVER hostings
 
-The **administrator** keeps the list of SEDVER clients' hostings (**Platforms > SEDVER**): viewing, correcting and entering by hand. You read it like them. The detail (a hosting's card, correction, entry) is in [the administrator's guide](./administrateur#sedver-hostings). What follows, which is yours, is the renewal cycle.
+The **administrator** keeps the list of SEDVER clients' hostings (**Settings and access > Platforms > SEDVER**): viewing, correcting and entering by hand. You read it like them. The detail (a hosting's card, correction, entry) is in [the administrator's guide](./administrateur#sedver-hostings). What follows, which is yours, is the renewal cycle.
 
 ## SEDVER renewals
 
-**Platforms > SEDVER > Renewals** (only you validate; the administrator reads) lists the renewals by renewal date, with the message steps done and to come. SEDVER is edPage's website hosting activity. Three months before a hosting's renewal date, Naia alerts you (notification) and **prepares the renewal invoice** (a draft without a number, on the client's "Hébergement SEDVER" project); you get "invoice ready to validate".
+**Settings and access > Platforms > Renewals** (only you validate; the administrator reads) lists the renewals by renewal date, with the message steps done and to come. SEDVER is edPage's website hosting activity. Three months before a hosting's renewal date, Naia alerts you (notification) and **prepares the renewal invoice** (a draft without a number, on the client's "Hébergement SEDVER" project); you get "invoice ready to validate".
 
 - **Validate and send** (you alone, not the administrator): review the PDF, then validate. The invoice gets its number and goes to the client with its PDF. **No invoice goes out without your validation.**
 - Then, while it is unpaid: reminders at one month, two weeks (e-mail and WhatsApp), three days and on the renewal date, when the hosting moves to "Cut off" and the administrator is told to cut it off by hand in SEDVER. A payment stops the reminders and moves the renewal date a year on. WhatsApp is not connected yet: the attempt is noted "not sent" and the e-mail goes.
@@ -236,7 +236,7 @@ The **administrator** keeps the list of SEDVER clients' hostings (**Platforms > 
 
 ## Brands
 
-**Management > Brands** (you only) shows, for ERA, ELEIS and NEXTBOXX, the brand's network, sales, subscriptions and licences. The three cards at the top sum up each brand; click one to read its four tables. **Every total is the sum of the rows of its table** (the "Total" line at the bottom).
+**Settings and access > Brands > Brands** (you only) shows, for ERA, ELEIS and NEXTBOXX, the brand's network, sales, subscriptions and licences. The three cards at the top sum up each brand; click one to read its four tables. **Every total is the sum of the rows of its table** (the "Total" line at the bottom).
 
 - **Filters**: a month, a country, a sales channel (direct, contractor, referrer, influence partner, standard reseller, white-label reseller). "Reset" shows everything again.
 - **Brand network**: the independent contractors who carry the product and the resellers approved for the brand, as they stand today (the month filter does not touch them).
@@ -246,31 +246,31 @@ The **administrator** keeps the list of SEDVER clients' hostings (**Platforms > 
 
 ## Kura and Sève
 
-**Platforms > Kura and Sève** (administrator and Management, read only) shows what Kura sends Naia about NEXTBOXX. Kura is NEXTBOXX's platform, which collects the learners' installments. Sève, which runs the learning, sends nothing: only Kura is read.
+**Settings and access > Platforms > Kura and Sève** (administrator and Management, read only) shows what Kura sends Naia about NEXTBOXX. Kura is NEXTBOXX's platform, which collects the learners' installments. Sève, which runs the learning, sends nothing: only Kura is read.
 
 - **Installments received**: learner, rank, amount, payment date, state (paid, refunded, cancelled), **source** ("Read from Kura" or the cashier's "Manual entry") and the **date Naia received it**. Filter by source or state.
 - **Decisions received**: admission, refusal, **withdrawal**, cancellation, refund, most recent first, with the decision date when Kura gives it and the date of reception.
-- A withdrawal is recorded and shown here. Naia then **takes the commission back** on the installments already collected: a reversal line is deducted from the next commission sheet, without changing the sheets already issued. The withdrawal period (15 days after admission by default, "NEXTBOXX withdrawal period" setting, Commissions tab) is set by the administrator in **Administration > Settings**; the first installment's commission stays "pending" until it ends.
+- A withdrawal is recorded and shown here. Naia then **takes the commission back** on the installments already collected: a reversal line is deducted from the next commission sheet, without changing the sheets already issued. The withdrawal period (15 days after admission by default, "NEXTBOXX withdrawal period" setting, Commissions tab) is set by the administrator in **Settings and access > General settings > Settings**; the first installment's commission stays "pending" until it ends.
 
 ## CREOPSE option and physical infrastructure
 
-- **CREOPSE content licence**: an option of a website **project quote** ("Showcase website / digital presence" or "Digital presence + mobile app"), not of ERA or ELEIS proposals. On the quote (Billing > Quotes), choose the **planned project type**: for one of those two, an "Option: CREOPSE content licence" field appears; its amount stays outside the total and the PDF marks it "optional". Once the customer has answered, set the quote to "Accepted" and **note whether they took the option**: yes, the line is added to the quote (total, PDF, project); no, it disappears. The choice is logged. No commission. The apps' starters are an internal tool: they appear on no quote.
+- **CREOPSE content licence**: an option of a website **project quote** ("Showcase website / digital presence" or "Digital presence + mobile app"), not of ERA or ELEIS proposals. On the quote (**Finance > Billing > Quotes**, on the administrator's side), choose the **planned project type**: for one of those two, an "Option: CREOPSE content licence" field appears; its amount stays outside the total and the PDF marks it "optional". Once the customer has answered, set the quote to "Accepted" and **note whether they took the option**: yes, the line is added to the quote (total, PDF, project); no, it disappears. The choice is logged. No commission. The apps' starters are an internal tool: they appear on no quote.
 - **Physical infrastructure** installed at the customer's (server, network…): an offer of the ERA and ELEIS grid, **billed on a line of its own** on the proposal. It is in neither the commission base, nor the benefits of a contractor outside Togo, nor the turnkey hosting.
 
 ## Import clients
 
-**Management > Import clients** brings in what predates Naia, in five steps: clients, projects, invoices, SEDVER renewals and documents, each from a CSV file. The administrator and you can run it; the import is recorded under the name of whoever launches it, and for documents it is the Direction's validation. The full instructions (simulation, report, rules of each step) are in [the administrator's guide](./administrateur#import-clients).
+**Clients and contracts > Clients** ("Import clients" screen) brings in what predates Naia, in five steps: clients, projects, invoices, SEDVER renewals and documents, each from a CSV file. The administrator and you can run it; the import is recorded under the name of whoever launches it, and for documents it is the Direction's validation. The full instructions (simulation, report, rules of each step) are in [the administrator's guide](./administrateur#import-clients).
 
 ## Deposit, classify and share a document
 
-**Documents** menu: **Deposit**, then **To classify**. Naia proposes, a person validates, then Naia files. The step-by-step (deposit, proposal, correction, validation, confidentiality levels, warnings, documents before 2026, **Off-Naia**) is in [the administrator's guide](./administrateur#deposit-and-classify-a-document).
+**Documents > Archives**: **Deposit**, then **Received documents**. Naia proposes, a person validates, then Naia files. The step-by-step (deposit, proposal, correction, validation, confidentiality levels, warnings, documents before 2026, off-Naia documents) is in [the administrator's guide](./administrateur#deposit-and-classify-a-document).
 
 What is yours: with the administrator, you alone click **Share with the client** on a filed document of **client** or **public** level. The client receives an e-mail with a link to Naia, never the file as an attachment. An **internal** document is never shared.
 
 ## Document series
 
-The **Series** register (Administration > Series, read-only) lists the group's document series and number prefixes, with their confidentiality level (public, client, internal or restricted) and the next number of the year.
+The **Series** register (**Documents > Codification register > Series**, read-only) lists the group's document series and number prefixes, with their confidentiality level (public, client, internal or restricted) and the next number of the year.
 
 ## Audit log
 
-The **Audit log** traces every sensitive action: role changes, decisions, Cash corrections, HR file openings, exports.
+**Settings and access > Activity log** (the audit log) traces every sensitive action: role changes, decisions, Cash corrections, HR file openings, exports.

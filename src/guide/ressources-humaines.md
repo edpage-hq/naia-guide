@@ -12,7 +12,7 @@ Première connexion (code reçu par e-mail, conditions générales, document à 
 
 ## Chaque jour
 
-Ouvrez **Aujourd'hui**. Le gestionnaire RH y voit, dans **À traiter** :
+Ouvrez **Accueil**. Le gestionnaire RH y voit, dans **À traiter** :
 
 - **Congés à décider** : les demandes en attente (hors les vôtres) ;
 - **Paies en brouillon** : les lots de paie que vous n'avez pas encore envoyés à la Direction ;
@@ -30,7 +30,7 @@ La double authentification est obligatoire pour vous (voir [Sécurité du compte
 
 ### Dossiers du personnel
 
-Dans **Ressources humaines**, onglet **Personnel** :
+Dans **Personnel > Personnel**, onglet **Personnel** :
 
 - ouvrez un dossier pour un compte interne (jamais pour un client, un prestataire externe ou un acteur commercial) : poste, Unité, contrat, responsable hiérarchique, salaire, coordonnées de paiement ;
 - joignez les pièces : contrat, identité, diplôme, médical… Elles sont stockées chiffrées et lisibles par vous, la Direction et le salarié concerné ;
@@ -58,7 +58,7 @@ Pour une arrivée ou un départ, envoyez une **demande de création ou de retrai
 
 ### Paie
 
-Dans **Paie**, chaque mois :
+Dans **Personnel > Paie**, chaque mois :
 
 1. **Ouvrez le mois** : chaque salarié en poste qui a un salaire de base reçoit un bulletin.
 2. **Saisissez les variables** : primes, heures supplémentaires, retenues. Naia calcule le brut, la CNSS, l'IRPP et le net, avec les taux en vigueur.
@@ -72,10 +72,10 @@ Naia produit aussi les états à déclarer en Excel (CNSS et IRPP du mois, état
 
 ## Partie B — Employé {#partie-b-salarie}
 
-**Mon dossier RH** vous donne accès, et à vous seul :
+La page **Mon dossier RH** (menu **Personnel**) vous donne accès, et à vous seul :
 
 - à votre dossier et à vos pièces ;
 - à vos **congés** : votre solde, vos demandes, et un formulaire pour en faire une nouvelle. Vous pouvez annuler une demande tant qu'elle est en attente ;
 - à vos **bulletins de paie** et à leurs paiements.
 
-Si vous êtes responsable hiérarchique, les congés de votre équipe à décider apparaissent sur votre page **Aujourd'hui**.
+Si vous êtes responsable hiérarchique, les congés de votre équipe à décider apparaissent sur votre page **Accueil**.

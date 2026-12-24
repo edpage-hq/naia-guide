@@ -43,7 +43,7 @@ This guide is organized by role. Each account only sees what concerns it: each p
 
 ### Several roles on one account
 
-A member of the edPage group team can hold several internal roles, for instance Engineering and projects and collaborator, or administrator and cashier. Their rights are then the sum of each role's rights, and their menu gathers all the matching sections.
+A member of the edPage group team can hold several internal roles, for instance Engineering and projects and collaborator, or administrator and cashier. Their rights are then the sum of each role's rights, and their menus gather everything that matches those roles.
 
 ### Unit manager and titles {#unit-manager}
 
@@ -97,20 +97,29 @@ Each role page points here for your first day. In order:
 1. **Activate your account** (invitation) or sign in with the credentials you received;
 2. **Enter the code received by e-mail** if your role requires it (see [Two-factor authentication](#two-factor-authentication));
 3. **Accept the general terms**;
-4. **Sign your document** if one is sent to you (contract, agreement). It is in **My documents**, in your account menu: click your name at the bottom of the left menu, then **My documents**. For an approved reseller, **My documents** is also in the left menu;
+4. **Sign your document** if one is sent to you (contract, agreement). It is in **My documents**, in your account menu: click your name at the bottom of the left menu, then **My documents**. An approved reseller also finds them under **Sales network > My contracts and entrusted brands**;
 5. **Later**, when edPage group publishes a new version of a document you signed, Naia asks you to sign it again at your next sign-in, before going further.
 
 Your payment method and details go in your profile (see [Payment details](#payment-details)).
 
-## Your "Today" page
+## Your home page
 
-After signing in, you land on **Today**. This page gathers:
+After signing in, you land on your home page. You come back to it through the **Home** menu (for the Direction: **Home > My board**). It gathers:
 
 - **To do**: what is waiting for an action from you, for instance your tasks in progress, expenses to approve, leaves to decide or tickets with no agent. Each line opens the screen where the action happens;
 - **This month**: the few figures useful to your role;
 - depending on your role, your recent projects and your billing due dates.
 
-The menu on the left is grouped by area: Sales, Billing, Cash, Team, Support, Management and Administration. You only see the sections you have access to.
+## Finding your way in Naia
+
+- The **menus** are on the left. A click on a menu opens its first page. You only see what is open to you.
+- The **tabs**, at the top, are the sub-menus of the open menu.
+- A **second row**, under the tabs, shows the pages of the sub-menu.
+- With only one sub-menu, there are no tabs. With only one page, there is no second row.
+- The **search**, at the top of the screen, finds a page: keys **Ctrl K** (**⌘K** on Mac).
+- The **counters** on menus, tabs and pages show what is waiting for you.
+
+In this guide, **Menu > Sub-menu > Page** gives the path. The sub-menu or the page is left out when you have only one.
 
 ## General terms and your documents
 
@@ -128,7 +137,7 @@ If your role requires it (administrator, Management, sales manager, cashier, HR 
 - tick **Remember this device for 30 days** to stop receiving a code on this browser for 30 days. Don't do it on a shared computer;
 - if you prefer, turn on an authenticator app (Google Authenticator, Microsoft Authenticator…) from **Settings > Security**: it gives you the code, and you no longer receive an e-mail.
 
-For other accounts, two-factor authentication is optional but recommended: a reminder shows on your "Today" page until it's on.
+For other accounts, two-factor authentication is optional but recommended: a reminder shows on your home page until it's on.
 
 ### Security settings
 

@@ -18,7 +18,7 @@ Les codes et sigles de cette page (BCA, RV-02, N2, ERA…) sont expliqués dans 
 
 Naia vous prévient de trois façons : la liste **À décider**, les notifications, et ce que Naia fait seul chaque nuit et chaque matin.
 
-**Dans Aujourd'hui.** Le bloc « À traiter » vous montre les « Décisions de la Direction » : les cinq plus anciennes, avec le total. **Tout voir** ouvre **À décider** (voir ci-dessous). Si vous avez désigné un suppléant, il ne voit que le périmètre que vous lui avez confié. Plus bas, vous retrouvez vos propres tâches en cours.
+**Sur Accueil > Mon tableau.** Le bloc « À traiter » vous montre les « Décisions de la Direction » : les cinq plus anciennes, avec le total. **Tout voir** ouvre **À décider** (voir ci-dessous). Si vous avez désigné un suppléant, il ne voit que le périmètre que vous lui avez confié. Plus bas, vous retrouvez vos propres tâches en cours.
 
 **Ce qui n'arrive que par notification** (dans l'application et par e-mail, jamais dans À décider). Ouvrez vos notifications chaque matin :
 
@@ -38,13 +38,13 @@ Naia vous prévient de trois façons : la liste **À décider**, les notificatio
 - **chaque jour de 7 h à 8 h** : devis expirés, activations en retard, maintenance et volume des revendeurs, exclusivités, revendeurs résiliés, renouvellements SEDVER, relances d'impayés, échéances des tâches, vérification des licences, soldes de licences en deux tranches ;
 - **le 1er du mois à 6 h** : bilan mensuel des pistes et relevés mensuels de commissions.
 
-**Chaque matin.** Ouvrez Aujourd'hui, puis **À décider** (le plus ancien d'abord), puis vos notifications. Regardez les projets à risque. Si vous êtes absent, activez une [suppléance](#suppleance). <!-- markdownlint-disable-line MD051 -->
+**Chaque matin.** Ouvrez **Accueil > Mon tableau**, puis **À décider** (le plus ancien d'abord), puis vos notifications. Regardez les projets à risque. Si vous êtes absent, activez une [suppléance](#suppleance). <!-- markdownlint-disable-line MD051 -->
 
 **Chaque mois.** Lisez **Indicateurs** et le **bilan mensuel**, la **Vue d'ensemble** des commissions (lignes à payer, suspendues, contestées), le lot de paie à valider, **Marques** et, tous les trimestres, les indicateurs du support des revendeurs. Passez aussi en revue les renouvellements SEDVER des trois mois à venir.
 
 ## À décider
 
-**À décider** rassemble ce qui attend votre décision. Chaque ligne ouvre l'écran où elle se prend :
+**Accueil > Tableau de bord Direction > À décider** rassemble ce qui attend votre décision. Chaque ligne ouvre l'écran où elle se prend :
 
 - **Rôles à valider** : les rôles demandés pour des comptes (voir [Validation des rôles](#validation-des-roles)) ;
 - **Litiges** : fiches de commissions contestées ;
@@ -61,7 +61,7 @@ Celui qui a préparé ou validé une opération ne peut pas la valider à nouvea
 
 ## Validation des rôles {#validation-des-roles}
 
-Un rôle demandé n'ouvre aucun accès tant que vous ne l'avez pas validé. **Équipe > Utilisateurs**, onglet **À valider**, liste chaque demande : la personne, le rôle, l'Unité, le demandeur et la date. **Valider** ouvre le rôle aussitôt ; **Refuser** demande un motif. La personne et le demandeur sont prévenus.
+Un rôle demandé n'ouvre aucun accès tant que vous ne l'avez pas validé. **Paramétrage et accès > Utilisateurs et rôles > Utilisateurs**, onglet **À valider**, liste chaque demande : la personne, le rôle, l'Unité, le demandeur et la date. **Valider** ouvre le rôle aussitôt ; **Refuser** demande un motif. La personne et le demandeur sont prévenus.
 
 - Seule la Direction peut changer l'Unité d'une personne qui détient le rôle **Responsable d'Unité** (jamais la vôtre), depuis sa fiche Utilisateurs ou son dossier RH, si vous avez aussi le rôle qui ouvre ce formulaire. Le changement est au Journal.
 - Le rôle **Responsable d'Unité** ne se valide que si le compte a une Unité (voir [Responsable d'Unité et titres](./introduction#responsable-unite)).
@@ -75,7 +75,7 @@ Depuis la même liste, vous pouvez **suspendre** (les rôles sont gardés), **cl
 
 ## Droits d'accès {#droits-acces}
 
-**Administration > Droits d'accès** montre qui peut faire quoi : une ligne par écran du back-office, une colonne par profil. **V** voir tout, **v** voir les siens, **C** créer, **c** créer pour soi, **M** modifier, **m** modifier le sien, **A** valider, **X** exporter. L'administrateur prépare les changements, vous les décidez.
+**Paramétrage et accès > Utilisateurs et rôles > Droits** montre qui peut faire quoi : une ligne par écran du back-office, une colonne par profil. **V** voir tout, **v** voir les siens, **C** créer, **c** créer pour soi, **M** modifier, **m** modifier le sien, **A** valider, **X** exporter. L'administrateur prépare les changements, vous les décidez.
 
 - **Valider ou refuser** : l'onglet **À valider** montre, pour chaque case, les droits d'avant et d'après, et qui les demande. Rien ne change sans votre validation, qui est inscrite au Journal avec l'avant et l'après.
 - Il faut être membre **permanent** de la Direction : un suppléant ne valide pas. Vous ne validez jamais votre propre demande.
@@ -83,11 +83,11 @@ Depuis la même liste, vous pouvez **suspendre** (les rôles sont gardés), **cl
 
 ## Séances
 
-La **Direction** décide des invitations aux séances de présentation comme le responsable commercial (menu Commercial, **Séances**). Chaque séance liste les écoles évaluées sur le terrain, la meilleure note d'abord, avec la décision proposée par la grille : vous choisissez **Invitée**, **Attente** ou **Non retenue**, avec une note, ou **Appliquer la décision proposée** en une fois. Chaque décision est au journal d'audit (qui, quand, avant, après), et Naia prévient si les invitées dépassent les places. **Exporter les invitées** donne la liste Excel des écoles invitées. Voir [le guide du responsable commercial](./responsable-commercial.md#seances).
+La **Direction** décide des invitations aux séances de présentation comme le responsable commercial (**Ventes et marketing > Actions de vente > Séances**). Chaque séance liste les écoles évaluées sur le terrain, la meilleure note d'abord, avec la décision proposée par la grille : vous choisissez **Invitée**, **Attente** ou **Non retenue**, avec une note, ou **Appliquer la décision proposée** en une fois. Chaque décision est au journal d'audit (qui, quand, avant, après), et Naia prévient si les invitées dépassent les places. **Exporter les invitées** donne la liste Excel des écoles invitées. Voir [le guide du responsable commercial](./responsable-commercial.md#seances).
 
 ## Indicateurs
 
-**Indicateurs** présente, mois par mois :
+**Accueil > Tableau de bord Direction > Indicateurs** présente, mois par mois :
 
 - les encaissements par produit, les sorties et la trésorerie par caisse ;
 - les impayés ;
@@ -96,30 +96,30 @@ La **Direction** décide des invitations aux séances de présentation comme le 
 - les tickets ouverts, en dépassement et résolus, avec la satisfaction ;
 - les remises de code partenaire refusées et les recours en cours.
 
-Votre page **Aujourd'hui** montre aussi les projets à risque : ceux dont le caissier a signalé un retard de paiement en attente de décision, et ceux déjà bloqués.
+Votre page **Accueil > Mon tableau** montre aussi les projets à risque : ceux dont le caissier a signalé un retard de paiement en attente de décision, et ceux déjà bloqués.
 
 ## Bilan mensuel des pistes
 
-**Bilan mensuel** (section Commercial du menu, à côté de **Pistes** ; aussi ouvert à l'administrateur et au responsable commercial) montre le bilan du mois écoulé, produit par produit et membre par membre, établi tout seul le 1er du mois. Vous le lisez et l'exportez en Excel ; vous n'y saisissez rien. À défaut de responsable commercial, c'est vous qui êtes prévenu.
+**Bilan mensuel** (**Ventes et marketing > Résultats** ; aussi ouvert à l'administrateur et au responsable commercial) montre le bilan du mois écoulé, produit par produit et membre par membre, établi tout seul le 1er du mois. Vous le lisez et l'exportez en Excel ; vous n'y saisissez rien. À défaut de responsable commercial, c'est vous qui êtes prévenu.
 
 ## Décisions qui vous sont réservées
 
 - **Codes** : changer le code verrouillé sur un client, ou rattacher un code à un client qui n'en a pas dans les 7 jours de son inscription. Toujours avec un motif.
 - **Remise de code partenaire** : l'accorder à titre exceptionnel ou la refuser (fraude découverte), depuis la fiche de la piste.
-- **Objectifs des contractants** : **Administration > Objectifs des contractants** règle les objectifs recopiés dans chaque nouveau contrat de commercial indépendant (un par produit, mois et indicateur), comme l'administrateur ; les contrats déjà ouverts les gardent. La durée de l'essai (« Durée de l'essai d'un contractant ») se décide par vous et s'applique par l'administrateur.
+- **Objectifs des contractants** : **Paramétrage et accès > Paramètres généraux** (objectifs des contractants) règle les objectifs recopiés dans chaque nouveau contrat de commercial indépendant (un par produit, mois et indicateur), comme l'administrateur ; les contrats déjà ouverts les gardent. La durée de l'essai (« Durée de l'essai d'un contractant ») se décide par vous et s'applique par l'administrateur.
 - **Territoire** : donner l'accord écrit qui permet à un commercial indépendant d'envoyer une proposition à un client hors de son pays d'exercice.
 - **Pays d'exercice** : changer le pays d'un membre du réseau, depuis la fiche de son contrat commercial. Un pays autre que le Togo demande le document « hors Togo » : Naia l'envoie au membre pour signature et le pays change une fois signé, ou vous enregistrez un document signé hors de Naia (intitulé, date de signature, signataire). Vous acceptez aussi les candidatures hors Togo, en choisissant le pays. Le membre reçoit un nouveau code dans ce pays et garde ses clients ; son ancien numéro n'est jamais réattribué.
-- **Validation juridique d'un pays** : depuis **Pays**, enregistrez la validation (date, référence du conseil, pièce jointe obligatoire). Tant qu'elle manque, les fiches de commissions de ce pays sont bloquées ; elles repartent avec un nouveau délai de 5 jours ouvrés dès l'enregistrement.
+- **Validation juridique d'un pays** : depuis **Ventes et marketing > Gestion du réseau > Pays**, enregistrez la validation (date, référence du conseil, pièce jointe obligatoire). Tant qu'elle manque, les fiches de commissions de ce pays sont bloquées ; elles repartent avec un nouveau délai de 5 jours ouvrés dès l'enregistrement.
 - **Suivi par pays** : depuis **Pays**, le lien « Suivi par pays » affiche, pour tous les pays ou un seul et pour un mois ou depuis le début, les membres, pistes, ventes et commissions. Les totaux sont la somme des lignes.
 - **Paiement des commissions à l'encaissement** : vous décidez la **date de bascule** ; l'administrateur la saisit dans Paramètres (réglage « Paiement des commissions à l'encaissement : date de bascule », vide tant qu'elle n'est pas fixée). À partir de cette date, chaque encaissement crée une ligne de commission et son ordre de paiement (échéance 3 jours ouvrés, Mobile Money ou virement), et le bénéficiaire n'a **plus de fiche mensuelle à valider ni à contester** pour ces lignes : il reçoit un relevé. Les lignes d'avant la date restent sur les **fiches mensuelles de l'ancien régime** (valider ou contester sous 5 jours) jusqu'à leur règlement ; aucune nouvelle fiche ne couvre les lignes d'après. Les lignes _retenues_ (pays non validé, échéance NEXTBOXX) sont libérées automatiquement ; une contestation écrite d'un client suspend les lignes non payées jusqu'à sa levée. Vous pouvez enregistrer et lever les contestations comme la Caisse.
-- **Contestations de paiement** (vous seul décidez ; le caissier les enregistre, le responsable commercial les voit dans son « Aujourd'hui » mais ne les tranche pas) : un membre peut contester un paiement de commission depuis son reçu, sous 5 jours ouvrés (« Délai de contestation d'un paiement par le membre »). Elles apparaissent dans **À décider** (litiges) et dans la section « Contestations de paiement » de **Commissions** : **Trancher** (motif obligatoire) sous 10 jours ouvrés (« Délai de décision sur une contestation »), sinon une alerte vous est adressée. Décisions : maintenir le paiement, **complément** (nouvelle ligne et nouvel ordre) ou **trop-perçu** (reprise déduite du prochain ordre). La ligne payée n'est jamais modifiée.
+- **Contestations de paiement** (vous seul décidez ; le caissier les enregistre, le responsable commercial les voit sur sa page **Accueil** mais ne les tranche pas) : un membre peut contester un paiement de commission depuis son reçu, sous 5 jours ouvrés (« Délai de contestation d'un paiement par le membre »). Elles apparaissent dans **À décider** (litiges) et dans la section « Contestations de paiement » de **Commissions** : **Trancher** (motif obligatoire) sous 10 jours ouvrés (« Délai de décision sur une contestation »), sinon une alerte vous est adressée. Décisions : maintenir le paiement, **complément** (nouvelle ligne et nouvel ordre) ou **trop-perçu** (reprise déduite du prochain ordre). La ligne payée n'est jamais modifiée.
 - **Relevés mensuels** : le 1er du mois, chaque bénéficiaire du nouveau régime (paiement à l'encaissement) reçoit un relevé : un document sans validation. La **Vue d'ensemble** compte les lignes à payer, suspendues et contestées, et les fiches de l'ancien régime qui restent à régler.
 - **Dérogation au quiz** : un code ne s'active qu'après un quiz réussi (et, pour un commercial, la mise en situation validée). Seule la Direction peut y déroger : depuis **Codes** (bouton **Lever le quiz et activer**) ou depuis la candidature (champ de motif à côté de **Valider la formation et activer**). Le motif est obligatoire et inscrit au journal d'audit.
 - **Partage de commission 70/30** : sur la fiche d'une piste, enregistrez la décision (deux codes actifs, référence, date). Elle vaut pour les ventes par proposition suivantes, pas pour NEXTBOXX.
 - **Notifications contractuelles** : le responsable commercial en prépare le brouillon ; vous l'envoyez depuis la fiche du membre. Elle est contre-signée en votre nom et le membre la reçoit avec son PDF.
-- **Règles du partenaire d'influence** : dans **Grille de prix**, saisissez la **date d'effet** (vide : rien ne change), le taux du cloud ELEIS (15 % par défaut) et si ELEIS est ouvert au réseau. La date d'effet doit être postérieure à aujourd'hui ; une fois atteinte, elle ne peut plus être modifiée ni vidée, les autres réglages restent modifiables. L'ouverture ou la fermeture d'ELEIS vaut pour les propositions envoyées ensuite, pas pour les ventes passées. Prévenez les partenaires d'influence. Les commissions déjà créées ne sont pas recalculées.
-- **Grille de prix** : les périodes promotionnelles et le taux de la remise du code partenaire, que vous réglez vous-même dans **Grille de prix**.
-- **Seuils de validation des dépenses**, par type, que vous réglez vous-même depuis **Dépenses** (l'administrateur ne les voit pas).
+- **Règles du partenaire d'influence** : dans **Ventes et marketing > Pistes, prospects et remises > Tarifs**, saisissez la **date d'effet** (vide : rien ne change), le taux du cloud ELEIS (15 % par défaut) et si ELEIS est ouvert au réseau. La date d'effet doit être postérieure à aujourd'hui ; une fois atteinte, elle ne peut plus être modifiée ni vidée, les autres réglages restent modifiables. L'ouverture ou la fermeture d'ELEIS vaut pour les propositions envoyées ensuite, pas pour les ventes passées. Prévenez les partenaires d'influence. Les commissions déjà créées ne sont pas recalculées.
+- **Tarifs** : les périodes promotionnelles et le taux de la remise du code partenaire, que vous réglez vous-même dans **Tarifs**.
+- **Seuils de validation des dépenses**, par type, que vous réglez vous-même depuis **Finances > Dépenses et paiements > Dépenses** (l'administrateur ne les voit pas).
 - **Remboursements** : les approuver ou les refuser.
 - **Clients directs SEDVER** : les créer, avec un motif (SEDVER : hébergement de sites ; voir le [glossaire](./glossaire)).
 
@@ -132,7 +132,7 @@ L'écran **Paramètres** est réservé à l'administrateur. Pour les réglages c
 - **Vérification quotidienne de la licence** (onglet Licences) : « Vérification quotidienne exigée » reste sur **Non** tant qu'ERA n'a pas mis l'appel quotidien en service ; aucune alerte ne part avant. Les délais d'alerte et de passage en lecture seule se règlent dans le même onglet.
 - **Autres délais et taux du réseau** : durée de l'essai d'un contractant, seuil et délais du quiz, taux de commission, délais de contestation, délais des revendeurs, protection d'une piste. Tous sont listés, avec leur valeur par défaut, dans les [réglages du back-office](./administrateur#reglages-du-back-office).
 
-**Ce que vous réglez vous-même, sans passer par l'administrateur** (ces réglages n'apparaissent pas dans Paramètres) : les seuils de validation des dépenses (**Dépenses**), le taux de la remise du code partenaire (**Grille de prix**), les coordonnées de paiement imprimées sur la facture de renouvellement SEDVER et le compte responsable des projets « Hébergement SEDVER » (**Messages SEDVER**).
+**Ce que vous réglez vous-même, sans passer par l'administrateur** (ces réglages n'apparaissent pas dans Paramètres) : les seuils de validation des dépenses (**Dépenses**), le taux de la remise du code partenaire (**Tarifs**), les coordonnées de paiement imprimées sur la facture de renouvellement SEDVER et le compte responsable des projets « Hébergement SEDVER » (**Messages SEDVER**).
 
 ## Blocage pour impayé
 
@@ -158,7 +158,7 @@ Quand le caissier signale un paiement **en retard** sur un jalon facturable, vou
 
 ## Suppléance
 
-Depuis **Suppléance**, déléguez vos décisions à un compte interne pendant votre absence : choisissez la période, le périmètre (litiges, commercial, dépenses et paiements, blocages, contrats, prix sur devis, paie, comptes et rôles) et le motif.
+Depuis **Paramétrage et accès > Utilisateurs et rôles > Délégations** (suppléance), déléguez vos décisions à un compte interne pendant votre absence : choisissez la période, le périmètre (litiges, commercial, dépenses et paiements, blocages, contrats, prix sur devis, paie, comptes et rôles) et le motif.
 
 - Pendant la période, votre suppléant a le rôle Direction pour ce périmètre seulement, et sa liste « À décider » ne montre que ce périmètre.
 - La délégation démarre et se termine à l'heure prévue. Vous pouvez la révoquer à tout moment.
@@ -166,9 +166,9 @@ Depuis **Suppléance**, déléguez vos décisions à un compte interne pendant v
 
 ## Revendeurs agréés
 
-**Revendeurs** (section Commercial du menu) liste les revendeurs agréés, hors du Togo, par pays, marque et statut. Vous créez un revendeur (**Nouveau revendeur** : raison sociale, pays, signataire ; le Togo est refusé), puis, sur sa fiche :
+**Ventes et marketing > Gestion des revendeurs** liste les revendeurs agréés, hors du Togo, par pays, marque et statut. Vous créez un revendeur (**Nouveau revendeur** : raison sociale, pays, signataire ; le Togo est refusé), puis, sur sa fiche :
 
-**Registre des installations et lecture des paramètres d'accès.** **Installations** (section Commercial du menu) est le registre unique des installations ERA : vendeur (edPage, réseau, revendeur), hébergement, domaine, dernière vérification, statut. Les paramètres d'accès du serveur d'un établissement (hôte, identifiant, secret) y sont fournis par le revendeur, le commercial hors Togo ou l'administrateur, qui ne peuvent pas les relire. Vous les lisez, comme les agents du support et les responsables de déploiement (équipe Support et Opérations), avec **Lire les paramètres d'accès** : un établissement à la fois, et chaque lecture est écrite au journal d'audit (jamais leur contenu). La même ligne apparaît dans **Établissement > Licence** sur la piste du client.
+**Registre des installations et lecture des paramètres d'accès.** **Clients et contrats > Installations** est le registre unique des installations ERA : vendeur (edPage, réseau, revendeur), hébergement, domaine, dernière vérification, statut. Les paramètres d'accès du serveur d'un établissement (hôte, identifiant, secret) y sont fournis par le revendeur, le commercial hors Togo ou l'administrateur, qui ne peuvent pas les relire. Vous les lisez, comme les agents du support et les responsables de déploiement (équipe Support et Opérations), avec **Lire les paramètres d'accès** : un établissement à la fois, et chaque lecture est écrite au journal d'audit (jamais leur contenu). La même ligne apparaît dans **Établissement > Licence** sur la piste du client.
 
 **Vérification quotidienne de la licence.** Chaque installation ERA présente chaque jour sa clé signée à Naia. Sans vérification depuis 3 jours, l'alerte « Clé non vérifiée » part à l'administrateur et au revendeur ; à 7 jours, l'installation est en **Lecture seule**, et revient à **Active** dès la vérification suivante. Une clé copiée sur un autre serveur est refusée et lève l'alerte « Clé en double ». Les délais (3 et 7 jours) et l'interrupteur **Vérification quotidienne exigée** se règlent par l'administrateur (Paramètres, onglet Licences) sur votre décision ; il reste sur « Non » tant qu'ERA n'a pas mis l'appel quotidien en service, et alors aucune alerte ne part.
 
@@ -181,7 +181,7 @@ Le code d'un revendeur n'est visible que sur sa fiche : il n'apparaît pas dans 
 
 **Premier déclarant.** Un revendeur ne peut pas commander pour un établissement qu'une piste protégée d'un membre suit (même registre, mêmes règles). La protection dure tant que la piste est ouverte et tenue, au plus **365 jours** après sa déclaration (réglage « Protection maximale d'une piste », onglet Commercial, que l'administrateur modifie sur votre décision).
 
-**Commandes d'activation.** Sur la fiche du revendeur, **Commandes d'activation** liste ses bons de commande d'activation (**BCA**) ; vous pouvez en créer, envoyer pour paiement, annuler (avant paiement) et, une fois la commande **payée** à la Caisse (montant complet), **Activer et créer la clé** : Naia crée la clé de licence et inscrit l'établissement au registre **Commercial > Installations** (maintenance incluse un an). L'activation est attendue sous 5 jours (réglage « Délai d'activation d'une commande », onglet Revendeurs) : au-delà, vous et l'administrateur êtes alertés. Une alerte vous prévient aussi quand une même clé est déclarée par un second serveur ; la première empreinte reste.
+**Commandes d'activation.** Sur la fiche du revendeur, **Commandes d'activation** liste ses bons de commande d'activation (**BCA**) ; vous pouvez en créer, envoyer pour paiement, annuler (avant paiement) et, une fois la commande **payée** à la Caisse (montant complet), **Activer et créer la clé** : Naia crée la clé de licence et inscrit l'établissement au registre **Clients et contrats > Installations** (maintenance incluse un an). L'activation est attendue sous 5 jours (réglage « Délai d'activation d'une commande », onglet Revendeurs) : au-delà, vous et l'administrateur êtes alertés. Une alerte vous prévient aussi quand une même clé est déclarée par un second serveur ; la première empreinte reste.
 
 **BCA à lignes, type scolaire et code partenaire.** Un BCA porte des **lignes de licences** (un pôle complet, ou des licences à l'unité) dont le prix est calculé au barème et gardé sur la commande ; le montant est la somme des lignes. Naia applique les règles de commande : Structure & admissions avant toute licence à l'unité, pôle complet refusé dès que l'établissement a Structure & admissions, licence déjà acquise refusée. Le **type de licence scolaire** (pôle complet ou à l'unité) est fixé à la première activation scolaire. Sur la fiche, **Ajouter des licences** commande des licences pour une installation existante (ni nouvelle clé, ni nouvelle activation comptée). Seul un **nouvel établissement** compte pour le volume minimal et l'objectif d'exclusivité.
 
@@ -189,7 +189,7 @@ Le code d'un revendeur n'est visible que sur sa fiche : il n'apparaît pas dans 
 
 **Code partenaire.** Le revendeur peut saisir le code `EDI-` d'un partenaire d'influence qui a présenté l'établissement. Si le code existe et que son rattachement ou sa piste est **antérieur au BCA**, une commission de **15 %** du prix revendeur (sans remise ; réglage « Partenaire d'influence — commande de revendeur », onglet Commercial) est créée **à l'encaissement** du BCA, pour le partenaire seul. Le partenaire doit avoir un **contrat en vigueur** à l'encaissement (mêmes règles que ses autres commissions) : sans contrat, aucune commission n'est créée et vous êtes alerté. Si le code est inconnu, d'un autre type ou postérieur, aucune commission n'est créée et vous êtes alerté à la commande. Le partenaire ne voit jamais le revendeur ni sa formule.
 
-Les prix revendeur se tiennent dans **Administration > Barèmes revendeurs**, en deux onglets : **Barème** (droit d'entrée, passage en marque blanche, remises de 25 % et 15 %, taux de maintenance de 20 %, hébergement, jour d'intervention) et **Catalogue des licences** (prix normal de chaque licence, prix catalogue des pôles). Le prix d'un pôle complet est la somme de ses licences : il se recalcule seul. Les prix revendeur sont **calculés** et affichés sous le barème, jamais saisis. Un changement crée une nouvelle ligne datée, l'ancienne est close à cette date et reste visible ; les commandes déjà payées gardent leur prix. Les montants du catalogue **direct** ERA (offre publique) se saisissent à part, dans la grille de prix.
+Les prix revendeur se tiennent dans **Paramétrage et accès > Marques > Prix revendeurs**, en deux onglets : **Barème** (droit d'entrée, passage en marque blanche, remises de 25 % et 15 %, taux de maintenance de 20 %, hébergement, jour d'intervention) et **Catalogue des licences** (prix normal de chaque licence, prix catalogue des pôles). Le prix d'un pôle complet est la somme de ses licences : il se recalcule seul. Les prix revendeur sont **calculés** et affichés sous le barème, jamais saisis. Un changement crée une nouvelle ligne datée, l'ancienne est close à cette date et reste visible ; les commandes déjà payées gardent leur prix. Les montants du catalogue **direct** ERA (offre publique) se saisissent à part, dans la grille de prix.
 
 **Maintenance, volume et exclusivité.** La fiche du revendeur montre l'**échéancier de maintenance** (échéance, montant, payée ou coupée), le **volume sur 12 mois** par pôle et ses **exclusivités**. La maintenance est facturée au revendeur chaque année à partir de la 2e ; impayée 15 jours après l'échéance, elle est coupée et reprend à l'encaissement (délais dans l'onglet Revendeurs de Paramètres, réglés par l'administrateur).
 
@@ -202,7 +202,7 @@ Les prix revendeur se tiennent dans **Administration > Barèmes revendeurs**, en
 
 **Lignes dédiées.** **Lignes dédiées** (fiche du revendeur) garde les devis de mise au nom d'un établissement et de packs SMS ou WhatsApp : **Nouveau devis**, puis **Devis accepté : rattacher** pour rattacher la ligne à l'installation (ou **Annuler le devis**). La facturation suit le devis, hors de Naia. Le type **Mise à la marque du revendeur** concerne un établissement activé en standard : à l'acceptation du devis, il passe en marque blanche (possible seulement si la recette de la version du revendeur est enregistrée).
 
-**Support N2.** Le support de niveau 2 (N2) reprend ce que le revendeur ne résout pas lui-même. **Support revendeurs** (section Commercial ; administrateur et Direction) liste les tickets N2 (`TKN-AAAA-NNN`) des revendeurs, avec les **indicateurs du trimestre** : tickets par priorité, délais de prise en charge et de solution tenus. Les priorités vont de P1 (bloquant) à P4 (simple demande). Les délais (P1 2 h, P2 4 h, P3 1 jour, P4 2 jours ouvrés ; solution P1 1 jour, P2 2 jours ; un jour ouvré = 9 h) se règlent dans l'onglet Revendeurs de Paramètres, par l'administrateur ; ils se comptent en heures ouvrées, de 8 h 30 à 17 h 30, heure de Lomé (plage réglée dans l'onglet Support). Un P1 non pris en charge à son délai vous alerte, une fois. Un ticket d'un établissement dont la maintenance est coupée est refusé avec son motif.
+**Support N2.** Le support de niveau 2 (N2) reprend ce que le revendeur ne résout pas lui-même. **Support et opérations > Revendeurs** (administrateur et Direction) liste les tickets N2 (`TKN-AAAA-NNN`) des revendeurs, avec les **indicateurs du trimestre** : tickets par priorité, délais de prise en charge et de solution tenus. Les priorités vont de P1 (bloquant) à P4 (simple demande). Les délais (P1 2 h, P2 4 h, P3 1 jour, P4 2 jours ouvrés ; solution P1 1 jour, P2 2 jours ; un jour ouvré = 9 h) se règlent dans l'onglet Revendeurs de Paramètres, par l'administrateur ; ils se comptent en heures ouvrées, de 8 h 30 à 17 h 30, heure de Lomé (plage réglée dans l'onglet Support). Un P1 non pris en charge à son délai vous alerte, une fois. Un ticket d'un établissement dont la maintenance est coupée est refusé avec son motif.
 
 ### Résilier un revendeur
 
@@ -214,21 +214,21 @@ Pour une installation en marque blanche, le passage à « ERA, par edPage » est
 
 ## Publication du réseau
 
-**Direction > Publication du réseau** montre, marque par marque, ce que les sites publient : les revendeurs agréés en formule standard (avec la mention « Revendeur exclusif ERA » le cas échéant) et les commerciaux indépendants qui ont donné leur accord écrit. C'est exactement la liste que lisent les sites, sans code, sans numéro d'ordre, sans revendeur en marque blanche ni commercial sans accord. « Exporter en CSV » en donne une copie. Dessous, les accords des commerciaux (date, version du texte, retrait) et s'ils sont publiés pour la marque choisie.
+**Ventes et marketing > Gestion du réseau > Publication du réseau** montre, marque par marque, ce que les sites publient : les revendeurs agréés en formule standard (avec la mention « Revendeur exclusif ERA » le cas échéant) et les commerciaux indépendants qui ont donné leur accord écrit. C'est exactement la liste que lisent les sites, sans code, sans numéro d'ordre, sans revendeur en marque blanche ni commercial sans accord. « Exporter en CSV » en donne une copie. Dessous, les accords des commerciaux (date, version du texte, retrait) et s'ils sont publiés pour la marque choisie.
 
 Les demandes envoyées depuis les sites arrivent dans les pistes (source « Demande du site d'une marque ») et dans les candidatures.
 
 ## Hébergements SEDVER
 
-L'**administrateur** tient la liste des hébergements des clients de SEDVER (**Plateformes > SEDVER**) : consultation, correction et saisie à la main. Vous la lisez comme lui. Le détail (fiche d'un hébergement, correction, saisie) est dans [le guide de l'administrateur](./administrateur#hebergements-sedver). La suite, qui vous revient, est le cycle de renouvellement.
+L'**administrateur** tient la liste des hébergements des clients de SEDVER (**Paramétrage et accès > Plateformes > SEDVER**) : consultation, correction et saisie à la main. Vous la lisez comme lui. Le détail (fiche d'un hébergement, correction, saisie) est dans [le guide de l'administrateur](./administrateur#hebergements-sedver). La suite, qui vous revient, est le cycle de renouvellement.
 
 ## Renouvellements SEDVER
 
-**Plateformes > SEDVER > Renouvellements** (vous seul validez ; l'administrateur lit) liste les renouvellements par échéance, avec les étapes des messages faites et à venir. SEDVER est l'activité d'hébergement de sites d'edPage. Trois mois avant l'échéance d'un hébergement, Naia vous alerte (notification) et **prépare la facture de renouvellement** (brouillon sans numéro, sur le projet « Hébergement SEDVER » du client) ; vous recevez « facture prête à valider ».
+**Paramétrage et accès > Plateformes > Renouvellements** (vous seul validez ; l'administrateur lit) liste les renouvellements par échéance, avec les étapes des messages faites et à venir. SEDVER est l'activité d'hébergement de sites d'edPage. Trois mois avant l'échéance d'un hébergement, Naia vous alerte (notification) et **prépare la facture de renouvellement** (brouillon sans numéro, sur le projet « Hébergement SEDVER » du client) ; vous recevez « facture prête à valider ».
 
 - **Valider et envoyer** (vous seul, pas l'administrateur) : relisez le PDF, puis validez. La facture reçoit son numéro et part au client avec son PDF. **Aucune facture ne part sans votre validation.**
 - Ensuite, tant qu'elle n'est pas payée : rappels à un mois, à deux semaines (e-mail et WhatsApp), à trois jours et le jour de l'échéance, où l'hébergement passe à « Coupé » et l'administrateur est prévenu de couper à la main dans SEDVER. Un paiement arrête les rappels et repousse l'échéance d'un an. WhatsApp n'est pas encore branché : l'envoi y est noté « non envoyé » et l'e-mail part.
-- **Messages SEDVER** (section Plateformes) : vous modifiez les textes (objet et corps, avec les variables comme `{domaine}` ou `{date_renouvellement}`) et le **compte responsable des projets « Hébergement SEDVER »**, à désigner avant la première préparation.
+- **Paramétrage et accès > Plateformes > Messages SEDVER** : vous modifiez les textes (objet et corps, avec les variables comme `{domaine}` ou `{date_renouvellement}`) et le **compte responsable des projets « Hébergement SEDVER »**, à désigner avant la première préparation.
 - **Facture non validée** : si elle ne l'est toujours pas à un mois, deux semaines et trois jours de l'échéance, vous recevez une alerte (une par date). Tant qu'elle n'est pas validée, rien ne part au client.
 - **Coordonnées de paiement** : sur l'écran Messages, saisissez les coordonnées (banque, IBAN, Mobile Money) : elles sont imprimées sur la facture de renouvellement, dans « Modalités de paiement ». Vide, rien n'est imprimé.
 - Les textes **neutres** (revendeur en marque blanche) sont marqués « Rédigé par Naia, à relire par la Direction » tant que vous ne les avez pas enregistrés.
@@ -236,7 +236,7 @@ L'**administrateur** tient la liste des hébergements des clients de SEDVER (**P
 
 ## Marques
 
-**Direction > Marques** (vous seul) montre, pour ERA, ELEIS et NEXTBOXX, le réseau, les ventes, les abonnements et les licences de la marque. Les trois cartes du haut résument chaque marque ; cliquez sur l'une d'elles pour lire ses quatre tableaux. **Chaque total est la somme des lignes du tableau** (la ligne « Total » en bas).
+**Paramétrage et accès > Marques > Marques** (vous seul) montre, pour ERA, ELEIS et NEXTBOXX, le réseau, les ventes, les abonnements et les licences de la marque. Les trois cartes du haut résument chaque marque ; cliquez sur l'une d'elles pour lire ses quatre tableaux. **Chaque total est la somme des lignes du tableau** (la ligne « Total » en bas).
 
 - **Filtres** : un mois, un pays, un canal de vente (direct, commercial, apporteur, partenaire d'influence, revendeur standard, revendeur en marque blanche). « Effacer » revient à tout voir.
 - **Réseau de la marque** : les commerciaux indépendants qui portent le produit et les revendeurs agréés pour la marque, tels qu'ils sont aujourd'hui (le filtre du mois ne les touche pas).
@@ -246,31 +246,31 @@ L'**administrateur** tient la liste des hébergements des clients de SEDVER (**P
 
 ## Kura et Sève
 
-**Plateformes > Kura et Sève** (administrateur et Direction, en lecture) montre ce que Kura envoie à Naia sur NEXTBOXX. Kura est la plateforme de NEXTBOXX, qui encaisse les tranches des apprenants. Sève, qui fait vivre l'apprentissage, n'envoie rien : seul Kura est lu.
+**Paramétrage et accès > Plateformes > Kura et Sève** (administrateur et Direction, en lecture) montre ce que Kura envoie à Naia sur NEXTBOXX. Kura est la plateforme de NEXTBOXX, qui encaisse les tranches des apprenants. Sève, qui fait vivre l'apprentissage, n'envoie rien : seul Kura est lu.
 
 - **Tranches reçues** : apprenant, rang, montant, date de paiement, état (payée, remboursée, annulée), **source** (« Lue dans Kura » ou « Saisie manuelle » du caissier) et **date de réception** par Naia. Filtrez par source ou par état.
 - **Décisions reçues** : admission, refus, **rétractation**, annulation, remboursement, de la plus récente à la plus ancienne, avec la date de la décision quand Kura la donne et la date de réception.
-- Une rétractation est enregistrée et visible ici. Naia **reprend alors la commission** des tranches déjà encaissées : une ligne de reprise est déduite de la fiche de commissions suivante, sans modifier les fiches déjà émises. Le délai de rétractation (15 jours après l'admission par défaut, réglage « Délai de rétractation NEXTBOXX », onglet Commissions) se règle par l'administrateur dans **Administration > Paramètres** ; la commission de la première tranche reste « en attente » jusqu'à sa fin.
+- Une rétractation est enregistrée et visible ici. Naia **reprend alors la commission** des tranches déjà encaissées : une ligne de reprise est déduite de la fiche de commissions suivante, sans modifier les fiches déjà émises. Le délai de rétractation (15 jours après l'admission par défaut, réglage « Délai de rétractation NEXTBOXX », onglet Commissions) se règle par l'administrateur dans **Paramétrage et accès > Paramètres généraux > Réglages** ; la commission de la première tranche reste « en attente » jusqu'à sa fin.
 
 ## Options CREOPSE et infrastructure physique
 
-- **Licence de contenus CREOPSE** : option d'un **devis de projet** de site web (« Site vitrine / présence digitale » ou « Présence digitale + application mobile »), pas des propositions ERA et ELEIS. Sur le devis (Facturation > Devis), choisissez le **type de projet prévu** : si c'est l'un des deux, un champ « Option : licence de contenus CREOPSE » apparaît ; son montant reste hors total et le PDF l'indique « en option ». Quand le client a répondu, passez le devis à « Accepté » et **notez s'il a pris l'option** : oui, la ligne est ajoutée au devis (total, PDF, projet) ; non, elle disparaît. Ce choix est tracé au journal. Aucune commission. Les starters des applications sont un outil interne : ils ne figurent sur aucun devis.
+- **Licence de contenus CREOPSE** : option d'un **devis de projet** de site web (« Site vitrine / présence digitale » ou « Présence digitale + application mobile »), pas des propositions ERA et ELEIS. Sur le devis (**Finances > Facturation > Devis**, côté administrateur), choisissez le **type de projet prévu** : si c'est l'un des deux, un champ « Option : licence de contenus CREOPSE » apparaît ; son montant reste hors total et le PDF l'indique « en option ». Quand le client a répondu, passez le devis à « Accepté » et **notez s'il a pris l'option** : oui, la ligne est ajoutée au devis (total, PDF, projet) ; non, elle disparaît. Ce choix est tracé au journal. Aucune commission. Les starters des applications sont un outil interne : ils ne figurent sur aucun devis.
 - **Infrastructure physique** installée chez le client (serveur, réseau…) : offre de la grille d'ERA et d'ELEIS, **facturée sur une ligne à part** de la proposition. Elle n'entre ni dans la base des commissions, ni dans les avantages d'un commercial hors Togo, ni dans l'hébergement clé en main.
 
 ## Importer des clients
 
-**Direction > Importer des clients** reprend ce qui précède Naia, en cinq étapes : clients, projets, factures, renouvellements SEDVER et documents, chacune depuis un fichier CSV. L'administrateur et vous pouvez le faire ; l'import est enregistré au nom de celui qui le lance, et pour les documents c'est la validation de la Direction. Le mode d'emploi complet (simulation, rapport, règles de chaque étape) est dans [le guide de l'administrateur](./administrateur#importer-des-clients).
+**Clients et contrats > Clients** (écran « Importer des clients ») reprend ce qui précède Naia, en cinq étapes : clients, projets, factures, renouvellements SEDVER et documents, chacune depuis un fichier CSV. L'administrateur et vous pouvez le faire ; l'import est enregistré au nom de celui qui le lance, et pour les documents c'est la validation de la Direction. Le mode d'emploi complet (simulation, rapport, règles de chaque étape) est dans [le guide de l'administrateur](./administrateur#importer-des-clients).
 
 ## Déposer, classer et diffuser un document
 
-Menu **Documents** : **Déposer**, puis **À classer**. Naia propose, une personne valide, puis Naia range. Le pas à pas (dépôt, proposition, correction, validation, niveaux de confidentialité, avertissements, documents d'avant 2026, **Hors Naia**) est dans [le guide de l'administrateur](./administrateur#deposer-et-classer-un-document).
+**Documents > Archives** : **Déposer**, puis **Documents reçus**. Naia propose, une personne valide, puis Naia range. Le pas à pas (dépôt, proposition, correction, validation, niveaux de confidentialité, avertissements, documents d'avant 2026, documents hors Naia) est dans [le guide de l'administrateur](./administrateur#deposer-et-classer-un-document).
 
 Ce qui vous revient : avec l'administrateur, vous êtes seul à cliquer **Diffuser au client** sur un document rangé de niveau **client** ou **public**. Le client reçoit un e-mail avec un lien vers Naia, jamais le fichier en pièce jointe. Un document **interne** n'est jamais diffusé.
 
 ## Séries de documents
 
-Le registre **Séries** (Administration > Séries, en lecture seule) liste les séries de documents et les préfixes de numéros du groupe, avec leur niveau de confidentialité (public, client, interne ou restreint) et le prochain numéro de l'année.
+Le registre **Séries** (**Documents > Registre de codification > Séries**, en lecture seule) liste les séries de documents et les préfixes de numéros du groupe, avec leur niveau de confidentialité (public, client, interne ou restreint) et le prochain numéro de l'année.
 
 ## Journal d'audit
 
-Le **Journal d'audit** retrace chaque action sensible : changements de rôle, décisions, corrections en Caisse, ouvertures de dossiers RH, exports.
+**Paramétrage et accès > Journal d’activité** (le journal d'audit) retrace chaque action sensible : changements de rôle, décisions, corrections en Caisse, ouvertures de dossiers RH, exports.
