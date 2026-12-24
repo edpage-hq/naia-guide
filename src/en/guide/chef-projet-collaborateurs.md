@@ -12,7 +12,7 @@ First sign-in (code sent by e-mail, general terms, document to sign): see the [i
 
 ## Every day
 
-Open **Home**, under **To do**:
+Open **Home**, under **My tasks**:
 
 - **My ongoing tasks**: your tasks, overdue ones first;
 - **Tasks of my projects coming due** (project manager): the tasks of your projects that are overdue or due within 2 days, whoever carries them;

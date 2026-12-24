@@ -18,7 +18,7 @@ The codes and abbreviations on this page (BCA, RV-02, N2, ERA…) are explained 
 
 Naia tells you what needs you in three ways: the **To decide** list, notifications, and what Naia does on its own every night and every morning.
 
-**On Home > My board.** The "To do" block shows the "Direction decisions": the five oldest, with the total. **View all** opens **To decide** (see below). If you have appointed a delegate, they only see the scope you gave them. Further down you find your own tasks in progress.
+**On Home > My board.** The "My tasks" block shows the "Direction decisions": the five oldest, with the total. **View all** opens **To decide** (see below). If you have appointed a delegate, they only see the scope you gave them. Further down you find your own tasks in progress.
 
 **What only arrives as a notification** (in the app and by e-mail, never in To decide). Open your notifications every morning:
 

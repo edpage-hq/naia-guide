@@ -18,7 +18,7 @@ The three roles can be combined on one account: you then have each one's screens
 
 ## Every day
 
-Open **Home**. Under **To do** you see:
+Open **Home**. Under **My tasks** you see:
 
 - **Unassigned tickets**: open tickets nobody has taken, the most urgent first (support agent and NEXTBOXX team);
 - **My open tickets**: tickets assigned to you that aren't waiting for the client;

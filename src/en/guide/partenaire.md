@@ -20,7 +20,7 @@ Your account is activated by the project manager's invitation. For the code sent
 
 ## Every day
 
-Open **Home**. Under **To do**, **My ongoing tasks** lists your tasks, overdue ones first. Watch your notifications: new task, approval or feedback on a deliverable, new due date, payment receipt, project blocked for non-payment.
+Open **Home**. Under **My tasks**, **My ongoing tasks** lists your tasks, overdue ones first. Watch your notifications: new task, approval or feedback on a deliverable, new due date, payment receipt, project blocked for non-payment.
 
 Deadlines: a reminder is sent the day before each due date, and an alert if it's passed. The project manager is told of the delay. An invoice you've submitted stays pending until the project manager validates it. For any difficulty, see [Need help?](./support).
 

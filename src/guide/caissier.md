@@ -10,7 +10,7 @@ La Caisse est le journal de trésorerie d'edPage group, en FCFA, réparti sur pl
 
 ## Chaque jour
 
-**Sur Accueil** (bloc « À traiter »), quatre groupes : **Dépenses à payer** (validées, que vous n'avez pas validées vous-même), **Ordres de paiement à régler** (prêts, même règle) et **Virements à confirmer** (virements déclarés par des clients) et **Jalons en attente d'un statut de paiement** (voir [Statut de paiement des jalons](#statut-jalons)).
+**Sur Accueil** (bloc « Mes tâches »), quatre groupes : **Dépenses à payer** (validées, que vous n'avez pas validées vous-même), **Ordres de paiement à régler** (prêts, même règle) et **Virements à confirmer** (virements déclarés par des clients) et **Jalons en attente d'un statut de paiement** (voir [Statut de paiement des jalons](#statut-jalons)).
 
 **Ce que Naia fait seule.** Un ordre de paiement sort de sa pause et devient prêt, vérifié toutes les 5 minutes ; les commissions retenues sont libérées chaque matin vers 6 h ; les rappels avant échéance et les relances après échéance partent chaque jour à 8 h. **Ce qui n'arrive que par notification** : l'alerte d'un ordre de commission libéré mais toujours impayé en fin de jour d'échéance, l'alerte de solde de licence impayé 15 jours après la date, et le rappel et l'alerte d'un revendeur payant en deux tranches.
 

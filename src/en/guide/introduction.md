@@ -106,9 +106,13 @@ Your payment method and details go in your profile (see [Payment details](#payme
 
 After signing in, you land on your home page. You come back to it through the **Home** menu (for the Direction: **Home > My board**). It gathers:
 
-- **To do**: what is waiting for an action from you, for instance your tasks in progress, expenses to approve, leaves to decide or tickets with no agent. Each line opens the screen where the action happens;
-- **This month**: the few figures useful to your role;
-- depending on your role, your recent projects and your billing due dates.
+- **This month** (Direction only): cash received, unpaid invoices, commissions to pay and open tickets;
+- **My tasks**: what is waiting for an action from you, for instance your tasks in progress, expenses to approve, leaves to decide or tickets with no agent. A task past its due date is marked **Overdue**. Each line opens the screen where the action happens, and goes away by itself once the action is done, by you or by someone else;
+- **Shortcuts**: up to six pages or creations useful to your role, for instance **New project** or **Deposit a document**. Some roles have none;
+- **My alerts**: your five latest unread notifications. A click opens the page concerned and marks the notification as read;
+- depending on your role, your recent projects, your billing due dates, your code and your commissions.
+
+Independent sales agents, influence partners and approved resellers land in their own area, without this page.
 
 ## Finding your way in Naia
 
@@ -156,7 +160,15 @@ If edPage group pays you (external contractor, referrer, independent sales agent
 
 ## Notifications and messaging
 
-You're notified (bell icon at the top of the screen, and often by e-mail) at the steps that concern you: milestone reached, document to approve, invoice due, request to decide, deadline passed. Each project also has built-in messaging to talk with the other participants without leaving Naia.
+You're notified (bell icon at the top of the screen, and often by e-mail) at the steps that concern you: milestone reached, document to approve, invoice due, request to decide, deadline passed.
+
+The bell shows your ten latest notifications. **See all notifications** opens the full list, newest first. You can:
+
+- filter it: unread, topic (projects, finance, support…), period (7, 30 or 90 days);
+- click a notification to open the page concerned. If the item has been deleted since, Naia tells you and leaves you on the list;
+- **Mark all as read**.
+
+Each project also has built-in messaging to talk with the other participants without leaving Naia.
 
 ## Language
 

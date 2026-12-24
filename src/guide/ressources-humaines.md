@@ -12,7 +12,7 @@ Première connexion (code reçu par e-mail, conditions générales, document à 
 
 ## Chaque jour
 
-Ouvrez **Accueil**. Le gestionnaire RH y voit, dans **À traiter** :
+Ouvrez **Accueil**. Le gestionnaire RH y voit, dans **Mes tâches** :
 
 - **Congés à décider** : les demandes en attente (hors les vôtres) ;
 - **Paies en brouillon** : les lots de paie que vous n'avez pas encore envoyés à la Direction ;
