@@ -21,26 +21,32 @@ Les sigles (CI-07…) sont expliqués dans le [glossaire](./glossaire).
 
 **Ce qui n'arrive que par une alerte** : un commercial indépendant dont la formation n'est pas validée 10 jours après la création de son compte. C'est une alerte seulement : rien n'est bloqué.
 
-**Chaque matin.** Ouvrez **Accueil**, émargez les sessions de la veille et validez les participants. Regardez les mises en situation en attente.
+**Chaque matin.** Ouvrez **Accueil**, puis, dans **Formation**, onglet **À valider**, émargez les sessions de la veille et validez les participants. Regardez les mises en situation en attente.
 
 **Chaque mois.** Contrôlez les sessions à venir (places, formateur), les banques de questions rattachées, les formations techniques de revendeurs à valider et les formations à passer en nouvelle version.
 
 ## Catalogue et sessions
 
+La page **Formation** a trois onglets : **À valider**, **Sessions** et **Catalogue**. Elle s'ouvre sur **À valider** quand des inscriptions attendent, sinon sur **Sessions**. En haut de la page, **Nouvelle formation** et, pour l'administrateur et le gestionnaire formation, **Quiz**.
+
 - Chaque formation a un intitulé, un public (acteurs commerciaux, prestataires externes et experts, clients, employés…), un produit éventuel, une durée et un mode.
-- Créez ses **sessions** : dates, lieu ou lien visio, formateur et nombre de places.
-- Déposez les **supports** de la formation. Ils sont versionnés et lisibles par les participants.
+- Dans **Catalogue**, **Planifier une session** crée ses sessions : dates, lieu ou lien visio, formateur et nombre de places.
+- **Ajouter un support** dépose les supports de la formation. Ils sont versionnés et lisibles par les participants.
+- **Désactiver** retire une formation du catalogue actif.
+- L'onglet **Sessions** liste les sessions de toutes les formations : celles à venir d'abord, puis les passées.
 
 ## Inscriptions
 
-- Inscrivez un compte, ou un participant sans compte, dans une session ou individuellement.
+- Dans **Catalogue**, **Inscrire** ajoute à la formation un compte, ou un participant sans compte, dans une session ou individuellement.
 - Les acteurs commerciaux sont inscrits automatiquement aux formations de leur rôle et de leurs produits.
 - Pour une session de mise en service d'un client ERA ou ELEIS, rattachée à son projet de déploiement, le client inscrit lui-même ses participants depuis son espace client, dans la limite des places.
 
 ## Présence et validation
 
-1. **Émargez** la présence des participants.
-2. **Validez** ou non chaque participant. Pour les commerciaux indépendants, les apporteurs et les partenaires d'influence, le quiz est obligatoire, avec 80 % de bonnes réponses.
+Dans l'onglet **À valider** :
+
+1. **Émarger** enregistre la présence du participant.
+2. **Valider** (avec la note du quiz) ou **Non validée** clôt son inscription. Pour les commerciaux indépendants, les apporteurs et les partenaires d'influence, le quiz est obligatoire, avec 80 % de bonnes réponses.
 3. Une **attestation** de participation ou de validation est émise sur le papier en-tête.
 
 La validation a des effets ailleurs dans Naia :
@@ -63,11 +69,11 @@ Les tentatives sont illimitées, avec un délai après un échec : réglage « D
 
 ## Formation technique des revendeurs
 
-Sur la fiche d'un revendeur agréé (**Ventes et marketing > Gestion des revendeurs**), l'administrateur ou le gestionnaire formation valide, pour chaque marque, la **formation technique** (préparation du serveur et paramétrage, appelée CI-07) : un bouton **Valider la formation** la date et la met au journal d'audit. C'est la troisième étape de l'agrément, avec le contrat signé et le droit d'entrée encaissé. Le revendeur n'a pas de page « Ma formation ».
+Sur la fiche d'un revendeur agréé (**Ventes et marketing > Gestion des revendeurs**), onglet **Marques et prix**, l'administrateur ou le gestionnaire formation valide, pour chaque marque, la **formation technique** (préparation du serveur et paramétrage, appelée CI-07) : un bouton **Valider la formation** la date et la met au journal d'audit. C'est la troisième étape de l'agrément, avec le contrat signé et le droit d'entrée encaissé. Le revendeur n'a pas de page « Ma formation ».
 
 ## Nouvelle version d'une formation
 
-Quand un produit change beaucoup, passez la formation à une nouvelle version : ceux qui l'avaient validée sont réinscrits.
+Quand un produit change beaucoup, passez la formation à une nouvelle version avec **Demander une revalidation** (onglet **Catalogue**) : ceux qui l'avaient validée sont réinscrits.
 
 ## Côté participant
 

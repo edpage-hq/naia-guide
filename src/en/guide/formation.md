@@ -21,26 +21,32 @@ The codes (CI-07…) are explained in the [glossary](./glossaire).
 
 **What only arrives as an alert**: an independent sales agent whose training is not validated 10 days after their account was created. It is an alert only: nothing is blocked.
 
-**Every morning.** Open **Home**, record attendance of yesterday's sessions and validate the participants. Look at the role-plays waiting.
+**Every morning.** Open **Home**, then, in **Training**, **To validate** tab, record attendance of yesterday's sessions and validate the participants. Look at the role-plays waiting.
 
 **Every month.** Check the upcoming sessions (seats, trainer), the attached question banks, the resellers' technical trainings to validate and the trainings to move to a new version.
 
 ## Catalogue and sessions
 
+The **Training** page has three tabs: **To validate**, **Sessions** and **Catalogue**. It opens on **To validate** when enrolments are waiting, otherwise on **Sessions**. At the top of the page, **New course** and, for the administrator and the training manager, **Quiz**.
+
 - Each training has a title, an audience (sales actors, external contractors and experts, clients, employees…), an optional product, a duration and a format.
-- Create its **sessions**: dates, place or video link, trainer and number of seats.
-- Upload the training's **materials**. They're versioned and readable by participants.
+- In **Catalogue**, **Plan a session** creates its sessions: dates, place or video link, trainer and number of seats.
+- **Add a material** uploads the training's materials. They're versioned and readable by participants.
+- **Deactivate** removes a training from the active catalogue.
+- The **Sessions** tab lists every training's sessions: the upcoming ones first, then the past ones.
 
 ## Enrolments
 
-- Enrol an account, or a participant without an account, in a session or individually.
+- In **Catalogue**, **Enrol** adds an account, or a participant without an account, to the training, in a session or individually.
 - Sales actors are enrolled automatically in the trainings of their role and products.
 - For the set-up session of an ERA or ELEIS client, attached to its deployment project, the client enrols their participants themselves from their customer area, within the number of seats.
 
 ## Attendance and validation
 
-1. **Record attendance** of the participants.
-2. **Validate** each participant or not. For independent sales agents, referrers and influence partners, the quiz is mandatory, with 80% correct answers.
+In the **To validate** tab:
+
+1. **Sign in** records the participant's attendance.
+2. **Validate** (with the quiz score) or **Not validated** closes their enrolment. For independent sales agents, referrers and influence partners, the quiz is mandatory, with 80% correct answers.
 3. A **certificate** of attendance or validation is issued on the letterhead.
 
 Validation has effects elsewhere in Naia:
@@ -63,11 +69,11 @@ Attempts are unlimited, with a wait after a fail: setting "Wait between two quiz
 
 ## Resellers' technical training
 
-On an approved reseller's file (**Sales & marketing > Reseller management**), the administrator or the training manager validates, for each brand, the **technical training** (server preparation and set-up, called CI-07): a **Validate the training** button dates it and writes it to the audit log. It is the third step of the approval, with the contract signed and the entry fee collected. The reseller has no "My training" page.
+On an approved reseller's file (**Sales & marketing > Reseller management**), **Brands and prices** tab, the administrator or the training manager validates, for each brand, the **technical training** (server preparation and set-up, called CI-07): a **Validate the training** button dates it and writes it to the audit log. It is the third step of the approval, with the contract signed and the entry fee collected. The reseller has no "My training" page.
 
 ## New version of a training
 
-When a product changes a lot, move the training to a new version: those who had passed it are enrolled again.
+When a product changes a lot, move the training to a new version with **Ask for a revalidation** (**Catalogue** tab): those who had passed it are enrolled again.
 
 ## Participant side
 

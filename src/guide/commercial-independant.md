@@ -10,7 +10,7 @@ Première connexion (code reçu par e-mail, conditions générales, signature de
 
 ## Chaque jour
 
-Votre compte n'a pas de menu **Accueil** : vous arrivez dans l'**Espace commercial**. Regardez-y vos pistes en retard (la liste les signale et se filtre dessus), puis vos relances du jour.
+Votre compte n'a pas de menu **Accueil** : vous arrivez dans l'**Espace commercial**. En haut, **À faire** compte les pistes qui attendent une action, aujourd'hui ou en retard ; **Voir les pistes** ouvre la liste. La liste signale aussi les délais dépassés et se filtre dessus avec **En retard**.
 
 Surveillez les notifications : démo qui arrive à sa fin (7 jours avant), délai dépassé, fiche de commissions à valider (avant la bascule, voir [Commissions](#commissions)), bilan mensuel prêt, nouvelle version de votre contrat à signer.
 
@@ -20,11 +20,11 @@ Si un délai est dépassé (voir [Délais à respecter](#delais-a-respecter)), v
 
 Vous travaillez dans l'**Espace commercial**, qui regroupe tout ce dont vous avez besoin. Votre menu contient :
 
-- **Réseau commercial > Mon activité > Mon activité** (page **Espace commercial**) : votre code réseau et son statut, vos produits confiés, vos pistes et vos contacts ;
+- **Réseau commercial > Mon activité > Mon activité** (page **Espace commercial**) : ce qui est **À faire**, votre code réseau et son statut, le nombre de vos **Pistes en cours** et **Pistes gagnées**, puis vos produits confiés ;
 - **Réseau commercial > Mes pistes > Mes pistes** : vos clients en cours, produit par produit ;
 - **Réseau commercial > Mon activité > Bilan mensuel** : votre bilan du mois écoulé ;
 - **Réseau commercial > Mes pistes > Fiche terrain** : l'évaluation des écoles visitées (voir [Fiche terrain](#fiche-terrain)), présente dès qu'un produit vous est confié ;
-- **Réseau commercial > Mes pistes > Tarifs** : les offres actives de vos produits et leur prix en vigueur ;
+- **Réseau commercial > Mes pistes > Tarifs** (page **Grille de prix**) : un tableau par marque, avec les offres actives de vos produits et leur prix en vigueur ;
 - **Réseau commercial > Mes commissions** : vos commissions, vos fiches mensuelles ou vos relevés (voir [Commissions](#commissions)) ;
 - **Réseau commercial > Mes contrats et marques confiées** (dès votre premier contrat) : votre contrat, vos cibles et vos bilans mensuels ;
 - **Réseau commercial > Ma formation** : les formations à valider ;
@@ -70,11 +70,18 @@ Une piste suit un client sur un produit. Chaque produit a ses étapes :
 
 « Perdu » ferme une piste, avec sa raison ; une piste perdue peut se rouvrir.
 
-- **Créer une piste** : pour vos prospects directs, sur vos produits. Naia vous signale, à titre d'information, un client existant de même nom, téléphone ou e-mail. Indiquez le pays du client (Togo par défaut).
+- **Créer une piste** : avec **Nouvelle piste**, en haut de la liste, pour vos prospects directs, sur vos produits. Naia vous signale, à titre d'information, un client existant de même nom, téléphone ou e-mail. Indiquez le pays du client (Togo par défaut).
 - **Premier déclarant** : pour un établissement et un produit, le **premier code enregistré** garde la piste, au plus un an après sa déclaration et tant qu'elle n'est pas libérée (60 jours sans contact). Si l'établissement est déjà suivi par un autre membre pour ce produit, Naia refuse la nouvelle piste et vous propose **Demander à participer** : le responsable commercial accepte ou refuse. Participer ne change ni le titulaire de la piste ni les commissions, qui suivent le code. Les revendeurs agréés suivent la même règle, dans les deux sens : si un revendeur agréé suit déjà l'établissement pour ce produit, Naia refuse votre piste (« déjà suivi par un revendeur agréé ») et ne propose **pas** de demande de participation, car un revendeur ne perçoit pas de commission. Vous ne voyez ni son code ni son nom.
-- **Fiche de suivi** : qualification, découverte, démonstration, objections et prochaine action. Changez l'étape depuis l'en-tête de la fiche.
-- **Journal des contacts** : enregistrez chaque appel, message, e-mail, rendez-vous ou visite. Un contact ne se modifie ni ne se supprime.
+- **Fiche de suivi** (onglet **Suivi**) : qualification, découverte, démonstration, objections et prochaine action.
+- **Statut** : changez-le en haut de la page de la piste, avec **Changer le statut**.
+- **Journal des contacts** (onglet **Contacts**) : avec **Ajouter un contact**, enregistrez chaque appel, message, e-mail, rendez-vous ou visite. Un contact ne se modifie ni ne se supprime.
 - **Démo** : une démo dure 60 jours à partir du passage à « démo faite ». La fiche montre sa date de fin, et vous êtes prévenu 7 jours avant.
+
+### La liste et la page d'une piste
+
+La liste des pistes commence par trois chiffres : **Pistes en cours**, **Actions à faire** (prochaine action prévue aujourd'hui ou avant) et **Pistes gagnées**. Affichez-la en **Liste** ou en **Tableau**.
+
+Sur la page d'une piste, le **Résumé** et les **Délais** sont en premier sur téléphone, à droite sur ordinateur. Ce qui demande votre attention est annoncé au-dessus des onglets. Les onglets sont **Suivi**, **Contacts**, **Propositions** (quand la piste le permet) et **Attribution** : territoire du client, code rattaché, participants, signaux d'activité et autres produits suivis pour ce client, selon la piste.
 
 ### Délais à respecter {#delais-a-respecter}
 
@@ -102,7 +109,7 @@ Quand une séance de présentation est prévue (par exemple la séance ERA du 30
 2. Le dernier écran montre le **score sur 10** et la décision proposée. Touchez **Envoyer la fiche**. Vous pouvez aussi **Copier le résumé** pour l'envoyer par WhatsApp, **Modifier la fiche** ou commencer une **Nouvelle fiche**.
 3. L'envoi crée ou met à jour la piste de l'école dans vos pistes, avec un contact au journal. Renvoyer la même fiche la met à jour sans créer de doublon. Vos fiches envoyées sont dans **Mes fiches**.
 
-Votre liste **Mes fiches** montre aussi, pour les écoles que vous suivez, la **décision retenue** par le responsable commercial une fois prise (invitée, attente, non retenue), jamais celle des écoles d'un autre membre. Pour une école invitée, touchez **Confirmer** quand elle vous a confirmé sa venue (retouchez pour annuler).
+Votre liste **Mes fiches** montre aussi, pour les écoles que vous suivez, la **décision retenue** par le responsable commercial une fois prise (invitée, attente, non retenue), jamais celle des écoles d'un autre membre. Pour une école invitée, touchez **Confirmer** quand elle vous a confirmé sa venue (**Annuler la confirmation** revient en arrière).
 
 Ce que signifie le score : six notes (taille jusqu'à 2, besoin jusqu'à 3, équipement 1, influence 1, présence à la séance jusqu'à 2, suivi 1). À **7 ou plus** (seuil par défaut, réglé par l'administrateur), l'école est proposée pour une invitation ; à **5 ou 6** (seuil de liste d'attente par défaut), pour la liste d'attente ; en dessous, elle n'est pas invitée à cette séance. Un seul critère obligatoire à « Non » (établissement d'enseignement, en activité, décideur identifié, numéro WhatsApp vérifié) suffit pour ne pas l'inviter, quel que soit le score. Le score et la décision sont une **proposition** : c'est le responsable commercial qui décide des invitations.
 
@@ -127,7 +134,7 @@ Faites-le une fois, avant de partir en visite, puis vérifiez que la page s'ouvr
 
 ## Propositions
 
-Depuis la fiche d'une piste ERA ou ELEIS, établissez une **proposition** :
+Depuis une piste ERA ou ELEIS, onglet **Propositions**, établissez une **proposition** avec **Nouvelle proposition** :
 
 - choisissez des offres actives de la grille et leur quantité. Les prix ne se saisissent pas : chaque ligne prend le prix en vigueur ;
 - choisissez le paiement : en une fois, ou en 2 à 6 échéances ;

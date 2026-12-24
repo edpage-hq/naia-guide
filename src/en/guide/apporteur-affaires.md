@@ -78,7 +78,7 @@ If the administrator gave you the right, the **Invite** page appears in the **Se
 
 ## Prices and support
 
-- **Sales network > My leads** (your prices): view each product's offers and their current price, to inform the clients you recommend.
+- **Sales network > My leads > Prices** (**Price grid** page): one table per brand, with each offer and its price in force, to inform the clients you recommend.
 - **Support and operations** (your requests to edPage): ask the support team your questions. Your queue is handled first, with an answer within one business day.
 
 ## New version of your agreement

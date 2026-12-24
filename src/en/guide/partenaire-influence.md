@@ -12,7 +12,7 @@ After your account is activated, see the [introduction](./introduction#first-sig
 
 ## Every day
 
-Your account has no **Home** menu: you land in the **Ambassador space**. Check the month's video counter and the latest uses of your code there. Watch your notifications: code paused, new version of your charter to sign.
+Your account has no **Home** menu: you land in the **Ambassador space**. If videos are still missing this month, **To do** reminds you at the top, with **Record a video**. Also check the figures **Code uses this month** and **Videos this month**. Watch your notifications: code paused, new version of your charter to sign.
 
 Deadlines: at least 3 videos a month, recorded within 3 business days. With no video for 60 days, your code is paused until the next video. A charter to sign again blocks the application until it's signed.
 
@@ -50,13 +50,13 @@ Your code is in the form `EDI-NAME`. It's **public**: you share it in your video
 - It gives the client a **5% discount** on their first purchase, once. This discount is reserved for clients edPage group has never known: Naia checks it, and refuses it to a known client ("This code is reserved for new clients").
 - **New rules, from a date set by Management** (for proposals sent from that date): the 5% discount applies only to ERA and ELEIS **licences** (poles and modules included), not to the cloud, maintenance or hosting, nor to NEXTBOXX. Management tells you the date.
 - The first active code a client gives is linked to them for good. A client already linked to another code can't use yours, and you can't use your own code.
-- Your space gives one **personal link** per product (ERA Admissions, ELEIS CRM, Kura pre-registration, sedver.com order) that pre-fills your code in the form. Copy the link of the product you want from your space and put it in your video's description: the client who opens it finds your code already filled in.
+- Your space gives one **personal link** per product (ERA Admissions, ELEIS CRM, Kura pre-registration, sedver.com order) that pre-fills your code in the form. Copy the link of the product you want in the **My partner code** box of your space and put it in your video's description: the client who opens it finds your code already filled in.
 
 ## Your videos
 
 Publish at least **3 videos a month** with the mention "Partner code EDI-…: I earn a commission".
 
-In **My videos**, record each video (link and publication date): it's the required proof. Record it within 3 business days of publishing; after that, it's marked "late" but still counts. The month's counter tells you where you stand. If you start mid-month, the full minimum doesn't apply that month.
+In **My videos**, record each video (link and publication date): it's the required proof. Record it within 3 business days of publishing; after that, it's marked "Late" but still counts. The **Videos this month** figure tells you where you stand, and the list shows each video's proof: **On time** or **Late**. If you start mid-month, the full minimum doesn't apply that month.
 
 Videos must appear on **at least 2 channels** a month (YouTube, TikTok, Instagram…): Naia works out the channel from the link. If you go **60 days without recording a video**, your code is **paused**: it can no longer be shared (a client who enters it sees "Code not active") and both you and the sales manager are notified. It becomes active again with your next recorded video.
 
