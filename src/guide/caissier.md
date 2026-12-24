@@ -103,6 +103,20 @@ Dans **Finances > Caisse > Remboursements**, demandez le remboursement de tout o
 
 NEXTBOXX et SEDVER (WHMCS) remboursent dans Kura et dans WHMCS, et Naia l'enregistre.
 
+## Relevés clients et relances {#releves-et-relances}
+
+La page **Finances > Facturation > Relevés clients et relances** a trois onglets.
+
+- **Clients** : ce que chaque client doit, avec **Factures échues**, **Montant dû** et **Dernière relance**. Le filtre **Ancienneté** garde les retards à partir de 30, 60 ou 90 jours.
+- **Relevés** : les relevés établis. **PDF** le télécharge, **Envoyer** l'envoie par e-mail au client.
+- **Relances** : les relances parties, avec la facture, le niveau, le canal et, s'il y en a une, la lettre.
+
+**Générer le relevé** : choisissez le **Client** et les dates **Du** et **Au**. Le relevé reçoit un numéro RLV et ne change plus.
+
+**Suspendre les relances** : un **Motif** est obligatoire. Le client ne reçoit plus de relance jusqu'à **Reprendre les relances**. Les renouvellements SEDVER, la maintenance des revendeurs et l'expiration d'une clé ne sont pas suspendus.
+
+Naia ne relance pas une facture payée, annulée, couverte par un avoir, ou dont un paiement est contesté. Un établissement équipé par un revendeur ne reçoit rien d'edPage : la relance va au revendeur.
+
 ## Suivi
 
 - **Finances > Facturation > Impayés** : tout ce qui est dû, avec les rappels envoyés. Naia envoie lui-même les rappels avant échéance et les relances après échéance, chaque jour à 8 h.

@@ -273,14 +273,27 @@ The **administrator** keeps the list of SEDVER clients' hostings (**Settings and
 
 You cannot approve your own request, and approval is reserved for permanent members of the Direction (not a stand-in).
 
+## Payment reminders {#reminders}
+
+In **Finance > Finance settings**, **Reminders** tab, you set yourself:
+
+- **Reminders before the due date (days)**: 30 and 7 to start with;
+- **Follow-ups after the due date (days)**: 3, 10 and 20 to start with;
+- **Delay given by the reminder letter (days)**: 0 to start with, no letter. Enter a number of days to attach the numbered letter to the follow-up after the due date.
+
+A changed delay applies from today: days already past are not caught up.
+
+You also have the **Client statements and reminders** page (see the [cashier guide](./caissier#statements-and-reminders)).
+
 ## Accounts, means and lists {#accounts-means-lists}
 
-**Finance > Finance settings**: only Management has access. Six tabs:
+**Finance > Finance settings**: only Management has access. Seven tabs:
 
 - **Accounts**: the cash desks of edPage group. **Add an account** asks for a **Name**, a **Type** and, if you wish, a **Number**, which only Management and the cashier see. Accounts are in FCFA.
 - **Payment means**: **Add a means** asks for a **Label**, a **Type** (bank transfer, mobile money, card or cash) and a **Receiving account**. The means is offered when collecting and paying.
 - **Budget posts**: the income and expense lines of the annual budget. A post can sit under another one of the same side.
 - **Payment schedules**: **Comptant**, **60/40** and **30/40/30** to start with. Type the **Parts** separated by “/”; they must add up to 100.
+- **Reminders**: see [Payment reminders](#reminders).
 - **Signature and stamp**: see [Signature and stamp](#signature-and-stamp).
 - **Models**: see [Word models](#word-models).
 

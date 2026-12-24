@@ -218,15 +218,15 @@ The codes quoted in the labels (EDI-, CI-08, BCA…) are explained in the [gloss
 
 ### Cash
 
-| Setting                                | Default      | Effect                                                                                                                                                      |
-| -------------------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Pause before payment                   | 48 hours     | How long an automatic payment order stays paused: the administrator or the Direction can suspend or cancel it.                                              |
-| Reminders before the due date          | 30,7 days    | Days before a recurrence's due date (subscription, maintenance, renewal) when the customer gets a reminder, comma-separated.                                |
-| Follow-ups after the due date          | 3,10,20 days | Days after the due date when an unpaid amount is followed up, comma-separated.                                                                              |
-| Grace period                           | 30 days      | After it, an unpaid amount is reported to the Direction, which decides on blocking (section 7).                                                             |
-| Notice before blocking a product       | 7 days       | After the grace period, the ERA or ELEIS customer is told; their product is blocked at the end of this notice if still unpaid.                              |
-| SEDVER team address                    | empty        | An unpaid SEDVER server (VPS, cloud, dedicated) collected by the Caisse is reported to it after the grace period: it decides on the suspension (section 7). |
-| Data return after a hosting suspension | 3 months     | Months a customer's data is kept and returnable once its hosting is suspended for non-payment; quoted in the blocking notice sent to the customer.          |
+The reminder and follow-up days are set by Management, in **Finance > Finance settings**.
+
+| Setting                                | Default  | Effect                                                                                                                                                      |
+| -------------------------------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Pause before payment                   | 48 hours | How long an automatic payment order stays paused: the administrator or the Direction can suspend or cancel it.                                              |
+| Grace period                           | 30 days  | After it, an unpaid amount is reported to the Direction, which decides on blocking (section 7).                                                             |
+| Notice before blocking a product       | 7 days   | After the grace period, the ERA or ELEIS customer is told; their product is blocked at the end of this notice if still unpaid.                              |
+| SEDVER team address                    | empty    | An unpaid SEDVER server (VPS, cloud, dedicated) collected by the Caisse is reported to it after the grace period: it decides on the suspension (section 7). |
+| Data return after a hosting suspension | 3 months | Months a customer's data is kept and returnable once its hosting is suspended for non-payment; quoted in the blocking notice sent to the customer.          |
 
 ### Billing
 
@@ -304,6 +304,7 @@ Under **Finance > Billing**:
 - **Next document**, with nothing typed again: from a quote linked to a project, **Create the pro forma** or **Create the invoice**; from a pro forma, **Convert to invoice**; from a validated invoice, **Generate delivery note**. The lines are copied to the invoice when its amount is that of the original document;
 - **Milestone invoices**: when the milestone is validated, the Cash module prepares the invoice as a draft. Once Management validates it, it goes to the client and the payment period starts;
 - **Correcting**: a validated invoice is corrected with a **credit note**, which only reduces what the client owes once Management has validated it. Management can also cancel a document with a reason; the number is kept;
+- **Client statements and reminders**: see what each client owes, generate a statement and suspend a client's reminders (see the [cashier guide](./caissier#statements-and-reminders));
 - **Delivery notes**: once the note is validated, send it with the certificate of completion to the client for signature;
 - **Project commissions** (**Finance > Commissions > Projects**): the former referrer commissions on projects, still to be paid. From now on, a referrer earns nothing on a project.
 

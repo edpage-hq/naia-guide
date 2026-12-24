@@ -68,6 +68,7 @@ Depuis l'onglet **Facturation** :
 
 - consultez l'échéancier de votre projet et le statut de chaque échéance (à venir, due, réglée) ;
 - téléchargez vos factures. Une facture apparaît dans votre espace une fois qu'edPage l'a validée et envoyée ; vous êtes relancé si elle reste impayée après son échéance ;
+- edPage peut vous envoyer un **relevé de compte** par e-mail : vos factures, vos paiements, vos avoirs et le solde dû ;
 - réglez une facture en ligne par Mobile Money, ou déclarez un virement bancaire en joignant sa preuve (PDF ou image, 5 Mo au plus). Le caissier vérifie le virement sur le relevé, puis le valide ; s'il le refuse, vous voyez le motif ;
 - téléchargez le **reçu** de chaque paiement confirmé. Il vous est aussi envoyé par e-mail.
 

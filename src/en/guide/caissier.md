@@ -103,6 +103,20 @@ In **Finance > Cash desk > Refunds**, request the refund of all or part of a con
 
 NEXTBOXX and SEDVER (WHMCS) refund in Kura and in WHMCS, and Naia records it.
 
+## Client statements and reminders {#statements-and-reminders}
+
+The **Finance > Billing > Client statements and reminders** page has three tabs.
+
+- **Clients**: what each client owes, with **Overdue invoices**, **Amount due** and **Last reminder**. The **Age** filter keeps delays of 30, 60 or 90 days or more.
+- **Statements**: the statements drawn up. **PDF** downloads one, **Send** e-mails it to the client.
+- **Reminders**: the reminders sent, with the invoice, the level, the channel and the letter, if any.
+
+**Generate statement**: choose the **Client** and the **From** and **To** dates. The statement gets an RLV number and no longer changes.
+
+**Suspend reminders**: a **Reason** is required. The client gets no reminder until **Resume reminders**. SEDVER renewals, reseller maintenance and the expiry of a key are not suspended.
+
+Naia does not remind an invoice that is paid, cancelled, covered by a credit note, or has a disputed payment. An establishment equipped by a reseller receives nothing from edPage: the reminder goes to the reseller.
+
 ## Follow-up
 
 - **Finance > Billing > Unpaid invoices**: everything owed, with the reminders sent. Naia sends reminders before the due date and follow-ups after it on its own, every day at 8 am.

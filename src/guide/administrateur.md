@@ -218,15 +218,15 @@ Les codes cités dans les libellés (EDI-, CI-08, BCA…) sont expliqués dans l
 
 ### Caisse
 
-| Réglage                                           | Défaut        | Effet                                                                                                                                                                      |
-| ------------------------------------------------- | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Pause avant paiement                              | 48 heures     | Délai pendant lequel un ordre de paiement automatique reste en pause : l'Administrateur ou la Direction peut le suspendre ou l'annuler.                                    |
-| Rappels avant échéance                            | 30,7 jours    | Jours avant l'échéance d'une récurrence (abonnement, maintenance, renouvellement) où le client reçoit un rappel, séparés par des virgules.                                 |
-| Relances après échéance                           | 3,10,20 jours | Jours après l'échéance où un impayé est relancé, séparés par des virgules.                                                                                                 |
-| Délai de grâce                                    | 30 jours      | Après ce délai, un impayé est signalé à la Direction, qui décide du blocage (section 7).                                                                                   |
-| Préavis avant blocage d'un produit                | 7 jours       | Après le délai de grâce, le client d'ERA ou d'ELEIS est prévenu ; son produit est bloqué à la fin de ce préavis s'il n'a pas payé.                                         |
-| Adresse de l'équipe SEDVER                        | vide          | Un impayé d'un serveur SEDVER (VPS, cloud, dédié) encaissé par la Caisse lui est signalé après le délai de grâce : elle décide de la suspension (section 7).               |
-| Restitution des données d'un hébergement suspendu | 3 mois        | Mois pendant lesquels les données d'un client dont l'hébergement est suspendu pour impayé sont conservées et restituables ; cités dans l'avis de blocage envoyé au client. |
+Les jours des rappels et des relances sont réglés par la Direction, dans **Finances > Paramètres**.
+
+| Réglage                                           | Défaut    | Effet                                                                                                                                                                      |
+| ------------------------------------------------- | --------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Pause avant paiement                              | 48 heures | Délai pendant lequel un ordre de paiement automatique reste en pause : l'Administrateur ou la Direction peut le suspendre ou l'annuler.                                    |
+| Délai de grâce                                    | 30 jours  | Après ce délai, un impayé est signalé à la Direction, qui décide du blocage (section 7).                                                                                   |
+| Préavis avant blocage d'un produit                | 7 jours   | Après le délai de grâce, le client d'ERA ou d'ELEIS est prévenu ; son produit est bloqué à la fin de ce préavis s'il n'a pas payé.                                         |
+| Adresse de l'équipe SEDVER                        | vide      | Un impayé d'un serveur SEDVER (VPS, cloud, dédié) encaissé par la Caisse lui est signalé après le délai de grâce : elle décide de la suspension (section 7).               |
+| Restitution des données d'un hébergement suspendu | 3 mois    | Mois pendant lesquels les données d'un client dont l'hébergement est suspendu pour impayé sont conservées et restituables ; cités dans l'avis de blocage envoyé au client. |
 
 ### Facturation
 
@@ -304,6 +304,7 @@ Dans **Finances > Facturation** :
 - **Pièce suivante**, sans rien ressaisir : depuis un devis rattaché à un projet, **Créer la pro forma** ou **Créer la facture** ; depuis une pro forma, **Convertir en facture** ; depuis une facture validée, **Générer un bon de livraison**. Les lignes sont reprises sur la facture quand son montant est celui de la pièce d'origine ;
 - **Factures des jalons** : à la validation du jalon, la Caisse prépare la facture en brouillon. Quand la Direction la valide, elle part au client et le délai de paiement commence ;
 - **Corriger** : une facture validée se corrige par un **avoir**, qui ne réduit ce que le client doit qu'une fois validé par la Direction. La Direction peut aussi annuler une pièce avec un motif ; le numéro reste ;
+- **Relevés clients et relances** : voyez ce que chaque client doit, générez un relevé et suspendez les relances d'un client (voir le [guide du caissier](./caissier#releves-et-relances)) ;
 - **Bons de livraison** : une fois le bon validé, envoyez-le avec l'attestation de bonne fin d'exécution en signature au client ;
 - **Commissions projets** (**Finances > Commissions > Projets**) : les anciennes commissions d'apporteurs sur les projets, qui restent à payer. Désormais, un apporteur ne touche plus rien sur un projet.
 

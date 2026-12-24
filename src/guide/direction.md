@@ -273,14 +273,27 @@ L'**administrateur** tient la liste des hébergements des clients de SEDVER (**P
 
 Vous ne pouvez pas valider votre propre demande, et la validation est réservée aux membres permanents de la Direction (pas à une suppléance).
 
+## Relances des impayés {#relances}
+
+Dans **Finances > Paramètres**, onglet **Relances**, vous réglez vous-même :
+
+- **Rappels avant l'échéance (jours)** : 30 et 7 au départ ;
+- **Relances après l'échéance (jours)** : 3, 10 et 20 au départ ;
+- **Délai laissé par la lettre de relance (jours)** : 0 au départ, sans lettre. Saisissez un nombre de jours pour joindre la lettre numérotée à la relance après l'échéance.
+
+Un délai changé vaut à partir d'aujourd'hui : les jours déjà passés ne sont pas rattrapés.
+
+Vous avez aussi la page **Relevés clients et relances** (voir le [guide du caissier](./caissier#releves-et-relances)).
+
 ## Comptes, moyens et listes {#comptes-moyens-listes}
 
-**Finances > Paramètres** : seule la Direction y accède. L'écran **Comptes, moyens et listes** a six onglets :
+**Finances > Paramètres** : seule la Direction y accède. L'écran **Comptes, moyens et listes** a sept onglets :
 
 - **Comptes** : les caisses d'edPage group. **Ajouter un compte** demande un **Nom**, un **Type** et, si vous voulez, un **Numéro**, que seuls la Direction et le caissier voient. Les comptes sont en FCFA.
 - **Moyens de paiement** : **Ajouter un moyen** demande un **Libellé**, un **Type** (virement, mobile money, carte ou espèces) et un **Compte d'arrivée**. Le moyen est proposé à l'encaissement et au paiement.
 - **Postes du budget** : les recettes et les dépenses du budget annuel. Un poste peut être rattaché à un autre, du même sens.
 - **Échéanciers** : **Comptant**, **60/40** et **30/40/30** au départ. Saisissez les **Tranches** séparées par « / » ; leur total doit faire 100.
+- **Relances** : voir [Relances des impayés](#relances).
 - **Signature et cachet** : voir [Signature et cachet](#signature-et-cachet).
 - **Modèles** : voir [Modèles Word](#modeles-word).
 
