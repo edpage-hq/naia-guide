@@ -91,7 +91,7 @@ The **Direction** decides the invitations to presentation sessions like the sale
 
 **Indicators** shows, month by month:
 
-- receipts by product, outflows and cash by desk;
+- receipts by brand, outflows and cash by desk;
 - unpaid items;
 - commissions to pay and to validate;
 - leads and conversion by sales agent;
@@ -102,13 +102,13 @@ The page also shows the **at-risk projects**: those for which the cashier report
 
 ## Monthly lead report
 
-**Monthly report** (**Sales & marketing > Sales results**; also open to the administrator and the sales manager) shows the report of the month gone by, product by product and member by member, drawn up on its own on the 1st of the month. You read it and export it to Excel; you enter nothing. Without a sales manager, you are the one told when it is ready.
+**Monthly report** (**Sales & marketing > Sales results**; also open to the administrator and the sales manager) shows the report of the month gone by, brand by brand and member by member, drawn up on its own on the 1st of the month. You read it and export it to Excel; you enter nothing. Without a sales manager, you are the one told when it is ready.
 
 ## Decisions reserved for you
 
 - **Codes**: change the code locked on a client, or link a code to a client who has none within 7 days of their sign-up, from their lead's page, **Assignment** tab. Always with a reason.
 - **Partner code discount**: grant it as an exception or refuse it (fraud found), from the lead's page, **Assignment** tab.
-- **Contractor objectives**: **Settings and access > General settings** (contractor objectives) sets the objectives copied to each new independent contractor contract (one per product, month and indicator), like the administrator; contracts already opened keep theirs. The trial length ("Contractor trial length") is decided by you and applied by the administrator.
+- **Contractor objectives**: **Settings and access > General settings** (contractor objectives) sets the objectives copied to each new independent contractor contract (one per brand, month and indicator), like the administrator; contracts already opened keep theirs. The trial length ("Contractor trial length") is decided by you and applied by the administrator.
 - **Territory**: give the written approval that lets an independent sales agent send a proposal to a client outside their country of practice: a box at the top of the lead's page reports it, with **Approve the sale outside the territory**.
 - **Country of practice**: change a network member's country, with **Change country** at the top of their commercial contract page (**Sales & marketing > Network management > Contracts**, **Open**). A country other than Togo needs the "outside Togo" document: Naia sends it to the member to sign and the country changes once it is signed, or you record a document signed outside Naia (title, signing date, signatory). You also accept applications from outside Togo, choosing the country. The member receives a new code in that country and keeps their clients; their former number is never given again. The "outside Togo" authorisations can be read in the contract's **Documents and authorisations** tab.
 - **Legal validation of a country**: from **Sales & marketing > Network management > Countries**, on the country's row, **Record the validation** (date, counsel's reference, mandatory attachment). **Edit the points** keeps its currency, withholding, support hours and language. Until it is recorded, the commission sheets of that country are blocked; they restart with a new 5-working-day delay as soon as it is recorded.
@@ -243,7 +243,7 @@ The **administrator** keeps the list of SEDVER clients' hostings (**Settings and
 **Settings and access > Brands > Brands** (you only) shows, for ERA, ELEIS and NEXTBOXX, the brand's network, sales, subscriptions and licences. The three cards at the top sum up each brand; click one to read its four tables. **Every total is the sum of the rows of its table** (the "Total" line at the bottom).
 
 - **Filters**: a month, a country, a sales channel (direct, contractor, referrer, influence partner, standard reseller, white-label reseller). "Reset" shows everything again.
-- **Brand network**: the independent contractors who carry the product and the resellers approved for the brand, as they stand today (the month filter does not touch them).
+- **Brand network**: the independent contractors who carry the brand and the resellers approved for it, as they stand today (the month filter does not touch them).
 - **Sales**: one row per paid proposal, at its first payment, with its country and channel. For NEXTBOXX, one row per learner's file, with the installments read in Kura for the month, net of refunds.
 - **Subscriptions**: paid proposals with a monthly or yearly line, as long as their recurrences are not stopped; the monthly and yearly totals stay apart. NEXTBOXX is paid in installments, with no subscription.
 - **Licences**: the resellers' installations and the licences sold on proposals.

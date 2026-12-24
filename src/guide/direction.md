@@ -91,7 +91,7 @@ La **Direction** décide des invitations aux séances de présentation comme le 
 
 **Accueil > Tableau de bord Direction > Indicateurs** présente, mois par mois :
 
-- les encaissements par produit, les sorties et la trésorerie par caisse ;
+- les encaissements par marque, les sorties et la trésorerie par caisse ;
 - les impayés ;
 - les commissions à payer et à valider ;
 - les pistes et la conversion par commercial ;
@@ -102,13 +102,13 @@ La page montre aussi les **projets à risque** : ceux dont le caissier a signal�
 
 ## Bilan mensuel des pistes
 
-**Bilan mensuel** (**Ventes et marketing > Résultats** ; aussi ouvert à l'administrateur et au responsable commercial) montre le bilan du mois écoulé, produit par produit et membre par membre, établi tout seul le 1er du mois. Vous le lisez et l'exportez en Excel ; vous n'y saisissez rien. À défaut de responsable commercial, c'est vous qui êtes prévenu.
+**Bilan mensuel** (**Ventes et marketing > Résultats** ; aussi ouvert à l'administrateur et au responsable commercial) montre le bilan du mois écoulé, marque par marque et membre par membre, établi tout seul le 1er du mois. Vous le lisez et l'exportez en Excel ; vous n'y saisissez rien. À défaut de responsable commercial, c'est vous qui êtes prévenu.
 
 ## Décisions qui vous sont réservées
 
 - **Codes** : changer le code verrouillé sur un client, ou rattacher un code à un client qui n'en a pas dans les 7 jours de son inscription, depuis la fiche de sa piste, onglet **Attribution**. Toujours avec un motif.
 - **Remise de code partenaire** : l'accorder à titre exceptionnel ou la refuser (fraude découverte), depuis la fiche de la piste, onglet **Attribution**.
-- **Objectifs des contractants** : **Paramétrage et accès > Paramètres généraux** (objectifs des contractants) règle les objectifs recopiés dans chaque nouveau contrat de commercial indépendant (un par produit, mois et indicateur), comme l'administrateur ; les contrats déjà ouverts les gardent. La durée de l'essai (« Durée de l'essai d'un contractant ») se décide par vous et s'applique par l'administrateur.
+- **Objectifs des contractants** : **Paramétrage et accès > Paramètres généraux** (objectifs des contractants) règle les objectifs recopiés dans chaque nouveau contrat de commercial indépendant (un par marque, mois et indicateur), comme l'administrateur ; les contrats déjà ouverts les gardent. La durée de l'essai (« Durée de l'essai d'un contractant ») se décide par vous et s'applique par l'administrateur.
 - **Territoire** : donner l'accord écrit qui permet à un commercial indépendant d'envoyer une proposition à un client hors de son pays d'exercice : un encadré en haut de la fiche de la piste le signale, avec **Approuver la vente hors territoire**.
 - **Pays d'exercice** : changer le pays d'un membre du réseau, avec **Changer de pays** en haut de la fiche de son contrat commercial (**Ventes et marketing > Gestion du réseau > Contrats**, **Ouvrir**). Un pays autre que le Togo demande le document « hors Togo » : Naia l'envoie au membre pour signature et le pays change une fois signé, ou vous enregistrez un document signé hors de Naia (intitulé, date de signature, signataire). Vous acceptez aussi les candidatures hors Togo, en choisissant le pays. Le membre reçoit un nouveau code dans ce pays et garde ses clients ; son ancien numéro n'est jamais réattribué. Les autorisations « hors Togo » se relisent dans l'onglet **Documents et habilitations** du contrat.
 - **Validation juridique d'un pays** : depuis **Ventes et marketing > Gestion du réseau > Pays**, sur la ligne du pays, **Enregistrer la validation** (date, référence du conseil, pièce jointe obligatoire). **Modifier les points** tient sa monnaie, sa retenue, ses horaires du support et sa langue. Tant qu'elle manque, les fiches de commissions de ce pays sont bloquées ; elles repartent avec un nouveau délai de 5 jours ouvrés dès l'enregistrement.
@@ -243,7 +243,7 @@ L'**administrateur** tient la liste des hébergements des clients de SEDVER (**P
 **Paramétrage et accès > Marques > Marques** (vous seul) montre, pour ERA, ELEIS et NEXTBOXX, le réseau, les ventes, les abonnements et les licences de la marque. Les trois cartes du haut résument chaque marque ; cliquez sur l'une d'elles pour lire ses quatre tableaux. **Chaque total est la somme des lignes du tableau** (la ligne « Total » en bas).
 
 - **Filtres** : un mois, un pays, un canal de vente (direct, commercial, apporteur, partenaire d'influence, revendeur standard, revendeur en marque blanche). « Effacer » revient à tout voir.
-- **Réseau de la marque** : les commerciaux indépendants qui portent le produit et les revendeurs agréés pour la marque, tels qu'ils sont aujourd'hui (le filtre du mois ne les touche pas).
+- **Réseau de la marque** : les commerciaux indépendants qui portent la marque et les revendeurs agréés pour elle, tels qu'ils sont aujourd'hui (le filtre du mois ne les touche pas).
 - **Ventes** : une ligne par proposition payée, à son premier règlement, avec son pays et son canal . Pour NEXTBOXX, une ligne par dossier d'apprenant, avec les tranches lues dans Kura du mois, nettes des remboursements.
 - **Abonnements** : les propositions payées qui ont une ligne mensuelle ou annuelle, tant que leurs récurrences ne sont pas arrêtées ; les totaux par mois et par an restent séparés. NEXTBOXX se paie par tranches, sans abonnement.
 - **Licences** : les installations des revendeurs et les licences vendues sur proposition.
