@@ -26,7 +26,7 @@ The Cash module is edPage group's cash journal, in FCFA, split across several ca
 
 ## Collecting a payment
 
-From a cash desk's page (**Finance > Cash desk > Cash desk**), **Collect** a payment: amount, method, date, reference (transaction, Kura receipt…), and what it pays:
+From a cash desk's page (**Finance > Cash desk > Cash desk**), **Collect** a payment: amount, method, date, reference (transaction, Kura receipt…), and what it pays. The **method** list shows the active payment means that Management has defined:
 
 - an open project invoice: it switches to "paid" once settled. A payment never exceeds what's left to pay;
 - a sent proposal;
@@ -106,6 +106,6 @@ NEXTBOXX and SEDVER (WHMCS) refund in Kura and in WHMCS, and Naia records it.
 ## Follow-up
 
 - **Finance > Billing > Unpaid invoices**: everything owed, with the reminders sent. Naia sends reminders before the due date and follow-ups after it on its own, every day at 8 am.
-- **Finance > Financial statements** (cash statements): for a period and a desk (or all), opening and closing balances, inflows and outflows by nature and by method, income by product and by client, expenses by type, commissions to pay and unpaid items. The statement exports to PDF and Excel, the journal to PDF, Excel and CSV, and, in **Reports**, the **SYSCOHADA accounting (CSV)** and **SYSCOHADA accounting (Excel)** exports are for the accountant.
+- **Finance > Financial statements** (cash statements): for a period and a desk (or all), opening and closing balances, inflows and outflows by nature and by method, income by brand and by client, expenses by type, commissions to pay and unpaid items. The statement exports to PDF and Excel, the journal to PDF, Excel and CSV, and, in **Reports**, the **SYSCOHADA accounting (CSV)** and **SYSCOHADA accounting (Excel)** exports are for the accountant.
 - **Finance > Cash desk > NEXTBOXX** (Kura): the instalments paid in Kura, with their source: "Read in Kura" or "Manual entry". Until the reading of Kura is connected (the page header says so), enter each instalment by hand, with the Kura receipt reference; once connected, Naia reads Kura every hour. An instalment entered by hand is corrected with **Correct**: "Refunded in Kura" (with the refunded amount) or "Cancelled in Kura". An instalment read from Kura is not corrected in Naia: Kura corrects it itself.
 - **Finance > Commissions** (sales commissions), then **Invoices** and **Credit notes** under **Finance > Billing**: read-only.
