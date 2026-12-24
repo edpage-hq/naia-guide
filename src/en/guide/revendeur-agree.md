@@ -12,16 +12,17 @@ This guide is for the **approved reseller**: a company established **outside Tog
 
 You work in **My reseller area**. Your menu contains:
 
-- **Sales network > My activity** (**My reseller area** page): your code, your brands and formulas, where your entry stands, your activation orders and your installations;
+- **Sales network > My activity** (**My reseller area** page): your code, your figures, **What is waiting** and your maintenance schedule;
 - **Sales network > My leads**: the institutions you declared (see [Declaring your leads](#declaring-your-leads));
+- **Sales network > My clients and sales** (**Orders and installations** page): your price grid, your activation orders, your installations and your dedicated lines;
 - **Support and operations** (N2 support): your level 2 support tickets;
-- **Sales network > My contracts and entrusted brands** (**My documents**): the documents edPage group sends you, to sign or signed. For you it is in this menu; other roles find it in their account menu.
+- **Sales network > My contracts and entrusted brands**: the **My brands** page (your formulas, where your entry stands, your volume, your exclusivities) and the **My documents** page, the documents edPage group sends you, to sign or signed. For you, **My documents** is in this menu; other roles find it in their account menu.
 
 First sign-in (code received by e-mail, general terms, signing your contract): see the [introduction](./introduction#first-sign-in). The abbreviations (BCA, RV-02, EDR-, N2…) are explained in the [glossary](./glossaire).
 
 ## Every day
 
-Open **My reseller area**. It shows what needs your attention: an entry step to finish, an order to pay, a maintenance due coming up, an N2 ticket that got an answer, a contract or amendment to sign. Your alerts arrive as notifications and by e-mail. Your account has no **Home** menu: everything starts from this area.
+Open **My reseller area**. The **What is waiting** block lists your entry steps to finish, your orders to send or to pay and your installments due, with the amount and an **Open** button to the page concerned. Further down, you find your maintenance dues and your documents. Your alerts arrive as notifications and by e-mail. Your account has no **Home** menu: everything starts from this area.
 
 You see nothing of other resellers, nor of the network's sales agents, referrers or partners. You earn no commission: you buy at the reseller price and sell at the price you set.
 
@@ -38,11 +39,11 @@ For each brand you have a formula:
 
 The prices of each formula are those of the brand's reseller offer (for ERA, offer `edPage-ADC-RV-01`), versioned: a price change only affects what is ordered after its date.
 
-Your price is not typed, it is **computed**: the normal price of each licence in the catalogue, minus a **25 %** discount on a complete pole or **15 %** on a single licence. For ERA, the complete school pole is worth 2,025,000 FCFA at the normal price, i.e. **1,518,750 FCFA** for you; the yearly maintenance (from the 2nd year) is 20 % of the catalogue price of each licence, i.e. 340,000 FCFA for this complete pole (see [Yearly maintenance](#yearly-maintenance)). Your area shows the full table under **Computed reseller prices**.
+Your price is not typed, it is **computed**: the normal price of each licence in the catalogue, minus a **25 %** discount on a complete pole or **15 %** on a single licence. For ERA, the complete school pole is worth 2,025,000 FCFA at the normal price, i.e. **1,518,750 FCFA** for you; the yearly maintenance (from the 2nd year) is 20 % of the catalogue price of each licence, i.e. 340,000 FCFA for this complete pole (see [Yearly maintenance](#yearly-maintenance)). The **Orders and installations** page shows the full table under **Computed reseller prices**.
 
 ## Joining the network
 
-For each brand, three steps are needed before approval. Your area shows where you stand.
+For each brand, three steps are needed before approval. The **My brands** page shows where you stand.
 
 1. **Sign the approved reseller contract (RV-02).** edPage group sends it to you: an e-mail invites you to open it in **My documents**, read it to the end and sign it with a code received by e-mail. It carries a number `CRV-YYYY-NNN`. Until the legal counsel has validated it, it is published as a "draft" version;
 2. **Pay the entry fee**, due for each country covered: 750,000 FCFA for the standard formula, 1,000,000 FCFA for white label (excluding tax). It is collected in one payment at edPage group's Caisse, which sends you a numbered **receipt**;
@@ -56,7 +57,7 @@ Without a signed contract, a collected entry fee or a validated training, an ord
 
 ## Ordering the activation of an institution
 
-An activation order, or **order form (BCA)**, concerns **one institution only**. In **My reseller area**, section **Activation orders**:
+An activation order, or **order form (BCA)**, concerns **one institution only**. In **Sales network > My clients and sales**, section **Activation orders**:
 
 1. **New order**: choose the brand, name the institution (name, country, contact) and choose what it buys: a **complete pole** (school or higher education, 25% discount) or **unit licences** (15% discount). Attach, if needed, your **adaptation quotes** (PDF, Word, Excel or image, 10 MB at most). The calculation updates live: normal price, discount, **reseller price** and **maintenance per year** from the 2nd year. The price is the one of the reseller offer for your formula on the day of the order: it is **kept on the order**, even if the price list changes afterwards. The order starts as a **draft**: you can attach more quotes or cancel it;
 2. **Send for payment**: the form carries a number `BCA-YYYY-NNN`. You pay **the full amount** at edPage group's Caisse (no less, no more): you receive a **receipt** and the order becomes "paid". A paid order can no longer be cancelled;
@@ -98,7 +99,7 @@ If the Direction has opened the option, you can ask to pay **an activation order
 4. **7 days before** the balance date, you receive a reminder.
 5. When the balance is paid, the **final key** replaces the provisional one.
 
-**If the balance is unpaid 15 days after the date**: for a BCA, the provisional key expires, the installation becomes read only and your area is **suspended** (portal, new orders, demos, N2 support); for the entry fee, the approval of the brand is suspended. You stay the debtor of the balance, even if the institution paid you. As soon as the balance is collected, Naia restores everything this non-payment had suspended. A suspension decided by the Direction for another reason is never lifted by this payment.
+**If the balance is unpaid 15 days after the date**: for a BCA, the provisional key expires, the installation becomes read only and your area is **suspended** (new orders, leads, demos, N2 support): you only keep read access to your area, your orders and your brands; for the entry fee, the approval of the brand is suspended. You stay the debtor of the balance, even if the institution paid you. As soon as the balance is collected, Naia restores everything this non-payment had suspended. A suspension decided by the Direction for another reason is never lifted by this payment.
 
 ## Yearly maintenance
 
@@ -110,7 +111,7 @@ On the due date of each installation (one year after it went into service, then 
 
 ## Your volume and your exclusivity
 
-Your area shows, for each brand, the **activations paid over 12 months**, by pole. An **activation** is one paid **new institution**, whatever its licences; licences added later do not count. In **white label**, a volume under **5** on the anniversary of your approval is reported to the Direction, which may move you back to the **standard** formula **for your new sales**; institutions already activated keep their brand.
+The **My brands** page shows, for each brand, the **activations paid over 12 months**, by pole. An **activation** is one paid **new institution**, whatever its licences; licences added later do not count. In **white label**, a volume under **5** on the anniversary of your approval is reported to the Direction, which may move you back to the **standard** formula **for your new sales**; institutions already activated keep their brand.
 
 An **exclusivity** (amendment RV-03, number `AEX-YYYY-NNN`) reserves a country, a brand and some poles for you: you sign it in Naia, once the Direction has confirmed the list of the commercials in place printed in its annex. It is obtained by an objective (7 activations paid over 12 months in standard, 10 in white label, renewed every year) or by a prepaid purchase (3 or 5). During the exclusivity, edPage creates no commercial or referrer for that perimeter; the other pole stays open. If the objective is missed at the term, the Direction may lift the exclusivity.
 
@@ -134,11 +135,11 @@ If the Direction terminates your contract, your portal is closed, you can no lon
 
 ## White label
 
-To move from the standard formula to **white label**, edPage group collects the difference of the entry fee (ERA: 250,000 FCFA) then confirms the switch: it applies to your **new** orders, your institutions already activated stay in standard. In **My reseller area**, the brand then shows how many brand elements we received (name, logo, colours, documents, sender of the alerts, domain, WhatsApp Business number, SMS sender name), the version built for you and the **acceptance test**. Until the acceptance test is done, you cannot order in white label.
+To move from the standard formula to **white label**, edPage group collects the difference of the entry fee (ERA: 250,000 FCFA) then confirms the switch: it applies to your **new** orders, your institutions already activated stay in standard. On the **My brands** page, the brand then shows how many brand elements we received (name, logo, colours, documents, sender of the alerts, domain, WhatsApp Business number, SMS sender name), the version built for you and the **acceptance test**. Until the acceptance test is done, you cannot order in white label.
 
 ## Dedicated lines
 
-Setting up in the name of an institution and SMS or WhatsApp packs under your brand are done on quote. Once the quote is accepted, the line appears in **Dedicated lines**, attached to the institution. To put an institution already activated in standard under your brand, ask for a **switch to your brand** quote: once accepted, it moves to white label.
+Setting up in the name of an institution and SMS or WhatsApp packs under your brand are done on quote. Once the quote is accepted, the line appears in **Dedicated lines** (**Orders and installations** page), attached to the institution. To put an institution already activated in standard under your brand, ask for a **switch to your brand** quote: once accepted, it moves to white label.
 
 ## N2 support
 

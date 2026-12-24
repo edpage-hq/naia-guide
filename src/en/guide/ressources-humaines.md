@@ -41,8 +41,14 @@ Each file opening and each document read is recorded in the audit log. Once the 
 
 ### Leaves and absences
 
-- **Settings** tab: define leave types (days per year, paid or not, counted against the balance or not) and public holidays.
-- **Leaves** tab: the requests and the calendar of absences for the next two months. A request is validated by the employee's line manager; failing that, by you or Management. You can cancel a leave already validated.
+The **Staff > Leave** sub-menu has three pages:
+
+- **Types and holidays**: define leave types (days per year, paid or not, counted against the balance or not) and public holidays.
+- **Requests and calendar**: the requests and the calendar of absences for the next two months. A request is validated by the employee's line manager; failing that, by you or Management. You can cancel a leave already validated.
+- **My leave**: your own leaves (see [Part B](#part-b-employee)).
+
+Good to know:
+
 - Leave is counted in business days, without weekends or public holidays.
 - On an employee's file, the **Leaves and absences** section shows their balances. You can **enter a leave on their behalf** (request form) and **set their opening balance** there: choose the leave type and the year, enter the **Opening balance** in days, then **Set balance**. Do it for an employee who joins with days already earned.
 
@@ -75,7 +81,8 @@ Naia also produces the returns to file in Excel (monthly CNSS and IRPP, annual s
 The **My HR file** page (**Staff** menu) gives you, and you only, access to:
 
 - your file and your documents;
-- your **leaves**: your balance, your requests, and a form to make a new one. You can cancel a request while it's pending;
 - your **payslips** and their payments.
 
-If you're a line manager, your team's leaves to decide appear on your **Home** page.
+The **My leave** page (**Staff > Leave**) shows your balance and your requests, with a form to make a new one. You can cancel a request while it's pending.
+
+If you're a line manager, your team's leaves to decide appear on your **Home** page; you decide them on the **My leave** page.
