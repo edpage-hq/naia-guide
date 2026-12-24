@@ -90,4 +90,4 @@ Le parcours est le même quel que soit votre métier (Consultant en transformati
 
 ### Votre dossier
 
-Si vous êtes salarié d'edPage group, le menu **Personnel** (page **Mon dossier RH**) vous donne accès à votre dossier, vos congés et vos bulletins de paie (voir le [guide Ressources humaines](./ressources-humaines#partie-b-salarie)).
+Si vous êtes salarié d'edPage group, le menu **Personnel** (pages **Mon dossier RH** et **Mes congés**) vous donne accès à votre dossier, vos congés et vos bulletins de paie (voir le [guide Ressources humaines](./ressources-humaines#partie-b-salarie)).

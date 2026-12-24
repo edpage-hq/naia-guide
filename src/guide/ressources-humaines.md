@@ -41,8 +41,14 @@ Chaque ouverture de dossier et chaque lecture de pièce sont inscrites au journa
 
 ### Congés et absences
 
-- Onglet **Réglages** : définissez les types de congés (jours par an, payé ou non, décompté du solde ou non) et les jours fériés.
-- Onglet **Congés** : les demandes et le calendrier des absences des deux mois à venir. Une demande est validée par le responsable hiérarchique du salarié ; à défaut, par vous ou la Direction. Vous pouvez annuler un congé déjà validé.
+Le sous-menu **Personnel > Congés** a trois pages :
+
+- **Types et jours fériés** : définissez les types de congés (jours par an, payé ou non, décompté du solde ou non) et les jours fériés.
+- **Demandes et calendrier** : les demandes et le calendrier des absences des deux mois à venir. Une demande est validée par le responsable hiérarchique du salarié ; à défaut, par vous ou la Direction. Vous pouvez annuler un congé déjà validé.
+- **Mes congés** : vos propres congés (voir la [partie B](#partie-b-salarie)).
+
+À savoir :
+
 - Le décompte se fait en jours ouvrés, sans les week-ends ni les jours fériés.
 - Sur le dossier d'un salarié, la section **Congés et absences** montre ses soldes. Vous pouvez y **saisir un congé à sa place** (formulaire de demande) et y **fixer son solde d'ouverture** : choisissez le type de congé et l'année, saisissez le **Solde d'ouverture** en jours, puis **Fixer le solde**. Faites-le pour un salarié qui arrive avec des jours déjà acquis.
 
@@ -75,7 +81,8 @@ Naia produit aussi les états à déclarer en Excel (CNSS et IRPP du mois, état
 La page **Mon dossier RH** (menu **Personnel**) vous donne accès, et à vous seul :
 
 - à votre dossier et à vos pièces ;
-- à vos **congés** : votre solde, vos demandes, et un formulaire pour en faire une nouvelle. Vous pouvez annuler une demande tant qu'elle est en attente ;
 - à vos **bulletins de paie** et à leurs paiements.
 
-Si vous êtes responsable hiérarchique, les congés de votre équipe à décider apparaissent sur votre page **Accueil**.
+La page **Mes congés** (**Personnel > Congés**) montre votre solde et vos demandes, avec un formulaire pour en faire une nouvelle. Vous pouvez annuler une demande tant qu'elle est en attente.
+
+Si vous êtes responsable hiérarchique, les congés de votre équipe à décider apparaissent sur votre page **Accueil** ; vous les décidez sur la page **Mes congés**.

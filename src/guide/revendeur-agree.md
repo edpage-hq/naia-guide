@@ -12,16 +12,17 @@ Ce guide concerne le **revendeur agréé** : une entreprise établie **hors du T
 
 Vous travaillez dans **Mon espace revendeur**. Votre menu contient :
 
-- **Réseau commercial > Mon activité** (page **Mon espace revendeur**) : votre code, vos marques et formules, l'état de votre entrée, vos commandes d'activation et vos installations ;
+- **Réseau commercial > Mon activité** (page **Mon espace revendeur**) : votre code, vos chiffres, **Ce qui attend** et votre échéancier de maintenance ;
 - **Réseau commercial > Mes pistes** : les établissements que vous avez déclarés (voir [Déclarer vos pistes](#declarer-vos-pistes)) ;
+- **Réseau commercial > Mes clients et ventes** (page **Commandes et installations**) : la grille de vos prix, vos commandes d'activation, vos installations et vos lignes dédiées ;
 - **Support et opérations** (Support N2) : vos tickets de support de niveau 2 ;
-- **Réseau commercial > Mes contrats et marques confiées** (**Mes documents**) : les documents qu'edPage group vous adresse, à signer ou signés. Pour vous, il figure dans ce menu ; les autres rôles le trouvent dans le menu de leur compte.
+- **Réseau commercial > Mes contrats et marques confiées** : la page **Mes marques** (vos formules, l'état de votre entrée, votre volume, vos exclusivités) et la page **Mes documents**, les documents qu'edPage group vous adresse, à signer ou signés. Pour vous, **Mes documents** figure dans ce menu ; les autres rôles le trouvent dans le menu de leur compte.
 
 Première connexion (code reçu par e-mail, conditions générales, signature de votre contrat) : voir l'[introduction](./introduction#premiere-connexion). Les sigles (BCA, RV-02, EDR-, N2…) sont expliqués dans le [glossaire](./glossaire).
 
 ## Chaque jour
 
-Ouvrez **Mon espace revendeur**. Il montre ce qui demande votre attention : une étape d'entrée à terminer, une commande à payer, une échéance de maintenance proche, un ticket N2 qui a reçu une réponse, un contrat ou un avenant à signer. Vos alertes arrivent en notifications et par e-mail. Votre compte n'a pas de menu **Accueil** : tout part de cet espace.
+Ouvrez **Mon espace revendeur**. Le bloc **Ce qui attend** liste vos étapes d'entrée à terminer, vos commandes à envoyer ou à payer et vos tranches dues, avec le montant et un bouton **Ouvrir** vers la page concernée. Plus bas, vous trouvez vos échéances de maintenance et vos documents. Vos alertes arrivent en notifications et par e-mail. Votre compte n'a pas de menu **Accueil** : tout part de cet espace.
 
 Vous ne voyez rien des autres revendeurs, ni des commerciaux, apporteurs ou partenaires du réseau. Vous ne touchez aucune commission : vous achetez au prix revendeur et vous vendez au prix que vous fixez.
 
@@ -38,11 +39,11 @@ Pour chaque marque, vous avez une formule :
 
 Les prix de chaque formule sont ceux de l'offre revendeur de la marque (pour ERA, l'offre `edPage-ADC-RV-01`), versionnés : un changement de prix ne touche que ce qui est commandé après sa date.
 
-Votre prix n'est pas saisi, il est **calculé** : le prix normal de chaque licence du catalogue, moins une remise de **25 %** sur un pôle complet ou de **15 %** sur une licence à l'unité. Pour ERA, le pôle scolaire complet vaut 2 025 000 FCFA au prix normal, soit **1 518 750 FCFA** pour vous ; la maintenance annuelle (à partir de la 2e année) est de 20 % du prix catalogue de chaque licence, soit 340 000 FCFA pour ce pôle complet (voir [Maintenance annuelle](#maintenance-annuelle)). Votre espace affiche la grille complète dans **Prix revendeur calculés**.
+Votre prix n'est pas saisi, il est **calculé** : le prix normal de chaque licence du catalogue, moins une remise de **25 %** sur un pôle complet ou de **15 %** sur une licence à l'unité. Pour ERA, le pôle scolaire complet vaut 2 025 000 FCFA au prix normal, soit **1 518 750 FCFA** pour vous ; la maintenance annuelle (à partir de la 2e année) est de 20 % du prix catalogue de chaque licence, soit 340 000 FCFA pour ce pôle complet (voir [Maintenance annuelle](#maintenance-annuelle)). La page **Commandes et installations** affiche la grille complète dans **Prix revendeur calculés**.
 
 ## Entrer dans le réseau
 
-Pour chaque marque, trois étapes sont nécessaires avant l'agrément. Votre espace montre où vous en êtes.
+Pour chaque marque, trois étapes sont nécessaires avant l'agrément. La page **Mes marques** montre où vous en êtes.
 
 1. **Signer le contrat de revendeur agréé (RV-02).** edPage group vous l'envoie : un e-mail vous invite à l'ouvrir dans **Mes documents**, à le lire jusqu'en bas et à le signer avec un code reçu par e-mail. Il porte un numéro `CRV-AAAA-NNN`. Tant que le conseil juridique ne l'a pas validé, il est publié en version « projet » ;
 2. **Payer le droit d'entrée**, dû pour chaque pays couvert : 750 000 FCFA en formule standard, 1 000 000 FCFA en marque blanche (hors taxes). Il est encaissé en une fois à la Caisse d'edPage group, qui vous envoie un **reçu** numéroté ;
@@ -56,7 +57,7 @@ Sans contrat signé, sans droit d'entrée encaissé ou sans formation validée, 
 
 ## Commander l'activation d'un établissement
 
-Une commande d'activation, ou **bon de commande (BCA)**, concerne **un seul établissement**. Dans **Mon espace revendeur**, section **Commandes d'activation** :
+Une commande d'activation, ou **bon de commande (BCA)**, concerne **un seul établissement**. Dans **Réseau commercial > Mes clients et ventes**, section **Commandes d'activation** :
 
 1. **Nouvelle commande** : choisissez la marque, nommez l'établissement (nom, pays, contact) et choisissez ce qu'il achète : un **pôle complet** (scolaire ou supérieur, remise de 25 %) ou des **licences à l'unité** (remise de 15 %). Joignez, si besoin, vos **devis d'adaptation** (PDF, Word, Excel ou image, 10 Mo au plus). Le calcul se met à jour en direct : prix normal, remise, **prix revendeur** et **maintenance par an** dès la 2e année. Ce prix est celui de l'offre revendeur de votre formule le jour de la commande : il est **gardé sur la commande**, même si le barème change ensuite. La commande est d'abord un **brouillon** : vous pouvez joindre d'autres devis ou l'annuler ;
 2. **Envoyer pour paiement** : le bon porte un numéro `BCA-AAAA-NNN`. Vous réglez **le montant complet** à la Caisse d'edPage group (ni moins, ni plus) : vous recevez un **reçu** et la commande passe à « payée ». Une commande payée ne s'annule plus ;
@@ -98,7 +99,7 @@ Si l'option est ouverte par la Direction, vous pouvez demander à payer **un BCA
 4. **7 jours avant** la date du solde, vous recevez un rappel.
 5. Le solde payé, la **clé définitive** remplace la clé provisoire.
 
-**Si le solde n'est pas payé 15 jours après la date** : pour un BCA, la clé provisoire expire, l'installation passe en lecture seule et votre espace est **suspendu** (portail, nouvelles commandes, démos, support N2) ; pour le droit d'entrée, l'agrément de la marque est suspendu. Vous restez débiteur du solde, même si l'établissement vous a payé. Dès que le solde est encaissé, Naia rétablit tout ce que cet impayé avait suspendu. Une suspension décidée par la Direction pour un autre motif n'est jamais levée par ce paiement.
+**Si le solde n'est pas payé 15 jours après la date** : pour un BCA, la clé provisoire expire, l'installation passe en lecture seule et votre espace est **suspendu** (nouvelles commandes, pistes, démos, support N2) : vous gardez seulement la lecture de votre espace, de vos commandes et de vos marques ; pour le droit d'entrée, l'agrément de la marque est suspendu. Vous restez débiteur du solde, même si l'établissement vous a payé. Dès que le solde est encaissé, Naia rétablit tout ce que cet impayé avait suspendu. Une suspension décidée par la Direction pour un autre motif n'est jamais levée par ce paiement.
 
 ## Maintenance annuelle
 
@@ -110,7 +111,7 @@ Si l'option est ouverte par la Direction, vous pouvez demander à payer **un BCA
 
 ## Votre volume et votre exclusivité
 
-Votre espace affiche, pour chaque marque, les **activations payées sur 12 mois**, par pôle. Une **activation** est un **nouvel établissement** payé, quelles que soient ses licences ; les licences ajoutées ensuite ne comptent pas. En **marque blanche**, un volume inférieur à **5** à la date anniversaire de votre agrément est signalé à la Direction, qui peut vous repasser en formule **standard pour vos nouvelles ventes** ; vos établissements déjà activés gardent leur marque.
+La page **Mes marques** affiche, pour chaque marque, les **activations payées sur 12 mois**, par pôle. Une **activation** est un **nouvel établissement** payé, quelles que soient ses licences ; les licences ajoutées ensuite ne comptent pas. En **marque blanche**, un volume inférieur à **5** à la date anniversaire de votre agrément est signalé à la Direction, qui peut vous repasser en formule **standard pour vos nouvelles ventes** ; vos établissements déjà activés gardent leur marque.
 
 Une **exclusivité** (avenant RV-03, numéro `AEX-AAAA-NNN`) vous réserve un pays, une marque et des pôles : vous la signez dans Naia, une fois que la Direction a confirmé la liste des commerciaux en place qui figure en annexe. Elle s'obtient par un objectif (7 activations payées sur 12 mois en standard, 10 en marque blanche, renouvelé chaque année) ou par un achat d'avance (3 ou 5). Pendant l'exclusivité, edPage ne crée aucun commercial ni apporteur pour ce périmètre ; l'autre pôle reste ouvert. Si l'objectif n'est pas atteint au terme, la Direction peut lever l'exclusivité.
 
@@ -134,11 +135,11 @@ Si la Direction résilie votre contrat, votre portail est fermé, vous ne pouvez
 
 ## Marque blanche
 
-Pour passer de la formule standard à la **marque blanche**, edPage group encaisse la différence du droit d'entrée (ERA : 250 000 FCFA) puis valide le passage : il vaut pour vos **nouvelles** commandes, vos établissements déjà activés restent en standard. Dans **Mon espace revendeur**, la marque indique ensuite combien d'éléments de marque nous avons reçus (nom, logo, couleurs, documents, expéditeur des alertes, domaine, numéro WhatsApp Business, nom d'expéditeur SMS), la version fabriquée pour vous et la **recette**. Tant que la recette n'est pas faite, vous ne pouvez pas commander en marque blanche.
+Pour passer de la formule standard à la **marque blanche**, edPage group encaisse la différence du droit d'entrée (ERA : 250 000 FCFA) puis valide le passage : il vaut pour vos **nouvelles** commandes, vos établissements déjà activés restent en standard. Sur la page **Mes marques**, la marque indique ensuite combien d'éléments de marque nous avons reçus (nom, logo, couleurs, documents, expéditeur des alertes, domaine, numéro WhatsApp Business, nom d'expéditeur SMS), la version fabriquée pour vous et la **recette**. Tant que la recette n'est pas faite, vous ne pouvez pas commander en marque blanche.
 
 ## Lignes dédiées
 
-La mise au nom d'un établissement et les packs SMS ou WhatsApp à votre marque se font sur devis. Une fois le devis accepté, la ligne apparaît dans **Lignes dédiées**, rattachée à l'établissement. Pour mettre à votre marque un établissement déjà activé en standard, demandez un devis de **mise à la marque** : une fois accepté, il passe en marque blanche.
+La mise au nom d'un établissement et les packs SMS ou WhatsApp à votre marque se font sur devis. Une fois le devis accepté, la ligne apparaît dans **Lignes dédiées** (page **Commandes et installations**), rattachée à l'établissement. Pour mettre à votre marque un établissement déjà activé en standard, demandez un devis de **mise à la marque** : une fois accepté, il passe en marque blanche.
 
 ## Support N2
 

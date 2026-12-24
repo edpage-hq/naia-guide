@@ -90,4 +90,4 @@ The flow is the same whatever your job (Digital transformation consultant, Devel
 
 ### Your file
 
-If you're an edPage group employee, the **Staff** menu (**My HR file** page) gives you access to your file, your leaves and your payslips (see the [Human resources guide](./ressources-humaines#part-b-employee)).
+If you're an edPage group employee, the **Staff** menu (**My HR file** and **My leave** pages) gives you access to your file, your leaves and your payslips (see the [Human resources guide](./ressources-humaines#part-b-employee)).
