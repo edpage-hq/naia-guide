@@ -12,7 +12,7 @@ Première connexion (code reçu par e-mail, conditions générales, document à 
 
 ## Chaque jour
 
-Ouvrez **Accueil**, dans **À traiter** :
+Ouvrez **Accueil**, dans **Mes tâches** :
 
 - **Mes tâches en cours** : vos tâches, celles en retard en tête ;
 - **Tâches de mes projets à échéance** (chef de projet) : les tâches de vos projets en retard ou à rendre dans les 2 jours, quel que soit leur assigné ;

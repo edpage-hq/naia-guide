@@ -12,7 +12,7 @@ First sign-in (code sent by e-mail, general terms, document to sign): see the [i
 
 ## Every day
 
-Open **Home**. The HR manager sees, under **To do**:
+Open **Home**. The HR manager sees, under **My tasks**:
 
 - **Leave requests to decide**: the pending requests (other than your own);
 - **Draft payrolls**: the payroll batches you haven't yet sent to Management;

@@ -18,7 +18,7 @@ Les codes et sigles de cette page (BCA, RV-02, N2, ERA…) sont expliqués dans 
 
 Naia vous prévient de trois façons : la liste **À décider**, les notifications, et ce que Naia fait seul chaque nuit et chaque matin.
 
-**Sur Accueil > Mon tableau.** Le bloc « À traiter » vous montre les « Décisions de la Direction » : les cinq plus anciennes, avec le total. **Tout voir** ouvre **À décider** (voir ci-dessous). Si vous avez désigné un suppléant, il ne voit que le périmètre que vous lui avez confié. Plus bas, vous retrouvez vos propres tâches en cours.
+**Sur Accueil > Mon tableau.** Le bloc « Mes tâches » vous montre les « Décisions de la Direction » : les cinq plus anciennes, avec le total. **Tout voir** ouvre **À décider** (voir ci-dessous). Si vous avez désigné un suppléant, il ne voit que le périmètre que vous lui avez confié. Plus bas, vous retrouvez vos propres tâches en cours.
 
 **Ce qui n'arrive que par notification** (dans l'application et par e-mail, jamais dans À décider). Ouvrez vos notifications chaque matin :
 

@@ -10,7 +10,7 @@ La double authentification est obligatoire pour vous (voir [Sécurité du compte
 
 ## Chaque jour
 
-**Sur Accueil** (bloc « À traiter »), cinq groupes :
+**Sur Accueil** (bloc « Mes tâches »), cinq groupes :
 
 - **Leads à attribuer** : les pistes sans commercial ;
 - **Candidatures à examiner** ;

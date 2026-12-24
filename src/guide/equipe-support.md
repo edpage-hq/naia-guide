@@ -18,7 +18,7 @@ Les trois rôles peuvent se combiner sur un même compte : vous avez alors les �
 
 ## Chaque jour
 
-Ouvrez **Accueil**. Vous y voyez, dans **À traiter** :
+Ouvrez **Accueil**. Vous y voyez, dans **Mes tâches** :
 
 - **Tickets sans agent** : les tickets ouverts que personne n'a pris, le plus pressé en premier (agent support et équipe NEXTBOXX) ;
 - **Mes tickets en cours** : les tickets qui vous sont attribués et qui n'attendent pas le client ;

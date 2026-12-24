@@ -106,9 +106,13 @@ Votre mode de paiement et vos coordonnées se renseignent dans votre profil (voi
 
 Après connexion, vous arrivez sur votre page d'accueil. Vous y revenez par le menu **Accueil** (pour la Direction : **Accueil > Mon tableau**). Elle rassemble :
 
-- **À traiter** : ce qui attend une action de votre part, par exemple vos tâches en cours, des dépenses à approuver, des congés à décider ou des tickets sans agent. Chaque ligne ouvre l'écran où l'action se fait ;
-- **Ce mois-ci** : les quelques chiffres utiles à votre rôle ;
-- selon votre rôle, vos projets récents et vos échéances de facturation.
+- **Ce mois-ci** (Direction seulement) : les encaissements, les impayés, les commissions à payer et les tickets ouverts ;
+- **Mes tâches** : ce qui attend une action de votre part, par exemple vos tâches en cours, des dépenses à approuver, des congés à décider ou des tickets sans agent. Une tâche dont l'échéance est passée porte la mention **En retard**. Chaque ligne ouvre l'écran où l'action se fait, et disparaît d'elle-même une fois l'action faite, par vous ou par quelqu'un d'autre ;
+- **Raccourcis** : jusqu'à six pages ou créations utiles à votre rôle, par exemple **Nouveau projet** ou **Déposer un document**. Certains rôles n'en ont pas ;
+- **Mes alertes** : vos cinq dernières notifications non lues. Un clic ouvre la page concernée et marque la notification comme lue ;
+- selon votre rôle, vos projets récents, vos échéances de facturation, votre code et vos commissions.
+
+Les commerciaux indépendants, les partenaires d'influence et les revendeurs agréés arrivent dans leur propre espace, sans cette page.
 
 ## Se repérer dans Naia
 
@@ -156,7 +160,15 @@ Si edPage group vous paie (prestataire externe, apporteur, commercial indépenda
 
 ## Notifications et messagerie
 
-Vous êtes notifié (icône cloche en haut de l'écran, et souvent par e-mail) aux étapes qui vous concernent : jalon atteint, document à valider, facture due, demande à décider, délai dépassé. Chaque projet a aussi une messagerie intégrée pour échanger avec les autres intervenants sans quitter Naia.
+Vous êtes notifié (icône cloche en haut de l'écran, et souvent par e-mail) aux étapes qui vous concernent : jalon atteint, document à valider, facture due, demande à décider, délai dépassé.
+
+La cloche montre vos dix dernières notifications. **Voir toutes les notifications** ouvre la liste complète, de la plus récente à la plus ancienne. Vous pouvez :
+
+- la filtrer : non lues, sujet (projets, finances, support…), période (7, 30 ou 90 jours) ;
+- cliquer sur une notification pour ouvrir la page concernée. Si l'élément a été supprimé depuis, Naia vous le dit et vous laisse sur la liste ;
+- **Tout marquer comme lu**.
+
+Chaque projet a aussi une messagerie intégrée pour échanger avec les autres intervenants sans quitter Naia.
 
 ## Langue
 

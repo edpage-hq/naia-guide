@@ -10,7 +10,7 @@ Two-factor authentication is mandatory for you (see [Account security](./introdu
 
 ## Every day
 
-**On Home** ("To process" block), five groups:
+**On Home** ("My tasks" block), five groups:
 
 - **Leads to assign**: leads with no sales agent;
 - **Applications to review**;

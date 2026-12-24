@@ -20,7 +20,7 @@ Votre compte s'active par l'invitation du chef de projet. Pour le code reçu par
 
 ## Chaque jour
 
-Ouvrez **Accueil**. Dans **À traiter**, **Mes tâches en cours** liste vos tâches, celles en retard en tête. Surveillez les notifications : nouvelle tâche, validation ou retour sur un livrable, nouvelle échéance, reçu de paiement, projet bloqué pour impayé.
+Ouvrez **Accueil**. Dans **Mes tâches**, **Mes tâches en cours** liste vos tâches, celles en retard en tête. Surveillez les notifications : nouvelle tâche, validation ou retour sur un livrable, nouvelle échéance, reçu de paiement, projet bloqué pour impayé.
 
 Les délais : un rappel vous est envoyé la veille de chaque échéance, et une alerte si elle est dépassée. Le chef de projet est prévenu du retard. Une facture que vous avez déposée reste en attente jusqu'à sa validation par le chef de projet. Pour toute difficulté, voir [Besoin d'aide ?](./support).
 

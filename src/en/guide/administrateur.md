@@ -14,7 +14,7 @@ As Administrator, you have access to almost the whole platform. Three things sta
 
 You hold many roles: Naia warns you through the **Home** page, through notifications, and through what it does by itself every night.
 
-**On Home** ("To process" block). Each group shows the oldest items and their total:
+**On Home** ("My tasks" block). Each group shows the oldest items and their total:
 
 - **Expenses to approve**, **Register transfers to approve** and **Register closings to approve**: other people's operations, which you validate (never your own, unless you are the only administrator);
 - **Expenses to pay**, **Payment orders to settle** and **Bank transfers to confirm**: what Cash still has to do, like the cashier;

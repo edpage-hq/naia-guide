@@ -14,7 +14,7 @@ En tant qu'Administrateur, vous avez accès à presque toute la plateforme. Troi
 
 Vous avez beaucoup de rôles : Naia vous prévient par la page **Accueil**, par des notifications, et par ce qu'elle fait seule chaque nuit.
 
-**Sur Accueil** (bloc « À traiter »). Chaque groupe montre les plus anciens éléments et leur total :
+**Sur Accueil** (bloc « Mes tâches »). Chaque groupe montre les plus anciens éléments et leur total :
 
 - **Dépenses à approuver**, **Transferts entre caisses à valider** et **Clôtures de caisse à valider** : les opérations des autres, que vous validez (jamais les vôtres, sauf si vous êtes le seul administrateur) ;
 - **Dépenses à payer**, **Ordres de paiement à régler** et **Virements à confirmer** : ce que la Caisse doit encore faire, comme le caissier ;
