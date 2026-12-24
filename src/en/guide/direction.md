@@ -63,6 +63,8 @@ Whoever prepared or validated an operation can't validate it again at your level
 
 A requested role opens nothing until you approve it. **Settings and access > Users and roles > Users**, **To approve** tab, lists each request: the person, the role, the Unit, who asked and when. **Approve** opens the role at once; **Refuse** asks for a reason. The person and whoever asked are told.
 
+The **Accounts** tab is browsed by family (**All**, **Internal team**, **Sales network**, **Resellers**, **Clients**, **Contractors**); the **Internal team** is arranged by Unit. To suspend, close or reactivate an account, open the actions menu (⋯) of its row.
+
 - Only the Direction changes the Unit of a person who holds the **Unit manager** role (never your own), from their user page or their staff file, if you also have the role that opens that form. The change is in the audit log.
 - The **Unit manager** role can only be approved when the account has a Unit (see [Unit manager and titles](./introduction#unit-manager)).
 - You never decide a role for yourself, nor a request you made, unless you are the only active Direction account (and always for someone else).
@@ -96,7 +98,7 @@ The **Direction** decides the invitations to presentation sessions like the sale
 - tickets open, overdue and resolved, with satisfaction;
 - refused partner code discounts and appeals in progress.
 
-Your **Home > My board** page also shows projects at risk: those for which the cashier reported an overdue payment awaiting a decision, and those already blocked.
+The page also shows the **at-risk projects**: those for which the cashier reported an overdue payment awaiting a decision, and those already blocked. If there are any, they are at the top of the page; otherwise the section is at the bottom.
 
 ## Monthly lead report
 
@@ -230,9 +232,9 @@ The **administrator** keeps the list of SEDVER clients' hostings (**Settings and
 
 - **Validate and send** (you alone, not the administrator): review the PDF, then validate. The invoice gets its number and goes to the client with its PDF. **No invoice goes out without your validation.**
 - Then, while it is unpaid: reminders at one month, two weeks (e-mail and WhatsApp), three days and on the renewal date, when the hosting moves to "Cut off" and the administrator is told to cut it off by hand in SEDVER. A payment stops the reminders and moves the renewal date a year on. WhatsApp is not connected yet: the attempt is noted "not sent" and the e-mail goes.
-- **SEDVER messages** (Platforms section): you edit the texts (subject and body, with variables such as `{domaine}` or `{date_renouvellement}`) and the **account in charge of the "Hébergement SEDVER" projects**, to set before the first preparation.
+- **SEDVER messages** (Platforms section): the page has two tabs. **Message texts**: you edit the subject and body, with variables such as `{domaine}` or `{date_renouvellement}`. **Manager and payment**: the **account in charge of the "Hébergement SEDVER" projects**, to set before the first preparation, and the payment details.
 - **Invoice not validated**: if it is still not validated one month, two weeks and three days before the renewal date, you get an alert (one per date). Until it is validated, nothing goes to the client.
-- **Payment details**: on the Messages screen, enter the details (bank, IBAN, Mobile Money): they are printed on the renewal invoice, under "Payment terms". Empty, nothing is printed.
+- **Payment details**: on the Messages screen, **Manager and payment** tab, enter the details (bank, IBAN, Mobile Money): they are printed on the renewal invoice, under "Payment terms". Empty, nothing is printed.
 - The **neutral** texts (white label reseller) are marked "Written by Naia, to be reviewed by the Direction" until you have saved them.
 - For a reseller's establishment, everything goes to the **reseller alone**; in white label, the text is neutral and the invoice attached.
 
