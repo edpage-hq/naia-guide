@@ -40,7 +40,7 @@ Naia vous prévient de trois façons : la liste **À décider**, les notificatio
 
 **Chaque matin.** Ouvrez **Accueil > Mon tableau**, puis **À décider** (le plus ancien d'abord), puis vos notifications. Regardez les projets à risque. Si vous êtes absent, activez une [suppléance](#suppleance). <!-- markdownlint-disable-line MD051 -->
 
-**Chaque mois.** Lisez **Indicateurs** et le **bilan mensuel**, la **Vue d'ensemble** des commissions (lignes à payer, suspendues, contestées), le lot de paie à valider, **Marques** et, tous les trimestres, les indicateurs du support des revendeurs. Passez aussi en revue les renouvellements SEDVER des trois mois à venir.
+**Chaque mois.** Lisez **Indicateurs** et le **bilan mensuel**, la **Vue d'ensemble** des commissions (lignes à payer, suspendues, contestées), le lot de paie à valider, **Ventes par marque** et, tous les trimestres, les indicateurs du support des revendeurs. Passez aussi en revue les renouvellements SEDVER des trois mois à venir.
 
 ## À décider
 
@@ -62,6 +62,8 @@ Celui qui a préparé ou validé une opération ne peut pas la valider à nouvea
 ## Validation des rôles {#validation-des-roles}
 
 Un rôle demandé n'ouvre aucun accès tant que vous ne l'avez pas validé. **Paramétrage et accès > Utilisateurs et rôles > Utilisateurs**, onglet **À valider**, liste chaque demande : la personne, le rôle, l'Unité, le demandeur et la date. **Valider** ouvre le rôle aussitôt ; **Refuser** demande un motif. La personne et le demandeur sont prévenus.
+
+L'onglet **Comptes** se parcourt par famille (**Tous**, **Équipe interne**, **Réseau commercial**, **Revendeurs**, **Clients**, **Prestataires**) ; l'**Équipe interne** est rangée par Unité. Pour suspendre, clôturer ou réactiver un compte, ouvrez le menu d'actions (⋯) de sa ligne.
 
 - Seule la Direction peut changer l'Unité d'une personne qui détient le rôle **Responsable d'Unité** (jamais la vôtre), depuis sa fiche Utilisateurs ou son dossier RH, si vous avez aussi le rôle qui ouvre ce formulaire. Le changement est au Journal.
 - Le rôle **Responsable d'Unité** ne se valide que si le compte a une Unité (voir [Responsable d'Unité et titres](./introduction#responsable-unite)).
@@ -89,24 +91,24 @@ La **Direction** décide des invitations aux séances de présentation comme le 
 
 **Accueil > Tableau de bord Direction > Indicateurs** présente, mois par mois :
 
-- les encaissements par produit, les sorties et la trésorerie par caisse ;
+- les encaissements par marque, les sorties et la trésorerie par caisse ;
 - les impayés ;
 - les commissions à payer et à valider ;
 - les pistes et la conversion par commercial ;
 - les tickets ouverts, en dépassement et résolus, avec la satisfaction ;
 - les remises de code partenaire refusées et les recours en cours.
 
-Votre page **Accueil > Mon tableau** montre aussi les projets à risque : ceux dont le caissier a signalé un retard de paiement en attente de décision, et ceux déjà bloqués.
+La page montre aussi les **projets à risque** : ceux dont le caissier a signalé un retard de paiement en attente de décision, et ceux déjà bloqués. S'il y en a, ils sont en tête de la page ; sinon, la section est en bas.
 
 ## Bilan mensuel des pistes
 
-**Bilan mensuel** (**Ventes et marketing > Résultats** ; aussi ouvert à l'administrateur et au responsable commercial) montre le bilan du mois écoulé, produit par produit et membre par membre, établi tout seul le 1er du mois. Vous le lisez et l'exportez en Excel ; vous n'y saisissez rien. À défaut de responsable commercial, c'est vous qui êtes prévenu.
+**Bilan mensuel** (**Ventes et marketing > Résultats** ; aussi ouvert à l'administrateur et au responsable commercial) montre le bilan du mois écoulé, marque par marque et membre par membre, établi tout seul le 1er du mois. Vous le lisez et l'exportez en Excel ; vous n'y saisissez rien. À défaut de responsable commercial, c'est vous qui êtes prévenu.
 
 ## Décisions qui vous sont réservées
 
 - **Codes** : changer le code verrouillé sur un client, ou rattacher un code à un client qui n'en a pas dans les 7 jours de son inscription, depuis la fiche de sa piste, onglet **Attribution**. Toujours avec un motif.
 - **Remise de code partenaire** : l'accorder à titre exceptionnel ou la refuser (fraude découverte), depuis la fiche de la piste, onglet **Attribution**.
-- **Objectifs des contractants** : **Paramétrage et accès > Paramètres généraux** (objectifs des contractants) règle les objectifs recopiés dans chaque nouveau contrat de commercial indépendant (un par produit, mois et indicateur), comme l'administrateur ; les contrats déjà ouverts les gardent. La durée de l'essai (« Durée de l'essai d'un contractant ») se décide par vous et s'applique par l'administrateur.
+- **Objectifs des contractants** : **Paramétrage et accès > Paramètres généraux** (objectifs des contractants) règle les objectifs recopiés dans chaque nouveau contrat de commercial indépendant (un par marque, mois et indicateur), comme l'administrateur ; les contrats déjà ouverts les gardent. La durée de l'essai (« Durée de l'essai d'un contractant ») se décide par vous et s'applique par l'administrateur.
 - **Territoire** : donner l'accord écrit qui permet à un commercial indépendant d'envoyer une proposition à un client hors de son pays d'exercice : un encadré en haut de la fiche de la piste le signale, avec **Approuver la vente hors territoire**.
 - **Pays d'exercice** : changer le pays d'un membre du réseau, avec **Changer de pays** en haut de la fiche de son contrat commercial (**Ventes et marketing > Gestion du réseau > Contrats**, **Ouvrir**). Un pays autre que le Togo demande le document « hors Togo » : Naia l'envoie au membre pour signature et le pays change une fois signé, ou vous enregistrez un document signé hors de Naia (intitulé, date de signature, signataire). Vous acceptez aussi les candidatures hors Togo, en choisissant le pays. Le membre reçoit un nouveau code dans ce pays et garde ses clients ; son ancien numéro n'est jamais réattribué. Les autorisations « hors Togo » se relisent dans l'onglet **Documents et habilitations** du contrat.
 - **Validation juridique d'un pays** : depuis **Ventes et marketing > Gestion du réseau > Pays**, sur la ligne du pays, **Enregistrer la validation** (date, référence du conseil, pièce jointe obligatoire). **Modifier les points** tient sa monnaie, sa retenue, ses horaires du support et sa langue. Tant qu'elle manque, les fiches de commissions de ce pays sont bloquées ; elles repartent avec un nouveau délai de 5 jours ouvrés dès l'enregistrement.
@@ -117,8 +119,8 @@ Votre page **Accueil > Mon tableau** montre aussi les projets à risque : ceux d
 - **Dérogation au quiz** : un code ne s'active qu'après un quiz réussi (et, pour un commercial, la mise en situation validée). Seule la Direction peut y déroger : depuis **Codes** (bouton **Lever le quiz et activer**) ou depuis la candidature (**Candidatures**, **Traiter**, champ de motif à côté de **Valider la formation et activer**). Le motif est obligatoire et inscrit au journal d'audit.
 - **Partage de commission 70/30** : sur la fiche d'une piste, onglet **Attribution**, enregistrez la décision (deux codes actifs, référence, date). Elle vaut pour les ventes par proposition suivantes, pas pour NEXTBOXX.
 - **Notifications contractuelles** : le responsable commercial en prépare le brouillon ; vous l'envoyez depuis le contrat du membre, onglet **Documents et habilitations** (**Signer et envoyer**). Elle est contre-signée en votre nom et le membre la reçoit avec son PDF.
-- **Règles du partenaire d'influence** : dans **Ventes et marketing > Pistes, prospects et remises > Tarifs**, en bas de la page, sous **Règles du partenaire d'influence**, cliquez sur **Modifier** et saisissez la **date d'effet** (vide : rien ne change), le taux du cloud ELEIS (15 % par défaut) et si ELEIS est ouvert au réseau. La date d'effet doit être postérieure à aujourd'hui ; une fois atteinte, elle ne peut plus être modifiée ni vidée, les autres réglages restent modifiables. L'ouverture ou la fermeture d'ELEIS vaut pour les propositions envoyées ensuite, pas pour les ventes passées. Prévenez les partenaires d'influence. Les commissions déjà créées ne sont pas recalculées.
-- **Tarifs** (page **Grille de prix**) : les prix viennent d'abord, une table par marque, avec **Nouvelle offre** et, sur chaque offre, **Nouveau prix**, **Modifier** et **Historique**. Vous seul saisissez une période promotionnelle (**Nouveau prix**, puis **Promotion (Direction)**). Vos réglages sont après les tables : le taux de la remise du code partenaire (**Modifier**) et les règles du partenaire d'influence.
+- **Règles du partenaire d'influence** : dans **Ventes et marketing > Pistes, prospects et remises > Tarifs**, en bas de la page, sous **Règles du partenaire d'influence**, cliquez sur **Modifier** et saisissez la **date d'effet** (vide : rien ne change) et si ELEIS est ouvert au réseau. La date d'effet doit être postérieure à aujourd'hui ; une fois atteinte, elle ne peut plus être modifiée ni vidée, les autres réglages restent modifiables. L'ouverture ou la fermeture d'ELEIS vaut pour les propositions envoyées ensuite, pas pour les ventes passées. Prévenez les partenaires d'influence. Les commissions déjà créées ne sont pas recalculées.
+- **Tarifs** (page **Grille de prix**) : les prix viennent d'abord, une table par marque, avec **Nouvelle offre** et, sur chaque offre, **Modifier le prix**, **Modifier** et **Historique**. Vous seul saisissez une période promotionnelle (**Modifier le prix**, puis **Promotion (Direction)**). Voir [Offres et prix](#offres-et-prix). Vos réglages sont après les tables : le taux de la remise du code partenaire (**Modifier**) et les règles du partenaire d'influence.
 - **Seuils de validation des dépenses**, par type, que vous réglez vous-même depuis **Finances > Dépenses et paiements > Dépenses** (l'administrateur ne les voit pas).
 - **Remboursements** : les approuver ou les refuser.
 - **Clients directs SEDVER** : les créer, avec un motif (SEDVER : hébergement de sites ; voir le [glossaire](./glossaire)).
@@ -130,9 +132,27 @@ L'écran **Paramètres** est réservé à l'administrateur. Pour les réglages c
 - **Date de bascule des commissions** : « Paiement des commissions à l'encaissement : date de bascule » (onglet Commissions). Vide tant que vous n'avez pas choisi la date.
 - **Paiement en deux tranches** (onglet Paiements) : le réglage « Paiement en deux tranches » reste **éteint** tant que l'équipe ERA n'a pas confirmé qu'ERA lit la date d'expiration de la clé. Les autres réglages du groupe (première tranche, délai du solde, rappel, jours de grâce) se règlent de la même façon.
 - **Vérification quotidienne de la licence** (onglet Licences) : « Vérification quotidienne exigée » reste sur **Non** tant qu'ERA n'a pas mis l'appel quotidien en service ; aucune alerte ne part avant. Les délais d'alerte et de passage en lecture seule se règlent dans le même onglet.
-- **Autres délais et taux du réseau** : durée de l'essai d'un contractant, seuil et délais du quiz, taux de commission, délais de contestation, délais des revendeurs, protection d'une piste. Tous sont listés, avec leur valeur par défaut, dans les [réglages du back-office](./administrateur#reglages-du-back-office).
+- **Autres délais et taux du réseau** : durée de l'essai d'un contractant, seuil et délais du quiz, délais de contestation, délais des revendeurs, protection d'une piste. Tous sont listés, avec leur valeur par défaut, dans les [réglages du back-office](./administrateur#reglages-du-back-office).
 
 **Ce que vous réglez vous-même, sans passer par l'administrateur** (ces réglages n'apparaissent pas dans Paramètres) : les seuils de validation des dépenses (**Dépenses**), le taux de la remise du code partenaire (**Tarifs**), les coordonnées de paiement imprimées sur la facture de renouvellement SEDVER et le compte responsable des projets « Hébergement SEDVER » (**Messages SEDVER**).
+
+## Pièces de vente
+
+Vous validez les devis, les factures pro forma, les factures, les bons de livraison et les avoirs préparés par l'administrateur ou par Naia. Ils attendent dans **À décider**, sous **Pièces de vente à valider** ; les pages sont dans **Finances > Facturation**.
+
+- **Valider** : la pièce reçoit son numéro et ne se modifie plus. La facture d'un jalon part alors au client, et son délai de paiement commence.
+- Vous ne validez pas une pièce que vous avez préparée, sauf si vous êtes le seul compte Direction.
+- Votre suppléant valide les pièces de vente si vous lui confiez le périmètre **Validation des pièces de vente**. La pièce porte son nom. Il ne valide pas ce qu'il a préparé et n'annule pas. La facture de renouvellement SEDVER reste validée depuis les **Renouvellements**.
+- **Annuler la pièce** : avec un motif ; le numéro reste. Une facture qui a un paiement, un avoir ou un bon de livraison, et un bon de livraison signé, ne s'annulent pas. Un avoir validé ne s'annule pas.
+
+### Signature et cachet {#signature-et-cachet}
+
+Dans **Finances > Paramètres**, onglet **Signature et cachet**, **Charger un fichier** reçoit une image PNG ou JPEG (1 Mo et 2000 pixels au plus) pour la **Signature** et pour le **Cachet**. Seul un membre permanent de la Direction les charge. Les images ne s'affichent nulle part à l'écran ; chaque version est gardée.
+
+- Un brouillon porte « Brouillon », sans signature ni cachet.
+- Une pièce validée ensuite porte le cachet. Elle porte la signature seulement si vous la validez avec le compte qui l'a chargée.
+- Une pièce validée par un suppléant porte son nom et le cachet, sans la signature.
+- Charger une nouvelle image ne change pas les pièces déjà validées.
 
 ## Blocage pour impayé
 
@@ -158,11 +178,12 @@ Quand le caissier signale un paiement **en retard** sur un jalon facturable, vou
 
 ## Suppléance
 
-Depuis **Paramétrage et accès > Utilisateurs et rôles > Délégations** (suppléance), déléguez vos décisions à un compte interne pendant votre absence : choisissez la période, le périmètre (litiges, commercial, dépenses et paiements, blocages, contrats, prix sur devis, paie, comptes et rôles) et le motif.
+Depuis **Paramétrage et accès > Utilisateurs et rôles > Délégations** (suppléance), désignez un compte interne pendant votre absence. Choisissez **Suppléant de** (**Directeur** ou **Administration (finances)**), les dates **Du** et **Au** et le **Motif**. La date de fin est obligatoire.
 
-- Pendant la période, votre suppléant a le rôle Direction pour ce périmètre seulement, et sa liste « À décider » ne montre que ce périmètre.
-- La délégation démarre et se termine à l'heure prévue. Vous pouvez la révoquer à tout moment.
-- Vous ne pouvez déléguer ni à vous-même, ni à un autre membre de la Direction, ni à un compte externe.
+- **Directeur** : choisissez aussi le **Périmètre** (litiges, commercial, dépenses et paiements, blocages, contrats, prix sur devis, paie, comptes et rôles, validation des pièces de vente). Votre suppléant a le rôle Direction pour ce périmètre seulement, et sa liste « À décider » ne montre que ce périmètre.
+- **Administration (finances)** : le compte a le rôle Caisse pendant la période.
+- La suppléance démarre et se termine à l'heure prévue. Vous pouvez la révoquer à tout moment.
+- Vous ne pouvez désigner ni vous-même, ni un autre membre de la Direction, ni un compte externe.
 
 ## Revendeurs agréés
 
@@ -191,7 +212,7 @@ Le code d'un revendeur n'est visible que sur sa fiche : il n'apparaît pas dans 
 
 **Code partenaire.** Le revendeur peut saisir le code `EDI-` d'un partenaire d'influence qui a présenté l'établissement. Si le code existe et que son rattachement ou sa piste est **antérieur au BCA**, une commission de **15 %** du prix revendeur (sans remise ; réglage « Partenaire d'influence — commande de revendeur », onglet Commercial) est créée **à l'encaissement** du BCA, pour le partenaire seul. Le partenaire doit avoir un **contrat en vigueur** à l'encaissement (mêmes règles que ses autres commissions) : sans contrat, aucune commission n'est créée et vous êtes alerté. Si le code est inconnu, d'un autre type ou postérieur, aucune commission n'est créée et vous êtes alerté à la commande. Le partenaire ne voit jamais le revendeur ni sa formule.
 
-Les prix revendeur se tiennent dans **Paramétrage et accès > Marques > Prix revendeurs**, en deux onglets : **Barème** (droit d'entrée, passage en marque blanche, remises de 25 % et 15 %, taux de maintenance de 20 %, hébergement, jour d'intervention) et **Catalogue des licences** (prix normal de chaque licence, prix catalogue des pôles). Le prix d'un pôle complet est la somme de ses licences : il se recalcule seul. Les prix revendeur sont **calculés** et affichés sous le barème, jamais saisis. Un changement crée une nouvelle ligne datée, l'ancienne est close à cette date et reste visible ; les commandes déjà payées gardent leur prix. Les montants du catalogue **direct** ERA (offre publique) se saisissent à part, dans la grille de prix.
+Les prix revendeur se tiennent dans **Paramétrage et accès > Marques > Offres et prix**, onglet **Barèmes revendeurs**, en deux parties : **Barème** (droit d'entrée, passage en marque blanche, remises de 25 % et 15 %, taux de maintenance de 20 %, hébergement, jour d'intervention) et **Catalogue des licences** (prix normal de chaque licence, prix catalogue des pôles). Le prix d'un pôle complet est la somme de ses licences : il se recalcule seul. Les prix revendeur sont **calculés** et affichés sous le barème, jamais saisis. Un changement crée une nouvelle ligne datée, l'ancienne est close à cette date et reste visible ; les commandes déjà payées gardent leur prix. Les montants du catalogue **direct** ERA (offre publique) se saisissent à part, dans la grille de prix.
 
 **Maintenance, volume et exclusivité.** La fiche du revendeur montre l'**échéancier de maintenance** (échéance, montant, payée ou coupée) dans **Installations et maintenance**, le **volume sur 12 mois** par pôle sous chaque marque dans **Marques et prix**, et ses exclusivités dans **Exclusivités**. La maintenance est facturée au revendeur chaque année à partir de la 2e ; impayée 15 jours après l'échéance, elle est coupée et reprend à l'encaissement (délais dans l'onglet Revendeurs de Paramètres, réglés par l'administrateur).
 
@@ -230,21 +251,91 @@ L'**administrateur** tient la liste des hébergements des clients de SEDVER (**P
 
 - **Valider et envoyer** (vous seul, pas l'administrateur) : relisez le PDF, puis validez. La facture reçoit son numéro et part au client avec son PDF. **Aucune facture ne part sans votre validation.**
 - Ensuite, tant qu'elle n'est pas payée : rappels à un mois, à deux semaines (e-mail et WhatsApp), à trois jours et le jour de l'échéance, où l'hébergement passe à « Coupé » et l'administrateur est prévenu de couper à la main dans SEDVER. Un paiement arrête les rappels et repousse l'échéance d'un an. WhatsApp n'est pas encore branché : l'envoi y est noté « non envoyé » et l'e-mail part.
-- **Paramétrage et accès > Plateformes > Messages SEDVER** : vous modifiez les textes (objet et corps, avec les variables comme `{domaine}` ou `{date_renouvellement}`) et le **compte responsable des projets « Hébergement SEDVER »**, à désigner avant la première préparation.
+- **Paramétrage et accès > Plateformes > Messages SEDVER** : la page a deux onglets. **Textes des messages** : vous modifiez l'objet et le corps, avec les variables comme `{domaine}` ou `{date_renouvellement}`. **Gestionnaire et paiement** : le **compte responsable des projets « Hébergement SEDVER »**, à désigner avant la première préparation, et les coordonnées de paiement.
 - **Facture non validée** : si elle ne l'est toujours pas à un mois, deux semaines et trois jours de l'échéance, vous recevez une alerte (une par date). Tant qu'elle n'est pas validée, rien ne part au client.
-- **Coordonnées de paiement** : sur l'écran Messages, saisissez les coordonnées (banque, IBAN, Mobile Money) : elles sont imprimées sur la facture de renouvellement, dans « Modalités de paiement ». Vide, rien n'est imprimé.
+- **Coordonnées de paiement** : sur l'écran Messages, onglet **Gestionnaire et paiement**, saisissez les coordonnées (banque, IBAN, Mobile Money) : elles sont imprimées sur la facture de renouvellement, dans « Modalités de paiement ». Vide, rien n'est imprimé.
 - Les textes **neutres** (revendeur en marque blanche) sont marqués « Rédigé par Naia, à relire par la Direction » tant que vous ne les avez pas enregistrés.
 - Pour l'hébergement d'un établissement d'un revendeur, tout va au **revendeur seul** ; en marque blanche, le texte est neutre et la facture jointe.
 
-## Marques
+## Ventes par marque
 
-**Paramétrage et accès > Marques > Marques** (vous seul) montre, pour ERA, ELEIS et NEXTBOXX, le réseau, les ventes, les abonnements et les licences de la marque. Les trois cartes du haut résument chaque marque ; cliquez sur l'une d'elles pour lire ses quatre tableaux. **Chaque total est la somme des lignes du tableau** (la ligne « Total » en bas).
+**Paramétrage et accès > Marques > Ventes par marque** (vous seul) montre, pour ERA, ELEIS et NEXTBOXX, le réseau, les ventes, les abonnements et les licences de la marque. Les trois cartes du haut résument chaque marque ; cliquez sur l'une d'elles pour lire ses quatre tableaux. **Chaque total est la somme des lignes du tableau** (la ligne « Total » en bas).
 
 - **Filtres** : un mois, un pays, un canal de vente (direct, commercial, apporteur, partenaire d'influence, revendeur standard, revendeur en marque blanche). « Effacer » revient à tout voir.
-- **Réseau de la marque** : les commerciaux indépendants qui portent le produit et les revendeurs agréés pour la marque, tels qu'ils sont aujourd'hui (le filtre du mois ne les touche pas).
+- **Réseau de la marque** : les commerciaux indépendants qui portent la marque et les revendeurs agréés pour elle, tels qu'ils sont aujourd'hui (le filtre du mois ne les touche pas).
 - **Ventes** : une ligne par proposition payée, à son premier règlement, avec son pays et son canal . Pour NEXTBOXX, une ligne par dossier d'apprenant, avec les tranches lues dans Kura du mois, nettes des remboursements.
 - **Abonnements** : les propositions payées qui ont une ligne mensuelle ou annuelle, tant que leurs récurrences ne sont pas arrêtées ; les totaux par mois et par an restent séparés. NEXTBOXX se paie par tranches, sans abonnement.
 - **Licences** : les installations des revendeurs et les licences vendues sur proposition.
+
+## Liste des marques {#liste-des-marques}
+
+**Paramétrage et accès > Marques > Liste des marques** : l'administrateur prépare les marques et leurs changements, vous les validez. Une ligne en attente porte **Création à valider** ou **Modification à valider**, avec les valeurs demandées. Cliquez sur **Valider** ou **Refuser**. Refuser une création la retire de la liste ; refuser une modification garde les valeurs en vigueur.
+
+Vous ne pouvez pas valider votre propre demande, et la validation est réservée aux membres permanents de la Direction (pas à une suppléance).
+
+## Relances des impayés {#relances}
+
+Dans **Finances > Paramètres**, onglet **Relances**, vous réglez vous-même :
+
+- **Rappels avant l'échéance (jours)** : 30 et 7 au départ ;
+- **Relances après l'échéance (jours)** : 3, 10 et 20 au départ ;
+- **Délai laissé par la lettre de relance (jours)** : 0 au départ, sans lettre. Saisissez un nombre de jours pour joindre la lettre numérotée à la relance après l'échéance.
+
+Un délai changé vaut à partir d'aujourd'hui : les jours déjà passés ne sont pas rattrapés.
+
+Vous avez aussi la page **Relevés clients et relances** (voir le [guide du caissier](./caissier#releves-et-relances)).
+
+## Comptes, moyens et listes {#comptes-moyens-listes}
+
+**Finances > Paramètres** : seule la Direction y accède. L'écran **Comptes, moyens et listes** a sept onglets :
+
+- **Comptes** : les caisses d'edPage group. **Ajouter un compte** demande un **Nom**, un **Type** et, si vous voulez, un **Numéro**, que seuls la Direction et le caissier voient. Les comptes sont en FCFA.
+- **Moyens de paiement** : **Ajouter un moyen** demande un **Libellé**, un **Type** (virement, mobile money, carte ou espèces) et un **Compte d'arrivée**. Le moyen est proposé à l'encaissement et au paiement.
+- **Postes du budget** : les recettes et les dépenses du budget annuel. Un poste peut être rattaché à un autre, du même sens.
+- **Échéanciers** : **Comptant**, **60/40** et **30/40/30** au départ. Saisissez les **Tranches** séparées par « / » ; leur total doit faire 100.
+- **Relances** : voir [Relances des impayés](#relances).
+- **Signature et cachet** : voir [Signature et cachet](#signature-et-cachet).
+- **Modèles** : voir [Modèles Word](#modeles-word).
+
+**Désactiver** retire un élément des choix sans rien effacer ; **Réactiver** le remet. **Supprimer** n'apparaît que sur un élément qui n'a jamais servi.
+
+## Modèles Word {#modeles-word}
+
+Dans **Finances > Paramètres**, onglet **Modèles**, **Importer un modèle** reçoit un document Word (.docx, 5 Mo au plus) dont les champs sont entre accolades, par exemple `{date}` ou `{montant_total}`. Saisissez la **Référence**, l'**Intitulé**, le **Préfixe du numéro** (2 à 6 lettres majuscules, hors de ceux que Naia utilise) et, si vous voulez, les **Signataires**.
+
+- Seuls les champs des formulaires du module Finances sont acceptés. Un champ inconnu fait refuser le fichier, ainsi qu'un document avec des macros.
+- Importer à nouveau la même référence crée une nouvelle version ; l'ancienne est désactivée. Un modèle ne se supprime pas.
+- **Produire** donne un document numéroté, par exemple `RCT-2026-001` ; le compteur repart à 001 chaque année. Naia remplit la date, le numéro et le montant en lettres ; choisir un client remplit son nom, son adresse et son téléphone.
+- Dans **Documents produits**, **Word** télécharge le document. Faites son PDF vous-même, puis **Déposer le PDF** (10 Mo au plus) : il ne se remplace pas.
+- Un document produit n'a aucun effet sur la caisse et ne porte ni signature ni cachet.
+
+## Offres et prix {#offres-et-prix}
+
+**Paramétrage et accès > Marques > Offres et prix** montre les offres de chaque marque, un onglet par marque. SEDVER est séparée en **SEDVER Web** et **SEDVER Connect**. Vous pouvez aussi y arriver depuis la **Liste des marques**, par le nombre d'offres d'une marque.
+
+- **Créer** : **Nouvelle offre**, puis le nom, la famille et le **Mode de vente** : **Paiement unique**, **Unique ou échéancier**, **Abonnement** (avec sa **Périodicité**), **Crédits** ou **Montant libre**. Puis **Créer (brouillon)**. L'offre se propose une fois **Active** (bouton **Modifier**).
+- **Changer un prix** : **Modifier le prix** sur la ligne, puis le montant, la **Date d'effet** (vide : tout de suite) et le **Motif**. Un prix à venir s'affiche sous **Prochain prix**. Les pièces déjà envoyées ne changent pas.
+- **Historique** : tous les prix de l'offre, avec leur motif et leur auteur.
+- **Retirer** : **Modifier**, puis le statut **Retirée**. Une offre ne se supprime pas.
+- **Prix saisi à la vente** : pour un **Montant libre**, ou quand vous cochez **Prix saisi à la vente tant que la grille n'en donne pas**, le prix est saisi sur la proposition par vous, l'administrateur ou le responsable commercial. Ces lignes n'ont pas de remise.
+- **Pourcentage du catalogue (maintenance)** : il est affiché sur l'offre ; Naia ne calcule pas le montant à partir de lui.
+
+CREOPSE et edPage ont des offres au catalogue, mais Naia n'établit pas de proposition pour ces marques.
+
+Le catalogue des formulaires Finances peut être créé en une fois par une commande, lancée par la personne qui exploite le serveur. Elle ne modifie aucune offre existante et vous montre les prix différents. Les offres sans prix au document sont créées en **Brouillon**.
+
+## Taux de commission {#taux-de-commission}
+
+Vous seul réglez les taux de commission, marque par marque et rôle par rôle : **Paramétrage et accès > Marques > Liste des marques**, puis **Taux de commission** sur la ligne de la marque. L'administrateur ne les voit pas. La page présente les valeurs **À valider**, celles **En vigueur et programmés** et l'**Historique**.
+
+- **Vente concernée** : licences, pôles et modules ; abonnement cloud ; formation ; ajout hors Togo (paiement unique ou récurrent) ; maintenance hors Togo ; hébergement hors Togo ; commande d'activation d'un revendeur.
+- **Ajouter une valeur** : **Nouvelle valeur**, puis la vente, le rôle, le **Taux (%)** de 0 à 50, la **Durée (mois)** quand elle est demandée, la **Date d'effet** (aujourd'hui ou plus tard) et le **Motif**, puis **Enregistrer**. Un taux vide arrête la commission à partir de la date d'effet. Deux valeurs ne peuvent pas avoir la même date pour la même vente et le même rôle.
+- **Base** (partenaire d'influence, licences) : **Prix facturé, après remise** ou **Prix avant la remise du code**. Le second ne vaut que pour les ventes envoyées à partir de la date d'effet des règles du partenaire.
+- **Valider** ou **Refuser** : la valeur n'a aucun effet avant sa validation. Si un autre membre permanent de la Direction existe, c'est à lui de décider de votre demande ; s'il n'y en a pas, vous la validez vous-même. Une suppléance ne décide pas. Une valeur validée après sa date d'effet s'applique à partir de la validation.
+- **Ce que change une nouvelle valeur** : les commissions calculées à partir de sa date, y compris sur les paiements encore à venir d'une vente déjà envoyée. Les lignes de commission déjà créées ne sont pas recalculées.
+- **Nouvelle marque** : elle n'a aucun taux et ne donne aucune commission tant que vous n'en avez pas validé.
+
+Les textes des conventions et des chartes citent leurs propres taux : ils ne suivent pas cette page.
 
 ## Kura et Sève
 
