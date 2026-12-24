@@ -17,11 +17,11 @@ The codes (CI-07…) are explained in the [glossary](./glossaire).
 
 ## Every day
 
-**In Today**, the **Trainings to validate** group only appears for the **training manager**: the attendances to validate, oldest first. Other roles do not have this group and open **Training** directly.
+**On Home**, the **Trainings to validate** group only appears for the **training manager**: the attendances to validate, oldest first. Other roles do not have this group and open **Training** directly.
 
 **What only arrives as an alert**: an independent sales agent whose training is not validated 10 days after their account was created. It is an alert only: nothing is blocked.
 
-**Every morning.** Open Today, record attendance of yesterday's sessions and validate the participants. Look at the role-plays waiting.
+**Every morning.** Open **Home**, record attendance of yesterday's sessions and validate the participants. Look at the role-plays waiting.
 
 **Every month.** Check the upcoming sessions (seats, trainer), the attached question banks, the resellers' technical trainings to validate and the trainings to move to a new version.
 
@@ -51,7 +51,7 @@ Validation has effects elsewhere in Naia:
 
 ## Online quiz
 
-The quiz for independent sales agents (20 questions), referrers (10) and influence partners (10) is taken online, in **My training**. You prepare it in **Training > Quiz** (administrator and training manager):
+The quiz for independent sales agents (20 questions), referrers (10) and influence partners (10) is taken online, in **My training**. You prepare it in **Settings and access > Brands > Quizzes** (administrator; for the training manager, the **Settings and access** menu):
 
 1. **Import** Management's JSON file. One bank is created per audience; importing the same version again changes nothing, and a new version is added without erasing past attempts.
 2. Check that each training is **attached to its bank** (automatic for the referrer, influence partner and ERA sales agent trainings). A training with no imported bank is validated by hand, like the CI-07 technical training until a technical bank exists.
@@ -63,7 +63,7 @@ Attempts are unlimited, with a wait after a fail: setting "Wait between two quiz
 
 ## Resellers' technical training
 
-On an approved reseller's file (**Resellers**, Commercial section of the menu), the administrator or the training manager validates, for each brand, the **technical training** (server preparation and set-up, called CI-07): a **Validate the training** button dates it and writes it to the audit log. It is the third step of the approval, with the contract signed and the entry fee collected. The reseller has no "My training" menu.
+On an approved reseller's file (**Sales & marketing > Reseller management**), the administrator or the training manager validates, for each brand, the **technical training** (server preparation and set-up, called CI-07): a **Validate the training** button dates it and writes it to the audit log. It is the third step of the approval, with the contract signed and the entry fee collected. The reseller has no "My training" page.
 
 ## New version of a training
 
@@ -71,4 +71,4 @@ When a product changes a lot, move the training to a new version: those who had 
 
 ## Participant side
 
-Each participant finds their trainings, sessions, materials and certificates in **My training**.
+Each participant finds their trainings, sessions, materials and certificates in **My training** (**Sales network** menu); external contractors and experts find them in the **Staff** menu.

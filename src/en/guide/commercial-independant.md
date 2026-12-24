@@ -10,7 +10,7 @@ First sign-in (code sent by e-mail, general terms, signing your contract): see t
 
 ## Every day
 
-Your account has no **Today** page: you land in the **Commercial space**. Check your overdue leads there (the list flags them and can be filtered on them), then the follow-ups due today.
+Your account has no **Home** menu: you land in the **Commercial space**. Check your overdue leads there (the list flags them and can be filtered on them), then the follow-ups due today.
 
 Watch your notifications: demo about to end (7 days before), deadline missed, commission sheet to validate (before the switchover, see [Commissions](#commissions)), monthly report ready, new version of your contract to sign.
 
@@ -20,15 +20,15 @@ If a deadline is missed (see [Deadlines to meet](#deadlines-to-meet)), you and t
 
 You work in the **Commercial space**, which gathers everything you need. Your menu contains:
 
-- **Commercial space**: your network code and its status, your entrusted products, your leads and your contacts;
-- **Leads**: your clients in progress, product by product;
-- **Monthly report**: your report for the month gone by;
-- **Field sheet**: the assessment of the schools you visit (see [Field sheet](#field-sheet)), present as soon as a product is entrusted to you;
-- **Price grid**: your products' active offers and their current price;
-- **Commissions**: your commissions, your monthly sheets or statements (see [Commissions](#commissions));
-- **My objectives and reviews**: your contract, your targets and your monthly reviews;
-- **My training**: the trainings to pass;
-- **My requests to edPage**: your questions to support.
+- **Sales network > My activity > My activity** (**Commercial space** page): your network code and its status, your entrusted products, your leads and your contacts;
+- **Sales network > My leads > My leads**: your clients in progress, product by product;
+- **Sales network > My activity > Monthly report**: your report for the month gone by;
+- **Sales network > My leads > Field sheet**: the assessment of the schools you visit (see [Field sheet](#field-sheet)), present as soon as a product is entrusted to you;
+- **Sales network > My leads > Prices**: your products' active offers and their current price;
+- **Sales network > My commissions**: your commissions, your monthly sheets or statements (see [Commissions](#commissions));
+- **Sales network > My contracts and entrusted brands** (from your first contract): your contract, your targets and your monthly reviews;
+- **Sales network > My training**: the trainings to pass;
+- **Support and operations** (your requests to edPage): your questions to support.
 
 You only see your own leads. Any other page takes you back to your space.
 
@@ -90,13 +90,13 @@ The leads list flags overdue ones and can be filtered on them.
 
 ### Monthly report
 
-In **Monthly report** (an entry of your menu), Naia draws up your report for the month gone by on its own, on the 1st of each month, product by product: leads created, contacts recorded by type, leads moved to each step, signed or paid, lost (with their reason), reassigned or released. You enter nothing, and you are told when it is ready. You only see your own, and you can **export it to Excel**.
+In **Sales network > My activity > Monthly report**, Naia draws up your report for the month gone by on its own, on the 1st of each month, product by product: leads created, contacts recorded by type, leads moved to each step, signed or paid, lost (with their reason), reassigned or released. You enter nothing, and you are told when it is ready. You only see your own, and you can **export it to Excel**.
 
 A lead counts for you at the step you moved it to, while it was yours: if it is reassigned afterwards, it counts as « reassigned », but your contacts and your steps stay yours.
 
 ## Field sheet
 
-When a presentation session is planned (for example the ERA session of 30 January 2027), you assess each school you visit with the **field sheet**, from your phone. It appears in your menu as soon as a product is entrusted to you.
+When a presentation session is planned (for example the ERA session of 30 January 2027), you assess each school you visit with the **field sheet**, from your phone. It appears under **Sales network > My leads** as soon as a product is entrusted to you.
 
 1. Open **Field sheet** and go through the screens, one per question: the visit (session, date, visit, call or WhatsApp), the school (name, pole, levels, city), the decision maker (name, function, WhatsApp number, e-mail), then size, need, equipment, influence, attendance at the session, follow-up, and the four mandatory criteria. **Next** stays blocked while a required answer is missing. Your draft is kept on the phone.
 2. The last screen shows the **score out of 10** and the proposed decision. Tap **Send the sheet**. You can also **Copy the summary** to send it by WhatsApp, **Edit the sheet** or start a **New sheet**.
@@ -203,7 +203,7 @@ A commission is paid under one of two regimes. A **switchover date**, set by the
 
 - Your contract starts with a **trial period** (6 months by default; your contract's length is shown on its page), renewable only once for the same length.
 - Your **objectives** are set by month and by product: prospecting, demo and proposal activation, sales.
-- At the end of each month, a **review** compares what you achieved with your targets. You find it in **My objectives and reviews**.
+- At the end of each month, a **review** compares what you achieved with your targets. You find it in **Sales network > My contracts and entrusted brands**.
 - 15 days before the end of the trial, the sales manager decides whether to renew your contract.
 - At the end of the contract, your account is suspended, your code is withdrawn (it stays attached to your clients) and your open leads are reassigned. Licences collected within 6 months and monthly payments of subscriptions signed during your contract remain due to you, except for serious misconduct.
 

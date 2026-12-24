@@ -10,7 +10,7 @@ Première connexion (code reçu par e-mail, conditions générales, signature de
 
 ## Chaque jour
 
-Votre compte n'a pas de page **Aujourd'hui** : vous arrivez dans l'**Espace commercial**. Regardez-y vos pistes en retard (la liste les signale et se filtre dessus), puis vos relances du jour.
+Votre compte n'a pas de menu **Accueil** : vous arrivez dans l'**Espace commercial**. Regardez-y vos pistes en retard (la liste les signale et se filtre dessus), puis vos relances du jour.
 
 Surveillez les notifications : démo qui arrive à sa fin (7 jours avant), délai dépassé, fiche de commissions à valider (avant la bascule, voir [Commissions](#commissions)), bilan mensuel prêt, nouvelle version de votre contrat à signer.
 
@@ -20,15 +20,15 @@ Si un délai est dépassé (voir [Délais à respecter](#delais-a-respecter)), v
 
 Vous travaillez dans l'**Espace commercial**, qui regroupe tout ce dont vous avez besoin. Votre menu contient :
 
-- **Espace commercial** : votre code réseau et son statut, vos produits confiés, vos pistes et vos contacts ;
-- **Pistes** : vos clients en cours, produit par produit ;
-- **Bilan mensuel** : votre bilan du mois écoulé ;
-- **Fiche terrain** : l'évaluation des écoles visitées (voir [Fiche terrain](#fiche-terrain)), présente dès qu'un produit vous est confié ;
-- **Grille de prix** : les offres actives de vos produits et leur prix en vigueur ;
-- **Commissions** : vos commissions, vos fiches mensuelles ou vos relevés (voir [Commissions](#commissions)) ;
-- **Mes objectifs et bilans** : votre contrat, vos cibles et vos bilans mensuels ;
-- **Ma formation** : les formations à valider ;
-- **Mes demandes à edPage** : vos questions au support.
+- **Réseau commercial > Mon activité > Mon activité** (page **Espace commercial**) : votre code réseau et son statut, vos produits confiés, vos pistes et vos contacts ;
+- **Réseau commercial > Mes pistes > Mes pistes** : vos clients en cours, produit par produit ;
+- **Réseau commercial > Mon activité > Bilan mensuel** : votre bilan du mois écoulé ;
+- **Réseau commercial > Mes pistes > Fiche terrain** : l'évaluation des écoles visitées (voir [Fiche terrain](#fiche-terrain)), présente dès qu'un produit vous est confié ;
+- **Réseau commercial > Mes pistes > Tarifs** : les offres actives de vos produits et leur prix en vigueur ;
+- **Réseau commercial > Mes commissions** : vos commissions, vos fiches mensuelles ou vos relevés (voir [Commissions](#commissions)) ;
+- **Réseau commercial > Mes contrats et marques confiées** (dès votre premier contrat) : votre contrat, vos cibles et vos bilans mensuels ;
+- **Réseau commercial > Ma formation** : les formations à valider ;
+- **Support et opérations** (vos demandes à edPage) : vos questions au support.
 
 Vous ne voyez que vos propres pistes. Toute autre page vous ramène à votre espace.
 
@@ -90,13 +90,13 @@ La liste des pistes signale celles en retard et peut se filtrer sur elles.
 
 ### Bilan mensuel
 
-Dans **Bilan mensuel** (entrée de votre menu), Naia établit tout seul, le 1er de chaque mois, votre bilan du mois écoulé, produit par produit : pistes créées, contacts enregistrés par type, pistes passées à chaque étape, signées ou payées, perdues (avec leur raison), réattribuées ou libérées. Vous ne saisissez rien ; vous êtes prévenu quand il est prêt. Vous ne voyez que le vôtre, et vous pouvez l'**exporter en Excel**.
+Dans **Réseau commercial > Mon activité > Bilan mensuel**, Naia établit tout seul, le 1er de chaque mois, votre bilan du mois écoulé, produit par produit : pistes créées, contacts enregistrés par type, pistes passées à chaque étape, signées ou payées, perdues (avec leur raison), réattribuées ou libérées. Vous ne saisissez rien ; vous êtes prévenu quand il est prêt. Vous ne voyez que le vôtre, et vous pouvez l'**exporter en Excel**.
 
 Une piste compte pour vous à l'étape où vous l'avez fait passer, tant qu'elle était à vous : si elle est réattribuée ensuite, elle compte en « réattribuées », mais vos contacts et vos passages d'étape restent à votre actif.
 
 ## Fiche terrain
 
-Quand une séance de présentation est prévue (par exemple la séance ERA du 30 janvier 2027), vous évaluez chaque école visitée avec la **fiche terrain**, depuis votre téléphone. Elle apparaît dans votre menu dès qu'un produit vous est confié.
+Quand une séance de présentation est prévue (par exemple la séance ERA du 30 janvier 2027), vous évaluez chaque école visitée avec la **fiche terrain**, depuis votre téléphone. Elle apparaît dans **Réseau commercial > Mes pistes** dès qu'un produit vous est confié.
 
 1. Ouvrez **Fiche terrain** et suivez les écrans, un par question : la visite (séance, date, visite, appel ou WhatsApp), l'école (nom, pôle, niveaux, ville), le décideur (nom, fonction, numéro WhatsApp, e-mail), puis la taille, le besoin, l'équipement, l'influence, la présence à la séance, le suivi, et les quatre critères obligatoires. **Suivant** reste bloqué tant qu'une réponse demandée manque. Votre brouillon est gardé sur le téléphone.
 2. Le dernier écran montre le **score sur 10** et la décision proposée. Touchez **Envoyer la fiche**. Vous pouvez aussi **Copier le résumé** pour l'envoyer par WhatsApp, **Modifier la fiche** ou commencer une **Nouvelle fiche**.
@@ -203,7 +203,7 @@ La commission se paie selon l'un de deux régimes. Une **date de bascule**, fix�
 
 - Votre contrat commence par une **période d'essai** (6 mois par défaut ; la durée de votre contrat est indiquée sur sa fiche), renouvelable une seule fois pour la même durée.
 - Vos **objectifs** sont fixés par mois et par produit : prospection, activation des démos et propositions, ventes.
-- À la fin de chaque mois, un **bilan** compare le réalisé à vos cibles. Vous le retrouvez dans **Mes objectifs et bilans**.
+- À la fin de chaque mois, un **bilan** compare le réalisé à vos cibles. Vous le retrouvez dans **Réseau commercial > Mes contrats et marques confiées**.
 - 15 jours avant la fin de l'essai, le responsable commercial décide de renouveler ou non votre contrat.
 - À la fin du contrat, votre compte est suspendu, votre code est retiré (il reste attaché à vos clients) et vos pistes ouvertes sont réattribuées. Les licences encaissées dans les 6 mois et les mensualités des abonnements signés pendant votre contrat vous restent dues, sauf manquement grave.
 

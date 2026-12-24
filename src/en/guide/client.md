@@ -12,7 +12,7 @@ First sign-in (account activation, general terms, code sent by e-mail): see the 
 
 ## Every day
 
-Open **Today**: look first at the **Documents to validate**, then at your billing due dates. Watch the bell: milestone reached, deliverable submitted, delay reported, invoice issued, payment due.
+Open **Home**: look first at the **Documents to validate**, then at your billing due dates. Watch the bell: milestone reached, deliverable submitted, delay reported, invoice issued, payment due.
 
 The deadlines to know:
 
@@ -20,9 +20,9 @@ The deadlines to know:
 - **Quote**: a quote not signed after 30 days expires;
 - **Document to sign**: a document not signed in time expires, and you have to ask for a new one.
 
-## Your "Today" page
+## Your home page
 
-After signing in, the **Today** page gathers:
+After signing in, the home page (**Home** menu) gathers:
 
 - your projects, by status (active, blocked for non-payment, completed), with direct access to their page;
 - your milestones reached and pending;

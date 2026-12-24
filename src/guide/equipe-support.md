@@ -18,7 +18,7 @@ Les trois rôles peuvent se combiner sur un même compte : vous avez alors les �
 
 ## Chaque jour
 
-Ouvrez **Aujourd'hui**. Vous y voyez, dans **À traiter** :
+Ouvrez **Accueil**. Vous y voyez, dans **À traiter** :
 
 - **Tickets sans agent** : les tickets ouverts que personne n'a pris, le plus pressé en premier (agent support et équipe NEXTBOXX) ;
 - **Mes tickets en cours** : les tickets qui vous sont attribués et qui n'attendent pas le client ;
@@ -30,7 +30,7 @@ Chaque ticket a une échéance (voir [Délais](#delais)). Vous recevez une alert
 
 ## D'où viennent les tickets
 
-Tout devient un ticket dans **Support** :
+Tout devient un ticket dans **Support et opérations** :
 
 - le formulaire de Naia (**Mes demandes à edPage** pour les acteurs commerciaux) ;
 - la boîte <support@edpage.net>. Une réponse à un e-mail du support complète le ticket d'origine ;
@@ -77,7 +77,7 @@ Planifiez une visite depuis le ticket, puis rédigez son compte rendu et son chi
 
 ## Installations ERA
 
-L'entrée **Support > Installations** ouvre le registre de tous les établissements équipés d'ERA, quel que soit le vendeur (edPage, réseau commercial ou revendeur agréé). Elle est ouverte à l'agent support et au chargé de déploiement. Le chargé de déploiement, qui n'a pas d'autre entrée dans la rubrique Support, la voit comme un simple lien **Installations** dans le menu de gauche, après **Aujourd'hui**, **Mes tâches** et **Projets**. L'équipe NEXTBOXX n'y a pas accès.
+L'entrée **Clients et contrats** ouvre le registre de tous les établissements équipés d'ERA, quel que soit le vendeur (edPage, réseau commercial ou revendeur agréé). Elle est ouverte à l'agent support et au chargé de déploiement. Pour les deux, c'est le menu **Clients et contrats**. L'équipe NEXTBOXX n'y a pas accès.
 
 ### Lire le registre
 
@@ -112,9 +112,9 @@ Chaque lecture est enregistrée au journal, à votre nom. Ne lisez ces paramètr
 
 Vous n'avez pas accès aux tickets. Votre travail passe par les projets et le registre des installations :
 
-- **Projets** : la première vente payée d'ERA ou d'ELEIS ouvre un **projet de mise en service** ou de prise en main. Il vous est confié ; vous le pilotez comme un projet ordinaire (voir le [guide Chef de projet](./chef-projet-collaborateurs)). Rien n'y est facturé : c'est compris dans la vente. Les sessions de formation des utilisateurs du client s'y rattachent, et le client y inscrit ses participants depuis son espace client ;
-- **Mes tâches** : les tâches de ces projets qui vous sont attribuées ;
-- **Installations** (lien du menu de gauche) : le registre et la lecture des paramètres d'accès, comme pour l'agent support (voir [Installations ERA](#installations-era)). Lisez-les pour mettre un serveur en service ou le dépanner, jamais par curiosité.
+- **Projets > Projets** : la première vente payée d'ERA ou d'ELEIS ouvre un **projet de mise en service** ou de prise en main. Il vous est confié ; vous le pilotez comme un projet ordinaire (voir le [guide Chef de projet](./chef-projet-collaborateurs)). Rien n'y est facturé : c'est compris dans la vente. Les sessions de formation des utilisateurs du client s'y rattachent, et le client y inscrit ses participants depuis son espace client ;
+- **Projets > Jalons et tâches** : les tâches de ces projets qui vous sont attribuées ;
+- **Clients et contrats** (registre des installations) : le registre et la lecture des paramètres d'accès, comme pour l'agent support (voir [Installations ERA](#installations-era)). Lisez-les pour mettre un serveur en service ou le dépanner, jamais par curiosité.
 
 ## Équipe NEXTBOXX
 

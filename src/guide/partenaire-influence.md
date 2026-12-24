@@ -12,7 +12,7 @@ Après l'activation de votre compte, voir l'[introduction](./introduction#premie
 
 ## Chaque jour
 
-Votre compte n'a pas de page **Aujourd'hui** : vous arrivez dans l'**Espace partenaire d'influence**. Regardez-y le compteur de vidéos du mois et les dernières utilisations de votre code. Surveillez les notifications : code mis en pause, nouvelle version de votre charte à signer.
+Votre compte n'a pas de menu **Accueil** : vous arrivez dans l'**Espace partenaire d'influence**. Regardez-y le compteur de vidéos du mois et les dernières utilisations de votre code. Surveillez les notifications : code mis en pause, nouvelle version de votre charte à signer.
 
 Les délais : 3 vidéos par mois au minimum, enregistrées sous 3 jours ouvrés. Sans vidéo pendant 60 jours, votre code est mis en pause jusqu'à la prochaine vidéo. Une charte à re-signer bloque l'application tant qu'elle n'est pas signée.
 
@@ -20,10 +20,10 @@ Les délais : 3 vidéos par mois au minimum, enregistrées sous 3 jours ouvrés.
 
 Vous travaillez dans l'**Espace partenaire d'influence**. Votre menu contient :
 
-- **Espace partenaire d'influence** : votre code et son statut, vos liens personnels, les utilisations de votre code et vos vidéos ;
-- **Commissions** : vos relevés mensuels ;
-- **Ma formation** : la formation à valider ;
-- **Mes demandes à edPage** : vos questions au support.
+- **Réseau commercial > Mon activité** (page **Espace partenaire d'influence**) : votre code et son statut, vos liens personnels, les utilisations de votre code et vos vidéos ;
+- **Réseau commercial > Mes commissions** : vos relevés mensuels ;
+- **Réseau commercial > Ma formation** : la formation à valider ;
+- **Support et opérations** (vos demandes à edPage) : vos questions au support.
 
 Vous ne voyez jamais les données des clients : seulement la liste anonyme des utilisations de votre code (date, produit, état de l'encaissement, votre part) et le compteur du mois.
 

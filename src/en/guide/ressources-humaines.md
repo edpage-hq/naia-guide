@@ -12,7 +12,7 @@ First sign-in (code sent by e-mail, general terms, document to sign): see the [i
 
 ## Every day
 
-Open **Today**. The HR manager sees, under **To do**:
+Open **Home**. The HR manager sees, under **To do**:
 
 - **Leave requests to decide**: the pending requests (other than your own);
 - **Draft payrolls**: the payroll batches you haven't yet sent to Management;
@@ -30,7 +30,7 @@ Two-factor authentication is mandatory for you (see [Account security](./introdu
 
 ### Staff files
 
-In **Human resources**, **Staff** tab:
+In **Staff > Personnel**, **Staff** tab:
 
 - open a file for an internal account (never for a client, an external contractor or a sales actor): position, Unit, contract, line manager, salary, payment details;
 - attach documents: contract, ID, diploma, medical… They're stored encrypted and readable by you, Management and the employee concerned;
@@ -58,7 +58,7 @@ For an arrival or a departure, send an **account creation or removal request** t
 
 ### Payroll
 
-In **Payroll**, each month:
+In **Staff > Payroll**, each month:
 
 1. **Open the month**: each employee in post with a base salary gets a payslip.
 2. **Enter the variables**: bonuses, overtime, deductions. Naia calculates gross pay, CNSS, IRPP and net pay, with the rates in force.
@@ -72,10 +72,10 @@ Naia also produces the returns to file in Excel (monthly CNSS and IRPP, annual s
 
 ## Part B — Employee {#part-b-employee}
 
-**My HR file** gives you, and you only, access to:
+The **My HR file** page (**Staff** menu) gives you, and you only, access to:
 
 - your file and your documents;
 - your **leaves**: your balance, your requests, and a form to make a new one. You can cancel a request while it's pending;
 - your **payslips** and their payments.
 
-If you're a line manager, your team's leaves to decide appear on your **Today** page.
+If you're a line manager, your team's leaves to decide appear on your **Home** page.

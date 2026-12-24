@@ -8,7 +8,7 @@ layout: doc
 
 - **Messagerie du projet** : depuis la fiche d'un projet, c'est le canal à privilégier pour toute question liée à ce projet. Votre message reste dans son contexte, avec le reste de l'équipe.
 - **Support edPage** : pour tout le reste (connexion, produit, facture, paiement…), écrivez à <support@edpage.net>. Chaque e-mail devient un ticket, et vos réponses aux e-mails du support complètent le même ticket.
-- **Mes demandes à edPage** : si vous êtes apporteur d'affaires, commercial indépendant ou partenaire d'influence, créez et suivez vos demandes depuis cette rubrique de votre espace. Votre file est traitée à part, avec une réponse sous un jour ouvré.
+- **Mes demandes à edPage** : si vous êtes apporteur d'affaires, commercial indépendant ou partenaire d'influence, créez et suivez vos demandes depuis le menu **Support et opérations**. Votre file est traitée à part, avec une réponse sous un jour ouvré.
 - **Espace client** : si vous êtes client d'un produit (ERA, ELEIS…), le lien personnel envoyé par le support vous permet de créer et suivre vos demandes sans compte.
 
 ## Ce qu'on peut vous aider à résoudre

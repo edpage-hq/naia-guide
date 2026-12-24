@@ -12,7 +12,7 @@ First sign-in (code sent by e-mail, general terms, document to sign): see the [i
 
 ## Every day
 
-Open **Today**, under **To do**:
+Open **Home**, under **To do**:
 
 - **My ongoing tasks**: your tasks, overdue ones first;
 - **Tasks of my projects coming due** (project manager): the tasks of your projects that are overdue or due within 2 days, whoever carries them;
@@ -26,12 +26,12 @@ Due dates: the day before a task's due date, the assignee gets a reminder; the d
 
 ### Creating and running a project
 
-- Create a project from **Projects > New project**: client, project manager and **project type**. The chosen type pre-fills the phases and milestones of the matching methodology (eight types: Website / digital presence, Custom application or platform, Digital transformation consulting, Information systems architecture, Cloud & infrastructure, Cybersecurity, AI & data, Training).
+- Create a project from **Projects > Projects**, with **New project**: client, project manager and **project type**. The chosen type pre-fills the phases and milestones of the matching methodology (eight types: Website / digital presence, Custom application or platform, Digital transformation consulting, Information systems architecture, Cloud & infrastructure, Cybersecurity, AI & data, Training).
 - A project can also come from a Commercial pole request validated by the administrator, or, for a **deployment project**, from the first paid sale of ERA or ELEIS (it's then given to the deployment officer, and nothing is invoiced on it).
 - Adjust the pre-filled phases and milestones if needed (rename, reorder, set each billable milestone's billing percentage) from the project page's **Phases** tab (in the **Tracking** group of the left menu).
 - Each project carries a unique reference (e.g. `NAIA-0142`), which the poles use to refer to it.
 - Build the team from the **Team** tab and assign tasks, including to external contractors. Specify how they're paid (flat fee, milestone percentage or daily rate). A partner can only join their first project after passing a "Partners and experts" training.
-- If the administrator gave you the right, the **Invite** entry (**Team** menu) lets you invite an external contractor or a collaborator to Naia. You can only invite those two roles; without the right, the entry doesn't appear.
+- If the administrator gave you the right, the **Invite** page (**Settings and access** menu) lets you invite an external contractor or a collaborator to Naia. You can only invite those two roles; without the right, the page doesn't appear.
 - Need reinforcement? In the **Team** tab, **Request reinforcement**: describe the required profile (e.g. "Senior Vue developer") and add details if needed. The request goes to the HR manager; the person they pick joins the team, and you're notified.
 - The Support and Commercial poles can report a development need on your project: it becomes a task, with a **Support** or **Commercial** badge showing its origin, and you're notified.
 - Track overall progress with the **Gantt** view (by phase and milestone) or the **Kanban** view (by task status).
@@ -42,7 +42,7 @@ Due dates: the day before a task's due date, the assignee gets a reminder; the d
 - Each task's badges show its priority and due date: **Overdue**, **Due today**, **Due tomorrow** or the date. In the **Tasks** tab, filter by priority or by due date (overdue, within 2 days, no due date), in the list as in the Kanban.
 - If a task is due before a task it depends on, a warning shows under the task. Nothing is blocked: it's up to you to adjust the dates.
 - The day before the due date, the assignee gets a reminder. The day after the due date, if the task isn't done, you and the assignee are told it's overdue, once. Moving the due date or finishing the task closes the alert. A project blocked for non-payment raises no reminder and no alert.
-- On your **Today** page, the **Tasks of my projects coming due** block lists your projects' tasks that are overdue or due within 2 days.
+- On your **Home** page, the **Tasks of my projects coming due** block lists your projects' tasks that are overdue or due within 2 days.
 
 ### Milestones and billing
 
@@ -67,9 +67,9 @@ When an external contractor uploads their invoice in the **Contractor payments**
 
 ### Deposit and classify a document
 
-The **Documents** menu (Deposit, To classify) files the documents received: Naia reads the file and proposes the project, the series, the issue number, the folder and the confidentiality; you correct and **validate**. You see what you deposited and what is proposed or filed on your projects, and you only file on your own projects. A version older than the one already filed needs an explicit confirmation. **Sharing with the client** is done by the Direction or the administrator: until a document is shared, the client does not see it (your project's **Documents** page says "Not shared yet"). Documents deposited from the project page stay in your hands: a deliverable or a report is visible to the client so they can approve it, the other types are internal.
+**Documents > Archives** (**Deposit**, **Received documents**) files the documents received: Naia reads the file and proposes the project, the series, the issue number, the folder and the confidentiality; you correct and **validate**. You see what you deposited and what is proposed or filed on your projects, and you only file on your own projects. A version older than the one already filed needs an explicit confirmation. **Sharing with the client** is done by the Direction or the administrator: until a document is shared, the client does not see it (your project's **Documents** page says "Not shared yet"). Documents deposited from the project page stay in your hands: a deliverable or a report is visible to the client so they can approve it, the other types are internal.
 
-The **Documents** menu also has **Off-Naia**, the list of reference sheets of the documents Naia does not store (communication, competitions, sessions, events): search by code, create and edit (traced). When reading a file, Naia **warns** you (without blocking) if a communication document contains "edPage group", the RCCM or the NIF, or if an internal document lacks the word "Confidentiel". A document dated before 2026 gets an **ANT-YYYY-NNN** number at the validation; check the **Document date** Naia read.
+**Documents > Codification register** holds the off-Naia documents: the list of reference sheets of the documents Naia does not store (communication, competitions, sessions, events): search by code, create and edit (traced). When reading a file, Naia **warns** you (without blocking) if a communication document contains "edPage group", the RCCM or the NIF, or if an internal document lacks the word "Confidentiel". A document dated before 2026 gets an **ANT-YYYY-NNN** number at the validation; check the **Document date** Naia read.
 
 ### Amendments and closing
 
@@ -82,7 +82,7 @@ The flow is the same whatever your job (Digital transformation consultant, Devel
 
 ### Your assignments
 
-- View the tasks assigned to you, across all projects, from **My Tasks** or a project's **Tasks** tab.
+- View the tasks assigned to you, across all projects, from **Projects > Milestones and tasks** or a project's **Tasks** tab.
 - Update their progress from **My Tasks**: **Start** a task to do, **Finish** a task in progress, **Reopen** a finished task. A task can only start after the tasks it depends on, and not on a project blocked for non-payment.
 - With **Time spent**, enter the total hours spent on the task since it began, in quarter hours (1.25 for 1 h 15). Upload your deliverables from the task's page.
 - **My Tasks** puts overdue tasks first, then sorts them by due date and priority. The project manager sets the due date and priority. You get a reminder the day before each due date, and an alert if it passes.
@@ -90,4 +90,4 @@ The flow is the same whatever your job (Digital transformation consultant, Devel
 
 ### Your file
 
-If you're an edPage group employee, **My HR file** gives you access to your file, your leaves and your payslips (see the [Human resources guide](./ressources-humaines#part-b-employee)).
+If you're an edPage group employee, the **Staff** menu (**My HR file** page) gives you access to your file, your leaves and your payslips (see the [Human resources guide](./ressources-humaines#part-b-employee)).

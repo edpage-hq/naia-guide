@@ -11,7 +11,7 @@ Réaliser vos tâches et suivre votre rémunération.
 Un chef de projet vous a invité à intervenir sur un ou plusieurs projets. Votre accès est limité aux tâches qui vous concernent : vous ne voyez pas l'ensemble du projet comme le client ou le chef de projet.
 
 ::: info Formation avant le premier projet
-Avant de rejoindre un premier projet, vous devez avoir validé une formation du parcours « Prestataires externes et experts ». Vous y êtes inscrit depuis **Ma formation**. Un prestataire déjà affecté à un projet avant cette règle reste affectable.
+Avant de rejoindre un premier projet, vous devez avoir validé une formation du parcours « Prestataires externes et experts ». Vous y êtes inscrit depuis le menu **Personnel** (vos formations). Un prestataire déjà affecté à un projet avant cette règle reste affectable.
 :::
 
 ## Première connexion
@@ -20,7 +20,7 @@ Votre compte s'active par l'invitation du chef de projet. Pour le code reçu par
 
 ## Chaque jour
 
-Ouvrez **Aujourd'hui**. Dans **À traiter**, **Mes tâches en cours** liste vos tâches, celles en retard en tête. Surveillez les notifications : nouvelle tâche, validation ou retour sur un livrable, nouvelle échéance, reçu de paiement, projet bloqué pour impayé.
+Ouvrez **Accueil**. Dans **À traiter**, **Mes tâches en cours** liste vos tâches, celles en retard en tête. Surveillez les notifications : nouvelle tâche, validation ou retour sur un livrable, nouvelle échéance, reçu de paiement, projet bloqué pour impayé.
 
 Les délais : un rappel vous est envoyé la veille de chaque échéance, et une alerte si elle est dépassée. Le chef de projet est prévenu du retard. Une facture que vous avez déposée reste en attente jusqu'à sa validation par le chef de projet. Pour toute difficulté, voir [Besoin d'aide ?](./support).
 
@@ -30,7 +30,7 @@ Avant d'être ajouté à un projet, vous signez le **contrat-cadre (CT-01)** et 
 
 ## Vos tâches
 
-Votre page **Aujourd'hui** et **Mes tâches** regroupent les missions qui vous sont confiées, tous projets confondus :
+Votre page **Accueil** et **Projets > Jalons et tâches** regroupent les missions qui vous sont confiées, tous projets confondus :
 
 - consultez les tâches et spécifications qui vous concernent ;
 - mettez à jour leur avancement (à faire, en cours, terminée) et déposez vos livrables depuis leur fiche ;

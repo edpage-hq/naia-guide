@@ -14,18 +14,18 @@ Première connexion (code reçu par e-mail, conditions générales, signature de
 
 ## Chaque jour
 
-Ouvrez **Aujourd'hui** : votre code et son statut, les clients que vous avez apportés, vos commissions. Surveillez les notifications : fiche de commissions à valider (avant la date de bascule), nouvelle version de votre convention à signer.
+Ouvrez **Accueil** : votre code et son statut, les clients que vous avez apportés, vos commissions. Surveillez les notifications : fiche de commissions à valider (avant la date de bascule), nouvelle version de votre convention à signer.
 
 Les délais : une fiche de commissions se valide ou se conteste sous 5 jours ouvrés (sans réponse, elle est validée) ; un paiement se conteste sous 5 jours ouvrés après la date de son reçu (voir [Vos commissions](#vos-commissions)). Une convention à re-signer bloque l'application tant qu'elle n'est pas signée.
 
-Votre page **Aujourd'hui** montre votre code et son statut, les clients que vous avez apportés, vos commissions et vos invitations. Elle ne montre ni projets, ni jalons, ni tâches : ce n'est pas votre rôle de les suivre.
+Votre page **Accueil** montre votre code et son statut, les clients que vous avez apportés, vos commissions et vos invitations. Elle ne montre ni projets, ni jalons, ni tâches : ce n'est pas votre rôle de les suivre.
 
 ## Rejoindre le réseau
 
 1. Déposez votre candidature depuis le lien **Déposer une candidature** de la page de connexion (« Envie de rejoindre le réseau edPage ? »), en choisissant « Apporteur d'affaires ».
 2. Si elle est acceptée, vous recevez par e-mail un lien personnel, valable 7 jours. Vous y vérifiez votre adresse par un code, lisez la convention d'apport jusqu'en bas, saisissez vos informations et signez avec un second code. Vous pouvez y changer le nom de votre code.
 3. Une fois la convention contre-signée par edPage group, vous créez votre compte. Votre code existe, mais il est encore **inactif**.
-4. Suivez votre formation (environ 1 h) depuis **Ma formation** et réussissez son quiz (80 % de bonnes réponses). Votre code devient alors actif.
+4. Suivez votre formation (environ 1 h) depuis **Réseau commercial > Ma formation** et réussissez son quiz (80 % de bonnes réponses). Votre code devient alors actif.
 
 ### Passer le quiz
 
@@ -66,19 +66,19 @@ La commission se paie selon l'un de deux régimes. Une **date de bascule**, fix�
 - Certaines lignes sont **retenues** avec leur motif affiché : la validation juridique du pays n'est pas encore enregistrée, le délai de rétractation NEXTBOXX n'est pas écoulé, ou l'attestation de fin de projet manque. Elles sont libérées automatiquement.
 - Si le client **conteste par écrit** son paiement, les lignes et ordres correspondants sont **suspendus** jusqu'à la décision de la Caisse ou de la Direction. Une contestation postérieure au paiement ne change rien.
 - Une ligne peut aussi être **Contestée** : vous avez contesté son paiement et la Direction doit décider (voir ci-dessous).
-- Chaque mois, Naia établit votre **relevé** (« Relevés mensuels », dans **Commissions**) : la liste des lignes du mois écoulé avec leur état, les reprises et le net. C'est un **document** : il n'y a **rien à valider**.
+- Chaque mois, Naia établit votre **relevé** (« Relevés mensuels », dans **Réseau commercial > Mes commissions**) : la liste des lignes du mois écoulé avec leur état, les reprises et le net. C'est un **document** : il n'y a **rien à valider**.
 - Vous pouvez **contester un paiement** depuis la ligne payée (bouton « Contester ce paiement », à côté de son reçu), avec un motif, **dans les 5 jours ouvrés après la date du reçu** ; le dernier jour compte, le bouton disparaît ensuite. Votre référent et la Direction sont avertis, et la Direction vous répond avec un motif **sous 10 jours ouvrés** : paiement maintenu, complément à verser (une nouvelle ligne, payée comme les autres) ou trop-perçu à reprendre (déduit de votre prochain ordre). La ligne payée n'est jamais modifiée.
 
 Depuis la V3, vous ne touchez plus rien sur les projets et services d'edPage group. Les commissions déjà calculées sur d'anciens projets restent dues et figurent toujours dans votre historique.
 
 ## Inviter un client
 
-Si l'administrateur vous en a donné le droit, l'entrée **Inviter** apparaît dans votre menu : elle vous permet d'inviter un client sur Naia et de suivre l'activation de son accès. C'est le seul type de compte que vous pouvez inviter. Sans ce droit, l'entrée n'apparaît pas.
+Si l'administrateur vous en a donné le droit, la page **Inviter** apparaît dans le menu **Paramétrage et accès** : elle vous permet d'inviter un client sur Naia et de suivre l'activation de son accès. C'est le seul type de compte que vous pouvez inviter. Sans ce droit, la page n'apparaît pas.
 
-## Grille de prix et support
+## Tarifs et support
 
-- **Grille de prix** : consultez les offres de chaque produit et leur prix en vigueur, pour renseigner les clients que vous recommandez.
-- **Mes demandes à edPage** : posez vos questions au support. Votre file est traitée en priorité, avec une réponse sous un jour ouvré.
+- **Réseau commercial > Mes pistes** (vos tarifs) : consultez les offres de chaque produit et leur prix en vigueur, pour renseigner les clients que vous recommandez.
+- **Support et opérations** (vos demandes à edPage) : posez vos questions au support. Votre file est traitée en priorité, avec une réponse sous un jour ouvré.
 
 ## Nouvelle version de votre convention
 

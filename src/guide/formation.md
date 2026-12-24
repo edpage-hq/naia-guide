@@ -6,7 +6,7 @@ layout: doc
 
 Tenir le catalogue, les sessions et la validation des formations.
 
-Ce guide concerne le **gestionnaire formation** et le **formateur**, internes ou externes. Tous n'ont pas les mêmes droits dans **Formation** :
+Ce guide concerne le **gestionnaire formation** et le **formateur**, internes ou externes. Tous n'ont pas les mêmes droits dans **Formation** (**Ventes et marketing > Gestion du réseau**) :
 
 - **catalogue, sessions, inscriptions, présence et validation** : le gestionnaire formation, l'administrateur, la Direction et le responsable commercial ;
 - **mise en situation** d'un commercial indépendant : le gestionnaire formation, le responsable commercial et la Direction (pas l'administrateur) ;
@@ -17,11 +17,11 @@ Les sigles (CI-07…) sont expliqués dans le [glossaire](./glossaire).
 
 ## Chaque jour
 
-**Dans Aujourd'hui**, le groupe **Formations à valider** n'apparaît que pour le **gestionnaire formation** : les présences à valider, les plus anciennes d'abord. Les autres rôles n'ont pas ce groupe et ouvrent **Formation** directement.
+**Sur Accueil**, le groupe **Formations à valider** n'apparaît que pour le **gestionnaire formation** : les présences à valider, les plus anciennes d'abord. Les autres rôles n'ont pas ce groupe et ouvrent **Formation** directement.
 
 **Ce qui n'arrive que par une alerte** : un commercial indépendant dont la formation n'est pas validée 10 jours après la création de son compte. C'est une alerte seulement : rien n'est bloqué.
 
-**Chaque matin.** Ouvrez Aujourd'hui, émargez les sessions de la veille et validez les participants. Regardez les mises en situation en attente.
+**Chaque matin.** Ouvrez **Accueil**, émargez les sessions de la veille et validez les participants. Regardez les mises en situation en attente.
 
 **Chaque mois.** Contrôlez les sessions à venir (places, formateur), les banques de questions rattachées, les formations techniques de revendeurs à valider et les formations à passer en nouvelle version.
 
@@ -51,7 +51,7 @@ La validation a des effets ailleurs dans Naia :
 
 ## Quiz en ligne
 
-Le quiz des commerciaux indépendants (20 questions), des apporteurs (10) et des partenaires d'influence (10) se passe en ligne, dans **Ma formation**. Vous le préparez dans **Formation > Quiz** (administrateur et gestionnaire formation) :
+Le quiz des commerciaux indépendants (20 questions), des apporteurs (10) et des partenaires d'influence (10) se passe en ligne, dans **Ma formation**. Vous le préparez dans **Paramétrage et accès > Marques > Questionnaires** (administrateur ; pour le gestionnaire formation, menu **Paramétrage et accès**) :
 
 1. **Importez** le fichier JSON de la Direction. Une banque est créée par public ; réimporter la même version ne change rien, et une nouvelle version s'ajoute sans effacer les tentatives passées.
 2. Vérifiez que chaque formation est **rattachée à sa banque** (c'est automatique pour les formations des apporteurs, partenaires d'influence et commerciaux ERA). Une formation sans banque importée se valide à la main, comme la formation technique CI-07 tant qu'aucune banque technique n'existe.
@@ -63,7 +63,7 @@ Les tentatives sont illimitées, avec un délai après un échec : réglage « D
 
 ## Formation technique des revendeurs
 
-Sur la fiche d'un revendeur agréé (**Revendeurs**, section Commercial du menu), l'administrateur ou le gestionnaire formation valide, pour chaque marque, la **formation technique** (préparation du serveur et paramétrage, appelée CI-07) : un bouton **Valider la formation** la date et la met au journal d'audit. C'est la troisième étape de l'agrément, avec le contrat signé et le droit d'entrée encaissé. Le revendeur n'a pas de menu « Ma formation ».
+Sur la fiche d'un revendeur agréé (**Ventes et marketing > Gestion des revendeurs**), l'administrateur ou le gestionnaire formation valide, pour chaque marque, la **formation technique** (préparation du serveur et paramétrage, appelée CI-07) : un bouton **Valider la formation** la date et la met au journal d'audit. C'est la troisième étape de l'agrément, avec le contrat signé et le droit d'entrée encaissé. Le revendeur n'a pas de page « Ma formation ».
 
 ## Nouvelle version d'une formation
 
@@ -71,4 +71,4 @@ Quand un produit change beaucoup, passez la formation à une nouvelle version : 
 
 ## Côté participant
 
-Chaque participant retrouve ses formations, ses sessions, ses supports et ses attestations dans **Ma formation**.
+Chaque participant retrouve ses formations, ses sessions, ses supports et ses attestations dans **Ma formation** (menu **Réseau commercial**) ; les prestataires externes et experts les retrouvent dans le menu **Personnel**.

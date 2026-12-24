@@ -8,7 +8,7 @@ layout: doc
 
 - **Project messaging**: from a project's page, it's the channel to prefer for any question about that project. Your message stays in context, with the rest of the team.
 - **edPage support**: for everything else (sign-in, product, invoice, payment…), write to <support@edpage.net>. Each e-mail becomes a ticket, and your replies to support e-mails add to the same ticket.
-- **My requests to edPage**: if you're a referrer, independent sales agent or influence partner, create and follow your requests from this section of your space. Your queue is handled separately, with an answer within one business day.
+- **My requests to edPage**: if you're a referrer, independent sales agent or influence partner, create and follow your requests from the **Support and operations** menu. Your queue is handled separately, with an answer within one business day.
 - **Customer area**: if you're a product client (ERA, ELEIS…), the personal link sent by support lets you create and follow your requests without an account.
 
 ## What we can help you solve

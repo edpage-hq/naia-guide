@@ -12,7 +12,7 @@ Première connexion (activation du compte, conditions générales, code reçu pa
 
 ## Chaque jour
 
-Ouvrez **Aujourd'hui** : regardez d'abord les **Documents à valider**, puis vos échéances de facturation. Surveillez la cloche : jalon atteint, livrable soumis, retard signalé, facture émise, échéance de paiement due.
+Ouvrez **Accueil** : regardez d'abord les **Documents à valider**, puis vos échéances de facturation. Surveillez la cloche : jalon atteint, livrable soumis, retard signalé, facture émise, échéance de paiement due.
 
 Les délais à connaître :
 
@@ -20,9 +20,9 @@ Les délais à connaître :
 - **Devis** : un devis non signé au bout de 30 jours expire ;
 - **Document à signer** : un document non signé à temps expire, et il faut en demander un nouveau.
 
-## Votre page « Aujourd'hui »
+## Votre page d'accueil
 
-Après connexion, la page **Aujourd'hui** regroupe :
+Après connexion, la page d'accueil (menu **Accueil**) regroupe :
 
 - vos projets, par statut (actif, bloqué pour impayé, terminé), avec un accès direct à leur fiche ;
 - vos jalons atteints et en attente ;

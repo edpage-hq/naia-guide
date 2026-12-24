@@ -11,7 +11,7 @@ Carry out your tasks and follow your pay.
 A project manager has invited you to work on one or more projects. Your access is limited to the tasks that concern you: you don't see the whole project the way the client or the project manager does.
 
 ::: info Training before your first project
-Before joining a first project, you must have passed a training from the "External contractors and experts" track. You're enrolled from **My training**. A contractor already assigned to a project before this rule can still be assigned.
+Before joining a first project, you must have passed a training from the "External contractors and experts" track. You're enrolled from the **Staff** menu (your trainings). A contractor already assigned to a project before this rule can still be assigned.
 :::
 
 ## First sign-in
@@ -20,7 +20,7 @@ Your account is activated by the project manager's invitation. For the code sent
 
 ## Every day
 
-Open **Today**. Under **To do**, **My ongoing tasks** lists your tasks, overdue ones first. Watch your notifications: new task, approval or feedback on a deliverable, new due date, payment receipt, project blocked for non-payment.
+Open **Home**. Under **To do**, **My ongoing tasks** lists your tasks, overdue ones first. Watch your notifications: new task, approval or feedback on a deliverable, new due date, payment receipt, project blocked for non-payment.
 
 Deadlines: a reminder is sent the day before each due date, and an alert if it's passed. The project manager is told of the delay. An invoice you've submitted stays pending until the project manager validates it. For any difficulty, see [Need help?](./support).
 
@@ -30,7 +30,7 @@ Before being added to a project, you sign the **framework contract (CT-01)** and
 
 ## Your tasks
 
-Your **Today** page and **My Tasks** gather the assignments given to you, across all projects:
+Your **Home** page and **Projects > Milestones and tasks** gather the assignments given to you, across all projects:
 
 - view the tasks and specifications that concern you;
 - update their progress (to do, in progress, done) and upload your deliverables from their page;
