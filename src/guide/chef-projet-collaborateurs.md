@@ -28,13 +28,13 @@ Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un ra
 
 - Créez un projet depuis **Projets > Projets**, avec **Nouveau projet** : client, chef de projet et **type de projet**. Le type choisi pré-remplit les phases et jalons de la méthodologie correspondante (huit types : Site web / présence digitale, Application ou plateforme sur mesure, Conseil en transformation numérique, Architecture des systèmes d'information, Cloud & Infrastructures, Cybersécurité, Intelligence artificielle & données, Formation).
 - Un projet peut aussi naître d'une demande du pôle Commercial validée par l'administrateur, ou, pour un **projet de déploiement**, de la première vente payée d'ERA ou d'ELEIS (il est alors confié au chargé de déploiement, et rien n'y est facturé).
-- Ajustez les phases et jalons pré-remplis si besoin (renommage, ordre, pourcentage de facturation de chaque jalon facturable) depuis l'onglet **Phases** de la fiche projet (groupe **Suivi** du menu de gauche).
+- Ajustez les phases et jalons pré-remplis si besoin (renommage, ordre, pourcentage de facturation de chaque jalon facturable) depuis l'onglet **Jalons** de la fiche projet.
 - Chaque projet porte une référence unique (par exemple `NAIA-0142`), utilisée par les pôles pour le désigner.
 - Constituez l'équipe depuis l'onglet **Équipe** et affectez les tâches, y compris à des prestataires externes. Précisez leur mode de rémunération (forfait, pourcentage de jalon ou taux journalier). Un partenaire ne peut rejoindre son premier projet qu'après avoir validé une formation « Partenaires et experts ».
 - Si l'administrateur vous en a donné le droit, la page **Inviter** (menu **Paramétrage et accès**) vous permet d'inviter un prestataire externe ou un collaborateur sur Naia. Vous ne pouvez inviter que ces deux rôles ; sans ce droit, la page n'apparaît pas.
 - Besoin d'un renfort ? Dans l'onglet **Équipe**, **Demander un renfort** : décrivez le profil requis (par exemple « Dev Vue senior ») et ajoutez des précisions si besoin. La demande part au gestionnaire RH ; la personne retenue rejoint l'équipe, et vous en êtes notifié.
 - Les pôles Support et Commercial peuvent signaler un besoin de développement sur votre projet : il devient une tâche, avec un badge **Support** ou **Commercial** qui en indique l'origine, et vous êtes notifié.
-- Suivez l'avancement global avec les vues **Gantt** (par phase et jalon) ou **Kanban** (par statut de tâche).
+- Suivez l'avancement global avec la vue **Gantt** (par phase et jalon), en bas de l'onglet **Jalons**, ou la vue **Kanban** (par statut de tâche), dans l'onglet **Tâches**.
 
 ### Échéances et priorités des tâches
 
@@ -53,12 +53,12 @@ Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un ra
 
 ### Factures des prestataires
 
-Quand un prestataire dépose sa facture dans l'onglet **Paiements des prestataires**, vérifiez-la puis validez-la. La validation crée un ordre de paiement dans la Caisse ; la facture passe « payée » d'elle-même quand le caissier a payé l'ordre. Le partenaire peut retirer sa facture tant qu'elle n'est pas validée ; après, c'est l'ordre de paiement qui s'annule.
+Quand un prestataire dépose sa facture (onglet **Facturation**, section **Paiements des prestataires**), vérifiez-la puis validez-la. La validation crée un ordre de paiement dans la Caisse ; la facture passe « payée » d'elle-même quand le caissier a payé l'ordre. Le partenaire peut retirer sa facture tant qu'elle n'est pas validée ; après, c'est l'ordre de paiement qui s'annule.
 
 ### Rapports, signatures et contrats des prestataires
 
-- Dans l'onglet **Rapports**, créez un rapport à partir de l'un des 12 modèles (RA-01 à RA-04, RP-01 à RP-08) : les sections sont préremplies, vous les complétez, puis vous l'envoyez en signature. Le client et edPage signent avec un code ; chaque document reçoit un numéro (RAI pour un RA, RAP pour un RP).
-- Dans l'onglet **Documents de projet**, rédigez les documents edPage-ICO (les documents types d'edPage group pour les projets) à partir d'un modèle : note de cadrage, cahier des charges, spécifications techniques, proposition de contenus, maquettes, guide du développeur, plan de test et recette, dossier d'exploitation. Le brouillon n'a pas de numéro et l'**aperçu PDF** non plus. **Émettre** donne le numéro (NDC, CDC, STE, PCN, MQE, GDV, CRT, DEX) et fige le texte ; une **nouvelle version** garde le numéro (1.1, 1.2…).
+- Dans l'onglet **Documents**, section **Rapports**, créez un rapport à partir de l'un des 12 modèles (RA-01 à RA-04, RP-01 à RP-08) : les sections sont préremplies, vous les complétez, puis vous l'envoyez en signature. Le client et edPage signent avec un code ; chaque document reçoit un numéro (RAI pour un RA, RAP pour un RP).
+- Dans l'onglet **Documents**, section **Documents de projet**, rédigez les documents edPage-ICO (les documents types d'edPage group pour les projets) à partir d'un modèle : note de cadrage, cahier des charges, spécifications techniques, proposition de contenus, maquettes, guide du développeur, plan de test et recette, dossier d'exploitation. Le brouillon n'a pas de numéro et l'**aperçu PDF** non plus. **Émettre** donne le numéro (NDC, CDC, STE, PCN, MQE, GDV, CRT, DEX) et fige le texte ; une **nouvelle version** garde le numéro (1.1, 1.2…).
 - Le client valide la note de cadrage, le cahier des charges, la proposition de contenus et les maquettes par signature avec un code. Les autres documents se valident dans Naia (bouton **Valider**) par vous ou l'administrateur. Les spécifications techniques et le guide du développeur sont internes par défaut : le client ne les voit pas, sauf si vous les ouvrez à l'émission.
 - Sur un plan de test émis, **Créer le rapport de recette depuis ce plan** prépare le rapport RP-02 avec les cas de test.
 - Les documents de projet sont numérotés PF (pro forma), AVT (avenant), ATT (attestation, créée à la clôture du projet) ; les nouveaux projets sont PRJ-AAAA-NNN. Les numéros déjà émis sont conservés.
@@ -73,7 +73,7 @@ Quand un prestataire dépose sa facture dans l'onglet **Paiements des prestatair
 
 ### Avenants et clôture
 
-- Demandez un avenant depuis l'onglet **Avenants** si le périmètre, le délai ou le budget du projet doit changer. L'administrateur prépare le document, que le client signe ; l'impact budgétaire ne s'applique qu'une fois l'avenant signé.
+- Demandez un avenant depuis l'onglet **Facturation**, section **Avenants**, si le périmètre, le délai ou le budget du projet doit changer. L'administrateur prépare le document, que le client signe ; l'impact budgétaire ne s'applique qu'une fois l'avenant signé.
 - À la clôture du projet, cochez l'éventuelle éligibilité **NextBoxx** et ajoutez une note libre si le projet peut servir de cas réel pour les formations.
 
 ## Partie B — Collaborateurs / Consultants

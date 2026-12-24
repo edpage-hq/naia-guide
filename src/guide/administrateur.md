@@ -337,7 +337,7 @@ Vous tenez **Ventes et marketing > Gestion des revendeurs** et **Paramétrage et
 
 ## Soumissions des pôles
 
-La page **Projets > Projets > Soumissions** rassemble les demandes qui attendent votre intervention :
+La page **Projets > Projets > Soumissions** rassemble les demandes qui attendent votre intervention. Pour chacune, **Traiter** ouvre une fenêtre :
 
 - **Demandes de projet** (pôle Commercial) : choisissez le client (existant, ou à créer s'il est nouveau), désignez le chef de projet, ajustez le nom si besoin, puis cliquez sur **Créer le projet**. Le projet est créé avec sa référence et le chef de projet est notifié.
 - **Besoins de développement à trier** (pôles Support et Commercial) : un besoin envoyé sans projet connu attend ici que vous choisissiez le projet. **Créer la tâche** l'ajoute au projet, avec un badge qui indique son origine.

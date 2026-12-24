@@ -337,7 +337,7 @@ You keep **Sales & marketing > Reseller management** and **Settings and access >
 
 ## Pole submissions
 
-The **Projects > Projects > Submissions** page gathers the requests that need your intervention:
+The **Projects > Projects > Submissions** page gathers the requests that need your intervention. For each one, **Process** opens a window:
 
 - **Project requests** (Commercial pole): pick the client (existing, or to create if new), appoint the project manager, adjust the name if needed, then click **Create the project**. The project is created with its reference and the project manager is notified.
 - **Development needs to sort** (Support and Commercial poles): a need sent without a known project waits here for you to pick the project. **Create the task** adds it to the project, with a badge showing its origin.
