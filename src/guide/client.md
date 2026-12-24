@@ -31,13 +31,13 @@ Après connexion, la page d'accueil (menu **Accueil**) regroupe :
 
 ## Suivre l'avancement d'un projet
 
-Sur la fiche d'un projet, la navigation à gauche regroupe les informations par thème :
+En haut de la fiche d'un projet : sa référence, son statut et son montant. Dessous, des onglets regroupent les informations :
 
-- **Suivi** (onglets **Phases**, **Gantt** et **Tâches**) : les phases du projet et leurs jalons, une vue Gantt de l'ensemble, et le détail des tâches en cours.
-- **Collaboration** : les documents partagés, l'équipe affectée à votre projet et la messagerie.
-- **Finance** : les signatures à effectuer, la facturation et, s'il y en a un, l'avenant.
+- **Jalons** : les phases du projet et leurs jalons, puis une vue Gantt de l'ensemble. **Tâches** : le détail des tâches en cours.
+- **Documents** : les documents du projet, vos signatures, les rapports et les fichiers partagés. **Équipe** : les personnes affectées à votre projet. **Messages** : la messagerie.
+- **Facturation** : vos factures, vos paiements et, s'il y en a un, l'avenant.
 
-À chaque jalon non facturable atteint, votre chef de projet peut laisser un **compte rendu**, visible depuis l'onglet **Phases** (groupe **Suivi**). Certains jalons incluent aussi un **lien de démo** vers une version fonctionnelle du projet à cette étape.
+À chaque jalon non facturable atteint, votre chef de projet peut laisser un **compte rendu**, visible depuis l'onglet **Jalons**. Certains jalons incluent aussi un **lien de démo** vers une version fonctionnelle du projet à cette étape.
 
 ## Documents et livrables
 
@@ -51,11 +51,11 @@ Vous ne voyez que ce qu'edPage group a **diffusé** à votre intention (vous rec
 
 ## Signatures
 
-Certains documents demandent votre signature, depuis l'onglet **Signatures** :
+Certains documents demandent votre signature, depuis l'onglet **Documents** de votre projet (l'avenant est dans l'onglet **Facturation**) :
 
 - le **bon de livraison**, à la remise d'un livrable ou d'un équipement ;
 - l'**attestation de bonne fin d'exécution**, à la clôture du projet ;
-- un éventuel **avenant**, une fois qu'il a été préparé par l'administrateur. L'onglet n'apparaît qu'à ce moment-là ;
+- un éventuel **avenant**, une fois qu'il a été préparé par l'administrateur. La section **Avenants** n'apparaît qu'à ce moment-là ;
 - le **devis** et les **rapports** : le **rapport d'avancement** (RA) et le **rapport de projet** (RP).
 
 Vous signez avec un code reçu par e-mail : ouvrez le document, lisez-le jusqu'au bout, cliquez sur **Recevoir mon code de signature**, saisissez le code puis **Signer**. Vous pouvez aussi **Refuser** en indiquant un motif. Quand edPage a aussi signé, vous recevez par e-mail l'exemplaire scellé en PDF. Un rapport d'avancement (RA) signé valide le jalon concerné. Un devis non signé au bout de 30 jours expire.

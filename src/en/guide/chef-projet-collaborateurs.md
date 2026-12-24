@@ -28,13 +28,13 @@ Due dates: the day before a task's due date, the assignee gets a reminder; the d
 
 - Create a project from **Projects > Projects**, with **New project**: client, project manager and **project type**. The chosen type pre-fills the phases and milestones of the matching methodology (eight types: Website / digital presence, Custom application or platform, Digital transformation consulting, Information systems architecture, Cloud & infrastructure, Cybersecurity, AI & data, Training).
 - A project can also come from a Commercial pole request validated by the administrator, or, for a **deployment project**, from the first paid sale of ERA or ELEIS (it's then given to the deployment officer, and nothing is invoiced on it).
-- Adjust the pre-filled phases and milestones if needed (rename, reorder, set each billable milestone's billing percentage) from the project page's **Phases** tab (in the **Tracking** group of the left menu).
+- Adjust the pre-filled phases and milestones if needed (rename, reorder, set each billable milestone's billing percentage) from the project page's **Milestones** tab.
 - Each project carries a unique reference (e.g. `NAIA-0142`), which the poles use to refer to it.
 - Build the team from the **Team** tab and assign tasks, including to external contractors. Specify how they're paid (flat fee, milestone percentage or daily rate). A partner can only join their first project after passing a "Partners and experts" training.
 - If the administrator gave you the right, the **Invite** page (**Settings and access** menu) lets you invite an external contractor or a collaborator to Naia. You can only invite those two roles; without the right, the page doesn't appear.
 - Need reinforcement? In the **Team** tab, **Request reinforcement**: describe the required profile (e.g. "Senior Vue developer") and add details if needed. The request goes to the HR manager; the person they pick joins the team, and you're notified.
 - The Support and Commercial poles can report a development need on your project: it becomes a task, with a **Support** or **Commercial** badge showing its origin, and you're notified.
-- Track overall progress with the **Gantt** view (by phase and milestone) or the **Kanban** view (by task status).
+- Track overall progress with the **Gantt** view (by phase and milestone), at the bottom of the **Milestones** tab, or the **Kanban** view (by task status), in the **Tasks** tab.
 
 ### Task due dates and priorities
 
@@ -53,12 +53,12 @@ Due dates: the day before a task's due date, the assignee gets a reminder; the d
 
 ### Contractor invoices
 
-When an external contractor uploads their invoice in the **Contractor payments** tab, check it and validate it. Validation creates a payment order in the Cash module; the invoice switches to "paid" on its own once the cashier has paid the order. The partner can withdraw their invoice until it's validated; after that, it's the payment order that gets cancelled.
+When an external contractor uploads their invoice (**Billing** tab, **Contractor payments** section), check it and validate it. Validation creates a payment order in the Cash module; the invoice switches to "paid" on its own once the cashier has paid the order. The partner can withdraw their invoice until it's validated; after that, it's the payment order that gets cancelled.
 
 ### Reports, signatures and contractor contracts
 
-- In the **Reports** tab, create a report from one of the 12 templates (RA-01 to RA-04, RP-01 to RP-08): the sections are pre-filled, you complete them, then send it for signature. The client and edPage sign with a code; each document gets a number (RAI for an RA, RAP for an RP).
-- In the **Project documents** tab, write the edPage-ICO documents (edPage group's standard project documents) from a template: framing note, functional specification, technical specification, content proposal, mock-ups, developer guide, test plan, operations file. A draft has no number, and neither does the **PDF preview**. **Issue** gives the number (NDC, CDC, STE, PCN, MQE, GDV, CRT, DEX) and freezes the text; a **new version** keeps the number (1.1, 1.2…).
+- In the **Documents** tab, **Reports** section, create a report from one of the 12 templates (RA-01 to RA-04, RP-01 to RP-08): the sections are pre-filled, you complete them, then send it for signature. The client and edPage sign with a code; each document gets a number (RAI for an RA, RAP for an RP).
+- In the **Documents** tab, **Project documents** section, write the edPage-ICO documents (edPage group's standard project documents) from a template: framing note, functional specification, technical specification, content proposal, mock-ups, developer guide, test plan, operations file. A draft has no number, and neither does the **PDF preview**. **Issue** gives the number (NDC, CDC, STE, PCN, MQE, GDV, CRT, DEX) and freezes the text; a **new version** keeps the number (1.1, 1.2…).
 - An issued edPage-ICO document also has its row among the **project documents** (number and model, an « edPage-ICO » mention, no file copied). A file filed under that number joins it; archive documents brought into Naia are internal until the Direction shares them.
 - The client validates the framing note, the functional specification, the content proposal and the mock-ups by signing with a code. The other documents are validated in Naia (**Validate** button) by you or the administrator. The technical specification and the developer guide are internal by default: the client does not see them unless you open them when issuing.
 - On an issued test plan, **Create the test report from this plan** prepares the RP-02 report with the test cases.
@@ -73,7 +73,7 @@ When an external contractor uploads their invoice in the **Contractor payments**
 
 ### Amendments and closing
 
-- Request an amendment from the **Amendments** tab if the project's scope, timeline or budget must change. The administrator prepares the document, which the client signs; the budget impact only applies once the amendment is signed.
+- Request an amendment from the **Billing** tab, **Amendments** section, if the project's scope, timeline or budget must change. The administrator prepares the document, which the client signs; the budget impact only applies once the amendment is signed.
 - When closing the project, tick its possible **NextBoxx** eligibility and add a free note if the project can serve as a real case for trainings.
 
 ## Part B — Collaborators / Consultants

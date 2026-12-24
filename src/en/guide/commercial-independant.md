@@ -189,6 +189,7 @@ A commission is paid under one of two regimes. A **switchover date**, set by the
 - Some lines are **held**, with the reason shown: the country's legal validation is not recorded yet, the NEXTBOXX withdrawal period has not elapsed, or the end-of-project attestation is missing. They are released automatically.
 - If the client **disputes the payment in writing**, the matching lines and orders are **suspended** until the Cashier or the Direction settles it. A dispute made after payment changes nothing.
 - A line can also be **Contested**: you contested its payment and the Direction has to decide (see below).
+- The page has three tabs: **Lines**, **Statements** (monthly sheets and statements) and **Disputes**. It opens on what awaits you, for example a sheet to validate.
 - Each month Naia draws up your **statement** ("Monthly statements", in **Commissions**): the lines of the past month with their state, the take-backs and the net. It is a **document**: there is **nothing to validate**.
 - You can **contest a payment** from the paid line ("Contest this payment" button, next to its receipt), with a reason, **within 5 working days of the receipt date**; the last day counts, and the button disappears afterwards. Your referent and the Direction are notified, and the Direction answers with a reason **within 10 working days**: payment stands, complement to pay (a new line, paid like the others) or overpayment to take back (deducted from your next order). The paid line itself is never changed.
 

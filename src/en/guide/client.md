@@ -31,13 +31,13 @@ After signing in, the home page (**Home** menu) gathers:
 
 ## Following a project's progress
 
-On a project's page, the navigation on the left groups information by theme:
+At the top of a project's page: its reference, status and amount. Below, tabs group the information:
 
-- **Tracking** (**Phases**, **Gantt** and **Tasks** tabs): the project's phases and milestones, a Gantt view of the whole, and the details of tasks in progress.
-- **Collaboration**: shared documents, the team assigned to your project and messaging.
-- **Finance**: signatures to make, billing and, if there is one, the amendment.
+- **Milestones**: the project's phases and milestones, then a Gantt view of the whole. **Tasks**: the details of tasks in progress.
+- **Documents**: the project documents, your signatures, the reports and the shared files. **Team**: the people assigned to your project. **Messages**: messaging.
+- **Billing**: your invoices, your payments and, if there is one, the amendment.
 
-At each non-billable milestone reached, your project manager can leave a **report**, visible from the **Phases** tab (**Tracking** group). Some milestones also include a **demo link** to a working version of the project at that stage.
+At each non-billable milestone reached, your project manager can leave a **report**, visible from the **Milestones** tab. Some milestones also include a **demo link** to a working version of the project at that stage.
 
 ## Documents and deliverables
 
@@ -51,11 +51,11 @@ You only see what edPage group has **shared** with you (you get an e-mail with a
 
 ## Signatures
 
-Some documents need your signature, from the **Signatures** tab:
+Some documents need your signature, from your project's **Documents** tab (the amendment is in the **Billing** tab):
 
 - the **delivery note**, when a deliverable or equipment is handed over;
 - the **certificate of completion**, when the project closes;
-- an **amendment**, if any, once the administrator has prepared it. The tab only appears then;
+- an **amendment**, if any, once the administrator has prepared it. The **Amendments** section only appears then;
 - the **quote** and the **reports**: the **progress report** (RA) and the **project report** (RP).
 
 You sign with a code sent by e-mail: open the document, read it to the end, click **Get my signing code**, enter the code, then **Sign**. You can also **Refuse** with a reason. Once edPage has signed too, you receive the sealed PDF copy by e-mail. A signed progress report (RA) validates its milestone. A quote not signed after 30 days expires.
