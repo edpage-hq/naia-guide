@@ -63,6 +63,8 @@ Celui qui a préparé ou validé une opération ne peut pas la valider à nouvea
 
 Un rôle demandé n'ouvre aucun accès tant que vous ne l'avez pas validé. **Paramétrage et accès > Utilisateurs et rôles > Utilisateurs**, onglet **À valider**, liste chaque demande : la personne, le rôle, l'Unité, le demandeur et la date. **Valider** ouvre le rôle aussitôt ; **Refuser** demande un motif. La personne et le demandeur sont prévenus.
 
+L'onglet **Comptes** se parcourt par famille (**Tous**, **Équipe interne**, **Réseau commercial**, **Revendeurs**, **Clients**, **Prestataires**) ; l'**Équipe interne** est rangée par Unité. Pour suspendre, clôturer ou réactiver un compte, ouvrez le menu d'actions (⋯) de sa ligne.
+
 - Seule la Direction peut changer l'Unité d'une personne qui détient le rôle **Responsable d'Unité** (jamais la vôtre), depuis sa fiche Utilisateurs ou son dossier RH, si vous avez aussi le rôle qui ouvre ce formulaire. Le changement est au Journal.
 - Le rôle **Responsable d'Unité** ne se valide que si le compte a une Unité (voir [Responsable d'Unité et titres](./introduction#responsable-unite)).
 - Vous ne décidez jamais d'un rôle pour vous-même, ni d'une demande que vous avez faite, sauf si vous êtes le seul compte Direction actif (et toujours pour quelqu'un d'autre).
@@ -89,24 +91,24 @@ La **Direction** décide des invitations aux séances de présentation comme le 
 
 **Accueil > Tableau de bord Direction > Indicateurs** présente, mois par mois :
 
-- les encaissements par produit, les sorties et la trésorerie par caisse ;
+- les encaissements par marque, les sorties et la trésorerie par caisse ;
 - les impayés ;
 - les commissions à payer et à valider ;
 - les pistes et la conversion par commercial ;
 - les tickets ouverts, en dépassement et résolus, avec la satisfaction ;
 - les remises de code partenaire refusées et les recours en cours.
 
-Votre page **Accueil > Mon tableau** montre aussi les projets à risque : ceux dont le caissier a signalé un retard de paiement en attente de décision, et ceux déjà bloqués.
+La page montre aussi les **projets à risque** : ceux dont le caissier a signalé un retard de paiement en attente de décision, et ceux déjà bloqués. S'il y en a, ils sont en tête de la page ; sinon, la section est en bas.
 
 ## Bilan mensuel des pistes
 
-**Bilan mensuel** (**Ventes et marketing > Résultats** ; aussi ouvert à l'administrateur et au responsable commercial) montre le bilan du mois écoulé, produit par produit et membre par membre, établi tout seul le 1er du mois. Vous le lisez et l'exportez en Excel ; vous n'y saisissez rien. À défaut de responsable commercial, c'est vous qui êtes prévenu.
+**Bilan mensuel** (**Ventes et marketing > Résultats** ; aussi ouvert à l'administrateur et au responsable commercial) montre le bilan du mois écoulé, marque par marque et membre par membre, établi tout seul le 1er du mois. Vous le lisez et l'exportez en Excel ; vous n'y saisissez rien. À défaut de responsable commercial, c'est vous qui êtes prévenu.
 
 ## Décisions qui vous sont réservées
 
 - **Codes** : changer le code verrouillé sur un client, ou rattacher un code à un client qui n'en a pas dans les 7 jours de son inscription, depuis la fiche de sa piste, onglet **Attribution**. Toujours avec un motif.
 - **Remise de code partenaire** : l'accorder à titre exceptionnel ou la refuser (fraude découverte), depuis la fiche de la piste, onglet **Attribution**.
-- **Objectifs des contractants** : **Paramétrage et accès > Paramètres généraux** (objectifs des contractants) règle les objectifs recopiés dans chaque nouveau contrat de commercial indépendant (un par produit, mois et indicateur), comme l'administrateur ; les contrats déjà ouverts les gardent. La durée de l'essai (« Durée de l'essai d'un contractant ») se décide par vous et s'applique par l'administrateur.
+- **Objectifs des contractants** : **Paramétrage et accès > Paramètres généraux** (objectifs des contractants) règle les objectifs recopiés dans chaque nouveau contrat de commercial indépendant (un par marque, mois et indicateur), comme l'administrateur ; les contrats déjà ouverts les gardent. La durée de l'essai (« Durée de l'essai d'un contractant ») se décide par vous et s'applique par l'administrateur.
 - **Territoire** : donner l'accord écrit qui permet à un commercial indépendant d'envoyer une proposition à un client hors de son pays d'exercice : un encadré en haut de la fiche de la piste le signale, avec **Approuver la vente hors territoire**.
 - **Pays d'exercice** : changer le pays d'un membre du réseau, avec **Changer de pays** en haut de la fiche de son contrat commercial (**Ventes et marketing > Gestion du réseau > Contrats**, **Ouvrir**). Un pays autre que le Togo demande le document « hors Togo » : Naia l'envoie au membre pour signature et le pays change une fois signé, ou vous enregistrez un document signé hors de Naia (intitulé, date de signature, signataire). Vous acceptez aussi les candidatures hors Togo, en choisissant le pays. Le membre reçoit un nouveau code dans ce pays et garde ses clients ; son ancien numéro n'est jamais réattribué. Les autorisations « hors Togo » se relisent dans l'onglet **Documents et habilitations** du contrat.
 - **Validation juridique d'un pays** : depuis **Ventes et marketing > Gestion du réseau > Pays**, sur la ligne du pays, **Enregistrer la validation** (date, référence du conseil, pièce jointe obligatoire). **Modifier les points** tient sa monnaie, sa retenue, ses horaires du support et sa langue. Tant qu'elle manque, les fiches de commissions de ce pays sont bloquées ; elles repartent avec un nouveau délai de 5 jours ouvrés dès l'enregistrement.
@@ -230,9 +232,9 @@ L'**administrateur** tient la liste des hébergements des clients de SEDVER (**P
 
 - **Valider et envoyer** (vous seul, pas l'administrateur) : relisez le PDF, puis validez. La facture reçoit son numéro et part au client avec son PDF. **Aucune facture ne part sans votre validation.**
 - Ensuite, tant qu'elle n'est pas payée : rappels à un mois, à deux semaines (e-mail et WhatsApp), à trois jours et le jour de l'échéance, où l'hébergement passe à « Coupé » et l'administrateur est prévenu de couper à la main dans SEDVER. Un paiement arrête les rappels et repousse l'échéance d'un an. WhatsApp n'est pas encore branché : l'envoi y est noté « non envoyé » et l'e-mail part.
-- **Paramétrage et accès > Plateformes > Messages SEDVER** : vous modifiez les textes (objet et corps, avec les variables comme `{domaine}` ou `{date_renouvellement}`) et le **compte responsable des projets « Hébergement SEDVER »**, à désigner avant la première préparation.
+- **Paramétrage et accès > Plateformes > Messages SEDVER** : la page a deux onglets. **Textes des messages** : vous modifiez l'objet et le corps, avec les variables comme `{domaine}` ou `{date_renouvellement}`. **Gestionnaire et paiement** : le **compte responsable des projets « Hébergement SEDVER »**, à désigner avant la première préparation, et les coordonnées de paiement.
 - **Facture non validée** : si elle ne l'est toujours pas à un mois, deux semaines et trois jours de l'échéance, vous recevez une alerte (une par date). Tant qu'elle n'est pas validée, rien ne part au client.
-- **Coordonnées de paiement** : sur l'écran Messages, saisissez les coordonnées (banque, IBAN, Mobile Money) : elles sont imprimées sur la facture de renouvellement, dans « Modalités de paiement ». Vide, rien n'est imprimé.
+- **Coordonnées de paiement** : sur l'écran Messages, onglet **Gestionnaire et paiement**, saisissez les coordonnées (banque, IBAN, Mobile Money) : elles sont imprimées sur la facture de renouvellement, dans « Modalités de paiement ». Vide, rien n'est imprimé.
 - Les textes **neutres** (revendeur en marque blanche) sont marqués « Rédigé par Naia, à relire par la Direction » tant que vous ne les avez pas enregistrés.
 - Pour l'hébergement d'un établissement d'un revendeur, tout va au **revendeur seul** ; en marque blanche, le texte est neutre et la facture jointe.
 
@@ -241,10 +243,16 @@ L'**administrateur** tient la liste des hébergements des clients de SEDVER (**P
 **Paramétrage et accès > Marques > Marques** (vous seul) montre, pour ERA, ELEIS et NEXTBOXX, le réseau, les ventes, les abonnements et les licences de la marque. Les trois cartes du haut résument chaque marque ; cliquez sur l'une d'elles pour lire ses quatre tableaux. **Chaque total est la somme des lignes du tableau** (la ligne « Total » en bas).
 
 - **Filtres** : un mois, un pays, un canal de vente (direct, commercial, apporteur, partenaire d'influence, revendeur standard, revendeur en marque blanche). « Effacer » revient à tout voir.
-- **Réseau de la marque** : les commerciaux indépendants qui portent le produit et les revendeurs agréés pour la marque, tels qu'ils sont aujourd'hui (le filtre du mois ne les touche pas).
+- **Réseau de la marque** : les commerciaux indépendants qui portent la marque et les revendeurs agréés pour elle, tels qu'ils sont aujourd'hui (le filtre du mois ne les touche pas).
 - **Ventes** : une ligne par proposition payée, à son premier règlement, avec son pays et son canal . Pour NEXTBOXX, une ligne par dossier d'apprenant, avec les tranches lues dans Kura du mois, nettes des remboursements.
 - **Abonnements** : les propositions payées qui ont une ligne mensuelle ou annuelle, tant que leurs récurrences ne sont pas arrêtées ; les totaux par mois et par an restent séparés. NEXTBOXX se paie par tranches, sans abonnement.
 - **Licences** : les installations des revendeurs et les licences vendues sur proposition.
+
+## Liste des marques {#liste-des-marques}
+
+**Paramétrage et accès > Marques > Liste des marques** : l'administrateur prépare les marques et leurs changements, vous les validez. Une ligne en attente porte **Création à valider** ou **Modification à valider**, avec les valeurs demandées. Cliquez sur **Valider** ou **Refuser**. Refuser une création la retire de la liste ; refuser une modification garde les valeurs en vigueur.
+
+Vous ne pouvez pas valider votre propre demande, et la validation est réservée aux membres permanents de la Direction (pas à une suppléance).
 
 ## Kura et Sève
 
