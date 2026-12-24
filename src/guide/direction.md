@@ -136,6 +136,15 @@ L'écran **Paramètres** est réservé à l'administrateur. Pour les réglages c
 
 **Ce que vous réglez vous-même, sans passer par l'administrateur** (ces réglages n'apparaissent pas dans Paramètres) : les seuils de validation des dépenses (**Dépenses**), le taux de la remise du code partenaire (**Tarifs**), les coordonnées de paiement imprimées sur la facture de renouvellement SEDVER et le compte responsable des projets « Hébergement SEDVER » (**Messages SEDVER**).
 
+## Pièces de vente
+
+Vous validez les devis, les factures pro forma, les factures, les bons de livraison et les avoirs préparés par l'administrateur ou par Naia. Ils attendent dans **À décider**, sous **Pièces de vente à valider** ; les pages sont dans **Finances > Facturation**.
+
+- **Valider** : la pièce reçoit son numéro et ne se modifie plus. La facture d'un jalon part alors au client, et son délai de paiement commence.
+- Vous ne validez pas une pièce que vous avez préparée, sauf si vous êtes le seul compte Direction.
+- Un délégué ne valide pas les pièces de vente. La facture de renouvellement SEDVER reste validée depuis les **Renouvellements**.
+- **Annuler la pièce** : avec un motif ; le numéro reste. Une facture qui a un paiement, un avoir ou un bon de livraison, et un bon de livraison signé, ne s'annulent pas. Un avoir validé ne s'annule pas.
+
 ## Blocage pour impayé
 
 Quand le caissier signale un paiement **en retard** sur un jalon facturable, vous êtes alerté dans l'application et par e-mail. Rien n'est bloqué automatiquement : vous (ou l'administrateur) décidez, depuis la fiche du projet.

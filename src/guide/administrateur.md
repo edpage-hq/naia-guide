@@ -230,10 +230,9 @@ Les codes cités dans les libellés (EDI-, CI-08, BCA…) sont expliqués dans l
 
 ### Facturation
 
-| Réglage                | Défaut   | Effet                                                                                                                                                                           |
-| ---------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Échéance d'une facture | 15 jours | Délai de paiement proposé par défaut à la création d'une facture.                                                                                                               |
-| Taux de TVA            | 0 %      | Les prix de la grille et des factures sont TTC : les documents indiquent la part de TVA incluse. À fixer après validation par un fiscaliste ; 0 tant qu'elle ne s'applique pas. |
+| Réglage                | Défaut   | Effet                                                             |
+| ---------------------- | -------- | ----------------------------------------------------------------- |
+| Échéance d'une facture | 15 jours | Délai de paiement proposé par défaut à la création d'une facture. |
 
 ### Support
 
@@ -298,9 +297,13 @@ Les codes cités dans les libellés (EDI-, CI-08, BCA…) sont expliqués dans l
 
 Dans **Finances > Facturation** :
 
-- **Devis** et **Factures pro forma** : créez-les librement, y compris avant tout projet ;
-- **Factures** : les factures des jalons facturables sont émises automatiquement par la Caisse à la validation du jalon. Une facture reçoit son numéro à l'émission ; tant qu'elle est en brouillon, elle peut être supprimée. Une facture émise ne se supprime pas : elle se corrige par un **avoir** ;
-- **Bons de livraison** : générez le bon de livraison et l'attestation de bonne fin d'exécution, puis envoyez-les en signature au client ;
+- **Devis**, **Factures pro forma**, **Factures**, **Bons de livraison** et **Avoirs** : vous les préparez, la **Direction les valide**. Tant qu'une pièce est un brouillon, elle n'a pas de numéro et vous pouvez la modifier ou la supprimer. La validation lui donne son numéro et la fige : elle ne se modifie plus et ne se supprime plus ;
+- **Envoyer** : sur une pièce validée, **Marquer comme envoyée** note l'envoi au client. Le client ne voit une facture qu'une fois envoyée. Seule une facture validée reçoit un paiement ;
+- **Réponse à un devis** : sur un devis validé, **Marquer accepté** ou **Marquer refusé** ;
+- **Pièce suivante**, sans rien ressaisir : depuis un devis rattaché à un projet, **Créer la pro forma** ou **Créer la facture** ; depuis une pro forma, **Convertir en facture** ; depuis une facture validée, **Générer un bon de livraison**. Les lignes sont reprises sur la facture quand son montant est celui de la pièce d'origine ;
+- **Factures des jalons** : à la validation du jalon, la Caisse prépare la facture en brouillon. Quand la Direction la valide, elle part au client et le délai de paiement commence ;
+- **Corriger** : une facture validée se corrige par un **avoir**, qui ne réduit ce que le client doit qu'une fois validé par la Direction. La Direction peut aussi annuler une pièce avec un motif ; le numéro reste ;
+- **Bons de livraison** : une fois le bon validé, envoyez-le avec l'attestation de bonne fin d'exécution en signature au client ;
 - **Commissions projets** (**Finances > Commissions > Projets**) : les anciennes commissions d'apporteurs sur les projets, qui restent à payer. Désormais, un apporteur ne touche plus rien sur un projet.
 
 Préparez aussi le document d'**avenant** demandé par un chef de projet, et suivez sa signature par le client.

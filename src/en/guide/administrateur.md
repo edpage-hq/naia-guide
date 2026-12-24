@@ -230,10 +230,9 @@ The codes quoted in the labels (EDI-, CI-08, BCA…) are explained in the [gloss
 
 ### Billing
 
-| Setting            | Default | Effect                                                                                                                                              |
-| ------------------ | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Invoice due period | 15 days | Payment period suggested by default when an invoice is created.                                                                                     |
-| VAT rate           | 0 %     | Prices of the grid and of invoices include VAT: documents show the VAT included. To set once a tax adviser validates it; 0 while it does not apply. |
+| Setting            | Default | Effect                                                          |
+| ------------------ | ------- | --------------------------------------------------------------- |
+| Invoice due period | 15 days | Payment period suggested by default when an invoice is created. |
 
 ### Support
 
@@ -298,9 +297,13 @@ The codes quoted in the labels (EDI-, CI-08, BCA…) are explained in the [gloss
 
 Under **Finance > Billing**:
 
-- **Quotes** and **Proforma invoices**: create them freely, even before any project;
-- **Invoices**: invoices for billable milestones are issued automatically by the Cash module when the milestone is validated. An invoice gets its number when issued; while it's a draft, it can be deleted. An issued invoice is never deleted: it's corrected with a **credit note**;
-- **Delivery notes**: generate the delivery note and the certificate of completion, then send them to the client for signature;
+- **Quotes**, **Proforma invoices**, **Invoices**, **Delivery notes** and **Credit notes**: you prepare them, **Management validates them**. While a document is a draft, it has no number and you can edit or delete it. Validation gives it its number and freezes it: it is no longer edited nor deleted;
+- **Sending**: on a validated document, **Mark as sent** records that it went to the client. The client only sees an invoice once it is sent. Only a validated invoice takes a payment;
+- **Answer to a quote**: on a validated quote, **Mark accepted** or **Mark refused**;
+- **Next document**, with nothing typed again: from a quote linked to a project, **Create the pro forma** or **Create the invoice**; from a pro forma, **Convert to invoice**; from a validated invoice, **Generate delivery note**. The lines are copied to the invoice when its amount is that of the original document;
+- **Milestone invoices**: when the milestone is validated, the Cash module prepares the invoice as a draft. Once Management validates it, it goes to the client and the payment period starts;
+- **Correcting**: a validated invoice is corrected with a **credit note**, which only reduces what the client owes once Management has validated it. Management can also cancel a document with a reason; the number is kept;
+- **Delivery notes**: once the note is validated, send it with the certificate of completion to the client for signature;
 - **Project commissions** (**Finance > Commissions > Projects**): the former referrer commissions on projects, still to be paid. From now on, a referrer earns nothing on a project.
 
 Also prepare the **amendment** document requested by a project manager, and follow its signature by the client.

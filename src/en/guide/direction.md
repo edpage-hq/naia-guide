@@ -136,6 +136,15 @@ The **Settings** screen is reserved to the administrator. For the settings below
 
 **What you set yourself, without the administrator** (these settings do not appear in Settings): the expense validation thresholds (**Expenses**), the partner code discount rate (**Prices**), the payment details printed on the SEDVER renewal invoice and the account in charge of the "Hébergement SEDVER" projects (**SEDVER messages**).
 
+## Sales documents
+
+You validate the quotes, proforma invoices, invoices, delivery notes and credit notes prepared by the administrator or by Naia. They wait in **To decide**, under **Sales pieces to validate**; the pages are in **Finance > Billing**.
+
+- **Validate**: the document gets its number and is no longer edited. A milestone invoice then goes to the client, and its payment period starts.
+- You don't validate a document you prepared, unless yours is the only Management account.
+- A delegate does not validate sales documents. The SEDVER renewal invoice is still validated from **Renewals**.
+- **Cancel the piece**: with a reason; the number is kept. An invoice with a payment, a credit note or a delivery note, and a signed delivery note, are not cancelled. A validated credit note is not cancelled.
+
 ## Blocking for non-payment
 
 When the cashier reports an **overdue** payment on a billable milestone, you're alerted in the app and by e-mail. Nothing is blocked automatically: you (or the administrator) decide, from the project's page.
