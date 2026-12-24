@@ -254,6 +254,17 @@ L'**administrateur** tient la liste des hébergements des clients de SEDVER (**P
 
 Vous ne pouvez pas valider votre propre demande, et la validation est réservée aux membres permanents de la Direction (pas à une suppléance).
 
+## Comptes, moyens et listes {#comptes-moyens-listes}
+
+**Finances > Paramètres** : seule la Direction y accède. L'écran **Comptes, moyens et listes** a quatre onglets :
+
+- **Comptes** : les caisses d'edPage group. **Ajouter un compte** demande un **Nom**, un **Type** et, si vous voulez, un **Numéro**, que seuls la Direction et le caissier voient. Les comptes sont en FCFA.
+- **Moyens de paiement** : **Ajouter un moyen** demande un **Libellé**, un **Type** (virement, mobile money, carte ou espèces) et un **Compte d'arrivée**. Le moyen est proposé à l'encaissement et au paiement.
+- **Postes du budget** : les recettes et les dépenses du budget annuel. Un poste peut être rattaché à un autre, du même sens.
+- **Échéanciers** : **Comptant**, **60/40** et **30/40/30** au départ. Saisissez les **Tranches** séparées par « / » ; leur total doit faire 100.
+
+**Désactiver** retire un élément des choix sans rien effacer ; **Réactiver** le remet. **Supprimer** n'apparaît que sur un élément qui n'a jamais servi.
+
 ## Offres et prix {#offres-et-prix}
 
 **Paramétrage et accès > Marques > Offres et prix** montre les offres de chaque marque, un onglet par marque. SEDVER est séparée en **SEDVER Web** et **SEDVER Connect**. Vous pouvez aussi y arriver depuis la **Liste des marques**, par le nombre d'offres d'une marque.

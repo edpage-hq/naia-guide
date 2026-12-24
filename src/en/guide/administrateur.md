@@ -309,13 +309,14 @@ Also prepare the **amendment** document requested by a project manager, and foll
 
 In the Cash module you have the same rights as the cashier (see the [Cashier guide](./caissier)), plus:
 
-- you create, rename and deactivate cash desks;
 - you **validate or refuse expenses** (except your own requests, unless you're the only administrator), **transfers between cash desks** and **daily closings**;
 - you can suspend, resume or cancel a **payment order**, with a reason;
 - you stop a proposal's recurrences, with a reason;
 - you set the **price on quote** of an offer (GED, ERA modules) from **Settings and access > Brands > Prices on quote**.
 
 Whoever validates an operation doesn't pay it: Naia prevents it.
+
+Cash desks are created and deactivated by Management.
 
 ## Sales
 

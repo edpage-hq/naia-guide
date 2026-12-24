@@ -309,13 +309,14 @@ Préparez aussi le document d'**avenant** demandé par un chef de projet, et sui
 
 Vous avez dans la Caisse les mêmes droits que le caissier (voir le [guide Caissier](./caissier)), et en plus :
 
-- vous créez, renommez et désactivez les caisses ;
 - vous **validez ou refusez les dépenses** (sauf vos propres demandes, à moins d'être le seul administrateur), les **transferts entre caisses** et les **clôtures journalières** ;
 - vous pouvez suspendre, reprendre ou annuler un **ordre de paiement**, avec un motif ;
 - vous arrêtez les récurrences d'une proposition, avec un motif ;
 - vous fixez le **prix sur devis** d'une offre (GED, modules ERA) depuis **Paramétrage et accès > Marques > Prix sur devis**.
 
 Celui qui valide une opération ne la paie pas : Naia l'empêche.
+
+Les caisses sont créées et désactivées par la Direction.
 
 ## Commercial
 

@@ -254,6 +254,17 @@ The **administrator** keeps the list of SEDVER clients' hostings (**Settings and
 
 You cannot approve your own request, and approval is reserved for permanent members of the Direction (not a stand-in).
 
+## Accounts, means and lists {#accounts-means-lists}
+
+**Finance > Finance settings**: only Management has access. Four tabs:
+
+- **Accounts**: the cash desks of edPage group. **Add an account** asks for a **Name**, a **Type** and, if you wish, a **Number**, which only Management and the cashier see. Accounts are in FCFA.
+- **Payment means**: **Add a means** asks for a **Label**, a **Type** (bank transfer, mobile money, card or cash) and a **Receiving account**. The means is offered when collecting and paying.
+- **Budget posts**: the income and expense lines of the annual budget. A post can sit under another one of the same side.
+- **Payment schedules**: **Comptant**, **60/40** and **30/40/30** to start with. Type the **Parts** separated by “/”; they must add up to 100.
+
+**Deactivate** removes an element from the choices without erasing anything; **Reactivate** puts it back. **Delete** only appears on an element that was never used.
+
 ## Offers and prices {#offers-and-prices}
 
 **Settings and access > Brands > Offers and prices** shows the offers of each brand, one tab per brand. SEDVER is split into **SEDVER Web** and **SEDVER Connect**. You can also get there from the **Brand list**, through a brand's number of offers.

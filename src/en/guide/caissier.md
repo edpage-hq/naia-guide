@@ -26,7 +26,7 @@ The Cash module is edPage group's cash journal, in FCFA, split across several ca
 
 ## Collecting a payment
 
-From a cash desk's page (**Finance > Cash desk > Cash desk**), **Collect** a payment: amount, method, date, reference (transaction, Kura receipt…), and what it pays:
+From a cash desk's page (**Finance > Cash desk > Cash desk**), **Collect** a payment: amount, method, date, reference (transaction, Kura receipt…), and what it pays. The **method** list shows the active payment means that Management has defined:
 
 - an open project invoice: it switches to "paid" once settled. A payment never exceeds what's left to pay;
 - a sent proposal;

@@ -26,7 +26,7 @@ La Caisse est le journal de trésorerie d'edPage group, en FCFA, réparti sur pl
 
 ## Encaisser
 
-Depuis la fiche d'une caisse (**Finances > Caisse > Caisse**), **Encaisser** un paiement : montant, mode, date, référence (transaction, reçu Kura…), et ce qu'il paie :
+Depuis la fiche d'une caisse (**Finances > Caisse > Caisse**), **Encaisser** un paiement : montant, mode, date, référence (transaction, reçu Kura…), et ce qu'il paie. La liste **mode** présente les moyens de paiement actifs que la Direction a définis :
 
 - une facture de projet ouverte : elle passe « payée » une fois soldée. Un paiement ne dépasse jamais ce qui reste dû ;
 - une proposition envoyée ;
