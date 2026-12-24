@@ -136,7 +136,7 @@ Do it once, before leaving for your visits, then check that the page opens with 
 
 From an ERA or ELEIS lead, **Proposals** tab, draw up a **proposal** with **New proposal**:
 
-- pick active offers from the grid and their quantity. Prices aren't typed: each line takes the current price;
+- pick active offers from the grid and their quantity. Prices aren't typed: each line takes the current price. An offer with a free amount, or whose price is entered at the sale, isn't offered to you: ask the sales manager to enter its price; you can then edit and send the draft without changing that price;
 - choose the payment: in one go, or in 2 to 6 instalments;
 - for an offer **on quote** (GED, ERA modules), request its price from the draft by describing the client's need. You never announce a price yourself;
 - a draft can be edited and deleted; its PDF serves as a preview.

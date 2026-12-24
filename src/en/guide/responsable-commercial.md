@@ -39,6 +39,8 @@ In **Sales & marketing > Leads, prospects and discounts > Leads**, you see and w
 
 You can draw up a proposal yourself from a lead. A lead you follow needs no territory approval. The territory approval of a sales agent selling outside their country is given by Management alone.
 
+For an offer with a **Free amount**, or whose price is entered at the sale (domain, WhatsApp codes, SMS), enter the **Unit selling price (FCFA)** on the line: the proposal is refused without it. A sales agent cannot enter it. These lines take no discount.
+
 ### Monthly report
 
 **Monthly report** (**Sales & marketing > Sales results**) gives, for each month gone by, the report of each brand (ERA, ELEIS, NEXTBOXX, SEDVER): the network's total, then each member. It is drawn up on its own on the 1st of the month at 6 a.m. and you are told when it is ready. Filter by month, brand and member; **Export to Excel** takes the view on screen. Reassigned and released leads are counted for the member who held them before. The months before this report went live are not fully rebuilt.

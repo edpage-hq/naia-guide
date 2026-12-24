@@ -40,7 +40,7 @@ Naia tells you what needs you in three ways: the **To decide** list, notificatio
 
 **Every morning.** Open **Home > My board**, then **To decide** (oldest first), then your notifications. Look at the projects at risk. If you are away, set up a [delegation](#delegation).
 
-**Every month.** Read **Indicators** and the **monthly report**, the commissions **Overview** (lines to pay, suspended, contested), the payroll batch to validate, **Brands** and, every quarter, the resellers' support indicators. Also review the SEDVER renewals of the next three months.
+**Every month.** Read **Indicators** and the **monthly report**, the commissions **Overview** (lines to pay, suspended, contested), the payroll batch to validate, **Sales by brand** and, every quarter, the resellers' support indicators. Also review the SEDVER renewals of the next three months.
 
 ## To decide
 
@@ -120,7 +120,7 @@ The page also shows the **at-risk projects**: those for which the cashier report
 - **70/30 commission split**: on a lead's page, **Assignment** tab, record the decision (two active codes, reference, date). It applies to later sales by proposal, not to NEXTBOXX.
 - **Contractual notices**: the sales manager prepares the draft; you send it from the member's contract, **Documents and authorisations** tab (**Sign and send**). It is counter-signed in your name and the member receives it with its PDF.
 - **Influence partner rules**: in **Sales & marketing > Leads, prospects and discounts > Prices**, at the bottom of the page, under **Influence partner rules**, click **Edit** and enter the **effective date** (empty: nothing changes) and whether ELEIS is open to the network. The effective date must be after today; once reached, it can no longer be changed or emptied, while the other settings still can. Opening or closing ELEIS applies to proposals sent afterwards, not to past sales. Tell the influence partners. Commissions already created are not recalculated.
-- **Prices** (**Price grid** page): prices come first, one table per brand, with **New offer** and, on each offer, **New price**, **Edit** and **History**. Only you enter a promotional period (**New price**, then **Promotion (Direction)**). Your settings come after the tables: the partner code discount rate (**Edit**) and the influence partner rules.
+- **Prices** (**Price grid** page): prices come first, one table per brand, with **New offer** and, on each offer, **Change the price**, **Edit** and **History**. Only you enter a promotional period (**Change the price**, then **Promotion (Direction)**). See [Offers and prices](#offers-and-prices). Your settings come after the tables: the partner code discount rate (**Edit**) and the influence partner rules.
 - **Expense validation thresholds**, by type, which you set yourself from **Finance > Expenses and payments > Expenses** (the administrator does not see them).
 - **Refunds**: approve or refuse them.
 - **SEDVER direct clients**: create them, with a reason (SEDVER: website hosting; see the [glossary](./glossaire)).
@@ -193,7 +193,7 @@ A reseller's code is only visible on its file: it does not appear in the list of
 
 **Partner code.** The reseller may enter the `EDI-` code of an influence partner who introduced the institution. If the code exists and its attachment or lead is **earlier than the order**, a **15%** commission on the reseller price (without discount; setting **Settings > Commercial**, "Influence partner — reseller order") is created **when the order is paid**, for the partner alone. The partner must have a **contract in force** when the order is paid (same rules as its other commissions): without one, no commission is created and you are alerted. If the code is unknown, of another type or later, no commission is created and you are alerted at the order. The partner never sees the reseller or its formula.
 
-Reseller prices are kept in **Settings and access > Brands > Reseller prices**, in two tabs: **Price list** (entry fee, switch to white label, the 25 % and 15 % discounts, the 20 % maintenance rate, hosting, on-site day) and **Licence catalogue** (normal price of each licence, catalogue price of the poles). The price of a complete pole is the sum of its licences and recalculates by itself. Reseller prices are **computed** and shown under the price list, never typed. A change creates a new dated line, the old one is closed on that date and stays visible; orders already paid keep their price. The amounts of the ERA **direct** catalogue (public offer) are entered separately, in the price grid.
+Reseller prices are kept in **Settings and access > Brands > Offers and prices**, **Reseller price lists** tab, in two parts: **Price list** (entry fee, switch to white label, the 25 % and 15 % discounts, the 20 % maintenance rate, hosting, on-site day) and **Licence catalogue** (normal price of each licence, catalogue price of the poles). The price of a complete pole is the sum of its licences and recalculates by itself. Reseller prices are **computed** and shown under the price list, never typed. A change creates a new dated line, the old one is closed on that date and stays visible; orders already paid keep their price. The amounts of the ERA **direct** catalogue (public offer) are entered separately, in the price grid.
 
 **Maintenance, volume and exclusivity.** The reseller's file shows the **maintenance schedule** (due date, amount, paid or cut off) in **Installations and maintenance**, the **volume over 12 months** by pole under each brand in **Brands and prices**, and its exclusivities in **Exclusivities**. Maintenance is billed to the reseller every year from the 2nd; unpaid 15 days after the due date, it is cut off and resumes when collected (delays in **Settings > Resellers**).
 
@@ -238,9 +238,9 @@ The **administrator** keeps the list of SEDVER clients' hostings (**Settings and
 - The **neutral** texts (white label reseller) are marked "Written by Naia, to be reviewed by the Direction" until you have saved them.
 - For a reseller's establishment, everything goes to the **reseller alone**; in white label, the text is neutral and the invoice attached.
 
-## Brands
+## Sales by brand
 
-**Settings and access > Brands > Brands** (you only) shows, for ERA, ELEIS and NEXTBOXX, the brand's network, sales, subscriptions and licences. The three cards at the top sum up each brand; click one to read its four tables. **Every total is the sum of the rows of its table** (the "Total" line at the bottom).
+**Settings and access > Brands > Sales by brand** (you only) shows, for ERA, ELEIS and NEXTBOXX, the brand's network, sales, subscriptions and licences. The three cards at the top sum up each brand; click one to read its four tables. **Every total is the sum of the rows of its table** (the "Total" line at the bottom).
 
 - **Filters**: a month, a country, a sales channel (direct, contractor, referrer, influence partner, standard reseller, white-label reseller). "Reset" shows everything again.
 - **Brand network**: the independent contractors who carry the brand and the resellers approved for it, as they stand today (the month filter does not touch them).
@@ -253,6 +253,21 @@ The **administrator** keeps the list of SEDVER clients' hostings (**Settings and
 **Settings and access > Brands > Brand list**: the administrator prepares brands and their changes, you approve them. A waiting row shows **Creation to approve** or **Change to approve**, with the requested values. Click **Approve** or **Refuse**. Refusing a creation removes it from the list; refusing a change keeps the values in force.
 
 You cannot approve your own request, and approval is reserved for permanent members of the Direction (not a stand-in).
+
+## Offers and prices {#offers-and-prices}
+
+**Settings and access > Brands > Offers and prices** shows the offers of each brand, one tab per brand. SEDVER is split into **SEDVER Web** and **SEDVER Connect**. You can also get there from the **Brand list**, through a brand's number of offers.
+
+- **Creating**: **New offer**, then the name, the family and the **How it is sold**: **Paid once**, **Once or in instalments**, **Subscription** (with its **Period**), **Credits** or **Free amount**. Then **Create (draft)**. The offer can be proposed once **Active** (**Edit** button).
+- **Changing a price**: **Change the price** on the row, then the amount, the **Effective date** (empty: right away) and the **Reason**. A coming price shows under **Next price**. Documents already sent don't change.
+- **History**: all the prices of the offer, with their reason and author.
+- **Withdrawing**: **Edit**, then the status **Withdrawn**. An offer is never deleted.
+- **Price entered at the sale**: for a **Free amount**, or when you tick **Price typed at the sale while the grid gives none**, the price is entered on the proposal by you, the administrator or the sales manager. These lines take no discount.
+- **Share of the catalogue (maintenance)**: it is shown on the offer; Naia doesn't compute the amount from it.
+
+CREOPSE and edPage have offers in the catalogue, but Naia draws up no proposal for these brands.
+
+The catalogue of the Finance forms can be created in one go by a command, run by whoever operates the server. It changes no existing offer and shows you the prices that differ. Offers with no price in the document are created as **Draft**.
 
 ## Commission rates {#commission-rates}
 

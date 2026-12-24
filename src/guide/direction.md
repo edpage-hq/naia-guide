@@ -40,7 +40,7 @@ Naia vous prévient de trois façons : la liste **À décider**, les notificatio
 
 **Chaque matin.** Ouvrez **Accueil > Mon tableau**, puis **À décider** (le plus ancien d'abord), puis vos notifications. Regardez les projets à risque. Si vous êtes absent, activez une [suppléance](#suppleance). <!-- markdownlint-disable-line MD051 -->
 
-**Chaque mois.** Lisez **Indicateurs** et le **bilan mensuel**, la **Vue d'ensemble** des commissions (lignes à payer, suspendues, contestées), le lot de paie à valider, **Marques** et, tous les trimestres, les indicateurs du support des revendeurs. Passez aussi en revue les renouvellements SEDVER des trois mois à venir.
+**Chaque mois.** Lisez **Indicateurs** et le **bilan mensuel**, la **Vue d'ensemble** des commissions (lignes à payer, suspendues, contestées), le lot de paie à valider, **Ventes par marque** et, tous les trimestres, les indicateurs du support des revendeurs. Passez aussi en revue les renouvellements SEDVER des trois mois à venir.
 
 ## À décider
 
@@ -120,7 +120,7 @@ La page montre aussi les **projets à risque** : ceux dont le caissier a signal�
 - **Partage de commission 70/30** : sur la fiche d'une piste, onglet **Attribution**, enregistrez la décision (deux codes actifs, référence, date). Elle vaut pour les ventes par proposition suivantes, pas pour NEXTBOXX.
 - **Notifications contractuelles** : le responsable commercial en prépare le brouillon ; vous l'envoyez depuis le contrat du membre, onglet **Documents et habilitations** (**Signer et envoyer**). Elle est contre-signée en votre nom et le membre la reçoit avec son PDF.
 - **Règles du partenaire d'influence** : dans **Ventes et marketing > Pistes, prospects et remises > Tarifs**, en bas de la page, sous **Règles du partenaire d'influence**, cliquez sur **Modifier** et saisissez la **date d'effet** (vide : rien ne change) et si ELEIS est ouvert au réseau. La date d'effet doit être postérieure à aujourd'hui ; une fois atteinte, elle ne peut plus être modifiée ni vidée, les autres réglages restent modifiables. L'ouverture ou la fermeture d'ELEIS vaut pour les propositions envoyées ensuite, pas pour les ventes passées. Prévenez les partenaires d'influence. Les commissions déjà créées ne sont pas recalculées.
-- **Tarifs** (page **Grille de prix**) : les prix viennent d'abord, une table par marque, avec **Nouvelle offre** et, sur chaque offre, **Nouveau prix**, **Modifier** et **Historique**. Vous seul saisissez une période promotionnelle (**Nouveau prix**, puis **Promotion (Direction)**). Vos réglages sont après les tables : le taux de la remise du code partenaire (**Modifier**) et les règles du partenaire d'influence.
+- **Tarifs** (page **Grille de prix**) : les prix viennent d'abord, une table par marque, avec **Nouvelle offre** et, sur chaque offre, **Modifier le prix**, **Modifier** et **Historique**. Vous seul saisissez une période promotionnelle (**Modifier le prix**, puis **Promotion (Direction)**). Voir [Offres et prix](#offres-et-prix). Vos réglages sont après les tables : le taux de la remise du code partenaire (**Modifier**) et les règles du partenaire d'influence.
 - **Seuils de validation des dépenses**, par type, que vous réglez vous-même depuis **Finances > Dépenses et paiements > Dépenses** (l'administrateur ne les voit pas).
 - **Remboursements** : les approuver ou les refuser.
 - **Clients directs SEDVER** : les créer, avec un motif (SEDVER : hébergement de sites ; voir le [glossaire](./glossaire)).
@@ -193,7 +193,7 @@ Le code d'un revendeur n'est visible que sur sa fiche : il n'apparaît pas dans 
 
 **Code partenaire.** Le revendeur peut saisir le code `EDI-` d'un partenaire d'influence qui a présenté l'établissement. Si le code existe et que son rattachement ou sa piste est **antérieur au BCA**, une commission de **15 %** du prix revendeur (sans remise ; réglage « Partenaire d'influence — commande de revendeur », onglet Commercial) est créée **à l'encaissement** du BCA, pour le partenaire seul. Le partenaire doit avoir un **contrat en vigueur** à l'encaissement (mêmes règles que ses autres commissions) : sans contrat, aucune commission n'est créée et vous êtes alerté. Si le code est inconnu, d'un autre type ou postérieur, aucune commission n'est créée et vous êtes alerté à la commande. Le partenaire ne voit jamais le revendeur ni sa formule.
 
-Les prix revendeur se tiennent dans **Paramétrage et accès > Marques > Prix revendeurs**, en deux onglets : **Barème** (droit d'entrée, passage en marque blanche, remises de 25 % et 15 %, taux de maintenance de 20 %, hébergement, jour d'intervention) et **Catalogue des licences** (prix normal de chaque licence, prix catalogue des pôles). Le prix d'un pôle complet est la somme de ses licences : il se recalcule seul. Les prix revendeur sont **calculés** et affichés sous le barème, jamais saisis. Un changement crée une nouvelle ligne datée, l'ancienne est close à cette date et reste visible ; les commandes déjà payées gardent leur prix. Les montants du catalogue **direct** ERA (offre publique) se saisissent à part, dans la grille de prix.
+Les prix revendeur se tiennent dans **Paramétrage et accès > Marques > Offres et prix**, onglet **Barèmes revendeurs**, en deux parties : **Barème** (droit d'entrée, passage en marque blanche, remises de 25 % et 15 %, taux de maintenance de 20 %, hébergement, jour d'intervention) et **Catalogue des licences** (prix normal de chaque licence, prix catalogue des pôles). Le prix d'un pôle complet est la somme de ses licences : il se recalcule seul. Les prix revendeur sont **calculés** et affichés sous le barème, jamais saisis. Un changement crée une nouvelle ligne datée, l'ancienne est close à cette date et reste visible ; les commandes déjà payées gardent leur prix. Les montants du catalogue **direct** ERA (offre publique) se saisissent à part, dans la grille de prix.
 
 **Maintenance, volume et exclusivité.** La fiche du revendeur montre l'**échéancier de maintenance** (échéance, montant, payée ou coupée) dans **Installations et maintenance**, le **volume sur 12 mois** par pôle sous chaque marque dans **Marques et prix**, et ses exclusivités dans **Exclusivités**. La maintenance est facturée au revendeur chaque année à partir de la 2e ; impayée 15 jours après l'échéance, elle est coupée et reprend à l'encaissement (délais dans l'onglet Revendeurs de Paramètres, réglés par l'administrateur).
 
@@ -238,9 +238,9 @@ L'**administrateur** tient la liste des hébergements des clients de SEDVER (**P
 - Les textes **neutres** (revendeur en marque blanche) sont marqués « Rédigé par Naia, à relire par la Direction » tant que vous ne les avez pas enregistrés.
 - Pour l'hébergement d'un établissement d'un revendeur, tout va au **revendeur seul** ; en marque blanche, le texte est neutre et la facture jointe.
 
-## Marques
+## Ventes par marque
 
-**Paramétrage et accès > Marques > Marques** (vous seul) montre, pour ERA, ELEIS et NEXTBOXX, le réseau, les ventes, les abonnements et les licences de la marque. Les trois cartes du haut résument chaque marque ; cliquez sur l'une d'elles pour lire ses quatre tableaux. **Chaque total est la somme des lignes du tableau** (la ligne « Total » en bas).
+**Paramétrage et accès > Marques > Ventes par marque** (vous seul) montre, pour ERA, ELEIS et NEXTBOXX, le réseau, les ventes, les abonnements et les licences de la marque. Les trois cartes du haut résument chaque marque ; cliquez sur l'une d'elles pour lire ses quatre tableaux. **Chaque total est la somme des lignes du tableau** (la ligne « Total » en bas).
 
 - **Filtres** : un mois, un pays, un canal de vente (direct, commercial, apporteur, partenaire d'influence, revendeur standard, revendeur en marque blanche). « Effacer » revient à tout voir.
 - **Réseau de la marque** : les commerciaux indépendants qui portent la marque et les revendeurs agréés pour elle, tels qu'ils sont aujourd'hui (le filtre du mois ne les touche pas).
@@ -253,6 +253,21 @@ L'**administrateur** tient la liste des hébergements des clients de SEDVER (**P
 **Paramétrage et accès > Marques > Liste des marques** : l'administrateur prépare les marques et leurs changements, vous les validez. Une ligne en attente porte **Création à valider** ou **Modification à valider**, avec les valeurs demandées. Cliquez sur **Valider** ou **Refuser**. Refuser une création la retire de la liste ; refuser une modification garde les valeurs en vigueur.
 
 Vous ne pouvez pas valider votre propre demande, et la validation est réservée aux membres permanents de la Direction (pas à une suppléance).
+
+## Offres et prix {#offres-et-prix}
+
+**Paramétrage et accès > Marques > Offres et prix** montre les offres de chaque marque, un onglet par marque. SEDVER est séparée en **SEDVER Web** et **SEDVER Connect**. Vous pouvez aussi y arriver depuis la **Liste des marques**, par le nombre d'offres d'une marque.
+
+- **Créer** : **Nouvelle offre**, puis le nom, la famille et le **Mode de vente** : **Paiement unique**, **Unique ou échéancier**, **Abonnement** (avec sa **Périodicité**), **Crédits** ou **Montant libre**. Puis **Créer (brouillon)**. L'offre se propose une fois **Active** (bouton **Modifier**).
+- **Changer un prix** : **Modifier le prix** sur la ligne, puis le montant, la **Date d'effet** (vide : tout de suite) et le **Motif**. Un prix à venir s'affiche sous **Prochain prix**. Les pièces déjà envoyées ne changent pas.
+- **Historique** : tous les prix de l'offre, avec leur motif et leur auteur.
+- **Retirer** : **Modifier**, puis le statut **Retirée**. Une offre ne se supprime pas.
+- **Prix saisi à la vente** : pour un **Montant libre**, ou quand vous cochez **Prix saisi à la vente tant que la grille n'en donne pas**, le prix est saisi sur la proposition par vous, l'administrateur ou le responsable commercial. Ces lignes n'ont pas de remise.
+- **Pourcentage du catalogue (maintenance)** : il est affiché sur l'offre ; Naia ne calcule pas le montant à partir de lui.
+
+CREOPSE et edPage ont des offres au catalogue, mais Naia n'établit pas de proposition pour ces marques.
+
+Le catalogue des formulaires Finances peut être créé en une fois par une commande, lancée par la personne qui exploite le serveur. Elle ne modifie aucune offre existante et vous montre les prix différents. Les offres sans prix au document sont créées en **Brouillon**.
 
 ## Taux de commission {#taux-de-commission}
 

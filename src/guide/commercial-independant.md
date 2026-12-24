@@ -136,7 +136,7 @@ Faites-le une fois, avant de partir en visite, puis vérifiez que la page s'ouvr
 
 Depuis une piste ERA ou ELEIS, onglet **Propositions**, établissez une **proposition** avec **Nouvelle proposition** :
 
-- choisissez des offres actives de la grille et leur quantité. Les prix ne se saisissent pas : chaque ligne prend le prix en vigueur ;
+- choisissez des offres actives de la grille et leur quantité. Les prix ne se saisissent pas : chaque ligne prend le prix en vigueur. Une offre à montant libre, ou dont le prix est saisi à la vente, ne vous est pas proposée : demandez au responsable commercial d'en saisir le prix ; vous pouvez ensuite modifier et envoyer le brouillon sans changer ce prix ;
 - choisissez le paiement : en une fois, ou en 2 à 6 échéances ;
 - pour une offre **sur devis** (GED, modules ERA), demandez son prix depuis le brouillon en décrivant le besoin du client. Vous n'annoncez jamais de prix vous-même ;
 - un brouillon se modifie et se supprime ; son PDF sert d'aperçu.

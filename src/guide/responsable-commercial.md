@@ -39,6 +39,8 @@ Dans **Ventes et marketing > Pistes, prospects et remises > Pistes**, vous voyez
 
 Vous pouvez établir vous-même une proposition depuis une piste. Une piste que vous suivez n'attend aucun accord de territoire. L'accord de territoire d'un commercial qui vend hors de son pays est donné par la Direction seule.
 
+Pour une offre à **Montant libre**, ou dont le prix est saisi à la vente (domaine, codes WhatsApp, SMS), saisissez le **Prix unitaire de vente (FCFA)** sur la ligne : la proposition est refusée sans lui. Un commercial ne peut pas le saisir. Ces lignes n'ont pas de remise.
+
 ### Bilan mensuel
 
 **Bilan mensuel** (**Ventes et marketing > Résultats**) donne, pour chaque mois écoulé, le bilan de chaque marque (ERA, ELEIS, NEXTBOXX, SEDVER) : le total du réseau, puis chaque membre. Il est établi tout seul le 1er du mois à 6 h et vous êtes prévenu quand il est prêt. Filtrez par mois, marque et membre ; **Exporter en Excel** reprend la vue affichée. Les pistes réattribuées et libérées y sont comptées pour le membre qui les détenait avant. Les mois d'avant la mise en service de ce bilan ne sont pas reconstitués en entier.
