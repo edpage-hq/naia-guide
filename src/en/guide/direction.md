@@ -22,6 +22,7 @@ Naia tells you what needs you in three ways: the **To decide** list, notificatio
 
 **What only arrives as a notification** (in the app and by e-mail, never in To decide). Open your notifications every morning:
 
+- a **collection cancelled** by Administration (finance), with its author and reason;
 - the SEDVER renewal invoice **ready to validate**, then its reminders if it is still not validated;
 - a reseller's requests to **pay in two installments**, to accept or refuse on its page;
 - a member in place under an exclusivity with **no sale or lead for 12 months**, to remove from the list or not;

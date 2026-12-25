@@ -22,6 +22,7 @@ Naia vous prévient de trois façons : la liste **À décider**, les notificatio
 
 **Ce qui n'arrive que par notification** (dans l'application et par e-mail, jamais dans À décider). Ouvrez vos notifications chaque matin :
 
+- l'**annulation d'un encaissement** par l'Administration (finances), avec son auteur et son motif ;
 - la facture de renouvellement SEDVER **prête à valider**, puis ses rappels si elle n'est toujours pas validée ;
 - les demandes de **paiement en deux tranches** d'un revendeur, à accepter ou refuser sur sa fiche ;
 - un membre en place d'une exclusivité **sans vente ni piste depuis 12 mois**, à retirer ou non de la liste ;

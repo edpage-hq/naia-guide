@@ -28,18 +28,26 @@ La Caisse est le journal de trésorerie d'edPage group, en FCFA, réparti sur pl
 
 Depuis la fiche d'une caisse (**Finances > Caisse > Caisse**), **Encaisser** un paiement : montant, mode, date, référence (transaction, reçu Kura…), et ce qu'il paie. La liste **mode** présente les moyens de paiement actifs que la Direction a définis :
 
-- une facture de projet ouverte : elle passe « payée » une fois soldée. Un paiement ne dépasse jamais ce qui reste dû ;
+- une facture de projet ouverte : elle passe « payée » une fois soldée ;
 - une proposition envoyée ;
 - le **droit d'entrée d'un revendeur** (objet « Droit d'entrée revendeur », puis la marque du revendeur) : il se paie en une fois et en entier, au montant du barème en vigueur pour sa formule, et coche l'étape correspondante de son agrément ;
 - l'**échéance de maintenance d'un revendeur** (objet « Maintenance du revendeur », puis l'établissement et sa date) : elle se paie en une fois et pour le **montant exact** ; l'encaissement rétablit la maintenance si elle était coupée ;
 - la **commande d'activation d'un revendeur** (objet « Commande d'activation », puis le bon d'activation `BCA-…` envoyé pour paiement) : elle se paie en une fois et **pour le montant exact** du bon ; le reçu passe la commande à « payée » et lance le délai d'activation de 5 jours ouvrés ;
 - une autre recette (licence, abonnement, maintenance, hébergement, services, tranche NEXTBOXX, commande SEDVER…), avec le nom du payeur.
 
-Chaque paiement identifié reçoit son **reçu** (`REC-AAAA-XXX`), envoyé en PDF au payeur dont l'adresse est connue. Il se renvoie depuis le journal. Un reçu dont la ligne est corrigée s'imprime « annulé ».
+**Référence et justificatif.** Pour un virement ou un paiement mobile money, la référence de la transaction et le **Justificatif** sont obligatoires (PDF, JPG ou PNG, 10 Mo au plus). Pour des espèces, le justificatif est facultatif. Un paiement en ligne confirmé par PayGate n'en demande pas. Un justificatif ne se supprime pas une fois l'encaissement validé ; il se consulte depuis le journal, par le lien **Justificatif**.
+
+**Doublon.** Si le même fichier, la même référence, ou le même client avec le même montant le même jour existe déjà, Naia vous le signale. **Voir l'encaissement qui y ressemble**, puis, si ce n'est pas un doublon, cochez **Ce n'est pas un doublon : enregistrer quand même** et validez à nouveau.
+
+**Paiement partiel et trop-perçu.** Après un paiement partiel, le reçu indique le reste à payer. Si le client paie plus que ce qui reste dû sur une facture ou une proposition, le surplus devient un **crédit client**. Dans **Crédits clients**, **Utiliser le crédit** paie une autre facture ou proposition du même client, dans la même devise : aucun argent nouveau n'entre en caisse. Le droit d'entrée, la commande d'activation et la maintenance d'un revendeur se paient toujours au montant demandé.
+
+Chaque paiement identifié reçoit son **reçu** (`REC-AAAA-XXX`), envoyé en PDF au payeur dont l'adresse est connue. Il se renvoie depuis le journal, sauf s'il est annulé. La même série sert aux clients et au réseau. Chaque encaissement a aussi sa **fiche de recette** (`RCT-AAAA-XXX`), que vous téléchargez depuis le journal.
+
+**Annuler un encaissement.** Sur la ligne du journal, **Annuler l'encaissement**, avec le motif. Naia passe l'écriture inverse, le paiement devient « Annulé », la facture est à nouveau due, les commissions sont reprises et la Direction est alertée. Rien n'est supprimé : le reçu garde son numéro et s'imprime « annulé ». Si l'encaissement avait créé un crédit client, ce crédit est annulé, ainsi que les paiements faits avec lui. L'annulation est refusée si un remboursement est demandé ou effectué sur ce paiement. Pour un revendeur, elle ne défait pas les effets du paiement (commande payée ou activée, droit d'entrée, maintenance) : signalez-le à la Direction.
 
 **Compte d'attente** : un paiement que personne ne sait encore identifier entre dans le journal sans reçu. Affectez-le dès que vous savez ce qu'il paie ; le reçu est alors émis.
 
-**Virements des clients** : un client qui déclare un virement joint sa preuve. Vérifiez-la sur le relevé, puis validez (le reçu est émis dans la caisse Banque, ou celle que vous choisissez) ou refusez avec un motif, que le client voit.
+**Virements des clients** : un client qui déclare un virement joint sa preuve. Vérifiez-la sur le relevé ; si un virement en attente n'a pas de référence ou de justificatif, saisissez-les avant de valider. Puis validez (le reçu est émis dans la caisse Banque, ou celle que vous choisissez) ou refusez avec un motif, que le client voit.
 
 ## Dépenses
 

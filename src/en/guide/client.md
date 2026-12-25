@@ -69,7 +69,7 @@ From the **Billing** tab:
 - view your project's payment schedule and the status of each due date (upcoming, due, paid);
 - download your invoices. An invoice appears in your space once edPage has validated and sent it; you're reminded if it is still unpaid after its due date;
 - edPage may e-mail you a **statement of account**: your invoices, payments, credit notes and balance due;
-- pay an invoice online by Mobile Money, or declare a bank transfer by attaching its proof (PDF or image, 5 MB at most). The cashier checks the transfer on the statement, then validates it; if they refuse it, you see the reason;
+- pay an invoice online by Mobile Money, or declare a bank transfer by attaching its proof (PDF, JPG or PNG, 10 MB at most). The cashier checks the transfer on the statement, then validates it; if they refuse it, you see the reason;
 - download the **receipt** for each confirmed payment. It's also sent to you by e-mail.
 
 ::: warning Unpaid invoice
