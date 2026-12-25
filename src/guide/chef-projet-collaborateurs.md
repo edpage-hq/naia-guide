@@ -47,7 +47,7 @@ Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un ra
 ### Jalons et facturation
 
 - À la validation d'un jalon **non facturable**, ajoutez un compte rendu visible par le client et, quand c'est utile, un lien de démo.
-- La validation d'un jalon **facturable** déclenche sa facture : la Caisse l'émet elle-même, avec le pourcentage du jalon, et l'envoie au client. Le premier jalon facturable donne l'acompte, le dernier le solde.
+- La validation d'un jalon **facturable** prépare sa facture, avec le pourcentage du jalon. Elle part au client quand la Direction l'a validée. Le premier jalon facturable donne l'acompte, le dernier le solde.
 - Une facture en retard vous est signalée à titre d'information. Seul un retard de paiement signalé par le caissier peut mener au blocage du projet, sur décision de la Direction ou de l'administrateur : vous ne pouvez ni bloquer ni débloquer un projet.
 - Sur un projet **bloqué pour impayé**, les tâches déjà démarrées peuvent se terminer, mais personne ne peut démarrer de nouvelle tâche ni valider de jalon avant le déblocage. Vous pouvez toujours planifier, échanger et déposer des documents.
 
@@ -91,3 +91,11 @@ Le parcours est le même quel que soit votre métier (Consultant en transformati
 ### Votre dossier
 
 Si vous êtes salarié d'edPage group, le menu **Personnel** (pages **Mon dossier RH** et **Mes congés**) vous donne accès à votre dossier, vos congés et vos bulletins de paie (voir le [guide Ressources humaines](./ressources-humaines#partie-b-salarie)).
+
+## Fiches clients (Ingénierie et projets)
+
+**Clients et contrats > Clients** : vous consultez la fiche d'un client et ses projets que vous pouvez ouvrir. Vous ne la modifiez pas.
+
+## Contrats des clients {#contrats}
+
+**Clients et contrats > Contrats et annexes** : vous voyez les contrats d'un client, leur statut et leurs dates, sans les montants ni le texte.

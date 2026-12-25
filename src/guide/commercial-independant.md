@@ -4,7 +4,7 @@ layout: doc
 
 # Guide — Commercial indépendant
 
-Vendre les produits qui vous sont confiés, suivre vos pistes et vos commissions.
+Vendre les marques qui vous sont confiées, suivre vos pistes et vos commissions.
 
 Première connexion (code reçu par e-mail, conditions générales, signature de votre contrat) : voir l'[introduction](./introduction#premiere-connexion). Les sigles (ED-, ERA, NEXTBOXX, CI-08…) sont dans le [glossaire](./glossaire).
 
@@ -20,11 +20,11 @@ Si un délai est dépassé (voir [Délais à respecter](#delais-a-respecter)), v
 
 Vous travaillez dans l'**Espace commercial**, qui regroupe tout ce dont vous avez besoin. Votre menu contient :
 
-- **Réseau commercial > Mon activité > Mon activité** (page **Espace commercial**) : ce qui est **À faire**, votre code réseau et son statut, le nombre de vos **Pistes en cours** et **Pistes gagnées**, puis vos produits confiés ;
-- **Réseau commercial > Mes pistes > Mes pistes** : vos clients en cours, produit par produit ;
+- **Réseau commercial > Mon activité > Mon activité** (page **Espace commercial**) : ce qui est **À faire**, votre code réseau et son statut, le nombre de vos **Pistes en cours** et **Pistes gagnées**, puis vos marques confiées ;
+- **Réseau commercial > Mes pistes > Mes pistes** : vos clients en cours, marque par marque ;
 - **Réseau commercial > Mon activité > Bilan mensuel** : votre bilan du mois écoulé ;
-- **Réseau commercial > Mes pistes > Fiche terrain** : l'évaluation des écoles visitées (voir [Fiche terrain](#fiche-terrain)), présente dès qu'un produit vous est confié ;
-- **Réseau commercial > Mes pistes > Tarifs** (page **Grille de prix**) : un tableau par marque, avec les offres actives de vos produits et leur prix en vigueur ;
+- **Réseau commercial > Mes pistes > Fiche terrain** : l'évaluation des écoles visitées (voir [Fiche terrain](#fiche-terrain)), présente dès qu'une marque vous est confiée ;
+- **Réseau commercial > Mes pistes > Tarifs** (page **Grille de prix**) : un tableau par marque, avec les offres actives de vos marques et leur prix en vigueur ;
 - **Réseau commercial > Mes commissions** : vos commissions, vos fiches mensuelles ou vos relevés (voir [Commissions](#commissions)) ;
 - **Réseau commercial > Mes contrats et marques confiées** (dès votre premier contrat) : votre contrat, vos cibles et vos bilans mensuels ;
 - **Réseau commercial > Ma formation** : les formations à valider ;
@@ -34,10 +34,10 @@ Vous ne voyez que vos propres pistes. Toute autre page vous ramène à votre esp
 
 ## Rejoindre le réseau
 
-1. Déposez votre candidature depuis le lien **Déposer une candidature** de la page de connexion (« Envie de rejoindre le réseau edPage ? »), en choisissant « Commercial indépendant ». L'équipe commerciale la valide en fixant vos produits, votre pays et vos **pôles visés** ; si un revendeur agréé détient l'exclusivité de ce pays, de cette marque et de ces pôles, la candidature ne peut pas être validée pour eux.
+1. Déposez votre candidature depuis la page « Rejoindre le réseau edPage » (l'adresse de Naia suivie de `/rejoindre`) ou le formulaire du site d'une marque, en choisissant « Commercial indépendant ». L'équipe commerciale la valide en fixant vos marques, votre pays et vos **pôles visés** ; si un revendeur agréé détient l'exclusivité de ce pays, de cette marque et de ces pôles, la candidature ne peut pas être validée pour eux.
 2. Si elle est acceptée, vous recevez par e-mail un lien personnel, valable 7 jours. Vous y vérifiez votre adresse par un code, lisez votre contrat jusqu'en bas, saisissez vos informations (vous devez avoir au moins 18 ans) et signez avec un second code. Vous pouvez y changer le nom de votre code.
-3. Une fois le contrat contre-signé par edPage group, vous créez votre compte. Votre code existe mais il est **inactif**, et aucun produit n'est encore ouvert.
-4. Suivez vos formations depuis **Ma formation** et réussissez leur quiz (80 % de bonnes réponses), dans les **10 jours** qui suivent la création de votre compte. Votre code devient alors actif et vos produits s'ouvrent.
+3. Une fois le contrat contre-signé par edPage group, vous créez votre compte. Votre code existe mais il est **inactif**, et aucune marque n'est encore ouverte.
+4. Suivez vos formations depuis **Ma formation** et réussissez leur quiz (80 % de bonnes réponses), dans les **10 jours** qui suivent la création de votre compte. Votre code devient alors actif et vos marques s'ouvrent.
 
 ### Quiz et mise en situation
 
@@ -54,24 +54,24 @@ Votre code est de la forme `ED-01TG4827` : votre numéro d'entrée dans votre pa
 
 Ce numéro vous reste : si vous devenez apporteur d'affaires, seul le préfixe change (`EDA-01TG4827`), et vos clients vous restent rattachés. Si la Direction enregistre pour vous un autre pays d'exercice, vous recevez un nouveau code dans ce pays.
 
-- Le premier code actif qu'un client donne, à sa première inscription ou à son premier devis, lui est rattaché pour de bon, sur tous les produits. Un client n'a qu'un seul code.
-- Une inscription ERA Admissions ou ELEIS CRM avec votre code crée la piste et vous l'attribue, si ce produit vous est confié.
+- Le premier code actif qu'un client donne, à sa première inscription ou à son premier devis, lui est rattaché pour de bon, sur toutes les marques. Un client n'a qu'un seul code.
+- Une inscription ERA Admissions ou ELEIS CRM avec votre code crée la piste et vous l'attribue, si cette marque vous est confiée.
 - Un client déjà rattaché à un autre code (réseau, apporteur ou partenaire) ne peut pas vous être rattaché. Un client rattaché à un code d'apporteur ou de partenaire d'influence est suivi directement par edPage group.
 - Si un client a oublié votre code, la Direction peut le rattacher dans les 7 jours qui suivent son inscription, à condition qu'un contact avec lui figure dans votre journal.
 
 ## Vos pistes
 
-Une piste suit un client sur un produit. Chaque produit a ses étapes :
+Une piste suit un client sur une marque. Chaque marque a ses étapes :
 
-| Produit    | Étapes                                                                      |
+| Marque     | Étapes                                                                      |
 | ---------- | --------------------------------------------------------------------------- |
 | ERA, ELEIS | contacté, qualifié, démo faite, devis envoyé, signé                         |
 | NEXTBOXX   | contacté, dossier déposé, entretien, test, décision, première tranche payée |
 
 « Perdu » ferme une piste, avec sa raison ; une piste perdue peut se rouvrir.
 
-- **Créer une piste** : avec **Nouvelle piste**, en haut de la liste, pour vos prospects directs, sur vos produits. Naia vous signale, à titre d'information, un client existant de même nom, téléphone ou e-mail. Indiquez le pays du client (Togo par défaut).
-- **Premier déclarant** : pour un établissement et un produit, le **premier code enregistré** garde la piste, au plus un an après sa déclaration et tant qu'elle n'est pas libérée (60 jours sans contact). Si l'établissement est déjà suivi par un autre membre pour ce produit, Naia refuse la nouvelle piste et vous propose **Demander à participer** : le responsable commercial accepte ou refuse. Participer ne change ni le titulaire de la piste ni les commissions, qui suivent le code. Les revendeurs agréés suivent la même règle, dans les deux sens : si un revendeur agréé suit déjà l'établissement pour ce produit, Naia refuse votre piste (« déjà suivi par un revendeur agréé ») et ne propose **pas** de demande de participation, car un revendeur ne perçoit pas de commission. Vous ne voyez ni son code ni son nom.
+- **Créer une piste** : avec **Nouvelle piste**, en haut de la liste, pour vos prospects directs, sur vos marques. Naia vous signale, à titre d'information, un client existant de même nom, téléphone ou e-mail. Indiquez le pays du client (Togo par défaut).
+- **Premier déclarant** : pour un établissement et une marque, le **premier code enregistré** garde la piste, au plus un an après sa déclaration et tant qu'elle n'est pas libérée (60 jours sans contact). Si l'établissement est déjà suivi par un autre membre pour cette marque, Naia refuse la nouvelle piste et vous propose **Demander à participer** : le responsable commercial accepte ou refuse. Participer ne change ni le titulaire de la piste ni les commissions, qui suivent le code. Les revendeurs agréés suivent la même règle, dans les deux sens : si un revendeur agréé suit déjà l'établissement pour cette marque, Naia refuse votre piste (« déjà suivi par un revendeur agréé ») et ne propose **pas** de demande de participation, car un revendeur ne perçoit pas de commission. Vous ne voyez ni son code ni son nom.
 - **Fiche de suivi** (onglet **Suivi**) : qualification, découverte, démonstration, objections et prochaine action.
 - **Statut** : changez-le en haut de la page de la piste, avec **Changer le statut**.
 - **Journal des contacts** (onglet **Contacts**) : avec **Ajouter un contact**, enregistrez chaque appel, message, e-mail, rendez-vous ou visite. Un contact ne se modifie ni ne se supprime.
@@ -81,7 +81,7 @@ Une piste suit un client sur un produit. Chaque produit a ses étapes :
 
 La liste des pistes commence par trois chiffres : **Pistes en cours**, **Actions à faire** (prochaine action prévue aujourd'hui ou avant) et **Pistes gagnées**. Affichez-la en **Liste** ou en **Tableau**.
 
-Sur la page d'une piste, le **Résumé** et les **Délais** sont en premier sur téléphone, à droite sur ordinateur. Ce qui demande votre attention est annoncé au-dessus des onglets. Les onglets sont **Suivi**, **Contacts**, **Propositions** (quand la piste le permet) et **Attribution** : territoire du client, code rattaché, participants, signaux d'activité et autres produits suivis pour ce client, selon la piste.
+Sur la page d'une piste, le **Résumé** et les **Délais** sont en premier sur téléphone, à droite sur ordinateur. Ce qui demande votre attention est annoncé au-dessus des onglets. Les onglets sont **Suivi**, **Contacts**, **Propositions** (quand la piste le permet) et **Attribution** : territoire du client, code rattaché, participants, signaux d'activité et autres marques suivies pour ce client, selon la piste.
 
 ### Délais à respecter {#delais-a-respecter}
 
@@ -97,13 +97,13 @@ La liste des pistes signale celles en retard et peut se filtrer sur elles.
 
 ### Bilan mensuel
 
-Dans **Réseau commercial > Mon activité > Bilan mensuel**, Naia établit tout seul, le 1er de chaque mois, votre bilan du mois écoulé, produit par produit : pistes créées, contacts enregistrés par type, pistes passées à chaque étape, signées ou payées, perdues (avec leur raison), réattribuées ou libérées. Vous ne saisissez rien ; vous êtes prévenu quand il est prêt. Vous ne voyez que le vôtre, et vous pouvez l'**exporter en Excel**.
+Dans **Réseau commercial > Mon activité > Bilan mensuel**, Naia établit tout seul, le 1er de chaque mois, votre bilan du mois écoulé, marque par marque : pistes créées, contacts enregistrés par type, pistes passées à chaque étape, signées ou payées, perdues (avec leur raison), réattribuées ou libérées. Vous ne saisissez rien ; vous êtes prévenu quand il est prêt. Vous ne voyez que le vôtre, et vous pouvez l'**exporter en Excel**.
 
 Une piste compte pour vous à l'étape où vous l'avez fait passer, tant qu'elle était à vous : si elle est réattribuée ensuite, elle compte en « réattribuées », mais vos contacts et vos passages d'étape restent à votre actif.
 
 ## Fiche terrain
 
-Quand une séance de présentation est prévue (par exemple la séance ERA du 30 janvier 2027), vous évaluez chaque école visitée avec la **fiche terrain**, depuis votre téléphone. Elle apparaît dans **Réseau commercial > Mes pistes** dès qu'un produit vous est confié.
+Quand une séance de présentation est prévue (par exemple la séance ERA du 30 janvier 2027), vous évaluez chaque école visitée avec la **fiche terrain**, depuis votre téléphone. Elle apparaît dans **Réseau commercial > Mes pistes** dès qu'une marque vous est confiée.
 
 1. Ouvrez **Fiche terrain** et suivez les écrans, un par question : la visite (séance, date, visite, appel ou WhatsApp), l'école (nom, pôle, niveaux, ville), le décideur (nom, fonction, numéro WhatsApp, e-mail), puis la taille, le besoin, l'équipement, l'influence, la présence à la séance, le suivi, et les quatre critères obligatoires. **Suivant** reste bloqué tant qu'une réponse demandée manque. Votre brouillon est gardé sur le téléphone.
 2. Le dernier écran montre le **score sur 10** et la décision proposée. Touchez **Envoyer la fiche**. Vous pouvez aussi **Copier le résumé** pour l'envoyer par WhatsApp, **Modifier la fiche** ou commencer une **Nouvelle fiche**.
@@ -136,7 +136,7 @@ Faites-le une fois, avant de partir en visite, puis vérifiez que la page s'ouvr
 
 Depuis une piste ERA ou ELEIS, onglet **Propositions**, établissez une **proposition** avec **Nouvelle proposition** :
 
-- choisissez des offres actives de la grille et leur quantité. Les prix ne se saisissent pas : chaque ligne prend le prix en vigueur ;
+- choisissez des offres actives de la grille et leur quantité. Les prix ne se saisissent pas : chaque ligne prend le prix en vigueur. Une offre à montant libre, ou dont le prix est saisi à la vente, ne vous est pas proposée : demandez au responsable commercial d'en saisir le prix ; vous pouvez ensuite modifier et envoyer le brouillon sans changer ce prix ;
 - choisissez le paiement : en une fois, ou en 2 à 6 échéances ;
 - pour une offre **sur devis** (GED, modules ERA), demandez son prix depuis le brouillon en décrivant le besoin du client. Vous n'annoncez jamais de prix vous-même ;
 - un brouillon se modifie et se supprime ; son PDF sert d'aperçu.
@@ -171,7 +171,7 @@ Vous n'accordez jamais seul une remise. Depuis le brouillon, demandez-la avec un
 
 Vous pouvez être présenté sur le site d'une marque (page « Trouver un représentant »), sous le titre **« Commercial indépendant edPage »**, avec votre nom et votre téléphone, jamais votre code ni votre numéro d'ordre.
 
-Cela demande votre accord écrit : dans **Paramètres > Profil**, section « Publication sur les sites des marques », saisissez le téléphone à publier, cochez la case puis « Donner mon accord ». La date et la version du texte sont conservées. Vous pouvez **retirer votre accord** au même endroit : vous n'êtes alors plus publié. Sans accord, vous n'êtes pas publié du tout. Vous n'apparaissez que pour les marques dont le produit vous est confié, tant que votre code est actif.
+Cela demande votre accord écrit : dans **Paramètres > Profil**, section « Publication sur les sites des marques », saisissez le téléphone à publier, cochez la case puis « Donner mon accord ». La date et la version du texte sont conservées. Vous pouvez **retirer votre accord** au même endroit : vous n'êtes alors plus publié. Sans accord, vous n'êtes pas publié du tout. Vous n'apparaissez que pour les marques qui vous sont confiées, tant que votre code est actif.
 
 Un visiteur du site peut vous choisir : sa demande de devis ou de contact arrive alors dans vos pistes, et **votre code est rattaché à ce client comme s'il l'avait saisi** (donc votre commission), sauf s'il a déjà un code : le premier code reste définitif.
 
@@ -186,7 +186,7 @@ Un visiteur du site peut vous choisir : sa demande de devis ou de contact arrive
 
 La commission se paie selon l'un de deux régimes. Une **date de bascule**, fixée par l'administrateur sur décision de la Direction (réglage « Paiement des commissions à l'encaissement : date de bascule »), les sépare. Les fiches déjà émises avant cette date finissent leur cours normalement.
 
-**Avant la date de bascule (ancien régime).** Le 1er de chaque mois, Naia établit votre **fiche de commissions** du mois précédent, par produit. Validez-la ou contestez-la sous 5 jours ouvrés ; sans réponse, elle est considérée comme validée. Une fiche validée est payée sous 5 jours ouvrés, avec son reçu.
+**Avant la date de bascule (ancien régime).** Le 1er de chaque mois, Naia établit votre **fiche de commissions** du mois précédent, par marque. Validez-la ou contestez-la sous 5 jours ouvrés ; sans réponse, elle est considérée comme validée. Une fiche validée est payée sous 5 jours ouvrés, avec son reçu.
 
 **À partir de la date de bascule.** La commission n'attend plus la fiche mensuelle : **chaque encaissement de votre client crée une ligne de commission et un ordre de paiement distinct**.
 
@@ -200,6 +200,15 @@ La commission se paie selon l'un de deux régimes. Une **date de bascule**, fix�
 - Chaque mois, Naia établit votre **relevé** (« Relevés mensuels », dans **Commissions**) : la liste des lignes du mois écoulé avec leur état, les reprises et le net. C'est un **document** : il n'y a **rien à valider**.
 - Vous pouvez **contester un paiement** depuis la ligne payée (bouton « Contester ce paiement », à côté de son reçu), avec un motif, **dans les 5 jours ouvrés après la date du reçu** ; le dernier jour compte, le bouton disparaît ensuite. Votre référent et la Direction sont avertis, et la Direction vous répond avec un motif **sous 10 jours ouvrés** : paiement maintenu, complément à verser (une nouvelle ligne, payée comme les autres) ou trop-perçu à reprendre (déduit de votre prochain ordre). La ligne payée n'est jamais modifiée.
 
+### Commissions validées par la Direction {#commissions-validees}
+
+À partir d'une date fixée par la Direction, chaque nouvelle commission payée à l'encaissement est préparée par l'Administration (finances) puis validée par la Direction avant de vous être payée. Les commissions créées avant cette date ne changent pas.
+
+- Vous recevez un avis dans Naia à la création de la commission, avec la date « payable le ».
+- Son état : **En attente**, **Préparée**, **Validée**, puis **Payée**. Elle peut aussi être **Suspendue**, **Contestée** ou **Reprise**.
+- Une commission qui reste **En attente** affiche sa raison quand elle est retenue : code en pause ou non actif, aucun contrat signé, contestation écrite du paiement, pays non validé, délai de rétractation NEXTBOXX.
+- Si la Direction la refuse, elle revient **En attente**.
+
 ### Si vous exercez hors du Togo
 
 - Vous touchez en plus une **prime de nouveau pays** de 50 000 FCFA à votre première vente encaissée dans le pays, puis, pendant 24 mois après le rattachement du client, 25 % (paiement unique) ou 15 % (récurrent) sur ses licences, pôles, modules et options, 10 % sur la maintenance et 10 % sur l'hébergement vendu avec la licence. Ces avantages ont leur propre ligne sur la fiche.
@@ -210,11 +219,11 @@ La commission se paie selon l'un de deux régimes. Une **date de bascule**, fix�
 ## Contrat, objectifs et bilans
 
 - Votre contrat commence par une **période d'essai** (6 mois par défaut ; la durée de votre contrat est indiquée sur sa fiche), renouvelable une seule fois pour la même durée.
-- Vos **objectifs** sont fixés par mois et par produit : prospection, activation des démos et propositions, ventes.
+- Vos **objectifs** sont fixés par mois et par marque : prospection, activation des démos et propositions, ventes.
 - À la fin de chaque mois, un **bilan** compare le réalisé à vos cibles. Vous le retrouvez dans **Réseau commercial > Mes contrats et marques confiées**.
 - 15 jours avant la fin de l'essai, le responsable commercial décide de renouveler ou non votre contrat.
 - À la fin du contrat, votre compte est suspendu, votre code est retiré (il reste attaché à vos clients) et vos pistes ouvertes sont réattribuées. Les licences encaissées dans les 6 mois et les mensualités des abonnements signés pendant votre contrat vous restent dues, sauf manquement grave.
 
 ## Nouvelle version de votre contrat
 
-Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous demande de signer la nouvelle à votre connexion suivante : lisez-la jusqu'en bas, demandez le code reçu par e-mail et signez. Tant que ce n'est pas fait, vous ne pouvez pas continuer dans l'application. Votre ancienne version et sa signature restent consultables dans **Mes documents** (menu de votre compte : votre nom, en bas du menu de gauche). Les produits qui vous sont confiés ne changent pas : ils dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
+Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous demande de signer la nouvelle à votre connexion suivante : lisez-la jusqu'en bas, demandez le code reçu par e-mail et signez. Tant que ce n'est pas fait, vous ne pouvez pas continuer dans l'application. Votre ancienne version et sa signature restent consultables dans **Mes documents** (menu de votre compte : votre nom, en bas du menu de gauche). Les marques qui vous sont confiées ne changent pas : elles dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
