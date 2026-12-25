@@ -30,14 +30,14 @@ La double authentification est obligatoire pour vous (voir [Sécurité du compte
 
 ### Dossiers du personnel
 
-Dans **Personnel > Personnel**, onglet **Personnel** :
+Dans **Personnel > Personnel**, onglet **Personnel**, deux chiffres (**Personnes en poste**, **Échéances à suivre**) précèdent la liste des dossiers. Un dossier a les onglets **Dossier** (emploi, rémunération, informations personnelles), **Pièces**, **Congés** et, pour le gestionnaire RH, **Paie** ; les boutons **Modifier** et **Attestation de travail (PDF)** sont en haut. Depuis cette page et ces onglets :
 
 - ouvrez un dossier pour un compte interne (jamais pour un client, un prestataire externe ou un acteur commercial) : poste, Unité, contrat, responsable hiérarchique, salaire, coordonnées de paiement ;
-- joignez les pièces : contrat, identité, diplôme, médical… Elles sont stockées chiffrées et lisibles par vous, la Direction et le salarié concerné ;
+- joignez les pièces dans l'onglet **Pièces** : contrat, identité, diplôme, médical… Elles sont stockées chiffrées et lisibles par vous, la Direction et le salarié concerné ;
 - la fin d'une période d'essai ou d'un CDD vous est signalée 30 jours avant (par défaut) ; la liste affiche alors un badge d'échéance ;
 - quand un salarié part, renseignez sa **date de départ** : la liste affiche **Parti le** suivi de la date, et **Conservation échue** une fois la durée de conservation passée.
 
-Chaque ouverture de dossier et chaque lecture de pièce sont inscrites au journal d'audit. Une fois la mention **Conservation échue** affichée (5 ans après le départ par défaut), vous pouvez cliquer sur **Purger le dossier** : les pièces et les données personnelles sont effacées, l'identité et les dates gardées.
+Chaque ouverture de dossier et chaque lecture de pièce sont inscrites au journal d'audit. Une fois la mention **Conservation échue** affichée (5 ans après le départ par défaut), vous pouvez cliquer sur **Purger le dossier**, en haut du dossier : les pièces et les données personnelles sont effacées, l'identité et les dates gardées.
 
 ### Congés et absences
 
@@ -50,7 +50,7 @@ Le sous-menu **Personnel > Congés** a trois pages :
 À savoir :
 
 - Le décompte se fait en jours ouvrés, sans les week-ends ni les jours fériés.
-- Sur le dossier d'un salarié, la section **Congés et absences** montre ses soldes. Vous pouvez y **saisir un congé à sa place** (formulaire de demande) et y **fixer son solde d'ouverture** : choisissez le type de congé et l'année, saisissez le **Solde d'ouverture** en jours, puis **Fixer le solde**. Faites-le pour un salarié qui arrive avec des jours déjà acquis.
+- Sur le dossier d'un salarié, l'onglet **Congés**, section **Congés et absences**, montre ses soldes. Vous pouvez y **saisir un congé à sa place** (formulaire de demande) et y **fixer son solde d'ouverture** : choisissez le type de congé et l'année, saisissez le **Solde d'ouverture** en jours, puis **Fixer le solde**. Faites-le pour un salarié qui arrive avec des jours déjà acquis.
 
 ### Besoins de renfort
 
@@ -64,7 +64,7 @@ Pour une arrivée ou un départ, envoyez une **demande de création ou de retrai
 
 ### Paie
 
-Dans **Personnel > Paie**, chaque mois :
+Dans **Personnel > Paie**, la liste des lots montre la période, la référence, l'état, le nombre de bulletins et le net. Ouvrez un lot pour voir ses totaux (**Net**, **Brut**, **CNSS salarié**, **IRPP**) ; ses boutons sont en haut de la page. Chaque mois :
 
 1. **Ouvrez le mois** : chaque salarié en poste qui a un salaire de base reçoit un bulletin.
 2. **Saisissez les variables** : primes, heures supplémentaires, retenues. Naia calcule le brut, la CNSS, l'IRPP et le net, avec les taux en vigueur.
@@ -74,7 +74,7 @@ Un lot passe par trois états : **En préparation** (vous le complétez), **À v
 
 À la validation, les bulletins (`BUL-AAAA-XXX`) sont émis sur le papier en-tête, chaque bulletin reçoit son ordre de paiement dans la Caisse, et les charges sociales et l'IRPP deviennent des dépenses à payer le mois suivant.
 
-Naia produit aussi les états à déclarer en Excel (CNSS et IRPP du mois, état annuel) et l'**attestation de travail** (PDF), disponible sur le dossier du salarié. La télédéclaration se fait hors de Naia. Pour un salarié qui arrive en cours d'année, saisissez ses **cumuls de paie d'ouverture** sur son dossier : choisissez l'année, saisissez les cumuls, puis **Enregistrer les cumuls**.
+Naia produit aussi les états à déclarer en Excel (CNSS et IRPP du mois, état annuel) et l'**attestation de travail** (PDF), disponible en haut du dossier du salarié. La télédéclaration se fait hors de Naia. Pour un salarié qui arrive en cours d'année, saisissez ses **cumuls de paie d'ouverture** dans l'onglet **Paie** de son dossier : choisissez l'année, saisissez les cumuls, puis **Enregistrer les cumuls**.
 
 ## Partie B — Employé {#partie-b-salarie}
 
