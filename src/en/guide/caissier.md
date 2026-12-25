@@ -43,7 +43,7 @@ From a cash desk's page (**Finance > Cash desk > Cash desk**), **Collect** a pay
 
 Each identified payment gets its **receipt** (`REC-AAAA-XXX`), sent as a PDF to the payer whose address is known. It can be resent from the journal, unless cancelled. Clients and the network share the same series. Each collection also has its **revenue slip** (`RCT-AAAA-XXX`), which you download from the journal.
 
-**Cancelling a collection.** On the journal line, **Cancel the collection**, with the reason. Naia writes the reverse entry, the payment becomes "Cancelled", the invoice is due again, the commissions are taken back and Management is alerted. Nothing is deleted: the receipt keeps its number and prints as "cancelled". If the collection had created a client credit, that credit is cancelled, with the payments made with it. Cancelling is refused if a refund is asked or made on this payment. For a reseller, it does not undo the effects of the payment (order paid or activated, entry fee, maintenance): tell Management.
+**Cancelling a collection.** On the journal line, **Cancel the collection**, with the reason. Naia writes the reverse entry, the payment becomes "Cancelled", the invoice is due again, the related commissions and SEDVER Connect credits are taken back and Management is alerted. Nothing is deleted: the receipt keeps its number and prints as "cancelled". If the collection had created a client credit, that credit is cancelled, with the payments made with it. Cancelling is refused if a refund is asked or made on this payment. For a reseller, it does not undo the effects of the payment (order paid or activated, entry fee, maintenance): tell Management.
 
 **Suspense account**: a payment no one can identify yet enters the journal without a receipt. Allocate it as soon as you know what it pays; the receipt is then issued.
 
@@ -117,6 +117,16 @@ The **Cash desk** page lists the **Outflows to record**: validated expenses and 
 
 A supporting document is lost? **Cash desk > Declarations of loss**, then **Declare a loss**: who declares it and their function, the subject, the payment date, how it was lost and, if you have them, the beneficiary, the amount, how it was paid, another proof and the paid expense. The declaration (**DPJ**) goes to Management; print its PDF for the signatures. It cannot be changed, moves no money, and an expense has only one.
 
+## SEDVER Connect credits {#sedver-connect-credits}
+
+**Finance > Billing > SEDVER Connect credits** follows, client by client, the **WhatsApp codes** and the **SMS**. The two balances are never added up.
+
+- **Add credits**: choose the **Invoice line**, the **Type** and the **Number of credits**. Only **SEDVER Connect** invoices collected in full are offered, and a line is credited only once. Naia sends nothing to SEDVER: make the credit on SEDVER too.
+- **Cancelling a collection**: if the invoice is no longer paid in full, the credits are taken back. A balance can then turn negative; you and Management are told.
+- **Record a balance read**: Naia does not receive consumption. Enter the balance read on SEDVER; it replaces the computed balance.
+- **Alert threshold**: per client and type. The client is marked **Low stock** when the balance reaches the threshold. No threshold, no alert.
+- **Monthly follow-up**: choose the **Month** and the **Type**, then **Export the follow-up** (PDF numbered **SCR**). Consumption only shows if a balance was read during the month.
+
 ## Refunds
 
 In **Finance > Cash desk > Refunds**, request the refund of all or part of a confirmed payment, with the amount, reason and beneficiary. Management approves or refuses; approval creates a payment order. Once the order is paid, the credit note is issued and the commission calculated on that payment is taken back.
@@ -141,5 +151,5 @@ Naia does not remind an invoice that is paid, cancelled, covered by a credit not
 
 - **Finance > Billing > Unpaid invoices**: everything owed, with the reminders sent. Naia sends reminders before the due date and follow-ups after it on its own, every day at 8 am.
 - **Finance > Financial statements** (cash statements): for a period and a desk (or all), opening and closing balances, inflows and outflows by nature and by method, income by brand and by client, expenses by type, commissions to pay and unpaid items. The statement exports to PDF and Excel, the journal to PDF, Excel and CSV, and, in **Reports**, the **SYSCOHADA accounting (CSV)** and **SYSCOHADA accounting (Excel)** exports are for the accountant.
-- **Finance > Cash desk > NEXTBOXX** (Kura): the instalments paid in Kura, with their source: "Read in Kura" or "Manual entry". Until the reading of Kura is connected (the page header says so), enter each instalment by hand, with the Kura receipt reference; once connected, Naia reads Kura every hour. An instalment entered by hand is corrected with **Correct**: "Refunded in Kura" (with the refunded amount) or "Cancelled in Kura". An instalment read from Kura is not corrected in Naia: Kura corrects it itself.
+- **Finance > Cash desk > NEXTBOXX** (Kura): the instalments paid in Kura, with their source: "Read in Kura" or "Manual entry". Until the reading of Kura is connected (the page header says so), enter each instalment by hand, with the Kura receipt reference; once connected, Naia reads Kura every hour. An instalment entered by hand is not reversed from the journal: it is corrected here, with **Correct**: "Refunded in Kura" (with the refunded amount) or "Cancelled in Kura". An instalment read from Kura is not corrected in Naia, not even from the journal: Kura corrects it itself. If Kura sends an instalment already entered by hand, with the same receipt reference, it is counted once, at Kura's amount.
 - **Finance > Commissions** (sales commissions), then **Invoices** and **Credit notes** under **Finance > Billing**: read-only.

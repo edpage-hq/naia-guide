@@ -136,6 +136,10 @@ The page also shows the **at-risk projects**: those for which the cashier report
 - **Correct** a validated balance: enter the right balance and the reason; the difference is written in the journal, dated today, and the statement keeps its amount.
 - **Cash count**: the list of notes and coins counted is set in **Finance > Finance settings**, **Cash count** tab.
 
+## SEDVER Connect credits {#sedver-connect-credits}
+
+**Finance > Billing > SEDVER Connect credits**, read-only: the **WhatsApp codes** and **SMS** balances per client, the clients with **Low stock** or a **Negative balance**, the latest movements and the **Monthly follow-up** export. You are told when cancelling a collection turns a balance negative.
+
 ## Settings you decide
 
 The **Settings** screen is reserved to the administrator. For the settings below, you decide, then **you ask the administrator** to enter them: they set the value, the effective date (never in the past) and a reason, and the history keeps the old value (see [Back-office settings](./administrateur#back-office-settings)).

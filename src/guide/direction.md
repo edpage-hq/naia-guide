@@ -136,6 +136,10 @@ La page montre aussi les **projets à risque** : ceux dont le caissier a signal�
 - **Corriger** un solde validé : saisissez le solde exact et le motif ; la différence est écrite au journal à la date du jour, et le procès-verbal garde son montant.
 - **Billetage** : la liste des coupures et des pièces comptées se règle dans **Finances > Paramètres**, onglet **Billetage**.
 
+## Crédits SEDVER Connect {#credits-sedver-connect}
+
+**Finances > Facturation > Crédits SEDVER Connect**, en lecture : les soldes de **Codes WhatsApp** et de **SMS** par client, les clients au **Stock bas** ou au **Solde négatif**, les derniers mouvements et l'export du **Suivi mensuel**. Vous êtes prévenu quand l'annulation d'un encaissement rend un solde négatif.
+
 ## Réglages que vous décidez
 
 L'écran **Paramètres** est réservé à l'administrateur. Pour les réglages ci-dessous, c'est vous qui décidez, puis **vous demandez à l'administrateur** de les saisir : il fixe la valeur, la date d'effet (jamais dans le passé) et un motif, et l'historique garde l'ancienne valeur (voir [Réglages du back-office](./administrateur#reglages-du-back-office)).

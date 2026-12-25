@@ -43,7 +43,7 @@ Depuis la fiche d'une caisse (**Finances > Caisse > Caisse**), **Encaisser** un 
 
 Chaque paiement identifié reçoit son **reçu** (`REC-AAAA-XXX`), envoyé en PDF au payeur dont l'adresse est connue. Il se renvoie depuis le journal, sauf s'il est annulé. La même série sert aux clients et au réseau. Chaque encaissement a aussi sa **fiche de recette** (`RCT-AAAA-XXX`), que vous téléchargez depuis le journal.
 
-**Annuler un encaissement.** Sur la ligne du journal, **Annuler l'encaissement**, avec le motif. Naia passe l'écriture inverse, le paiement devient « Annulé », la facture est à nouveau due, les commissions sont reprises et la Direction est alertée. Rien n'est supprimé : le reçu garde son numéro et s'imprime « annulé ». Si l'encaissement avait créé un crédit client, ce crédit est annulé, ainsi que les paiements faits avec lui. L'annulation est refusée si un remboursement est demandé ou effectué sur ce paiement. Pour un revendeur, elle ne défait pas les effets du paiement (commande payée ou activée, droit d'entrée, maintenance) : signalez-le à la Direction.
+**Annuler un encaissement.** Sur la ligne du journal, **Annuler l'encaissement**, avec le motif. Naia passe l'écriture inverse, le paiement devient « Annulé », la facture est à nouveau due, les commissions et les crédits SEDVER Connect liés sont repris et la Direction est alertée. Rien n'est supprimé : le reçu garde son numéro et s'imprime « annulé ». Si l'encaissement avait créé un crédit client, ce crédit est annulé, ainsi que les paiements faits avec lui. L'annulation est refusée si un remboursement est demandé ou effectué sur ce paiement. Pour un revendeur, elle ne défait pas les effets du paiement (commande payée ou activée, droit d'entrée, maintenance) : signalez-le à la Direction.
 
 **Compte d'attente** : un paiement que personne ne sait encore identifier entre dans le journal sans reçu. Affectez-le dès que vous savez ce qu'il paie ; le reçu est alors émis.
 
@@ -107,7 +107,7 @@ Quand la Direction a accepté les deux tranches d'un revendeur (BCA ou droit d'e
 
 ## Journal d'un compte {#journal}
 
-Sur la fiche d'un compte, chaque ligne montre sa pièce et le **solde** après elle. Filtrez par dates et par type ; **Journal (PDF)** imprime la période affichée par les dates (le jour même sans date), numérotée **JC**. Le filtre par type ne change pas le PDF.
+Sur la fiche d'un compte, chaque ligne montre sa pièce, sa **Source** (Naia, Kura, Kura saisie dans Naia, Commande de revendeur (BCA) ou SEDVER) et le **solde** après elle. Filtrez par dates et par type ; **Journal (PDF)** imprime la période affichée par les dates (le jour même sans date), numérotée **JC**. Le filtre par type ne change pas le PDF.
 
 ## Sorties à enregistrer {#sorties}
 
@@ -116,6 +116,16 @@ La page **Caisse** liste les **Sorties à enregistrer** : les dépenses validée
 ## Déclaration de perte {#declaration-de-perte}
 
 Un justificatif est perdu ? **Caisse > Déclarations de perte**, puis **Déclarer une perte** : qui déclare et sa fonction, l'objet, la date du paiement, les circonstances et, si vous les avez, le bénéficiaire, le montant, le moyen, une autre preuve et la fiche de dépense payée. La déclaration (**DPJ**) est envoyée à la Direction ; imprimez son PDF pour les signatures. Elle ne se modifie pas, ne déplace aucun argent, et une dépense n'en a qu'une.
+
+## Crédits SEDVER Connect {#credits-sedver-connect}
+
+**Finances > Facturation > Crédits SEDVER Connect** suit, client par client, les **Codes WhatsApp** et les **SMS**. Les deux soldes ne s'additionnent pas.
+
+- **Créditer** : choisissez la **Ligne de facture**, le **Type** et le **Nombre de crédits**. Seules les factures **SEDVER Connect** entièrement encaissées sont proposées, et une ligne n'est créditée qu'une fois. Naia n'envoie rien à SEDVER : faites aussi le crédit sur SEDVER.
+- **Annulation d'un encaissement** : si la facture n'est plus soldée, les crédits sont repris. Un solde peut alors devenir négatif ; il est signalé à vous et à la Direction.
+- **Saisir un solde relevé** : Naia ne reçoit pas la consommation. Saisissez le solde lu sur SEDVER ; il remplace le solde calculé.
+- **Seuil d'alerte** : par client et par type. Le client est marqué **Stock bas** quand son solde atteint le seuil. Sans seuil, pas d'alerte.
+- **Suivi mensuel** : choisissez le **Mois** et le **Type**, puis **Exporter le suivi** (PDF numéroté **SCR**). La consommation n'y figure que si un solde a été relevé dans le mois.
 
 ## Remboursements
 
@@ -141,5 +151,5 @@ Naia ne relance pas une facture payée, annulée, couverte par un avoir, ou dont
 
 - **Finances > Facturation > Impayés** : tout ce qui est dû, avec les rappels envoyés. Naia envoie lui-même les rappels avant échéance et les relances après échéance, chaque jour à 8 h.
 - **Finances > États** (états de caisse) : pour une période et une caisse (ou toutes), les soldes d'ouverture et de clôture, les entrées et sorties par nature et par mode, les recettes par marque et par client, les dépenses par type, les commissions à payer et les impayés. L'état s'exporte en PDF et en Excel, le journal en PDF, Excel et CSV, et, dans **Rapports**, les exports **Comptable SYSCOHADA (CSV)** et **Comptable SYSCOHADA (Excel)** servent au comptable.
-- **Finances > Caisse > NEXTBOXX** (Kura) : les tranches payées dans Kura, avec leur source : « Lue dans Kura » ou « Saisie manuelle ». Tant que la lecture de Kura n'est pas branchée (l'en-tête de la page le dit), saisissez chaque tranche à la main, avec la référence du reçu Kura ; une fois branchée, Naia lit Kura toutes les heures. Une tranche saisie à la main se corrige avec **Corriger** : « Remboursée dans Kura » (avec le montant remboursé) ou « Annulée dans Kura ». Une tranche lue dans Kura ne se corrige pas dans Naia : Kura la corrige lui-même.
+- **Finances > Caisse > NEXTBOXX** (Kura) : les tranches payées dans Kura, avec leur source : « Lue dans Kura » ou « Saisie manuelle ». Tant que la lecture de Kura n'est pas branchée (l'en-tête de la page le dit), saisissez chaque tranche à la main, avec la référence du reçu Kura ; une fois branchée, Naia lit Kura toutes les heures. Une tranche saisie à la main ne se contrepasse pas depuis le journal : elle se corrige ici, avec **Corriger** : « Remboursée dans Kura » (avec le montant remboursé) ou « Annulée dans Kura ». Une tranche lue dans Kura ne se corrige pas dans Naia, ni depuis le journal : Kura la corrige lui-même. Si Kura envoie une tranche déjà saisie à la main, avec la même référence de reçu, elle n'est comptée qu'une fois, au montant de Kura.
 - **Finances > Commissions** (commissions ventes), puis **Factures** et **Avoirs** dans **Finances > Facturation** : en lecture.
