@@ -85,6 +85,18 @@ After the switchover date, each client payment creates **one payment order per c
 - A **released** commission order (due on working day 3) that is **still unpaid** at the end of its due day raises an **alert** for the Cashier and the Direction, once per order; it closes when the order is paid.
 - When a **member** contests a commission payment, **Management** decides; you have nothing to rule on. A **complement** that is decided arrives as a new order, to be paid like the others; the payment already made is never changed.
 
+### Preparing commissions {#preparing-commissions}
+
+Once Management has set the date of the commission validation, lines created from that date no longer get an automatic order: you prepare them. They appear in your tasks (**Commissions to prepare**) the day they are created.
+
+1. Open **Finance > Commissions > Sales**, state filter **Pending**.
+2. Tick one or several lines, then **Prepare**: the window shows each beneficiary, each amount and the total.
+3. The line becomes **Prepared** and Management is told. After it is validated (**Validated**), pay the order from its “payable on” date.
+
+- Naia refuses the whole batch if one line cannot be prepared (code paused or not active, no signed contract, written dispute) or if it is your own commission.
+- An order refused by Management, or cancelled, sends the line back to **Pending**.
+- You are alerted if a line is not validated the day before it is due, and again if it is not paid when due.
+
 ## Milestone payment status {#milestone-status}
 
 When a billable milestone is validated on a project, you're notified in the app and by e-mail. The **Finance > Billing > Unpaid invoices** page lists, under **Signalled billable milestones**, the milestones to follow with their signalled amount. For each one, choose the **Payment status** (**Up to date** or **Overdue**), then **Save the status**.

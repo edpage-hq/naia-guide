@@ -84,6 +84,15 @@ A commission line can be in one of these states:
 At the second fraud found by Management on your code, it's suspended automatically.
 :::
 
+### Commissions validated by Management {#validated-commissions}
+
+From a date set by Management, each new commission paid on collection is prepared by Administration (finance) and then validated by Management before you are paid. Commissions created before that date do not change.
+
+- You get a notice in Naia when the commission is created, with its “payable on” date.
+- Its state: **Pending**, **Prepared**, **Validated**, then **Paid**. It can also be **Suspended**, **Contested** or **Taken back**.
+- A commission that stays **Pending** shows its reason when it is held: code paused or not active, no signed contract, payment disputed in writing, country not validated, NEXTBOXX withdrawal period.
+- If Management refuses it, it goes back to **Pending**.
+
 ## New version of your charter
 
 The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents**. The brands entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.

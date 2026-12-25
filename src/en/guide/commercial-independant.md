@@ -200,6 +200,15 @@ A commission is paid under one of two regimes. A **switchover date**, set by the
 - Each month Naia draws up your **statement** ("Monthly statements", in **Commissions**): the lines of the past month with their state, the take-backs and the net. It is a **document**: there is **nothing to validate**.
 - You can **contest a payment** from the paid line ("Contest this payment" button, next to its receipt), with a reason, **within 5 working days of the receipt date**; the last day counts, and the button disappears afterwards. Your referent and the Direction are notified, and the Direction answers with a reason **within 10 working days**: payment stands, complement to pay (a new line, paid like the others) or overpayment to take back (deducted from your next order). The paid line itself is never changed.
 
+### Commissions validated by Management {#validated-commissions}
+
+From a date set by Management, each new commission paid on collection is prepared by Administration (finance) and then validated by Management before you are paid. Commissions created before that date do not change.
+
+- You get a notice in Naia when the commission is created, with its “payable on” date.
+- Its state: **Pending**, **Prepared**, **Validated**, then **Paid**. It can also be **Suspended**, **Contested** or **Taken back**.
+- A commission that stays **Pending** shows its reason when it is held: code paused or not active, no signed contract, payment disputed in writing, country not validated, NEXTBOXX withdrawal period.
+- If Management refuses it, it goes back to **Pending**.
+
 ### If you practise outside Togo
 
 - You also earn a **new country bonus** of 50,000 FCFA on your first collected sale in the country, then, for 24 months after the client is attached, 25% (one-off) or 15% (recurring) on their licences, poles, modules and options, 10% on maintenance and 10% on hosting sold with the licence. These benefits have their own line on the sheet.

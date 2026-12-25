@@ -316,6 +316,7 @@ In the Cash module you have the same rights as the cashier (see the [Cashier gui
 
 - you validate or refuse the **social charges and taxes** prepared by the payroll and the **transfers between cash desks** (never your own, unless you're the only administrator). Other expenses are decided by the Unit manager or Management (see [Requesting an expense](./introduction#requesting-an-expense)); [closings](./caissier#transfers-and-closings) are validated by Management, and you do not see the opening balances;
 - you can suspend, resume or cancel a **payment order**, with a reason;
+- once Management has set the date of the commission validation, you can prepare commissions like the cashier: see [Preparing commissions](./caissier.md#preparing-commissions);
 - you [prepare the payment orders](./caissier#payment-orders) of approved expenses; Management validates them;
 - you stop a proposal's recurrences, with a reason;
 - you set the **price on quote** of an offer (GED, ERA modules) from **Settings and access > Brands > Prices on quote**.

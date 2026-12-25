@@ -84,6 +84,15 @@ Une ligne de commission peut porter l'un de ces états :
 À la deuxième fraude constatée par la Direction sur votre code, il est suspendu automatiquement.
 :::
 
+### Commissions validées par la Direction {#commissions-validees}
+
+À partir d'une date fixée par la Direction, chaque nouvelle commission payée à l'encaissement est préparée par l'Administration (finances) puis validée par la Direction avant de vous être payée. Les commissions créées avant cette date ne changent pas.
+
+- Vous recevez un avis dans Naia à la création de la commission, avec la date « payable le ».
+- Son état : **En attente**, **Préparée**, **Validée**, puis **Payée**. Elle peut aussi être **Suspendue**, **Contestée** ou **Reprise**.
+- Une commission qui reste **En attente** affiche sa raison quand elle est retenue : code en pause ou non actif, aucun contrat signé, contestation écrite du paiement, pays non validé, délai de rétractation NEXTBOXX.
+- Si la Direction la refuse, elle revient **En attente**.
+
 ## Nouvelle version de votre charte
 
 Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous demande de signer la nouvelle à votre connexion suivante : lisez-la jusqu'en bas, demandez le code reçu par e-mail et signez. Tant que ce n'est pas fait, vous ne pouvez pas continuer dans l'application. Votre ancienne version et sa signature restent consultables dans **Mes documents**. Les marques qui vous sont confiées ne changent pas : elles dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.

@@ -305,9 +305,20 @@ A changed delay applies from today: days already past are not caught up.
 
 You also have the **Client statements and reminders** page (see the [cashier guide](./caissier#statements-and-reminders)).
 
+## Validating commissions {#validating-commissions}
+
+**The date.** Under **Finance > Finance settings**, **Commissions** tab, **Set the date**: from that day, each new commission paid on collection is prepared by Administration (finance) and then validated by you. The date is empty to start with (nothing changes), cannot be in the past and, once reached, no longer changes. Only the Director sets it. It requires payment of commissions on collection to be turned on already. Before choosing it, check that each active member has an active code and a contract signed in Naia.
+
+**Validation.** You are told when lines are prepared. Under **Finance > Commissions > Sales**, filter **Prepared**, tick one or several lines then **Validate**: the window shows each beneficiary, each amount and the total. Every commission is validated, whatever its amount.
+
+- **Refuse**, with a reason, sends the line back to **Pending**.
+- You validate neither an order you prepared, nor your own commission.
+- A deputy with the expenses area can validate and refuse.
+- You are alerted if a line is not validated the day before it is due, or not paid when due. The **Overview** also counts these lines in **Commissions to pay** (take-backs to deduct included) and the prepared lines in **Commissions to validate**, and shows the share of **Commissions paid on time**.
+
 ## Accounts, means and lists {#accounts-means-lists}
 
-**Finance > Finance settings**: only Management has access. Nine tabs:
+**Finance > Finance settings**: only Management has access. Ten tabs:
 
 - **Accounts**: the cash desks of edPage group. **Add an account** asks for a **Name**, a **Type** and, if you wish, a **Number**, which only Management and the cashier see. Accounts are in FCFA.
 - **Payment means**: **Add a means** asks for a **Label**, a **Type** (bank transfer, mobile money, card or cash) and a **Receiving account**. The means is offered when collecting and paying.
@@ -316,6 +327,7 @@ You also have the **Client statements and reminders** page (see the [cashier gui
 - **Reminders**: see [Payment reminders](#reminders).
 - **Cash count**: see [Cash desk](#cash).
 - **Expenses**: the **Unit manager ceiling (FCFA)** (a request already made keeps the lower of the two ceilings) and the **Thresholds of payment orders and payroll charges**.
+- **Commissions**: see [Validating commissions](#validating-commissions).
 - **Signature and stamp**: see [Signature and stamp](#signature-and-stamp).
 - **Models**: see [Word models](#word-models).
 

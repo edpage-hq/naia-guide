@@ -200,6 +200,15 @@ La commission se paie selon l'un de deux régimes. Une **date de bascule**, fix�
 - Chaque mois, Naia établit votre **relevé** (« Relevés mensuels », dans **Commissions**) : la liste des lignes du mois écoulé avec leur état, les reprises et le net. C'est un **document** : il n'y a **rien à valider**.
 - Vous pouvez **contester un paiement** depuis la ligne payée (bouton « Contester ce paiement », à côté de son reçu), avec un motif, **dans les 5 jours ouvrés après la date du reçu** ; le dernier jour compte, le bouton disparaît ensuite. Votre référent et la Direction sont avertis, et la Direction vous répond avec un motif **sous 10 jours ouvrés** : paiement maintenu, complément à verser (une nouvelle ligne, payée comme les autres) ou trop-perçu à reprendre (déduit de votre prochain ordre). La ligne payée n'est jamais modifiée.
 
+### Commissions validées par la Direction {#commissions-validees}
+
+À partir d'une date fixée par la Direction, chaque nouvelle commission payée à l'encaissement est préparée par l'Administration (finances) puis validée par la Direction avant de vous être payée. Les commissions créées avant cette date ne changent pas.
+
+- Vous recevez un avis dans Naia à la création de la commission, avec la date « payable le ».
+- Son état : **En attente**, **Préparée**, **Validée**, puis **Payée**. Elle peut aussi être **Suspendue**, **Contestée** ou **Reprise**.
+- Une commission qui reste **En attente** affiche sa raison quand elle est retenue : code en pause ou non actif, aucun contrat signé, contestation écrite du paiement, pays non validé, délai de rétractation NEXTBOXX.
+- Si la Direction la refuse, elle revient **En attente**.
+
 ### Si vous exercez hors du Togo
 
 - Vous touchez en plus une **prime de nouveau pays** de 50 000 FCFA à votre première vente encaissée dans le pays, puis, pendant 24 mois après le rattachement du client, 25 % (paiement unique) ou 15 % (récurrent) sur ses licences, pôles, modules et options, 10 % sur la maintenance et 10 % sur l'hébergement vendu avec la licence. Ces avantages ont leur propre ligne sur la fiche.

@@ -108,6 +108,7 @@ Both screens are under **Sales & marketing > Network management**.
 
 - **Old regime: monthly sheets.** The beneficiary validates the sheet or contests it within 5 days. When they contest it ("Contested"), you settle it (**Settle and validate**). Sheets already issued run their course after the switchover.
 - **New regime: one line per payment.** Each client payment creates a commission line, paid 3 working days later. A line has a status: **To pay**, **Held** (three reasons: country legal validation pending, NEXTBOXX withdrawal period, project completion certificate), **Suspended** (written dispute from the institution), **Paid**, **Contested** or **Cancelled**. The beneficiary no longer has a sheet to validate: they receive a **monthly statement**, a document with no validation.
+- From the date of the commission validation set by Management, new lines carry the states **Pending**, **Prepared**, **Validated** and **Paid**: Administration (finance) prepares them, Management validates them. You read them without acting.
 - **A member contesting a payment**: it shows in the "Payment contests" section and on your home page, but **Management decides** (payment stands, complement or overpayment).
 
 ### Influence partner rules and ELEIS

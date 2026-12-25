@@ -305,9 +305,20 @@ Un délai changé vaut à partir d'aujourd'hui : les jours déjà passés ne son
 
 Vous avez aussi la page **Relevés clients et relances** (voir le [guide du caissier](./caissier#releves-et-relances)).
 
+## Valider les commissions {#valider-commissions}
+
+**La date.** Dans **Finances > Paramètres**, onglet **Commissions**, **Régler la date** : à partir de ce jour, chaque nouvelle commission payée à l'encaissement est préparée par l'Administration (finances) puis validée par vous. La date est vide au départ (rien ne change), ne peut pas être dans le passé et, une fois atteinte, ne change plus. Seule la Direction titulaire la règle. Elle suppose que le paiement des commissions à l'encaissement soit déjà activé. Avant de la choisir, vérifiez que chaque membre actif a un code actif et un contrat signé dans Naia.
+
+**La validation.** Vous êtes prévenu quand des lignes sont préparées. Dans **Finances > Commissions > Ventes**, filtre **Préparée**, cochez une ou plusieurs lignes puis **Valider** : la fenêtre montre chaque bénéficiaire, chaque montant et le total. Toute commission est à valider, quel que soit son montant.
+
+- **Refuser**, avec un motif, renvoie la ligne **En attente**.
+- Vous ne validez ni un ordre que vous avez préparé, ni votre propre commission.
+- Un suppléant ayant le domaine des dépenses peut valider et refuser.
+- Une alerte vous est adressée si une ligne n'est pas validée la veille de son échéance, ou pas payée à l'échéance. La **Vue d'ensemble** compte aussi ces lignes dans **Commissions à payer** (reprises à déduire comprises) et les lignes préparées dans **Commissions à valider**, et affiche la part des **Commissions payées à temps**.
+
 ## Comptes, moyens et listes {#comptes-moyens-listes}
 
-**Finances > Paramètres** : seule la Direction y accède. L'écran **Comptes, moyens et listes** a neuf onglets :
+**Finances > Paramètres** : seule la Direction y accède. L'écran **Comptes, moyens et listes** a dix onglets :
 
 - **Comptes** : les caisses d'edPage group. **Ajouter un compte** demande un **Nom**, un **Type** et, si vous voulez, un **Numéro**, que seuls la Direction et le caissier voient. Les comptes sont en FCFA.
 - **Moyens de paiement** : **Ajouter un moyen** demande un **Libellé**, un **Type** (virement, mobile money, carte ou espèces) et un **Compte d'arrivée**. Le moyen est proposé à l'encaissement et au paiement.
@@ -316,6 +327,7 @@ Vous avez aussi la page **Relevés clients et relances** (voir le [guide du cais
 - **Relances** : voir [Relances des impayés](#relances).
 - **Billetage** : voir [Caisse](#caisse).
 - **Dépenses** : le **Plafond du responsable d'Unité (FCFA)** (une demande déjà faite garde le plus bas des deux plafonds) et les **Seuils des ordres de paiement et des charges de la paie**.
+- **Commissions** : voir [Valider les commissions](#valider-commissions).
 - **Signature et cachet** : voir [Signature et cachet](#signature-et-cachet).
 - **Modèles** : voir [Modèles Word](#modeles-word).
 

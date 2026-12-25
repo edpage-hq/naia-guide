@@ -108,6 +108,7 @@ Ces deux écrans sont dans **Ventes et marketing > Gestion du réseau**.
 
 - **Ancien régime : fiches mensuelles.** Le bénéficiaire valide sa fiche ou la conteste sous 5 jours. Quand il la conteste (état « Contestée »), c'est vous qui tranchez (**Trancher et valider**). Les fiches déjà émises vont à leur terme après la bascule.
 - **Nouveau régime : une ligne par encaissement.** Chaque paiement du client crée une ligne de commission, payée 3 jours ouvrés plus tard. Une ligne a un état : **À payer**, **Retenue** (trois raisons : validation juridique du pays en attente, délai de rétractation NEXTBOXX, attestation de fin de projet), **Suspendue** (contestation écrite de l'établissement), **Payée**, **Contestée** ou **Annulée**. Le bénéficiaire n'a plus de fiche à valider : il reçoit un **relevé mensuel**, document sans validation.
+- À partir de la date de validation des commissions réglée par la Direction, les nouvelles lignes portent les états **En attente**, **Préparée**, **Validée** et **Payée** : l'Administration (finances) les prépare, la Direction les valide. Vous les consultez sans agir.
 - **Contestation d'un paiement par un membre** : elle apparaît dans la section « Contestations de paiement » et sur votre page **Accueil**, mais **la Direction décide** (paiement maintenu, complément ou trop-perçu).
 
 ### Règles du partenaire d'influence et ELEIS

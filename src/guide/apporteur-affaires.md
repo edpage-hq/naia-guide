@@ -72,6 +72,15 @@ La commission se paie selon l'un de deux régimes. Une **date de bascule**, fix�
 
 Depuis la V3, vous ne touchez plus rien sur les projets et services d'edPage group. Les commissions déjà calculées sur d'anciens projets restent dues et figurent toujours dans votre historique.
 
+### Commissions validées par la Direction {#commissions-validees}
+
+À partir d'une date fixée par la Direction, chaque nouvelle commission payée à l'encaissement est préparée par l'Administration (finances) puis validée par la Direction avant de vous être payée. Les commissions créées avant cette date ne changent pas.
+
+- Vous recevez un avis dans Naia à la création de la commission, avec la date « payable le ».
+- Son état : **En attente**, **Préparée**, **Validée**, puis **Payée**. Elle peut aussi être **Suspendue**, **Contestée** ou **Reprise**.
+- Une commission qui reste **En attente** affiche sa raison quand elle est retenue : code en pause ou non actif, aucun contrat signé, contestation écrite du paiement, pays non validé, délai de rétractation NEXTBOXX.
+- Si la Direction la refuse, elle revient **En attente**.
+
 ## Inviter un client
 
 Si l'administrateur vous en a donné le droit, la page **Inviter** apparaît dans le menu **Paramétrage et accès** : elle vous permet d'inviter un client sur Naia et de suivre l'activation de son accès. C'est le seul type de compte que vous pouvez inviter. Sans ce droit, la page n'apparaît pas.

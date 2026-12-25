@@ -72,6 +72,15 @@ A commission is paid under one of two regimes. A **switchover date**, set by the
 
 Since V3, you no longer earn anything on edPage group's projects and services. Commissions already calculated on older projects remain due and still appear in your history.
 
+### Commissions validated by Management {#validated-commissions}
+
+From a date set by Management, each new commission paid on collection is prepared by Administration (finance) and then validated by Management before you are paid. Commissions created before that date do not change.
+
+- You get a notice in Naia when the commission is created, with its “payable on” date.
+- Its state: **Pending**, **Prepared**, **Validated**, then **Paid**. It can also be **Suspended**, **Contested** or **Taken back**.
+- A commission that stays **Pending** shows its reason when it is held: code paused or not active, no signed contract, payment disputed in writing, country not validated, NEXTBOXX withdrawal period.
+- If Management refuses it, it goes back to **Pending**.
+
 ## Inviting a client
 
 If the administrator gave you the right, the **Invite** page appears in the **Settings and access** menu: it lets you invite a client to Naia and follow the activation of their access. It's the only type of account you can invite. Without that right, the page doesn't appear.

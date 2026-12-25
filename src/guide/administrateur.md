@@ -316,6 +316,7 @@ Vous avez dans la Caisse les mêmes droits que le caissier (voir le [guide Caiss
 
 - vous validez ou refusez les **charges sociales et impôts** préparés par la paie et les **transferts entre caisses** (jamais les vôtres, sauf si vous êtes le seul administrateur). Les autres dépenses sont décidées par le responsable d'Unité ou la Direction (voir [Demander une dépense](./introduction#demander-une-depense)) ; les [arrêtés](./caissier#transferts-et-arretes) sont validés par la Direction, et vous ne voyez pas les soldes d'ouverture ;
 - vous pouvez suspendre, reprendre ou annuler un **ordre de paiement**, avec un motif ;
+- quand la Direction a réglé la date de validation des commissions, vous pouvez les préparer comme le caissier : voir [Préparer les commissions](./caissier.md#preparer-commissions) ;
 - vous [préparez les ordres de paiement](./caissier#ordres-de-paiement) des dépenses validées ; la Direction les valide ;
 - vous arrêtez les récurrences d'une proposition, avec un motif ;
 - vous fixez le **prix sur devis** d'une offre (GED, modules ERA) depuis **Paramétrage et accès > Marques > Prix sur devis**.

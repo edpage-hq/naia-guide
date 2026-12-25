@@ -85,6 +85,18 @@ Après la date de bascule, chaque encaissement client crée **un ordre de paieme
 - Un ordre de commission **libéré** (échéance J+3 ouvrés) et **toujours impayé** à la fin de son jour d'échéance déclenche une **alerte** pour la Caisse et la Direction, une seule fois par ordre ; elle se referme quand l'ordre est payé.
 - Quand un **membre** conteste un paiement de commission, la **Direction** décide ; vous n'avez rien à trancher. Un **complément** décidé arrive comme un nouvel ordre, à payer comme les autres ; le paiement déjà fait n'est jamais modifié.
 
+### Préparer les commissions {#preparer-commissions}
+
+Quand la Direction a réglé la date de validation des commissions, les lignes créées à partir de cette date n'ont plus d'ordre automatique : c'est à vous de les préparer. Elles apparaissent dans vos tâches (**Commissions à préparer**) le jour de leur création.
+
+1. Ouvrez **Finances > Commissions > Ventes**, filtre d'état **En attente**.
+2. Cochez une ou plusieurs lignes, puis **Préparer** : la fenêtre montre chaque bénéficiaire, chaque montant et le total.
+3. La ligne passe à **Préparée** et la Direction est prévenue. Après sa validation (**Validée**), payez l'ordre à partir de sa date « payable le ».
+
+- Naia refuse tout le lot si une ligne ne peut pas être préparée (code en pause ou non actif, aucun contrat signé, contestation écrite) ou si c'est votre propre commission.
+- Un ordre refusé par la Direction, ou annulé, renvoie la ligne **En attente**.
+- Vous recevez une alerte si une ligne n'est pas validée la veille de son échéance, et une autre si elle n'est pas payée à l'échéance.
+
 ## Statut de paiement des jalons {#statut-jalons}
 
 Quand un jalon facturable est validé sur un projet, vous êtes prévenu dans l'application et par e-mail. La page **Finances > Facturation > Impayés** liste, sous **Jalons facturables signalés**, les jalons à suivre avec le montant signalé. Pour chacun, choisissez le **Statut de paiement** (**À jour** ou **En retard**), puis **Enregistrer le statut**.
