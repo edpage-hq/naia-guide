@@ -58,7 +58,21 @@ Certains documents demandent votre signature, depuis l'onglet **Documents** de v
 - un éventuel **avenant**, une fois qu'il a été préparé par l'administrateur. La section **Avenants** n'apparaît qu'à ce moment-là ;
 - le **devis** et les **rapports** : le **rapport d'avancement** (RA) et le **rapport de projet** (RP).
 
-Vous signez avec un code reçu par e-mail : ouvrez le document, lisez-le jusqu'au bout, cliquez sur **Recevoir mon code de signature**, saisissez le code puis **Signer**. Vous pouvez aussi **Refuser** en indiquant un motif. Quand edPage a aussi signé, vous recevez par e-mail l'exemplaire scellé en PDF. Un rapport d'avancement (RA) signé valide le jalon concerné. Un devis non signé au bout de 30 jours expire.
+Vous signez avec un code reçu par e-mail : ouvrez le document, lisez-le jusqu'au bout, cliquez sur **Recevoir mon code par e-mail**, saisissez le code puis **Signer**. Vous pouvez aussi **Refuser** en indiquant un motif. Quand edPage a aussi signé, vous recevez par e-mail l'exemplaire scellé en PDF. Un rapport d'avancement (RA) signé valide le jalon concerné. Un devis non signé au bout de 30 jours expire.
+
+## Vos contrats {#contrats}
+
+**Clients et contrats > Contrats et annexes** : les contrats qu'edPage vous a envoyés, et eux seuls. Ouvrez un contrat pour lire son texte et **Lire le PDF**. Le texte est marqué « Version projet » ; l'accord sur les données (annexe 3) en fait partie.
+
+Pour signer : **Recevoir mon code par e-mail**, saisissez le code puis **Signer**. Vous pouvez aussi **Refuser** avec un motif. Quand la Direction d'edPage a signé à son tour, vous recevez l'exemplaire scellé par e-mail ; vous le retrouvez avec **Télécharger l’exemplaire signé**. Un contrat signé ne change plus : une modification fait l'objet d'un avenant.
+
+## Vos échéances {#echeances}
+
+**Clients et contrats > Échéances et rappels** : ce qui arrive à son terme pour vous (maintenance, abonnement ELEIS cloud, fin de gratuité, renouvellement SEDVER, tranche), en liste ou en **Calendrier**. Ouvrez une échéance pour voir son montant, sa facture et ses rappels.
+
+La maintenance est facultative et se paie d'avance. Sans elle, votre logiciel reste utilisable dans sa version installée, sans mises à jour ni support. Pour la reprendre, il faut payer les années non réglées : leur détail et leur total sont affichés sous **Pour reprendre la maintenance**.
+
+Une date passée sans facture affiche **En attente de facture**. Vous n'êtes en retard qu'après la date de paiement de la facture.
 
 ## Facturation et paiement
 
@@ -67,8 +81,9 @@ Chaque jalon facturable validé par votre chef de projet donne une facture : l'a
 Depuis l'onglet **Facturation** :
 
 - consultez l'échéancier de votre projet et le statut de chaque échéance (à venir, due, réglée) ;
-- téléchargez vos factures. Vous êtes prévenu par e-mail à leur envoi, puis relancé si une facture reste impayée après son échéance ;
-- réglez une facture en ligne par Mobile Money, ou déclarez un virement bancaire en joignant sa preuve (PDF ou image, 5 Mo au plus). Le caissier vérifie le virement sur le relevé, puis le valide ; s'il le refuse, vous voyez le motif ;
+- téléchargez vos factures. Une facture apparaît dans votre espace une fois qu'edPage l'a validée et envoyée ; vous êtes relancé si elle reste impayée après son échéance ;
+- edPage peut vous envoyer un **relevé de compte** par e-mail : vos factures, vos paiements, vos avoirs et le solde dû ;
+- réglez une facture en ligne par Mobile Money, ou déclarez un virement bancaire en joignant sa preuve (PDF, JPG ou PNG, 10 Mo au plus). Le caissier vérifie le virement sur le relevé, puis le valide ; s'il le refuse, vous voyez le motif ;
 - téléchargez le **reçu** de chaque paiement confirmé. Il vous est aussi envoyé par e-mail.
 
 ::: warning Facture impayée
@@ -91,4 +106,4 @@ Si vous avez acheté ERA, ELEIS ou un service SEDVER, vous n'avez pas forcément
 - **Infrastructure physique** : l'infrastructure installée chez vous (serveur, réseau…) figure sur une ligne à part de la proposition.
 - **Espace client** : l'équipe support vous envoie un lien personnel vers votre espace client edPage. Vous y créez et suivez vos demandes, donnez ou retirez votre accord pour une intervention à distance, retrouvez vos propositions, leur lien de paiement et vos reçus, et notez une demande résolue.
 - **Support** : écrivez à <support@edpage.net>. Chaque e-mail devient un ticket, et votre réponse à un e-mail du support complète le même ticket.
-- **Formation de mise en service** : depuis votre espace client, inscrivez vos participants aux sessions prévues pour votre établissement, dans la limite des places.
+- **Formation de mise en service** : depuis votre espace client, inscrivez vos participants aux sessions prévues pour votre établissement, dans la limite des places. Un participant dont vous indiquez l'adresse e-mail reçoit les informations de la session, puis ses changements ou son annulation.

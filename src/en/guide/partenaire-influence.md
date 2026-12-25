@@ -20,16 +20,17 @@ Deadlines: at least 3 videos a month, recorded within 3 business days. With no v
 
 You work in the **Ambassador space**. Your menu contains:
 
-- **Sales network > My activity** (**Ambassador space** page): your code and its status, your personal links, the uses of your code and your videos;
+- **Sales network > My activity** (**Ambassador space** page): your code and its status, its state for each brand (**My brands** link), your personal links, the uses of your code and your videos;
 - **Sales network > My commissions**: your monthly statements;
 - **Sales network > My training**: the training to pass;
+- **Sales network > My contracts and entrusted brands > My brands**: the annex, training and code of each brand;
 - **Support and operations** (your requests to edPage): your questions to support.
 
-You never see clients' data: only the anonymous list of your code's uses (date, product, payment status, your share) and the month's counter.
+You never see clients' data: only the anonymous list of your code's uses (date, brand, payment status, your share) and the month's counter.
 
 ## Joining the network
 
-1. Apply from the **Apply** link on the sign-in page ("Want to join the edPage network?"), choosing "Influence partner".
+1. Apply from the "Join the edPage network" page (Naia's address followed by `/rejoindre`) or from the form of a brand's site, choosing "Influence partner".
 2. If your application is accepted, you receive a personal link by e-mail, valid for 7 days. There you confirm your address with a code, read the charter to the end, choose your code, enter your details and sign with a second code.
 3. Once edPage group has countersigned the charter, you create your account. Your code exists, but it's **not active**.
 4. Take your training (about 1 h 30) from **My training** and pass its quiz (80% correct answers). Your code then becomes active.
@@ -50,7 +51,9 @@ Your code is in the form `EDI-NAME`. It's **public**: you share it in your video
 - It gives the client a **5% discount** on their first purchase, once. This discount is reserved for clients edPage group has never known: Naia checks it, and refuses it to a known client ("This code is reserved for new clients").
 - **New rules, from a date set by Management** (for proposals sent from that date): the 5% discount applies only to ERA and ELEIS **licences** (poles and modules included), not to the cloud, maintenance or hosting, nor to NEXTBOXX. Management tells you the date.
 - The first active code a client gives is linked to them for good. A client already linked to another code can't use yours, and you can't use your own code.
-- Your space gives one **personal link** per product (ERA Admissions, ELEIS CRM, Kura pre-registration, sedver.com order) that pre-fills your code in the form. Copy the link of the product you want in the **My partner code** box of your space and put it in your video's description: the client who opens it finds your code already filled in.
+- Your space gives one **personal link** per brand (ERA Admissions, ELEIS CRM, Kura pre-registration, sedver.com order) that pre-fills your code in the form. Copy the link of the brand you want in the **My partner code** box of your space and put it in your video's description: the client who opens it finds your code already filled in.
+
+Your code is active **brand by brand**: the common charter and the brand's annex signed (ERA, NEXTBOXX, ELEIS), then its training and quiz passed. ELEIS has no module or quiz: the brand cannot be active. The **My brands** page shows the state of each brand; **Read and sign the annex** opens the annex, **Ask for the brand** sends your request. The discount and the commission apply only to a brand active at the date of the sale. A brand **To decide** carries on as before until the Direction decides.
 
 ## Your videos
 
@@ -84,6 +87,17 @@ A commission line can be in one of these states:
 At the second fraud found by Management on your code, it's suspended automatically.
 :::
 
+### Commissions validated by Management {#validated-commissions}
+
+From a date set by Management, each new commission paid on collection is prepared by Administration (finance) and then validated by Management before you are paid. Commissions created before that date do not change.
+
+- You get a notice in Naia when the commission is created, with its “payable on” date.
+- Its state: **Pending**, **Prepared**, **Validated**, then **Paid**. It can also be **Suspended**, **Contested** or **Taken back**.
+- A commission that stays **Pending** shows its reason when it is held: code paused or not active, no signed contract, payment disputed in writing, country not validated, NEXTBOXX withdrawal period.
+- If Management refuses it, it goes back to **Pending**.
+
 ## New version of your charter
 
-The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents**. The products entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.
+The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents**. The brands entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.
+
+A version of **9 December 2026** separates the common charter from one annex per brand. The Direction sends it for signature when it decides to: you find it in **My documents**, and you are not blocked meanwhile. These texts are also "draft" versions.

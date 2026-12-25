@@ -6,7 +6,7 @@ layout: doc
 
 Follow your entry into the network, your code and your documents.
 
-This guide is for the **approved reseller**: a company established **outside Togo** that buys from edPage group the activation of a product for a named school and resells it in its own name, at the price it sets. For now only the **ERA** brand has a reseller offer; ELEIS and NEXTBOXX will open once their offer is defined.
+This guide is for the **approved reseller**: a company established **outside Togo** that buys from edPage group the activation of a product for a named school and resells it in its own name, at the price it sets. The **ERA** brand is resold. **NEXTBOXX** is not: you recommend it for a commission. No reseller annex is written for ELEIS yet.
 
 ## Your space
 
@@ -15,6 +15,7 @@ You work in **My reseller area**. Your menu contains:
 - **Sales network > My activity** (**My reseller area** page): your code, your figures, **What is waiting** and your maintenance schedule;
 - **Sales network > My leads**: the institutions you declared (see [Declaring your leads](#declaring-your-leads));
 - **Sales network > My clients and sales** (**Orders and installations** page): your price grid, your activation orders, your installations and your dedicated lines;
+- **Sales network > My clients and sales**, **My commissions** page: shown if you recommend NEXTBOXX;
 - **Support and operations** (N2 support): your level 2 support tickets;
 - **Sales network > My contracts and entrusted brands**: the **My brands** page (your formulas, where your entry stands, your volume, your exclusivities) and the **My documents** page, the documents edPage group sends you, to sign or signed. For you, **My documents** is in this menu; other roles find it in their account menu.
 
@@ -24,7 +25,7 @@ First sign-in (code received by e-mail, general terms, signing your contract): s
 
 Open **My reseller area**. The **What is waiting** block lists your entry steps to finish, your orders to send or to pay and your installments due, with the amount and an **Open** button to the page concerned. Further down, you find your maintenance dues and your documents. Your alerts arrive as notifications and by e-mail. Your account has no **Home** menu: everything starts from this area.
 
-You see nothing of other resellers, nor of the network's sales agents, referrers or partners. You earn no commission: you buy at the reseller price and sell at the price you set.
+You see nothing of other resellers, nor of the network's sales agents, referrers or partners. On software you earn no commission: you buy at the reseller price and sell at the price you set.
 
 ## Your code
 
@@ -43,17 +44,26 @@ Your price is not typed, it is **computed**: the normal price of each licence in
 
 ## Joining the network
 
-For each brand, three steps are needed before approval. The **My brands** page shows where you stand.
+You sign a **common contract** (RV-02) once, then **one annex per brand**: RV-05 for ERA, RV-06 for NEXTBOXX. The **My brands** page shows where you stand: for the contract and the annex, **To sign** opens the document sent to you, and **Waiting for edPage** means there is nothing to sign for now. Before a brand is approved:
 
-1. **Sign the approved reseller contract (RV-02).** edPage group sends it to you: an e-mail invites you to open it in **My documents**, read it to the end and sign it with a code received by e-mail. It carries a number `CRV-YYYY-NNN`. Until the legal counsel has validated it, it is published as a "draft" version;
-2. **Pay the entry fee**, due for each country covered: 750,000 FCFA for the standard formula, 1,000,000 FCFA for white label (excluding tax). It is collected in one payment at edPage group's Caisse, which sends you a numbered **receipt**;
-3. **Follow and pass the technical training** (preparing the institution's server, and set-up). Your account has no "My training" page: edPage group gives it to you and records its validation, which your area then shows. Until you are approved, your contact at edPage group is the person who sent your invitation; otherwise see [Need help?](./support).
+1. **Sign the approved reseller contract (RV-02).** edPage group sends it to you: an e-mail invites you to open it in **My documents**, read it to the end and sign it with a code received by e-mail. It carries a number `CRV-YYYY-NNN`. It holds for all your brands;
+2. **Sign the brand's annex**, sent after the common contract is signed (number `ANX-YYYY-NNN`);
+3. **Pay the entry fee**, for software only: 750,000 FCFA for the standard formula, 1,000,000 FCFA for white label (excluding tax, ERA price list). It is paid **only once** and holds for all software. NEXTBOXX asks for none. It is collected at edPage group's Caisse, which sends you a numbered **receipt**;
+4. **Pass the brand's training.** For ERA, the technical training (preparing the institution's server, and set-up); for NEXTBOXX, the module and its quiz (80 %). Resellers are not offered the quiz online: edPage group checks that you passed and records it. Until you are approved, your contact at edPage group is the person who sent your invitation; otherwise see [Need help?](./support).
 
-When the three steps are done, the Direction or the administrator **approves** you for the brand. You can then order activations (next section).
+When all of this is done, the Direction or the administrator **approves** you for the brand. These texts stay a "draft" version until the legal counsel has validated them.
 
-::: warning No order without the three steps
-Without a signed contract, a collected entry fee or a validated training, an order is refused. A brand without a published reseller offer cannot be opened either: Naia shows "[Brand] has no published reseller offer yet".
+A brand opened before the reseller annexes stays open: nothing is blocked while its annex is not signed.
+
+::: warning No order until the steps are done
+Without the steps above, an order is refused. A brand without a published reseller offer cannot be opened either: Naia shows "[Brand] has no published reseller offer yet".
 :::
+
+## Recommending NEXTBOXX
+
+NEXTBOXX involves no order, no white label, no exclusivity and no discount. Once approved, give your code to learners: when a learner who gave it enrolls after you signed your annex, you earn **10 %** of each tranche collected on their **first enrollment**.
+
+The **My commissions** page lists your lines, one per tranche collected, with your commission sheets and receipts. You can contest a line there. You only see your own lines.
 
 ## Ordering the activation of an institution
 
@@ -113,19 +123,19 @@ On the due date of each installation (one year after it went into service, then 
 
 The **My brands** page shows, for each brand, the **activations paid over 12 months**, by pole. An **activation** is one paid **new institution**, whatever its licences; licences added later do not count. In **white label**, a volume under **5** on the anniversary of your approval is reported to the Direction, which may move you back to the **standard** formula **for your new sales**; institutions already activated keep their brand.
 
-An **exclusivity** (amendment RV-03, number `AEX-YYYY-NNN`) reserves a country, a brand and some poles for you: you sign it in Naia, once the Direction has confirmed the list of the commercials in place printed in its annex. It is obtained by an objective (7 activations paid over 12 months in standard, 10 in white label, renewed every year) or by a prepaid purchase (3 or 5). During the exclusivity, edPage creates no commercial or referrer for that perimeter; the other pole stays open. If the objective is missed at the term, the Direction may lift the exclusivity.
+An **exclusivity** (amendment RV-03, number `AEX-YYYY-NNN`), for software only, reserves a country, a brand and some poles for you: you sign it in Naia, once the Direction has confirmed the list of the commercials in place printed in its annex. It is obtained by an objective (7 activations paid over 12 months in standard, 10 in white label, renewed every year) or by a prepaid purchase (3 or 5). During the exclusivity, edPage creates no commercial or referrer for that perimeter; the other pole stays open. If the objective is missed at the term, the Direction may lift the exclusivity.
 
 **Commercials in place.** During your exclusivity, the commercials and referrers already active in your country, brand and poles (the list confirmed by edPage, in the annex of your amendment) keep working; none is added. A member with no activity for 12 months may be removed by edPage and is not replaced. You receive the requests from your country's websites that choose no representative, except those of an influence partner, which edPage first gives to a member in place (white label formula).
 
-To order, the brand must be open for you (see above): otherwise the order button does not appear and your area gives the reason. A sale you make earns nobody a commission.
+To order, the brand must be open for you (see above): otherwise the order button does not appear and your area gives the reason. A software sale you make earns nobody a commission.
 
-**Institution already followed.** You cannot order for an institution that a lead of a member or of another reseller already follows for the same product (open lead, declared less than a year ago and not released after 60 days without contact): the order is refused with a message. Your **own** lead does not block you. The first declarant keeps the institution; you can order once the other lead is released or closed.
+**Institution already followed.** You cannot order for an institution that a lead of a member or of another reseller already follows for the same brand (open lead, declared less than a year ago and not released after 60 days without contact): the order is refused with a message. Your **own** lead does not block you. The first declarant keeps the institution; you can order once the other lead is released or closed.
 
 ## Declaring your leads
 
-**Sales network > My leads** lists the institutions you declared. **Declare a lead**: choose the product, enter the contact and the institution, then your next action if you wish. You are only offered the products of the brands you are approved for.
+**Sales network > My leads** lists the institutions you declared. **Declare a lead**: choose the brand, enter the contact and the institution, then your next action if you wish. You are only offered the brands you are approved for.
 
-- **Same registry as the members of the network.** The first declarant keeps the institution for the product. If another lead (a contractor's or another reseller's) already follows it, your declaration is refused with a message: there is no request to take part for a reseller, who earns no commission. Conversely, a contractor cannot declare an institution you follow: they get "already followed by an approved reseller", with neither your code nor your name.
+- **Same registry as the members of the network.** The first declarant keeps the institution for the brand. If another lead (a contractor's or another reseller's) already follows it, your declaration is refused with a message: there is no request to take part for a reseller, who earns no commission. Conversely, a contractor cannot declare an institution you follow: they get "already followed by an approved reseller", with neither your code nor your name.
 - **Following the lead.** On its page, **Add a contact** records each exchange and **Next action** keeps your reminder. With no contact recorded for **60 days**, the lead is released and another member may declare the institution; the page shows the expected date. You only see your own leads.
 - **Your code stays private.** The lead is tied to your reseller code, which proves your declaration; it is shown neither to contractors nor to managers. Their list of leads only says "Approved reseller" and your company name.
 
@@ -158,6 +168,6 @@ If an institution's maintenance has been unpaid for more than 15 days, N2 suppor
 
 While you are approved in the **standard formula** for a brand, your company name and country appear on the "Find a representative" page of that brand's website, with the "Exclusive reseller" mention if you hold an exclusivity in force. A **white-label** reseller is never published. Your code is never published. A quotation or contact request where a visitor chooses you arrives in "My leads".
 
-## New version of your reseller contract (RV-02) or exclusivity amendment (RV-03)
+## New version of your contract (RV-02), annexes or exclusivity amendment (RV-03)
 
-The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia sends you, for each approved brand (RV-02) and each exclusivity in force (RV-03), an **invitation to sign** the new one: a notification and an e-mail, then the document appears in **My documents** with the status "Sent". Read it to the end, request the code sent by e-mail and sign before the date shown. Nothing is blocked in your area while you wait. Your earlier version and its signature stay available in **My documents**. The products entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.
+The reseller texts moved to a **common contract** and **one annex per brand**. edPage group sends you, when it decides to and not automatically, an **invitation to sign**: the common contract, the annex of each software brand you already sell and the amendment of each exclusivity in force. You get a notification and an e-mail, then the document appears in **My documents** with the status "Sent". Read it to the end, request the code sent by e-mail and sign before the date shown. Nothing is blocked in your area while you wait. Your earlier versions and their signatures stay available. Your rights, prices, exclusivities and the entry fee already paid do not change.
