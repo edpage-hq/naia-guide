@@ -6,7 +6,7 @@ layout: doc
 
 Suivre votre entrée dans le réseau, votre code et vos documents.
 
-Ce guide concerne le **revendeur agréé** : une entreprise établie **hors du Togo**, qui achète à edPage group l'activation d'un produit pour un établissement nommé et la revend en son nom, au prix qu'elle fixe. Pour l'instant, seule la marque **ERA** a une offre revendeur ; ELEIS et NEXTBOXX s'ouvriront quand leur offre sera définie.
+Ce guide concerne le **revendeur agréé** : une entreprise établie **hors du Togo**, qui achète à edPage group l'activation d'un produit pour un établissement nommé et la revend en son nom, au prix qu'elle fixe. La marque **ERA** se revend. **NEXTBOXX** ne se revend pas : vous la recommandez contre une commission. Aucune annexe revendeur n'est encore rédigée pour ELEIS.
 
 ## Votre espace
 
@@ -15,6 +15,7 @@ Vous travaillez dans **Mon espace revendeur**. Votre menu contient :
 - **Réseau commercial > Mon activité** (page **Mon espace revendeur**) : votre code, vos chiffres, **Ce qui attend** et votre échéancier de maintenance ;
 - **Réseau commercial > Mes pistes** : les établissements que vous avez déclarés (voir [Déclarer vos pistes](#declarer-vos-pistes)) ;
 - **Réseau commercial > Mes clients et ventes** (page **Commandes et installations**) : la grille de vos prix, vos commandes d'activation, vos installations et vos lignes dédiées ;
+- **Réseau commercial > Mes clients et ventes**, page **Mes commissions** : visible si vous recommandez NEXTBOXX ;
 - **Support et opérations** (Support N2) : vos tickets de support de niveau 2 ;
 - **Réseau commercial > Mes contrats et marques confiées** : la page **Mes marques** (vos formules, l'état de votre entrée, votre volume, vos exclusivités) et la page **Mes documents**, les documents qu'edPage group vous adresse, à signer ou signés. Pour vous, **Mes documents** figure dans ce menu ; les autres rôles le trouvent dans le menu de leur compte.
 
@@ -24,7 +25,7 @@ Première connexion (code reçu par e-mail, conditions générales, signature de
 
 Ouvrez **Mon espace revendeur**. Le bloc **Ce qui attend** liste vos étapes d'entrée à terminer, vos commandes à envoyer ou à payer et vos tranches dues, avec le montant et un bouton **Ouvrir** vers la page concernée. Plus bas, vous trouvez vos échéances de maintenance et vos documents. Vos alertes arrivent en notifications et par e-mail. Votre compte n'a pas de menu **Accueil** : tout part de cet espace.
 
-Vous ne voyez rien des autres revendeurs, ni des commerciaux, apporteurs ou partenaires du réseau. Vous ne touchez aucune commission : vous achetez au prix revendeur et vous vendez au prix que vous fixez.
+Vous ne voyez rien des autres revendeurs, ni des commerciaux, apporteurs ou partenaires du réseau. Sur les logiciels, vous ne touchez aucune commission : vous achetez au prix revendeur et vous vendez au prix que vous fixez.
 
 ## Votre code
 
@@ -43,17 +44,26 @@ Votre prix n'est pas saisi, il est **calculé** : le prix normal de chaque licen
 
 ## Entrer dans le réseau
 
-Pour chaque marque, trois étapes sont nécessaires avant l'agrément. La page **Mes marques** montre où vous en êtes.
+Vous signez un **contrat commun** (RV-02) une seule fois, puis une **annexe par marque** : RV-05 pour ERA, RV-06 pour NEXTBOXX. La page **Mes marques** montre où vous en êtes : pour le contrat et l'annexe, **À signer** ouvre le document envoyé, et **En attente d'edPage** signifie que rien n'est à signer pour l'instant. Avant l'agrément d'une marque :
 
-1. **Signer le contrat de revendeur agréé (RV-02).** edPage group vous l'envoie : un e-mail vous invite à l'ouvrir dans **Mes documents**, à le lire jusqu'en bas et à le signer avec un code reçu par e-mail. Il porte un numéro `CRV-AAAA-NNN`. Tant que le conseil juridique ne l'a pas validé, il est publié en version « projet » ;
-2. **Payer le droit d'entrée**, dû pour chaque pays couvert : 750 000 FCFA en formule standard, 1 000 000 FCFA en marque blanche (hors taxes). Il est encaissé en une fois à la Caisse d'edPage group, qui vous envoie un **reçu** numéroté ;
-3. **Suivre et réussir la formation technique** (préparation du serveur de l'établissement et paramétrage). Votre compte n'a pas de page « Ma formation » : edPage group vous la dispense et en enregistre la validation, que votre espace affiche ensuite. Tant que vous n'êtes pas agréé, votre interlocuteur chez edPage group est la personne qui vous a envoyé votre invitation ; à défaut, voyez la page [Besoin d'aide ?](./support).
+1. **Signer le contrat de revendeur agréé (RV-02).** edPage group vous l'envoie : un e-mail vous invite à l'ouvrir dans **Mes documents**, à le lire jusqu'en bas et à le signer avec un code reçu par e-mail. Il porte un numéro `CRV-AAAA-NNN`. Il vaut pour toutes vos marques ;
+2. **Signer l'annexe de la marque**, envoyée après la signature du contrat commun (numéro `ANX-AAAA-NNN`) ;
+3. **Payer le droit d'entrée**, pour les logiciels seulement : 750 000 FCFA en formule standard, 1 000 000 FCFA en marque blanche (hors taxes, barème ERA). Il se paie **une seule fois** et vaut pour tous les logiciels. NEXTBOXX n'en demande aucun. Il est encaissé à la Caisse d'edPage group, qui vous envoie un **reçu** numéroté ;
+4. **Réussir la formation** de la marque. Pour ERA, la formation technique (préparation du serveur de l'établissement et paramétrage) ; pour NEXTBOXX, le module et son quiz (80 %). Le quiz n'est pas proposé en ligne aux revendeurs : edPage group vérifie votre réussite et l'enregistre. Tant que vous n'êtes pas agréé, votre interlocuteur chez edPage group est la personne qui vous a envoyé votre invitation ; à défaut, voyez la page [Besoin d'aide ?](./support).
 
-Quand les trois étapes sont faites, la Direction ou l'administrateur vous **agrée** pour la marque. Vous pouvez ensuite commander des activations (section suivante).
+Quand tout est fait, la Direction ou l'administrateur vous **agrée** pour la marque. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
 
-::: warning Aucune commande sans les trois étapes
-Sans contrat signé, sans droit d'entrée encaissé ou sans formation validée, une commande est refusée. Une marque sans offre revendeur publiée ne peut pas non plus être ouverte : Naia affiche « [Marque] n'a pas encore d'offre revendeur publiée ».
+Une marque ouverte avant les annexes revendeur le reste : rien n'est bloqué en attendant que vous signiez son annexe.
+
+::: warning Aucune commande sans les étapes faites
+Sans les étapes ci-dessus, une commande est refusée. Une marque sans offre revendeur publiée ne peut pas non plus être ouverte : Naia affiche « [Marque] n'a pas encore d'offre revendeur publiée ».
 :::
+
+## Recommander NEXTBOXX
+
+NEXTBOXX ne donne lieu à aucune commande, aucune marque blanche, aucune exclusivité et aucune remise. Une fois agréé, communiquez votre code aux apprenants : quand un apprenant qui l'a donné s'inscrit après la signature de votre annexe, vous touchez **10 %** de chaque tranche encaissée sur sa **première inscription**.
+
+La page **Mes commissions** liste vos lignes, une par tranche encaissée, avec vos fiches de commission et vos reçus. Vous pouvez y contester une ligne. Vous ne voyez que vos propres lignes.
 
 ## Commander l'activation d'un établissement
 
@@ -113,11 +123,11 @@ Si l'option est ouverte par la Direction, vous pouvez demander à payer **un BCA
 
 La page **Mes marques** affiche, pour chaque marque, les **activations payées sur 12 mois**, par pôle. Une **activation** est un **nouvel établissement** payé, quelles que soient ses licences ; les licences ajoutées ensuite ne comptent pas. En **marque blanche**, un volume inférieur à **5** à la date anniversaire de votre agrément est signalé à la Direction, qui peut vous repasser en formule **standard pour vos nouvelles ventes** ; vos établissements déjà activés gardent leur marque.
 
-Une **exclusivité** (avenant RV-03, numéro `AEX-AAAA-NNN`) vous réserve un pays, une marque et des pôles : vous la signez dans Naia, une fois que la Direction a confirmé la liste des commerciaux en place qui figure en annexe. Elle s'obtient par un objectif (7 activations payées sur 12 mois en standard, 10 en marque blanche, renouvelé chaque année) ou par un achat d'avance (3 ou 5). Pendant l'exclusivité, edPage ne crée aucun commercial ni apporteur pour ce périmètre ; l'autre pôle reste ouvert. Si l'objectif n'est pas atteint au terme, la Direction peut lever l'exclusivité.
+Une **exclusivité** (avenant RV-03, numéro `AEX-AAAA-NNN`), possible sur les logiciels seulement, vous réserve un pays, une marque et des pôles : vous la signez dans Naia, une fois que la Direction a confirmé la liste des commerciaux en place qui figure en annexe. Elle s'obtient par un objectif (7 activations payées sur 12 mois en standard, 10 en marque blanche, renouvelé chaque année) ou par un achat d'avance (3 ou 5). Pendant l'exclusivité, edPage ne crée aucun commercial ni apporteur pour ce périmètre ; l'autre pôle reste ouvert. Si l'objectif n'est pas atteint au terme, la Direction peut lever l'exclusivité.
 
 **Les commerciaux en place.** Pendant votre exclusivité, les commerciaux et apporteurs déjà actifs dans votre pays, marque et pôles (la liste confirmée par edPage, en annexe de votre avenant) continuent de travailler ; aucun n'est ajouté. Un membre sans activité pendant 12 mois peut être retiré par edPage sans être remplacé. Vous recevez les demandes des sites de votre pays qui ne choisissent aucun représentant, sauf celles d'un partenaire d'influence que edPage confie d'abord à un membre en place (formule marque blanche).
 
-Pour pouvoir commander, il faut que la marque soit ouverte pour vous (voir ci-dessus) : sinon le bouton de commande n'apparaît pas et votre espace en donne la raison. Une vente que vous faites ne donne aucune commission à personne.
+Pour pouvoir commander, il faut que la marque soit ouverte pour vous (voir ci-dessus) : sinon le bouton de commande n'apparaît pas et votre espace en donne la raison. La vente d'un logiciel que vous faites ne donne aucune commission à personne.
 
 **Établissement déjà suivi.** Vous ne pouvez pas commander pour un établissement qu'une piste d'un membre ou d'un autre revendeur suit déjà pour la même marque (piste ouverte, déclarée il y a moins d'un an et pas libérée après 60 jours sans contact) : le bon est refusé avec un message. Votre **propre** piste ne vous bloque pas. Le premier déclarant garde l'établissement ; vous pourrez commander quand l'autre piste sera libérée ou close.
 
@@ -158,6 +168,6 @@ Si la maintenance d'un établissement est impayée depuis plus de 15 jours, le s
 
 Tant que vous êtes agréé en **formule standard** pour une marque, votre raison sociale et votre pays figurent sur la page « Trouver un représentant » du site de cette marque, avec la mention « Revendeur exclusif » si vous avez une exclusivité en vigueur. Un revendeur en **marque blanche** n'est jamais publié. Votre code n'est jamais publié. Une demande de devis ou de contact où un visiteur vous choisit arrive dans « Mes pistes ».
 
-## Nouvelle version de votre contrat de revendeur (RV-02) ou votre avenant d’exclusivité (RV-03)
+## Nouvelle version de votre contrat (RV-02), de vos annexes ou de votre avenant d'exclusivité (RV-03)
 
-Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous envoie, pour chaque marque agréée (RV-02) et chaque exclusivité en vigueur (RV-03), une **invitation à signer** la nouvelle : une notification et un e-mail, puis le document apparaît dans **Mes documents** avec le statut « Envoyé ». Lisez-le jusqu'en bas, demandez le code reçu par e-mail et signez avant la date indiquée. Rien n'est bloqué dans votre espace en attendant. Votre ancienne version et sa signature restent consultables dans **Mes documents**. Les marques qui vous sont confiées ne changent pas : elles dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
+Les textes revendeur sont passés à un **contrat commun** et des **annexes par marque**. edPage group vous envoie, à sa demande et non automatiquement, une **invitation à signer** : le contrat commun, l'annexe de chaque logiciel que vous vendez déjà et l'avenant de chaque exclusivité en vigueur. Vous recevez une notification et un e-mail, puis le document apparaît dans **Mes documents** avec le statut « Envoyé ». Lisez-le jusqu'en bas, demandez le code reçu par e-mail et signez avant la date indiquée. Rien n'est bloqué dans votre espace en attendant. Vos anciennes versions et leurs signatures restent consultables. Vos droits, vos prix, vos exclusivités et le droit d'entrée déjà payé ne changent pas.

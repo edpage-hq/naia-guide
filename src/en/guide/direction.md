@@ -218,12 +218,12 @@ From **Settings and access > Users and roles > Delegations**, appoint an interna
 
 **The reseller's file.** At the top: the status and the **Suspend the reseller** (or **Lift the suspension**) and **Terminate the reseller** buttons. A box reports the paid orders to activate and the requests to pay in two installments. Below, four tabs: **Brands and prices** (formulas, entry steps, approval, volume, white label, prices), **Orders**, **Installations and maintenance** (installations, direct follow-up, maintenance, dedicated lines) and **Exclusivities**. The next four points are done in **Brands and prices**.
 
-1. **Authorize a brand** with its formula (standard or white label). A brand with no published reseller offer is refused, with the message "has no published reseller offer yet";
-2. **Send contract RV-02**: the reseller signs it in Naia (number `CRV-YYYY-NNN`, "draft" version until the legal counsel validates it);
-3. follow the **entry fee**, collected by the cashier (receipt `REC`), and the **technical training**, validated by the administrator or the training manager;
-4. **Approve** the reseller for the brand: the button is only active when the three steps are done. The reseller's `EDR-` code then becomes active.
+1. **Authorise a brand**: software with its formula (standard or white label), or NEXTBOXX, recommended for a commission, with no formula. A brand with no published reseller offer or no written annex (ELEIS) is refused with a message. Until the white label is paid, all software brands have the same formula;
+2. **Send contract RV-02**, once for all brands (number `CRV-YYYY-NNN`), then **Send the annex** of each brand (RV-05 ERA, RV-06 NEXTBOXX). The texts are a "draft" version: have the legal counsel validate them before sending. The file warns, without blocking, when the contact name, e-mail or phone is missing. Legal form, applicable law, registration number, head office, the representative's position and the place cannot be entered in Naia: they stay blank in the documents;
+3. follow the **entry fee** (software only, once per reseller, collected by the cashier with a `REC` receipt) and the **training**: technical for software, module and quiz for NEXTBOXX, validated by the administrator or the training manager on the file;
+4. **Approve** the reseller for the brand: the button is only active when everything is done. The reseller's `EDR-` code then becomes active; if it had none, one is issued then.
 
-A reseller's code is only visible on its file: it does not appear in the list of codes. A sale made by a reseller earns **no commission** or discount for anyone.
+A reseller's code is only visible on its file: it does not appear in the list of codes. A software sale made by a reseller earns **no commission** or discount for anyone. On NEXTBOXX, the reseller earns the rate of the commission table (10 %) on each tranche collected of the first enrollment of a learner who gave its code after it signed its annex; the sheets are prepared and validated like the others.
 
 **First declarant.** A reseller cannot order for an institution that a member's protected lead follows (same register, same rules). A lead protects its institution while it is open and held, for **`commercial.lead_protection_days`** days at most (365 by default, set in **Settings > Commercial**) after its declaration.
 
