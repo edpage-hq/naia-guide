@@ -23,7 +23,7 @@ This guide is organized by role. Each account only sees what concerns it: each p
 | **Client**                  | Follows their project, approves deliverables, signs and pays their invoices            | [Client guide](./client)                                  |
 | **External contractor**     | Carries out the tasks a project manager gives them, uploads their invoices             | [External contractor guide](./partenaire)                 |
 | **Referrer**                | Recommends clients with their `EDA-` code, follows their commissions                   | [Referrer guide](./apporteur-affaires)                    |
-| **Independent sales agent** | Sells the products entrusted to them with their `ED-` code, follows leads              | [Independent sales agent guide](./commercial-independant) |
+| **Independent sales agent** | Sells the brands entrusted to them with their `ED-` code, follows leads                | [Independent sales agent guide](./commercial-independant) |
 | **Influence partner**       | Publishes videos with their `EDI-` code, follows the clients it brings                 | [Influence partner guide](./partenaire-influence)         |
 | **Approved reseller**       | Resells ERA licences to its institutions, places its orders, follows its installations | [Approved reseller guide](./revendeur-agree)              |
 
@@ -70,7 +70,7 @@ There is no open sign-up on Naia. Your account is opened in one of three ways:
 
 - **by invitation**: you receive an e-mail with a link to activate your account and choose your password;
 - **by the administrator**, who creates your account and gives you your credentials;
-- **by application**, to join the sales network (independent sales agent, referrer or influence partner): on the sign-in page ("Want to join the edPage network?"), follow the **Apply** link and fill in the form. If your application is accepted, you receive a link to sign your document and create your account.
+- **by application**, to join the sales network (independent sales agent, referrer or influence partner): open the "Join the edPage network" page (Naia's address followed by `/rejoindre`) or the form of a brand's site, and fill it in. The sign-in page has no link to it. If your application is accepted, you receive a link to sign your document and create your account.
 
 ### Accepting an invitation
 
