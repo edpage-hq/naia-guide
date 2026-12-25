@@ -367,6 +367,16 @@ The message texts and the account in charge of the "Hébergement SEDVER" project
 
 **Settings and access > Platforms > Kura and Sève** is read-only for you, as for Management (see [Kura and Sève](./direction#kura-and-seve)); messages exchanged with Kura are resent from **Settings and access > Platforms > Exchanges**.
 
+## Client records {#client-records}
+
+**Clients and contracts > Clients** shows one record per client, whether they ordered a project or bought a brand. Every brand customer has a record from the moment they are saved: the one their e-mail address designates, otherwise a new one. The list filters by type, client type, status (Prospect, Client, Without maintenance, Inactive), country and brand, and searches by name, number (CLI-00001) or domain.
+
+- **View** opens the record: Identity, Contacts, Attachment, Projects, Purchases by brand, Invoices and balance, Due dates, Installations, Tickets and satisfaction, History. A tab your role may not see does not appear.
+- **New organization** and **Edit**: Management, the finance Administration, Sales and marketing, and you. The other profiles read.
+- **Archive** and **Reactivate** are for Management only, as is **Export to Excel**. Archiving deletes nothing.
+- The first attachment code recorded for a client stays theirs.
+- **Duplicates** and merging two records: Management and the finance Administration (see [the Management guide](./direction#merge-records)).
+
 ## Import clients
 
 **Clients and contracts > Clients > Data takeover** brings in what predates Naia, in five steps: the **clients**, then the **projects**, the **invoices**, the **SEDVER renewals** and the **documents**, each from its own CSV file (semicolon, UTF-8, 2 MB at most). A step stays closed until the previous one has been imported (the renewals only need the clients).
@@ -383,6 +393,8 @@ The message texts and the account in charge of the "Hébergement SEDVER" project
 The counters restart after the last number imported: the next project will be `PRJ-2026-018`, the next invoice `FAC-2026-008`.
 
 The edPage-ICO documents issued in Naia (specifications, scoping note…) also appear among the **project documents**, with their number and model (an « edPage-ICO » mention), with no second file: the client already received them at the emission. A file filed under the number of such a document joins it instead of creating a second one.
+
+The clients file accepts four optional columns: `type_client`, `ville`, `pays` (two letters, TG for instance) and `representant`. They only fill what is empty.
 
 ## Deposit and classify a document
 

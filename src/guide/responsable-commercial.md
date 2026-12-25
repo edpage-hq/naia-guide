@@ -122,3 +122,7 @@ La Direction fixe une **date d'effet**. Pour les propositions envoyées à parti
 ## Formation
 
 Vous pouvez être formateur d'une session et valider les formations des acteurs commerciaux (voir le [guide Formation](./formation)).
+
+## Fiches clients
+
+**Clients et contrats > Clients** : une fiche par client, projets et marques réunis. Vous créez une fiche (**Nouvelle organisation**) et la modifiez. Chaque nouveau client d'une marque a déjà sa fiche : cherchez-la avant d'en créer une. Le premier code de rattachement enregistré reste celui du client. La fusion de deux fiches revient à la Direction et à l'Administration (finances).

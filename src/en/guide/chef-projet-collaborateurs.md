@@ -91,3 +91,7 @@ The flow is the same whatever your job (Digital transformation consultant, Devel
 ### Your file
 
 If you're an edPage group employee, the **Staff** menu (**My HR file** and **My leave** pages) gives you access to your file, your leaves and your payslips (see the [Human resources guide](./ressources-humaines#part-b-employee)).
+
+## Client records (Engineering and projects)
+
+**Clients and contracts > Clients**: you read a client's record and those of its projects you may open. You do not change it.

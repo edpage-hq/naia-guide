@@ -122,3 +122,7 @@ Management sets an **effective date**. For proposals sent from that date:
 ## Training
 
 You can be the trainer of a session and validate sales actors' trainings (see the [Training guide](./formation)).
+
+## Client records
+
+**Clients and contracts > Clients**: one record per client, projects and brands together. You create a record (**New organization**) and edit it. Every new brand customer already has one: look for it before creating another. The first attachment code recorded stays the client's. Merging two records belongs to Management and the finance Administration.

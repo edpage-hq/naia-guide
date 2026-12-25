@@ -367,6 +367,16 @@ Les textes des messages et le compte responsable des projets « Hébergement SED
 
 **Paramétrage et accès > Plateformes > Kura et Sève** est en lecture pour vous comme pour la Direction (voir [Kura et Sève](./direction#kura-et-seve)) ; les messages échangés avec Kura se renvoient depuis **Paramétrage et accès > Plateformes > Échanges**.
 
+## Fiches clients {#fiches-clients}
+
+**Clients et contrats > Clients** montre une fiche par client, qu'il ait commandé un projet ou acheté une marque. Chaque client d'une marque a sa fiche dès son enregistrement : celle que désigne son e-mail, sinon une nouvelle. La liste se filtre par type, type de client, statut (Prospect, Client, Sans maintenance, Inactif), pays et marque, et se cherche par nom, numéro (CLI-00001) ou domaine.
+
+- **Voir** ouvre la fiche : Identité, Contacts, Rattachement, Projets, Achats par marque, Factures et solde, Échéances, Installations, Tickets et satisfaction, Historique. Un onglet que votre rôle ne permet pas de voir n'apparaît pas.
+- **Nouvelle organisation** et **Modifier** : la Direction, l'Administration (finances), Commercial et marketing et vous. Les autres profils consultent.
+- **Archiver** et **Réactiver** sont réservés à la Direction, comme **Exporter vers Excel**. Rien n'est supprimé par l'archivage.
+- Le premier code de rattachement enregistré pour un client reste le sien.
+- **Doublons** et la fusion de deux fiches : la Direction et l'Administration (finances) (voir [le guide de la Direction](./direction#fusion-fiches)).
+
 ## Importer des clients
 
 **Clients et contrats > Clients > Reprise** reprend ce qui précède Naia, en cinq étapes : les **clients**, puis les **projets**, les **factures**, les **renouvellements SEDVER** et les **documents**, chacune depuis son fichier CSV (point-virgule, UTF-8, 2 Mo au plus). Une étape reste fermée tant que la précédente n'a pas été importée (les renouvellements ne demandent que les clients).
@@ -383,6 +393,8 @@ Les textes des messages et le compte responsable des projets « Hébergement SED
 Les compteurs repartent après le dernier numéro importé : le projet suivant sera `PRJ-2026-018`, la facture suivante `FAC-2026-008`.
 
 Les documents edPage-ICO émis dans Naia (cahier des charges, note de cadrage…) apparaissent aussi parmi les **documents du projet**, avec leur numéro et leur modèle (mention « edPage-ICO »), sans second fichier : le client les a déjà reçus à l'émission. Un fichier rangé sous le numéro d'un tel document s'y rattache au lieu d'en créer un second.
+
+Le fichier des clients accepte quatre colonnes facultatives : `type_client`, `ville`, `pays` (deux lettres, TG par exemple) et `representant`. Elles ne remplissent que ce qui est vide.
 
 ## Déposer et classer un document
 

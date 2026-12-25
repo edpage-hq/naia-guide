@@ -408,6 +408,18 @@ Les textes des conventions et des chartes citent leurs propres taux : ils ne sui
 - **Licence de contenus CREOPSE** : option d'un **devis de projet** de site web (« Site vitrine / présence digitale » ou « Présence digitale + application mobile »), pas des propositions ERA et ELEIS. Sur le devis (**Finances > Facturation > Devis**, côté administrateur), choisissez le **type de projet prévu** : si c'est l'un des deux, un champ « Option : licence de contenus CREOPSE » apparaît ; son montant reste hors total et le PDF l'indique « en option ». Quand le client a répondu, passez le devis à « Accepté » et **notez s'il a pris l'option** : oui, la ligne est ajoutée au devis (total, PDF, projet) ; non, elle disparaît. Ce choix est tracé au journal. Aucune commission. Les starters des applications sont un outil interne : ils ne figurent sur aucun devis.
 - **Infrastructure physique** installée chez le client (serveur, réseau…) : offre de la grille d'ERA et d'ELEIS, **facturée sur une ligne à part** de la proposition. Elle n'entre ni dans la base des commissions, ni dans les avantages d'un commercial hors Togo, ni dans l'hébergement clé en main.
 
+## Fiches clients et fusion {#fusion-fiches}
+
+**Clients et contrats > Clients** montre une fiche par client (voir [le guide de l'administrateur](./administrateur#fiches-clients)). Vous créez, modifiez, **Archiver** ou **Réactiver** une fiche, et **Exporter vers Excel** la liste affichée.
+
+L'onglet **Doublons** liste les fiches qui partagent un nom, un e-mail, un téléphone ou un domaine. Rien n'est fusionné tout seul. Pour fusionner (vous et l'Administration (finances)) :
+
+1. Cliquez sur **Voir l'aperçu** d'une paire, ou choisissez la **Fiche à conserver** et la **Fiche à fusionner**. Depuis une fiche, utilisez **Fusionner avec une autre fiche**.
+2. Lisez l'aperçu : les deux fiches côte à côte, ce qui passe sur la fiche conservée, le code gardé (le plus ancien) et les **comptes qui auront accès**. **Inverser les fiches** change celle que vous gardez.
+3. Cliquez sur **Fusionner les fiches**, cochez que les comptes listés verront tout ce que portent les deux fiches, donnez le motif.
+
+La fusion ne se défait pas depuis l'application. Aucune pièce émise, commission ni remise n'est modifiée. La fiche fusionnée n'est pas supprimée : elle mène à la fiche conservée. Deux fiches ne se fusionnent pas si l'une est l'organisation d'un revendeur agréé, si elles ont un hébergement SEDVER sur le même domaine, ou des soldes SEDVER Connect qui ne s'additionnent pas.
+
 ## Importer des clients
 
 **Clients et contrats > Clients** (écran « Importer des clients ») reprend ce qui précède Naia, en cinq étapes : clients, projets, factures, renouvellements SEDVER et documents, chacune depuis un fichier CSV. L'administrateur et vous pouvez le faire ; l'import est enregistré au nom de celui qui le lance, et pour les documents c'est la validation de la Direction. Le mode d'emploi complet (simulation, rapport, règles de chaque étape) est dans [le guide de l'administrateur](./administrateur#importer-des-clients).

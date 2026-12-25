@@ -91,3 +91,7 @@ Le parcours est le même quel que soit votre métier (Consultant en transformati
 ### Votre dossier
 
 Si vous êtes salarié d'edPage group, le menu **Personnel** (pages **Mon dossier RH** et **Mes congés**) vous donne accès à votre dossier, vos congés et vos bulletins de paie (voir le [guide Ressources humaines](./ressources-humaines#partie-b-salarie)).
+
+## Fiches clients (Ingénierie et projets)
+
+**Clients et contrats > Clients** : vous consultez la fiche d'un client et ses projets que vous pouvez ouvrir. Vous ne la modifiez pas.

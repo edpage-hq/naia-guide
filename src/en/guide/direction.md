@@ -408,6 +408,18 @@ The texts of the agreements and charters state their own rates: they do not foll
 - **CREOPSE content licence**: an option of a website **project quote** ("Showcase website / digital presence" or "Digital presence + mobile app"), not of ERA or ELEIS proposals. On the quote (**Finance > Billing > Quotes**, on the administrator's side), choose the **planned project type**: for one of those two, an "Option: CREOPSE content licence" field appears; its amount stays outside the total and the PDF marks it "optional". Once the customer has answered, set the quote to "Accepted" and **note whether they took the option**: yes, the line is added to the quote (total, PDF, project); no, it disappears. The choice is logged. No commission. The apps' starters are an internal tool: they appear on no quote.
 - **Physical infrastructure** installed at the customer's (server, network…): an offer of the ERA and ELEIS grid, **billed on a line of its own** on the proposal. It is in neither the commission base, nor the benefits of a contractor outside Togo, nor the turnkey hosting.
 
+## Client records and merging {#merge-records}
+
+**Clients and contracts > Clients** shows one record per client (see [the administrator guide](./administrateur#client-records)). You create, edit, **Archive** or **Reactivate** a record, and **Export to Excel** the list shown.
+
+The **Duplicates** tab lists the records that share a name, e-mail, telephone number or domain. Nothing is merged on its own. To merge (you and the finance Administration):
+
+1. Click **See the preview** on a pair, or choose the **Record to keep** and the **Record to merge into it**. From a record, use **Merge with another record**.
+2. Read the preview: both records side by side, what moves to the kept one, the code kept (the oldest) and the **accounts that will have access**. **Swap the records** changes the one you keep.
+3. Click **Merge the records**, tick that the listed accounts will see everything of both records, and give the reason.
+
+A merge cannot be undone in the application. No issued piece, commission or discount changes. The merged record is not deleted: it leads to the kept one. Two records are not merged if one is the organization of an approved reseller, if both have a SEDVER hosting on the same domain, or SEDVER Connect balances that cannot be added up.
+
 ## Import clients
 
 **Clients and contracts > Clients** ("Import clients" screen) brings in what predates Naia, in five steps: clients, projects, invoices, SEDVER renewals and documents, each from a CSV file. The administrator and you can run it; the import is recorded under the name of whoever launches it, and for documents it is the Direction's validation. The full instructions (simulation, report, rules of each step) are in [the administrator's guide](./administrateur#import-clients).
