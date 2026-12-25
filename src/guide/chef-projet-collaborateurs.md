@@ -47,7 +47,7 @@ Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un ra
 ### Jalons et facturation
 
 - À la validation d'un jalon **non facturable**, ajoutez un compte rendu visible par le client et, quand c'est utile, un lien de démo.
-- La validation d'un jalon **facturable** déclenche sa facture : la Caisse l'émet elle-même, avec le pourcentage du jalon, et l'envoie au client. Le premier jalon facturable donne l'acompte, le dernier le solde.
+- La validation d'un jalon **facturable** prépare sa facture, avec le pourcentage du jalon. Elle part au client quand la Direction l'a validée. Le premier jalon facturable donne l'acompte, le dernier le solde.
 - Une facture en retard vous est signalée à titre d'information. Seul un retard de paiement signalé par le caissier peut mener au blocage du projet, sur décision de la Direction ou de l'administrateur : vous ne pouvez ni bloquer ni débloquer un projet.
 - Sur un projet **bloqué pour impayé**, les tâches déjà démarrées peuvent se terminer, mais personne ne peut démarrer de nouvelle tâche ni valider de jalon avant le déblocage. Vous pouvez toujours planifier, échanger et déposer des documents.
 

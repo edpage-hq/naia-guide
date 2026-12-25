@@ -47,7 +47,7 @@ Due dates: the day before a task's due date, the assignee gets a reminder; the d
 ### Milestones and billing
 
 - When you validate a **non-billable** milestone, add a report visible to the client and, when useful, a demo link.
-- Validating a **billable** milestone triggers its invoice: the Cash module issues it itself, with the milestone's percentage, and sends it to the client. The first billable milestone gives the deposit, the last one the balance.
+- Validating a **billable** milestone prepares its invoice, with the milestone's percentage. It goes to the client once Management has validated it. The first billable milestone gives the deposit, the last one the balance.
 - An overdue invoice is flagged to you for information. Only an overdue payment reported by the cashier can lead to the project being blocked, on the decision of Management or the administrator: you can neither block nor unblock a project.
 - On a project **blocked for non-payment**, tasks already started can finish, but no one can start a new task or validate a milestone until it's unblocked. You can still plan, talk and upload documents.
 
