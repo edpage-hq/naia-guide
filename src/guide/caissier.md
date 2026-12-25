@@ -51,13 +51,16 @@ Chaque paiement identifié reçoit son **reçu** (`REC-AAAA-XXX`), envoyé en PD
 
 ## Dépenses
 
-Dans **Finances > Dépenses et paiements > Dépenses** :
+Dans **Finances > Dépenses et paiements > Dépenses**, vous voyez toutes les demandes. Les filtres **Toutes les Unités**, dates et montants réduisent la liste.
 
-1. Demandez une dépense (`DEP-AAAA-XXX`) : type (commission, expert, paie, remboursement, impôts et charges, frais), bénéficiaire, objet, montant et, si vous l'avez, le justificatif.
-2. L'administrateur la valide ou la refuse. Au-dessus du seuil de son type, la Direction valide ensuite.
-3. Une fois validée, payez-la depuis une caisse qui contient assez, avec le mode, la date et la référence. Le bénéficiaire reçoit un reçu de paiement.
+- Vous pouvez demander une dépense comme tout le monde (voir [Demander une dépense](./introduction#demander-une-depense)) ou saisir une [dépense déjà payée](./introduction#depense-deja-payee).
+- La demande suit le responsable d'Unité puis la Direction. Les charges sociales et impôts préparés par la paie restent validés par l'administrateur, puis par la Direction au-dessus du seuil.
+- Une fois validée (onglet **À payer**), cliquez sur **Payer** : une caisse qui contient assez, le mode, la date et la référence. Le bénéficiaire reçoit un reçu de paiement, et la **Fiche de dépense** (`DEP-AAAA-XXX`) est disponible en PDF.
+- Pour une dépense déjà payée depuis la caisse, la banque ou le mobile money, la **Date** proposée est celle du paiement. Si la caisse est arrêtée après cette date, Naia le dit : datez après l'arrêté.
+- Une avance payée avec des fonds personnels se paie à la personne qui a avancé, à la date du remboursement.
+- Vous ne payez pas une dépense que vous avez validée, ni le remboursement de votre propre avance.
 
-Joignez le justificatif à la demande, au paiement ou après. Une dépense payée sans justificatif est signalée.
+**Joindre un justificatif** ajoute un fichier, à la demande, au paiement ou après. Aucun ne se remplace. Un fichier déjà joint ailleurs est signalé : confirmez pour l'enregistrer. Une dépense payée sans justificatif est signalée.
 
 ## Ordres de paiement
 

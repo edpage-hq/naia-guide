@@ -125,6 +125,34 @@ Les commerciaux indépendants, les partenaires d'influence et les revendeurs agr
 
 Dans ce guide, **Menu > Sous-menu > Page** indique le chemin. Le sous-menu ou la page est omis quand vous n'en avez qu'un seul.
 
+## Demander une dépense {#demander-une-depense}
+
+Toute personne qui travaille pour edPage group peut demander une dépense. Les comptes externes (client, partenaire, revendeur agréé, commercial) et le responsable formation ne le peuvent pas.
+
+**Où.** **Accueil > Mes demandes de dépense**. Le responsable d'Unité, le caissier, l'administrateur et la Direction passent par **Finances > Dépenses et paiements > Dépenses**.
+
+**La demande.** Cliquez sur **Demander une dépense**, puis saisissez le bénéficiaire, le montant, l'objet et l'**Unité concernée** (la vôtre par défaut). Ajoutez si vous les avez la justification (**Précisions**), le **Poste du budget**, le **Jalon** et le justificatif. Elle reçoit un numéro `DDE-AAAA-XXX`.
+
+**Qui décide.**
+
+- Votre demande va d'abord à votre **responsable d'Unité** : la ligne indique **Chez le responsable d'Unité**.
+- Il la transmet à la Direction ou la refuse avec un motif.
+- Il la décide seul seulement si la dépense est prévue au budget, concerne son Unité et ne dépasse pas le plafond (25 000 FCFA au départ). Les demandes au même bénéficiaire le même jour comptent ensemble.
+- Tant que les budgets ne sont pas saisis dans Naia, toute dépense est **Hors budget** : la Direction décide.
+- Sans Unité, ou sans responsable dans votre Unité, la demande va à la Direction.
+
+Vous suivez vos demandes dans la même page et recevez une notification à la décision. **Demande (PDF)** donne la demande à signer ; **Fiche de dépense** apparaît après le paiement. Tant que la dépense n'est pas payée, vous pouvez **Annuler la demande**. Vous ajoutez des justificatifs jusqu'à la validation ; aucun ne se retire ensuite.
+
+### Si vous êtes responsable d'Unité {#depenses-responsable-unite}
+
+Les demandes de votre Unité sont dans **Mes tâches** et dans **Dépenses**. Sur chaque ligne : **Transmettre à la Direction**, **Refuser** (motif obligatoire), et **Valider** quand vous pouvez décider seul. Naia demande de confirmer. Vos propres demandes vont à la Direction. Vous ne payez pas une dépense que vous avez décidée.
+
+### Une dépense déjà payée {#depense-deja-payee}
+
+Réservé au responsable d'Unité, au caissier, à l'administrateur et à la Direction. Dans la demande, cochez **Dépense déjà payée (régularisation)**, puis saisissez la **Date du paiement** et **Payée par**. Joignez le justificatif, ou cochez la déclaration de perte avec **Votre fonction** et les **Circonstances de la perte**. Sans l'un des deux, Naia refuse.
+
+Saisissez-la sous 3 jours ouvrés. Au-delà, elle reste possible, avec la mention **Saisie hors délai**. La Direction décide. Si vous avez payé avec des **Fonds personnels**, la somme est remboursée à la personne qui a avancé.
+
 ## Conditions générales et vos documents
 
 À votre première connexion, et chaque fois qu'une nouvelle version est publiée, Naia vous demande d'accepter les **conditions générales** : lisez-les, cochez la case puis validez. Vous les retrouvez à tout moment dans le menu de votre compte.

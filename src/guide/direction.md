@@ -54,7 +54,7 @@ Naia vous prévient de trois façons : la liste **À décider**, les notificatio
 - **Litiges** : fiches de commissions contestées ;
 - **Attributions** : pistes restées sans commercial (bouton **Attribuer** en haut de la fiche de la piste) ;
 - **Remises** : remises de code partenaire à trancher, demandes de remise (tant qu'aucun autre responsable commercial n'est désigné), recours sur un refus ;
-- **Dépenses, ordres de paiement et remboursements** au-dessus du seuil de validation ;
+- **Demandes de dépense** transmises par un responsable d'Unité, ou sans responsable ; **ordres de paiement et remboursements** au-dessus du seuil de validation ;
 - **Blocages** : paiements de projet signalés en retard, blocages d'ERA ou d'ELEIS annoncés ;
 - **Renouvellements** : contrats de commerciaux indépendants dont l'échéance tombe dans les 15 jours, sans décision ;
 - **Prix sur devis** à fixer ou refuser ;
@@ -125,7 +125,9 @@ La page montre aussi les **projets à risque** : ceux dont le caissier a signal�
 - **Notifications contractuelles** : le responsable commercial en prépare le brouillon ; vous l'envoyez depuis le contrat du membre, onglet **Documents et habilitations** (**Signer et envoyer**). Elle est contre-signée en votre nom et le membre la reçoit avec son PDF.
 - **Règles du partenaire d'influence** : dans **Ventes et marketing > Pistes, prospects et remises > Tarifs**, en bas de la page, sous **Règles du partenaire d'influence**, cliquez sur **Modifier** et saisissez la **date d'effet** (vide : rien ne change) et si ELEIS est ouvert au réseau. La date d'effet doit être postérieure à aujourd'hui ; une fois atteinte, elle ne peut plus être modifiée ni vidée, les autres réglages restent modifiables. L'ouverture ou la fermeture d'ELEIS vaut pour les propositions envoyées ensuite, pas pour les ventes passées. Prévenez les partenaires d'influence. Les commissions déjà créées ne sont pas recalculées.
 - **Tarifs** (page **Grille de prix**) : les prix viennent d'abord, une table par marque, avec **Nouvelle offre** et, sur chaque offre, **Modifier le prix**, **Modifier** et **Historique**. Vous seul saisissez une période promotionnelle (**Modifier le prix**, puis **Promotion (Direction)**). Voir [Offres et prix](#offres-et-prix). Vos réglages sont après les tables : le taux de la remise du code partenaire (**Modifier**) et les règles du partenaire d'influence.
-- **Seuils de validation des dépenses**, par type, que vous réglez vous-même depuis **Finances > Dépenses et paiements > Dépenses** (l'administrateur ne les voit pas).
+- **Demandes de dépense** : dans **Finances > Dépenses et paiements > Dépenses**, **Valider** ou **Refuser** (motif obligatoire). Vous décidez tout ce que le responsable d'Unité ne décide pas. Une demande que vous validez alors qu'elle est la vôtre porte la mention **Validée par son auteur** ; votre suppléant ne valide jamais la sienne. Voir [Demander une dépense](./introduction#demander-une-depense).
+- **Plafond du responsable d'Unité** : **Finances > Paramètres**, onglet **Dépenses** (25 000 FCFA au départ).
+- **Seuils des ordres de paiement et des charges de la paie** : même onglet, un montant par type (commission, expert, paie, remboursement, impôts et charges). **Modifier**, tout de suite ou à partir d'une date, avec un motif.
 - **Remboursements** : les approuver ou les refuser.
 - **Clients directs SEDVER** : les créer, avec un motif (SEDVER : hébergement de sites ; voir le [glossaire](./glossaire)).
 
@@ -149,7 +151,7 @@ L'écran **Paramètres** est réservé à l'administrateur. Pour les réglages c
 - **Vérification quotidienne de la licence** (onglet Licences) : « Vérification quotidienne exigée » reste sur **Non** tant qu'ERA n'a pas mis l'appel quotidien en service ; aucune alerte ne part avant. Les délais d'alerte et de passage en lecture seule se règlent dans le même onglet.
 - **Autres délais et taux du réseau** : durée de l'essai d'un contractant, seuil et délais du quiz, délais de contestation, délais des revendeurs, protection d'une piste. Tous sont listés, avec leur valeur par défaut, dans les [réglages du back-office](./administrateur#reglages-du-back-office).
 
-**Ce que vous réglez vous-même, sans passer par l'administrateur** (ces réglages n'apparaissent pas dans Paramètres) : les seuils de validation des dépenses (**Dépenses**), le taux de la remise du code partenaire (**Tarifs**), les coordonnées de paiement imprimées sur la facture de renouvellement SEDVER et le compte responsable des projets « Hébergement SEDVER » (**Messages SEDVER**).
+**Ce que vous réglez vous-même, sans passer par l'administrateur** (ces réglages n'apparaissent pas dans Paramètres) : le plafond du responsable d'Unité et les seuils des ordres de paiement et des charges de la paie (**Comptes, moyens et listes**), le taux de la remise du code partenaire (**Tarifs**), les coordonnées de paiement imprimées sur la facture de renouvellement SEDVER et le compte responsable des projets « Hébergement SEDVER » (**Messages SEDVER**).
 
 ## Pièces de vente
 
@@ -302,7 +304,7 @@ Vous avez aussi la page **Relevés clients et relances** (voir le [guide du cais
 
 ## Comptes, moyens et listes {#comptes-moyens-listes}
 
-**Finances > Paramètres** : seule la Direction y accède. L'écran **Comptes, moyens et listes** a huit onglets :
+**Finances > Paramètres** : seule la Direction y accède. L'écran **Comptes, moyens et listes** a neuf onglets :
 
 - **Comptes** : les caisses d'edPage group. **Ajouter un compte** demande un **Nom**, un **Type** et, si vous voulez, un **Numéro**, que seuls la Direction et le caissier voient. Les comptes sont en FCFA.
 - **Moyens de paiement** : **Ajouter un moyen** demande un **Libellé**, un **Type** (virement, mobile money, carte ou espèces) et un **Compte d'arrivée**. Le moyen est proposé à l'encaissement et au paiement.
@@ -310,6 +312,7 @@ Vous avez aussi la page **Relevés clients et relances** (voir le [guide du cais
 - **Échéanciers** : **Comptant**, **60/40** et **30/40/30** au départ. Saisissez les **Tranches** séparées par « / » ; leur total doit faire 100.
 - **Relances** : voir [Relances des impayés](#relances).
 - **Billetage** : voir [Caisse](#caisse).
+- **Dépenses** : le **Plafond du responsable d'Unité (FCFA)** (une demande déjà faite garde le plus bas des deux plafonds) et les **Seuils des ordres de paiement et des charges de la paie**.
 - **Signature et cachet** : voir [Signature et cachet](#signature-et-cachet).
 - **Modèles** : voir [Modèles Word](#modeles-word).
 

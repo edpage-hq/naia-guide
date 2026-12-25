@@ -54,7 +54,7 @@ Naia tells you what needs you in three ways: the **To decide** list, notificatio
 - **Disputes**: contested commission sheets;
 - **Assignments**: leads left without a sales agent (**Assign** button at the top of the lead's page);
 - **Discounts**: partner code discounts to settle, discount requests (as long as no other sales manager is appointed), appeals against a refusal;
-- **Expenses, payment orders and refunds** above the validation threshold;
+- **Expense requests** sent on by a Unit manager, or with no manager; **payment orders and refunds** above the validation threshold;
 - **Blocks**: project payments reported overdue, announced ERA or ELEIS blocks;
 - **Renewals**: independent sales agent contracts ending within 15 days, with no decision;
 - **Prices on quote** to set or refuse;
@@ -125,7 +125,9 @@ The page also shows the **at-risk projects**: those for which the cashier report
 - **Contractual notices**: the sales manager prepares the draft; you send it from the member's contract, **Documents and authorisations** tab (**Sign and send**). It is counter-signed in your name and the member receives it with its PDF.
 - **Influence partner rules**: in **Sales & marketing > Leads, prospects and discounts > Prices**, at the bottom of the page, under **Influence partner rules**, click **Edit** and enter the **effective date** (empty: nothing changes) and whether ELEIS is open to the network. The effective date must be after today; once reached, it can no longer be changed or emptied, while the other settings still can. Opening or closing ELEIS applies to proposals sent afterwards, not to past sales. Tell the influence partners. Commissions already created are not recalculated.
 - **Prices** (**Price grid** page): prices come first, one table per brand, with **New offer** and, on each offer, **Change the price**, **Edit** and **History**. Only you enter a promotional period (**Change the price**, then **Promotion (Direction)**). See [Offers and prices](#offers-and-prices). Your settings come after the tables: the partner code discount rate (**Edit**) and the influence partner rules.
-- **Expense validation thresholds**, by type, which you set yourself from **Finance > Expenses and payments > Expenses** (the administrator does not see them).
+- **Expense requests**: in **Finance > Expenses and payments > Expenses**, **Validate** or **Reject** (reason required). You decide everything the Unit manager does not. A request of your own that you validate is marked **Validated by its author**; your deputy never validates their own. See [Requesting an expense](./introduction#requesting-an-expense).
+- **Unit manager ceiling**: **Finance > Finance settings**, **Expenses** tab (25,000 FCFA to start with).
+- **Thresholds of payment orders and payroll charges**: same tab, one amount per type (commission, expert, payroll, refund, taxes and charges). **Change**, at once or from a date, with a reason.
 - **Refunds**: approve or refuse them.
 - **SEDVER direct clients**: create them, with a reason (SEDVER: website hosting; see the [glossary](./glossaire)).
 
@@ -149,7 +151,7 @@ The **Settings** screen is reserved to the administrator. For the settings below
 - **Daily licence verification** (Licences tab): "Daily verification enforced" stays on **No** until ERA has put the daily call into service; no alert goes out before. The alert and read-only delays are set in the same tab.
 - **Other network delays and rates**: contractor trial length, quiz threshold and delays, contest windows, reseller delays, lead protection. All are listed, with their default value, in the [back-office settings](./administrateur#back-office-settings).
 
-**What you set yourself, without the administrator** (these settings do not appear in Settings): the expense validation thresholds (**Expenses**), the partner code discount rate (**Prices**), the payment details printed on the SEDVER renewal invoice and the account in charge of the "Hébergement SEDVER" projects (**SEDVER messages**).
+**What you set yourself, without the administrator** (these settings do not appear in Settings): the Unit manager ceiling and the thresholds of payment orders and payroll charges (**Accounts, means and lists**), the partner code discount rate (**Prices**), the payment details printed on the SEDVER renewal invoice and the account in charge of the "Hébergement SEDVER" projects (**SEDVER messages**).
 
 ## Sales documents
 
@@ -302,7 +304,7 @@ You also have the **Client statements and reminders** page (see the [cashier gui
 
 ## Accounts, means and lists {#accounts-means-lists}
 
-**Finance > Finance settings**: only Management has access. Eight tabs:
+**Finance > Finance settings**: only Management has access. Nine tabs:
 
 - **Accounts**: the cash desks of edPage group. **Add an account** asks for a **Name**, a **Type** and, if you wish, a **Number**, which only Management and the cashier see. Accounts are in FCFA.
 - **Payment means**: **Add a means** asks for a **Label**, a **Type** (bank transfer, mobile money, card or cash) and a **Receiving account**. The means is offered when collecting and paying.
@@ -310,6 +312,7 @@ You also have the **Client statements and reminders** page (see the [cashier gui
 - **Payment schedules**: **Comptant**, **60/40** and **30/40/30** to start with. Type the **Parts** separated by “/”; they must add up to 100.
 - **Reminders**: see [Payment reminders](#reminders).
 - **Cash count**: see [Cash desk](#cash).
+- **Expenses**: the **Unit manager ceiling (FCFA)** (a request already made keeps the lower of the two ceilings) and the **Thresholds of payment orders and payroll charges**.
 - **Signature and stamp**: see [Signature and stamp](#signature-and-stamp).
 - **Models**: see [Word models](#word-models).
 

@@ -125,6 +125,34 @@ Independent sales agents, influence partners and approved resellers land in thei
 
 In this guide, **Menu > Sub-menu > Page** gives the path. The sub-menu or the page is left out when you have only one.
 
+## Requesting an expense {#requesting-an-expense}
+
+Anyone working for edPage group can request an expense. External accounts (client, partner, authorised reseller, sales agent) and the training manager cannot.
+
+**Where.** **Home > My expense requests**. The Unit manager, the cashier, the administrator and Management use **Finance > Expenses and payments > Expenses**.
+
+**The request.** Click **Request an expense**, then enter the beneficiary, amount, purpose and the **Unit concerned** (yours by default). If you have them, add the justification (**Details**), the **Budget post**, the **Milestone** and the supporting document. It gets a `DDE-YYYY-XXX` number.
+
+**Who decides.**
+
+- Your request goes to your **Unit manager** first: the line says **With the Unit manager**.
+- They send it to Management or refuse it with a reason.
+- They decide it alone only if the expense is planned in the budget, concerns their Unit and stays within the ceiling (25,000 FCFA to start with). Requests to the same beneficiary on the same day add up.
+- Until budgets are entered in Naia, every expense is **Off budget**: Management decides.
+- With no Unit, or no manager in your Unit, the request goes to Management.
+
+You follow your requests on the same page and get a notification on the decision. **Request (PDF)** gives the request to sign; **Expense sheet** appears once paid. Until the expense is paid, you can **Cancel the request**. You add supporting documents until approval; none can be removed afterwards.
+
+### If you are a Unit manager {#unit-manager-expenses}
+
+Your Unit's requests are in **My tasks** and in **Expenses**. On each line: **Send to the Direction**, **Reject** (reason required), and **Validate** when you can decide alone. Naia asks you to confirm. Your own requests go to Management. You do not pay an expense you decided.
+
+### An expense already paid {#expense-already-paid}
+
+For the Unit manager, the cashier, the administrator and Management only. In the request, tick **Already paid (entered afterwards)**, then enter the **Payment date** and **Paid from**. Attach the supporting document, or tick the declaration of loss with **Your position** and **How it was lost**. Without one of the two, Naia refuses.
+
+Enter it within 3 working days. Later it is still accepted, marked **Entered late**. Management decides. If you paid with **Personal funds**, the money is repaid to the person who advanced it.
+
 ## General terms and your documents
 
 At your first sign-in, and whenever a new version is published, Naia asks you to accept the **general terms**: read them, tick the box, then confirm. You can find them at any time in your account menu.

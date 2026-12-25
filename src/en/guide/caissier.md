@@ -51,13 +51,16 @@ Each identified payment gets its **receipt** (`REC-AAAA-XXX`), sent as a PDF to 
 
 ## Expenses
 
-In **Finance > Expenses and payments > Expenses**:
+In **Finance > Expenses and payments > Expenses**, you see every request. The **All Units**, date and amount filters narrow the list.
 
-1. Request an expense (`DEP-AAAA-XXX`): type (commission, expert, payroll, refund, taxes and charges, costs), beneficiary, purpose, amount and, if you have it, the supporting document.
-2. The administrator validates or refuses it. Above its type's threshold, Management validates next.
-3. Once validated, pay it from a cash desk that holds enough, with the method, date and reference. The beneficiary receives a payment receipt.
+- You can request an expense like anyone else (see [Requesting an expense](./introduction#requesting-an-expense)) or enter an [expense already paid](./introduction#expense-already-paid).
+- The request goes to the Unit manager, then to Management. Social charges and taxes prepared by the payroll are still approved by the administrator, then by Management above the threshold.
+- Once approved (**To pay** tab), click **Pay**: a desk that holds enough, the method, the date and the reference. The beneficiary gets a payment receipt, and the **Expense sheet** (`DEP-YYYY-XXX`) is available as PDF.
+- For an expense already paid from the cash desk, the bank or mobile money, the proposed **Date** is that of the payment. If the desk is closed after that date, Naia says so: date it after the closing.
+- An advance paid with personal funds is paid to the person who advanced it, on the date of the repayment.
+- You do not pay an expense you approved, nor the repayment of your own advance.
 
-Attach the supporting document to the request, to the payment or afterwards. An expense paid without one is flagged.
+**Attach a supporting document** adds a file, at the request, at payment or afterwards. None is replaced. A file already attached elsewhere is flagged: confirm to record it. An expense paid without a document is flagged.
 
 ## Payment orders
 

@@ -8,7 +8,7 @@ Manage accounts, billing and settings, and validate Cash operations.
 
 The codes and acronyms on this page (ERA, SEDVER, BCA, RV-02, N2…) are explained in the [glossary](./glossaire). Your first sign-in is described in the [introduction](./introduction).
 
-As Administrator, you have access to almost the whole platform. Three things stay closed to you: HR files and payroll (HR manager and Management), the settings only Management sees (expense approval thresholds, the brands' commission rates, partner-code discount rate, SEDVER payment details, SEDVER project manager) and the **decision** on a commission payment contest (only Management rules on it). Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)).
+As Administrator, you have access to almost the whole platform. Three things stay closed to you: HR files and payroll (HR manager and Management), the settings only Management sees (Unit manager ceiling, payment order thresholds, the brands' commission rates, partner-code discount rate, SEDVER payment details, SEDVER project manager) and the **decision** on a commission payment contest (only Management rules on it). Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)).
 
 ## Every day
 
@@ -16,7 +16,7 @@ You hold many roles: Naia warns you through the **Home** page, through notificat
 
 **On Home** ("My tasks" block). Each group shows the oldest items and their total:
 
-- **Expenses to approve** and **Register transfers to approve**: other people's operations, which you validate (never your own, unless you are the only administrator);
+- **Expenses to approve** (social charges and taxes prepared by the payroll) and **Register transfers to approve**: other people's operations, which you validate (never your own, unless you are the only administrator);
 - **Expenses to pay**, **Payment orders to settle** and **Bank transfers to confirm**: what Cash still has to do, like the cashier;
 - **Account requests** (sent by the HR manager) and **Submissions to approve** (sent by the poles);
 - **Quote prices to set** (GED, modules).
@@ -95,7 +95,7 @@ The **Settings** screen (**Settings and access > General settings > Settings**) 
 
 The commission switchover date, "Per-payment commissions: switchover date" (Commissions tab), is also set on Management's decision: it stays empty until Management picks the date.
 
-**What you do not see.** The expense approval thresholds, the partner-code discount rate, the SEDVER payment details and the SEDVER project manager are not in Settings: Management sets them from **Expenses**, **Prices** and **SEDVER messages**. A few settings have their own screen, like the contractor objectives (see [Settings and registers](#settings-and-registers)). The brands' **commission rates**, with their durations, are reserved to Management: they are neither in Settings nor in your audit log, and you do not read them on other members' commissions or their PDF sheets. To have one changed, ask Management.
+**What you do not see.** The Unit manager ceiling, the thresholds of payment orders and payroll charges, the partner-code discount rate, the SEDVER payment details and the SEDVER project manager are not in Settings: Management sets them from **Accounts, means and lists**, **Prices** and **SEDVER messages**. A few settings have their own screen, like the contractor objectives (see [Settings and registers](#settings-and-registers)). The brands' **commission rates**, with their durations, are reserved to Management: they are neither in Settings nor in your audit log, and you do not read them on other members' commissions or their PDF sheets. To have one changed, ask Management.
 
 The defaults below are the former values. The signed contract texts (15 days' notice, the 70% / 30% split and the six-month trial of the contractor contract) keep their value: changing one of these settings means the Direction publishes a new template version. The SEDVER renewal message texts stay editable by the Direction: if the ladder changes, it adjusts the durations quoted in their text.
 
@@ -314,7 +314,7 @@ Also prepare the **amendment** document requested by a project manager, and foll
 
 In the Cash module you have the same rights as the cashier (see the [Cashier guide](./caissier)), plus:
 
-- you **validate or refuse expenses** (except your own requests, unless you're the only administrator) and **transfers between cash desks**; [closings](./caissier#transfers-and-closings) are validated by Management, and you do not see the opening balances;
+- you validate or refuse the **social charges and taxes** prepared by the payroll and the **transfers between cash desks** (never your own, unless you're the only administrator). Other expenses are decided by the Unit manager or Management (see [Requesting an expense](./introduction#requesting-an-expense)); [closings](./caissier#transfers-and-closings) are validated by Management, and you do not see the opening balances;
 - you can suspend, resume or cancel a **payment order**, with a reason;
 - you stop a proposal's recurrences, with a reason;
 - you set the **price on quote** of an offer (GED, ERA modules) from **Settings and access > Brands > Prices on quote**.

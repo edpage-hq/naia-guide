@@ -8,7 +8,7 @@ Gérer les comptes, la facturation et les paramètres, et valider les opération
 
 Les sigles de cette page (ERA, SEDVER, BCA, RV-02, N2…) sont expliqués dans le [glossaire](./glossaire). Votre première connexion est décrite dans l'[introduction](./introduction).
 
-En tant qu'Administrateur, vous avez accès à presque toute la plateforme. Trois choses vous restent fermées : les dossiers RH et la paie (gestionnaire RH et Direction), les réglages que seule la Direction voit (seuils de validation des dépenses, taux de commission des marques, taux de la remise du code partenaire, coordonnées de paiement SEDVER, compte responsable des projets SEDVER) et la **décision** sur une contestation de paiement de commission (la Direction seule tranche). La double authentification est obligatoire pour vous (voir [Sécurité du compte](./introduction#double-authentification)).
+En tant qu'Administrateur, vous avez accès à presque toute la plateforme. Trois choses vous restent fermées : les dossiers RH et la paie (gestionnaire RH et Direction), les réglages que seule la Direction voit (plafond du responsable d'Unité, seuils des ordres de paiement, taux de commission des marques, taux de la remise du code partenaire, coordonnées de paiement SEDVER, compte responsable des projets SEDVER) et la **décision** sur une contestation de paiement de commission (la Direction seule tranche). La double authentification est obligatoire pour vous (voir [Sécurité du compte](./introduction#double-authentification)).
 
 ## Chaque jour
 
@@ -16,7 +16,7 @@ Vous avez beaucoup de rôles : Naia vous prévient par la page **Accueil**, par 
 
 **Sur Accueil** (bloc « Mes tâches »). Chaque groupe montre les plus anciens éléments et leur total :
 
-- **Dépenses à approuver** et **Transferts entre caisses à valider** : les opérations des autres, que vous validez (jamais les vôtres, sauf si vous êtes le seul administrateur) ;
+- **Dépenses à approuver** (les charges sociales et impôts préparés par la paie) et **Transferts entre caisses à valider** : les opérations des autres, que vous validez (jamais les vôtres, sauf si vous êtes le seul administrateur) ;
 - **Dépenses à payer**, **Ordres de paiement à régler** et **Virements à confirmer** : ce que la Caisse doit encore faire, comme le caissier ;
 - **Demandes de compte** (envoyées par le gestionnaire RH) et **Soumissions à valider** (envoyées par les pôles) ;
 - **Prix de devis à fixer** (GED, modules).
@@ -95,7 +95,7 @@ L'écran **Paramètres** (**Paramétrage et accès > Paramètres généraux > R�
 
 La **date de bascule** « Paiement des commissions à l'encaissement : date de bascule » (onglet Commissions) se fixe aussi sur décision de la Direction : elle est vide tant que la Direction n'a pas choisi la date.
 
-**Ce que vous ne voyez pas.** Les seuils de validation des dépenses, le taux de la remise du code partenaire, les coordonnées de paiement SEDVER et le compte responsable des projets SEDVER ne sont pas dans Paramètres : la Direction les règle depuis **Dépenses**, **Tarifs** et **Messages SEDVER**. Les **taux de commission** des marques, avec leurs durées, sont réservés à la Direction : ils ne sont ni dans Paramètres ni dans votre journal d'audit, et vous ne les lisez pas sur les commissions des autres membres ni sur leurs fiches en PDF. Si l'un d'eux doit changer, adressez-vous à la Direction. Quelques réglages ont leur propre écran, comme les objectifs des contractants (voir [Réglages et registres](#reglages-et-registres)).
+**Ce que vous ne voyez pas.** Le plafond du responsable d'Unité, les seuils des ordres de paiement et des charges de la paie, le taux de la remise du code partenaire, les coordonnées de paiement SEDVER et le compte responsable des projets SEDVER ne sont pas dans Paramètres : la Direction les règle depuis **Comptes, moyens et listes**, **Tarifs** et **Messages SEDVER**. Les **taux de commission** des marques, avec leurs durées, sont réservés à la Direction : ils ne sont ni dans Paramètres ni dans votre journal d'audit, et vous ne les lisez pas sur les commissions des autres membres ni sur leurs fiches en PDF. Si l'un d'eux doit changer, adressez-vous à la Direction. Quelques réglages ont leur propre écran, comme les objectifs des contractants (voir [Réglages et registres](#reglages-et-registres)).
 
 Les défauts ci-dessous sont les valeurs d'avant. Les textes signés des contrats (préavis de 15 jours, partage 70 % / 30 % et période d'essai de six mois du contrat de contractant) gardent leur valeur : changer un de ces réglages demande à la Direction de publier une nouvelle version du modèle. Les textes des messages de renouvellement SEDVER restent modifiables par la Direction : si l'échelle change, elle ajuste les durées citées dans leur texte.
 
@@ -314,7 +314,7 @@ Préparez aussi le document d'**avenant** demandé par un chef de projet, et sui
 
 Vous avez dans la Caisse les mêmes droits que le caissier (voir le [guide Caissier](./caissier)), et en plus :
 
-- vous **validez ou refusez les dépenses** (sauf vos propres demandes, à moins d'être le seul administrateur) et les **transferts entre caisses** ; les [arrêtés](./caissier#transferts-et-arretes) sont validés par la Direction, et vous ne voyez pas les soldes d'ouverture ;
+- vous validez ou refusez les **charges sociales et impôts** préparés par la paie et les **transferts entre caisses** (jamais les vôtres, sauf si vous êtes le seul administrateur). Les autres dépenses sont décidées par le responsable d'Unité ou la Direction (voir [Demander une dépense](./introduction#demander-une-depense)) ; les [arrêtés](./caissier#transferts-et-arretes) sont validés par la Direction, et vous ne voyez pas les soldes d'ouverture ;
 - vous pouvez suspendre, reprendre ou annuler un **ordre de paiement**, avec un motif ;
 - vous arrêtez les récurrences d'une proposition, avec un motif ;
 - vous fixez le **prix sur devis** d'une offre (GED, modules ERA) depuis **Paramétrage et accès > Marques > Prix sur devis**.
