@@ -343,6 +343,8 @@ You keep **Sales & marketing > Reseller management** and **Settings and access >
 
 **White label and N2 support** (level-2 support takes over what the reseller cannot solve alone). You keep the white label follow-up on the reseller's file (brand elements received, version built and signed, acceptance test; see [the Direction guide](./direction.md#approved-resellers)) and you provide the **N2 support**: **Support and operations > Resellers**. The list of open tickets puts first those late to be taken in charge, then follows priority. Open a ticket, **Take in charge** (at the top of the page), answer, then choose the status after sending. An **internal note** stays between you. For a white label institution, the reseller forwards the answer as it is: name neither edPage, nor Naia, nor a brand (Naia refuses to send it), and never contact the institution.
 
+**Domain names and permanent keys.** In the **Domain names** tab of the installations register, you can **Record the holder** of an ERA institution's domain (institution, reseller or SEDVER) and read the domains **To transfer**. The **permanent keys** (issue list and register) are reserved to the Direction. An installation whose permanent key is on the register is no longer flagged "Key not verified" nor put to read only for that.
+
 ## Pole submissions
 
 The **Projects > Projects > Submissions** page gathers the requests that need your intervention. For each one, **Process** opens a window:

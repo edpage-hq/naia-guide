@@ -216,6 +216,20 @@ Depuis **Paramétrage et accès > Utilisateurs et rôles > Délégations** (supp
 
 **Vérification quotidienne de la licence.** Chaque installation ERA présente chaque jour sa clé signée à Naia. Sans vérification depuis 3 jours, l'alerte « Clé non vérifiée » part à l'administrateur et au revendeur ; à 7 jours, l'installation est en **Lecture seule**, et revient à **Active** dès la vérification suivante. Une clé copiée sur un autre serveur est refusée et lève l'alerte « Clé en double ». Les délais (3 et 7 jours) et l'interrupteur **Vérification quotidienne exigée** se règlent par l'administrateur (Paramètres, onglet Licences) sur votre décision ; il reste sur « Non » tant qu'ERA n'a pas mis l'appel quotidien en service, et alors aucune alerte ne part.
 
+### Clés permanentes {#cles-permanentes}
+
+Une clé permanente permet à un établissement de continuer à utiliser ERA sans aucune vérification auprès d'edPage. Elle est prévue pour le cas du contrat (liquidation, ou cessation définitive sans repreneur) et **ne peut pas être retirée**. La clé se fabrique hors de Naia, sur un poste hors ligne. **Naia n'enregistre ni la clé ni la clé privée** : n'en collez jamais dans un motif et n'en joignez jamais en pièce ; Naia refuse ce qui y ressemble.
+
+Ouvrez **Clients et contrats > Installations**, onglet **Clés permanentes**. Il n'est ouvert qu'à vous : votre suppléant n'y accède pas.
+
+**Liste d'émission.** L'onglet montre les établissements ERA qui seront sur la liste, puis les **établissements écartés**, chacun avec toutes ses raisons : solde ou vente non entièrement payés, maintenance impayée, facture ERA en retard, licence révoquée, clé déjà au registre, domaine absent, titulaire du domaine non renseigné, aucun module payé enregistré. **Exporter la liste d'émission** produit le fichier destiné à l'outil hors ligne ; chaque export est écrit au journal d'audit. Le format de ce fichier reste à valider avec l'outil.
+
+**Inscrire une clé remise.** Choisissez l'installation, le **jour de remise**, le **motif** et joignez la **décision écrite de la Direction** (PDF, JPG ou PNG), puis **Inscrire au registre**. Sans document, l'inscription est refusée. Naia note le domaine et les modules actuels de l'installation, et n'attend plus de vérification de cet établissement : ni alerte « Clé non vérifiée », ni lecture seule pour ce motif. Rien d'autre ne change pour lui.
+
+**Corriger.** Dans l'onglet **Registre**, **Corriger la ligne** écrit une nouvelle ligne ; l'ancienne reste, marquée « Corrigée ». **Annuler l'inscription** est réservé à une ligne saisie par erreur : cela ne retire aucune clé déjà remise, et l'établissement est de nouveau vérifié.
+
+L'onglet **Noms de domaine** indique au nom de qui chaque domaine est enregistré (**Renseigner le titulaire**). L'onglet intérieur **À transférer** liste les domaines gérés par SEDVER, à transférer à l'établissement ou au revendeur.
+
 **La fiche du revendeur.** En haut : le statut et les boutons **Suspendre le revendeur** (ou **Lever la suspension**) et **Résilier le revendeur**. Un encadré signale les commandes payées à activer et les demandes de paiement en deux tranches. Dessous, quatre onglets : **Marques et prix** (formules, étapes d'entrée, agrément, volume, marque blanche, prix), **Commandes**, **Installations et maintenance** (installations, suivi direct, maintenance, lignes dédiées) et **Exclusivités**. Les quatre points suivants se font dans **Marques et prix**.
 
 1. **Autorisez une marque** : un logiciel avec sa formule (standard ou marque blanche), ou NEXTBOXX, recommandé contre commission, sans formule. Une marque sans offre revendeur publiée ou sans annexe rédigée (ELEIS) est refusée avec un message. Tant que la marque blanche n'est pas payée, toutes les marques logicielles ont la même formule ;

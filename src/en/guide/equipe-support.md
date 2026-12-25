@@ -92,6 +92,12 @@ What to look for:
 - **Read only** or **Revoked**: the licence no longer works normally; also check the maintenance state;
 - maintenance **Included** (first year), **Billed** (due date shown) or **Suspended** (unpaid).
 
+Once a permanent key has been handed over to an institution, its line shows **Permanent key handed over on…** instead of the last verification: expect no more checks from it.
+
+### Domain names
+
+The **Domain names** tab (next to the register) says in whose name the domain of each ERA institution is registered: the institution, the reseller or SEDVER. **Record the holder** saves it for an installation that has a domain. **To transfer** lists the domains managed by SEDVER, with the institution's contact; it warns about institutions whose holder is not recorded yet. If the domain of an installation changes, the holder must be recorded again.
+
 ### Reading a server's access settings
 
 When an institution hosts ERA on its own server, the reseller, the administrator or the contractor concerned has filed the settings needed to connect. They're encrypted and nobody sees them by default.

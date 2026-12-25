@@ -216,6 +216,20 @@ From **Settings and access > Users and roles > Delegations**, appoint an interna
 
 **Daily licence verification.** Every ERA installation presents its signed key to Naia each day. With no check for 3 days, the "Key not verified" alert goes to the administrator and the reseller; at 7 days the installation is **Read only**, and returns to **Active** at the next check. A key copied to another server is refused and raises the "Duplicate key" alert. The delays (3 and 7 days) and the **Daily verification required** switch are set in **Settings and access > General settings > Settings**, Licences tab; it stays on "No" until ERA has put the daily call live, and no alert is sent meanwhile.
 
+### Permanent keys {#permanent-keys}
+
+A permanent key lets an institution keep using ERA without any check with edPage. It is meant for the case set in the contract (liquidation, or permanent closure with no buyer) and **cannot be withdrawn**. The key is made outside Naia, on an offline computer. **Naia keeps neither the key nor the private key**: never paste one in a reason nor attach one; Naia refuses what looks like one.
+
+Open **Clients and contracts > Installations**, **Permanent keys** tab. It is open to you only: your delegate has no access.
+
+**Issue list.** The page shows the ERA institutions that will be on the list, then the **institutions left out**, each with all its reasons: balance or sale not fully paid, unpaid maintenance, overdue ERA invoice, revoked licence, key already on the register, no domain, domain holder not recorded, no paid module recorded. **Export the issue list** produces the file for the offline tool; each export is written to the audit log. The file format is still to be agreed with the tool.
+
+**Record a key handed over.** Choose the installation, the **day the key was handed over**, the **reason**, and attach the **written decision of the Direction** (PDF, JPG or PNG), then **Record on the register**. Without the document, the entry is refused. Naia notes the current domain and modules of the installation and no longer expects a verification from this institution: no "Key not verified" alert and no read-only state for that. Nothing else changes for it.
+
+**Correcting.** In the **Register** tab, **Correct the line** writes a new line; the former one stays, marked "Corrected". **Cancel the entry** is for a line written by mistake only: it withdraws no key already handed over, and the institution is verified again.
+
+The **Domain names** tab says in whose name each domain is registered (**Record the holder**). Its **To transfer** tab lists the domains managed by SEDVER, to be transferred to the institution or the reseller.
+
 **The reseller's file.** At the top: the status and the **Suspend the reseller** (or **Lift the suspension**) and **Terminate the reseller** buttons. A box reports the paid orders to activate and the requests to pay in two installments. Below, four tabs: **Brands and prices** (formulas, entry steps, approval, volume, white label, prices), **Orders**, **Installations and maintenance** (installations, direct follow-up, maintenance, dedicated lines) and **Exclusivities**. The next four points are done in **Brands and prices**.
 
 1. **Authorise a brand**: software with its formula (standard or white label), or NEXTBOXX, recommended for a commission, with no formula. A brand with no published reseller offer or no written annex (ELEIS) is refused with a message. Until the white label is paid, all software brands have the same formula;

@@ -343,6 +343,8 @@ Vous tenez **Ventes et marketing > Gestion des revendeurs** et **Paramétrage et
 
 **Marque blanche et support N2** (le support de niveau 2 reprend ce que le revendeur ne résout pas seul). Vous tenez le suivi de la marque blanche sur la fiche du revendeur (éléments de marque reçus, version fabriquée et signée, recette ; voir [le guide de la Direction](./direction.md#revendeurs-agrees)) et vous assurez le **support N2** : **Support et opérations > Revendeurs**. La liste des tickets ouverts met d'abord ceux en retard de prise en charge, puis suit la priorité. Ouvrez un ticket, **Prendre en charge** (en haut de la fiche), répondez, puis choisissez le statut après envoi. Une **note interne** reste entre vous. Pour un établissement en marque blanche, la réponse est transmise telle quelle par le revendeur : n'y nommez ni edPage, ni Naia, ni une marque (Naia refuse l'envoi), et ne contactez jamais l'établissement.
 
+**Noms de domaine et clés permanentes.** Dans l'onglet **Noms de domaine** du registre des installations, vous pouvez **Renseigner le titulaire** du domaine d'un établissement ERA (établissement, revendeur ou SEDVER) et lire les domaines **À transférer**. Les **clés permanentes** (liste d'émission et registre) sont réservées à la Direction. Une installation dont la clé permanente est au registre n'est plus signalée « Clé non vérifiée » ni mise en lecture seule pour ce motif.
+
 ## Soumissions des pôles
 
 La page **Projets > Projets > Soumissions** rassemble les demandes qui attendent votre intervention. Pour chacune, **Traiter** ouvre une fenêtre :

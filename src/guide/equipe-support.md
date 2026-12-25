@@ -92,6 +92,12 @@ Chaque ligne donne l'établissement, son vendeur, la marque et la formule (le no
 - **Lecture seule** ou **Révoquée** : la licence ne fonctionne plus normalement ; regardez aussi l'état de la maintenance ;
 - maintenance **Incluse** (première année), **Facturée** (échéance affichée) ou **Suspendue** (impayée).
 
+Quand une clé permanente a été remise à un établissement, la ligne affiche **Clé permanente remise le…** à la place de la dernière vérification : n'attendez plus de vérification de sa part.
+
+### Noms de domaine
+
+L'onglet **Noms de domaine** (à côté du registre) indique au nom de qui le domaine de chaque établissement ERA est enregistré : l'établissement, le revendeur ou SEDVER. Avec **Renseigner le titulaire**, vous l'enregistrez pour une installation qui a un domaine. **À transférer** liste les domaines gérés par SEDVER, avec le contact de l'établissement ; il signale les établissements dont le titulaire n'est pas encore renseigné. Si le domaine d'une installation change, le titulaire est à renseigner de nouveau.
+
 ### Lire les paramètres d'accès d'un serveur
 
 Quand un établissement héberge ERA sur son propre serveur, le revendeur, l'administrateur ou le prestataire concerné a déposé les paramètres pour s'y connecter. Ils sont chiffrés et personne ne les affiche par défaut.
