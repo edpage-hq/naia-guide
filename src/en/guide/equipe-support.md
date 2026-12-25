@@ -121,3 +121,19 @@ You have no access to tickets. Your work goes through projects and the installat
 ## NEXTBOXX team
 
 You see the tickets of the **NEXTBOXX** queue: teaching questions and admission decisions. A ticket is handled the same way as for the support agent (see [Handling a ticket](#handling-a-ticket)). You see neither the other queues nor the installations.
+
+## Client records
+
+**Clients and contracts > Clients**: you read a client's record (contacts, attachment, projects, due dates without the amounts, installations, tickets and satisfaction). You do not change it.
+
+## Client contracts {#contracts}
+
+**Clients and contracts > Contracts and appendices**: you see a client's contracts, their status and their dates, without the amounts or the text.
+
+## Client due dates {#echeances}
+
+**Clients and contracts > Due dates and reminders**, filter **To do by Support**: **Set to read only** (ELEIS subscription unpaid for 15 days), **Restore the access** (after payment) and **Close the free access** (free access not renewed). Do it on the product, then click **Record as done**: Naia cuts or restores nothing itself.
+
+You can also **Record the go-live** of a contract and **Record a free access**. Amounts are not shown to you.
+
+A subscription invoiced late is set to read only 15 days after the payment date of its invoice, not before.
