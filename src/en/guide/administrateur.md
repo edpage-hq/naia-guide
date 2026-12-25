@@ -8,7 +8,7 @@ Manage accounts, billing and settings, and validate Cash operations.
 
 The codes and acronyms on this page (ERA, SEDVER, BCA, RV-02, N2…) are explained in the [glossary](./glossaire). Your first sign-in is described in the [introduction](./introduction).
 
-As Administrator, you have access to almost the whole platform. Three things stay closed to you: HR files and payroll (HR manager and Management), the settings only Management sees (expense approval thresholds, partner-code discount rate, SEDVER payment details, SEDVER project manager) and the **decision** on a commission payment contest (only Management rules on it). Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)).
+As Administrator, you have access to almost the whole platform. Three things stay closed to you: HR files and payroll (HR manager and Management), the settings only Management sees (Unit manager ceiling, payment order thresholds, the brands' commission rates, partner-code discount rate, SEDVER payment details, SEDVER project manager) and the **decision** on a commission payment contest (only Management rules on it). Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)).
 
 ## Every day
 
@@ -16,8 +16,8 @@ You hold many roles: Naia warns you through the **Home** page, through notificat
 
 **On Home** ("My tasks" block). Each group shows the oldest items and their total:
 
-- **Expenses to approve**, **Register transfers to approve** and **Register closings to approve**: other people's operations, which you validate (never your own, unless you are the only administrator);
-- **Expenses to pay**, **Payment orders to settle** and **Bank transfers to confirm**: what Cash still has to do, like the cashier;
+- **Expenses to approve** (social charges and taxes prepared by the payroll) and **Register transfers to approve**: other people's operations, which you validate (never your own, unless you are the only administrator);
+- **Expenses to order or pay**, **Payment orders to settle** and **Bank transfers to confirm**: what Cash still has to do, like the cashier;
 - **Account requests** (sent by the HR manager) and **Submissions to approve** (sent by the poles);
 - **Quote prices to set** (GED, modules).
 
@@ -38,8 +38,8 @@ You hold many roles: Naia warns you through the **Home** page, through notificat
 
 Under **Settings and access > Users and roles**:
 
-- **Users**: create and manage accounts, request one or more internal roles, or an external role, and choose the **Unit** (Engineering & Consulting, Administration & Business development, Support & Operations). Under each role, the form shows which column of the rights grid it will follow. The list shows the family (internal or external), the roles, those **awaiting approval**, the Unit, the status and the last access, with filters by family, role, status and Unit.
-- **Role approval**: a role you add from the form **opens nothing until the Direction has approved it**. So does an external contractor or collaborator invited from an **Engineering and projects** account. What depends on the role (commercial code, entrusted products, rate, trade, organization, poles, right to invite) only applies on approval. A role you **remove** goes at once. No approval is needed for a client invited by a referrer, a reseller's creation, an accepted member's onboarding, a change to referrer, or the Employee role given with a staff file.
+- **Users**: create and manage accounts, request one or more internal roles, or an external role, and choose the **Unit** (Engineering & Consulting, Administration & Business development, Support & Operations). Under each role, the form shows which column of the rights grid it will follow. The list shows the family, the roles, those **awaiting approval**, the Unit, the status and the last access, with filters by role, status and Unit. At the top, choose **All**, **Internal team**, **Sales network**, **Resellers**, **Clients** or **Contractors**; each button shows its number of accounts. The **Internal team** is arranged by Unit (**No Unit** last). On a row, **View** opens the details; the actions menu (⋯) holds **Edit**, the status changes and **Delete**. When the HR manager has sent requests to handle, the **Account requests** button, with their number, shows at the top of the page.
+- **Role approval**: a role you add from the form **opens nothing until the Direction has approved it**. So does an external contractor or collaborator invited from an **Engineering and projects** account. What depends on the role (commercial code, entrusted brands, rate, trade, organization, poles, right to invite) only applies on approval. A role you **remove** goes at once. No approval is needed for a client invited by a referrer, a reseller's creation, an accepted member's onboarding, a change to referrer, or the Employee role given with a staff file.
 - **Unit manager**: this role is requested like the others and needs a **Unit** (one chosen in the same save counts). Without a Unit, both the request and the approval are refused. While a person holds or awaits it, you cannot remove their Unit, neither here nor on their staff file: remove the role first. Once the role is active, you cannot change their Unit either (the field is greyed out): the Direction does it, or you remove the role, then ask for it again with the new Unit. While the role is pending, the Unit can still change. See [Unit manager and titles](./introduction#unit-manager).
 - **Status**: **Suspend** blocks sign-in (web and mobile) and keeps the roles; **Close** blocks and withdraws the roles (a reactivated account needs new approvals); **Reactivate** reopens the account. Never on your own account. The last active Direction account and the last administrator cannot be revoked, suspended, closed or deleted.
 - **Direction accounts**: for an account that holds or awaits the Direction role, only a member of the Direction can change the e-mail address or password, or copy the invitation link; you can resend the invitation to its address, and the person changes the rest from their profile. An account requested with this role is created **by invitation** only, and requesting the role on an existing account cannot come with a change of e-mail or password.
@@ -47,7 +47,7 @@ Under **Settings and access > Users and roles**:
 - Also create from **Users** the accounts of external experts the HR manager must be able to assign to a project.
 - **Invite**: a user only sees the **Invite** page (**Settings and access** menu) if you tick, on their account, "Can invite users (delegate account creation for their own team)". This is optional: without it, they ask for an account through an account request. An invitation can only give the roles planned for their role (for example an Engineering and projects account invites external contractors and collaborators).
 - **Account requests**: handle the creation or removal requests sent by the HR manager. Create the account (form or invitation), then mark the request handled; a removal **closes** the account and takes away its roles.
-- For an independent sales agent or a referrer, choose the **products entrusted** on their page (with the country and poles when creating). Under a reseller's exclusivity for that country, brand and poles, the creation is refused with a message. A product is withdrawn after 15 days' notice; entrusting it again during the notice cancels the withdrawal.
+- For an independent sales agent or a referrer, choose the **brands entrusted** on their page (with the country and poles when creating). Under a reseller's exclusivity for that country, brand and poles, the creation is refused with a message. A brand is withdrawn after 15 days' notice; entrusting it again during the notice cancels the withdrawal.
 
 ## Access rights {#access-rights}
 
@@ -56,6 +56,16 @@ Under **Settings and access > Users and roles**:
 - **Preparing a change**: click a cell, tick the rights you want and send. The change has **no effect** until the Direction approves it. It shows in the **To approve** tab. A second change on the same cell replaces the first; ticking the current rights again withdraws the request.
 - **What does not change**: the sensitive settings row (10.4) cannot be edited, and the Direction always keeps control of users and roles (10.1).
 - **For now, the grid blocks nobody**: access stays as described in this guide. Naia only notes the cases where the grid would answer differently, so that they can be fixed before it is switched on.
+
+## Brand list {#brand-list}
+
+**Settings and access > Brands > Brand list** shows the brands of the group: order, name, code, type, management (Naia or Kura), number of offers, activation and approval.
+
+- **Adding**: **New brand**, then code, name, type, management and order, and **Send to the Direction**. The code (lower-case letters, digits, hyphen) cannot be changed afterwards. The brand appears nowhere else until the Direction has approved it.
+- **Changing**: **Edit** on the row. The values in force stay until approval. Sending the values in force again withdraws the request.
+- **Deactivating**: **Edit**, then set **Activation** to **Inactive**. The brand is no longer offered for new records; the history stays readable and existing records can still be changed. A brand is never deleted.
+- **Offers**: a brand's number of offers opens its tab in **Offers and prices** (see [Offers and prices](./direction.md#offers-and-prices)). You create the offers and public prices there; promotions stay with the Direction.
+- **What a new brand allows**: leads, offers, proposals, training courses and tickets. It gives no discount, no reseller and no presentation session, and no commission until Management has approved a rate for it. Only a **Network brand** can be entrusted to a sales agent.
 
 ## Settings and registers {#settings-and-registers}
 
@@ -72,7 +82,7 @@ These screens are spread over the menus:
 - **Settings and access > Platforms > WHMCS products**: the mapping between WHMCS products and the grid's offers. An unknown product waits to be sorted here;
 - **Documents > Codification register > Series**: the read-only register of document series and number prefixes (FAC for an invoice, ANT for a document from before 2026, CCI, CAA…). For each: what it stands for, an example, whether Naia manages it or it is only a reference card, its confidentiality level (public, client, internal or restricted) and the next number of the year, shown without being used up. The Direction can open it too. Documents from before 2026 carry an earlier reference `ANT-AAAA-NNN`.
 
-**Contractor objectives.** The objectives copied to each new independent contractor contract are set in **Settings and access > General settings > Contractor objectives** (administrator and Direction): one line per product, month and indicator, with an optional reason; each change keeps its history. A month with no line has no target, only the monthly review, and months beyond the trial length are not copied. Contracts already opened keep their objectives: edit them contract by contract.
+**Contractor objectives.** The objectives copied to each new independent contractor contract are set in **Settings and access > General settings > Contractor objectives** (administrator and Direction): one line per brand, month and indicator, with an optional reason; each change keeps its history. A month with no line has no target, only the monthly review, and months beyond the trial length are not copied. Contracts already opened keep their objectives: edit them contract by contract.
 
 ## Back-office settings
 
@@ -85,7 +95,7 @@ The **Settings** screen (**Settings and access > General settings > Settings**) 
 
 The commission switchover date, "Per-payment commissions: switchover date" (Commissions tab), is also set on Management's decision: it stays empty until Management picks the date.
 
-**What you do not see.** The expense approval thresholds, the partner-code discount rate, the SEDVER payment details and the SEDVER project manager are not in Settings: Management sets them from **Expenses**, **Prices** and **SEDVER messages**. A few settings have their own screen, like the contractor objectives (see [Settings and registers](#settings-and-registers)).
+**What you do not see.** The Unit manager ceiling, the thresholds of payment orders and payroll charges, the partner-code discount rate, the SEDVER payment details and the SEDVER project manager are not in Settings: Management sets them from **Accounts, means and lists**, **Prices** and **SEDVER messages**. A few settings have their own screen, like the contractor objectives (see [Settings and registers](#settings-and-registers)). The brands' **commission rates**, with their durations, are reserved to Management: they are neither in Settings nor in your audit log, and you do not read them on other members' commissions or their PDF sheets. To have one changed, ask Management.
 
 The defaults below are the former values. The signed contract texts (15 days' notice, the 70% / 30% split and the six-month trial of the contractor contract) keep their value: changing one of these settings means the Direction publishes a new template version. The SEDVER renewal message texts stay editable by the Direction: if the ladder changes, it adjusts the durations quoted in their text.
 
@@ -96,7 +106,7 @@ The codes quoted in the labels (EDI-, CI-08, BCA…) are explained in the [gloss
 | Setting                                   | Default          | Effect                                                                                                                                                                                                          |
 | ----------------------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Words banned from partner codes           | predefined list  | Comma-separated. A code name containing one is refused.                                                                                                                                                         |
-| Attribution of leads without a code       | balanced         | "balanced": shared evenly between the product's active contractors. "manual": the sales manager assigns.                                                                                                        |
+| Attribution of leads without a code       | balanced         | "balanced": shared evenly between the brand's active contractors. "manual": the sales manager assigns.                                                                                                          |
 | First-contact delay (ERA, ELEIS)          | 48 hours         | Past this delay with no contact recorded, the lead goes to another contractor.                                                                                                                                  |
 | Release of an inactive lead               | 60 days          | With no contact recorded for this long, the lead goes back to the sales manager.                                                                                                                                |
 | Maximum lead protection                   | 365 days         | From the declaration, a lead protects its establishment for its holder for this long at most; after that a new declaration is accepted.                                                                         |
@@ -113,15 +123,16 @@ The codes quoted in the labels (EDI-, CI-08, BCA…) are explained in the [gloss
 | Alert before a demo ends                  | 7 days           | The contractor is told this many days before the demo ends.                                                                                                                                                     |
 | Follow-up of an active ELEIS company      | 15 days          | A contact is expected at least this often with an active company.                                                                                                                                               |
 | Activity window                           | 15 days          | An ERA demo or an ELEIS company is active if it sent an activity signal within this many days.                                                                                                                  |
-| Response to a discount request            | 24 hours         | Delay for the sales manager's decision.                                                                                                                                                                         |
+| Reminder of a discount request            | 24 hours         | After this delay, a reminder is sent to who has to decide.                                                                                                                                                      |
+| Alert to the Direction on a discount      | 2 working days   | The Direction is alerted of a discount request still undecided.                                                                                                                                                 |
+| Delay before "No answer"                  | 3 working days   | Left undecided, the request ends "No answer": nothing is granted or refused.                                                                                                                                    |
 | Monthly videos of an influence partner    | 3 videos         | The minimum number of videos a partner publishes each month. Below it, the sales manager is alerted at the start of the next month. 0 turns the check off.                                                      |
 | Proof delay for a video                   | 3 working days   | The partner records the video link within this delay after publishing it; past it, the proof is marked late.                                                                                                    |
 | Monthly channels of an influence partner  | 2 channels       | The minimum number of different channels (YouTube, TikTok, Instagram…) the partner publishes on in the month. Below it, the same alert as for videos. 0 turns the check off.                                    |
 | Pause of an influence partner             | 60 days          | After this many days without a video, the partner's code is paused: it can no longer be shared. It becomes active again as soon as a new video is recorded. 0 turns the pause off.                              |
-| Influence partner — reseller order        | 15 %             | On the reseller price (no discount) of a paid activation order, when the partner code the institution gave is older than the order. The partner never sees the reseller.                                        |
 | Quote validity                            | 30 days          | Days a sent quote stays valid (the quote's validity date, and the automatic expiry of unsigned quotes).                                                                                                         |
 | Contract notice of a contractor           | 15 days          | Length of the written notice when an independent contractor's contract ends before its term (other than for a serious breach). The signed contract's text keeps stating its own length.                         |
-| Product withdrawal notice                 | 15 days          | Time between withdrawing a product from an independent contractor and taking its leads back. The signed contract's text keeps stating its own length.                                                           |
+| Brand withdrawal notice                   | 15 days          | Time between withdrawing a brand from an independent contractor and taking its leads back. The signed contract's text keeps stating its own length.                                                             |
 | Reminder to decide on a contract          | 15 days          | Days before the term of a contractor's contract when the Direction is reminded to decide (renew or not), and when it shows in its decisions inbox.                                                              |
 | Code catch-up window                      | 7 days           | Days after a customer signs up during which the Direction can still attach a code to it, on proof of a recorded contact.                                                                                        |
 | Data entry engagement validity (CI-08)    | 15 days          | Days the data entry engagement stays open for signature before it expires.                                                                                                                                      |
@@ -137,20 +148,9 @@ The codes quoted in the labels (EDI-, CI-08, BCA…) are explained in the [gloss
 | -------------------------------------------------- | --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Default referrer rate                              | 10 %            | Suggested when a referrer account is created.                                                                                                                                                                                       |
 | Withholding on commissions                         | 0 %             | Tax withheld from the commissions paid to independent contractors, business referrers and influence partners. To set once a tax adviser validates it.                                                                               |
-| Independent contractor — licences                  | 25 %            | ERA and ELEIS licences, poles and modules, on the price invoiced after discount, excluding maintenance and operator fees.                                                                                                           |
-| Independent contractor — ELEIS cloud subscription  | 15 %            | On each monthly payment received, for the duration below.                                                                                                                                                                           |
-| Independent contractor — NEXTBOXX                  | 10 %            | On each instalment received (30 / 40 / 30).                                                                                                                                                                                         |
-| Business referrer — licences                       | 10 %            | ERA and ELEIS licences; the customer's first purchase only, once paid. Nothing on the cloud subscription.                                                                                                                           |
-| Business referrer — NEXTBOXX                       | 5 %             | On each instalment paid of the customer's first purchase.                                                                                                                                                                           |
-| Influence partner — licences                       | 15 %            | ERA and ELEIS licences, on the price after the customer's discount; first purchase only. Nothing on the cloud subscription.                                                                                                         |
-| Influence partner — NEXTBOXX                       | 5 %             | Customer's first purchase only.                                                                                                                                                                                                     |
-| Duration of recurring commissions                  | 12 months       | Monthly payments commissioned, and the window for additional sales after the first sale.                                                                                                                                            |
 | NEXTBOXX withdrawal period                         | 15 days         | Days after the learner's admission before the first installment's commission is due; a withdrawal received meanwhile takes it back.                                                                                                 |
 | New-country bonus                                  | 50000 FCFA      | Paid once per country to the contractor bound by an outside-Togo contract, on their first collected sale in the country.                                                                                                            |
-| Outside-Togo additions — duration                  | 24 months       | Poles, modules and complementary offers sold by the outside-Togo contractor earn for this many months after the customer was tied.                                                                                                  |
-| Outside-Togo maintenance                           | 10 %            | Share of the maintenance collected, for the contractor bound by an outside-Togo contract.                                                                                                                                           |
 | Outside-Togo maintenance — duration                | 24 months       | Months after the customer was tied during which the maintenance share is due.                                                                                                                                                       |
-| Outside-Togo turnkey hosting                       | 10 %            | Share of the hosting price sold with the licence, for the outside-Togo contractor.                                                                                                                                                  |
 | Sheet generation day                               | 1               | Day of the month when Naia draws up the previous month's commission sheets.                                                                                                                                                         |
 | Time to answer a sheet                             | 5 working days  | Working days the beneficiary has to validate or contest their sheet; without an answer, it is deemed validated.                                                                                                                     |
 | Commission payout delay                            | 5 working days  | Working days after a commission sheet is validated to pay it; past that, the cashier is alerted.                                                                                                                                    |
@@ -178,11 +178,12 @@ The codes quoted in the labels (EDI-, CI-08, BCA…) are explained in the [gloss
 
 ### Licences
 
-| Setting                     | Default | Effect                                                                                                                            |
-| --------------------------- | ------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| "Key not verified" alert    | 3 days  | Days without a verification of the key before the administrator and the reseller are alerted (once).                              |
-| Switch to read only         | 7 days  | Days without a verification of the key before the installation goes "Read only"; the next verification restores it.               |
-| Daily verification enforced | No      | Leave on "No" until the ERA team has put the daily call into service: while "No", no alert is sent and no installation is marked. |
+| Setting                              | Default | Effect                                                                                                                                                                   |
+| ------------------------------------ | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| "Key not verified" alert             | 3 days  | Days without a verification of the key before the administrator and the reseller are alerted (once).                                                                     |
+| Switch to read only                  | 7 days  | Days without a verification of the key before the installation goes "Read only"; the next verification restores it.                                                      |
+| Daily verification enforced          | No      | Leave on "No" until the ERA team has put the daily call into service: while "No", no alert is sent and no installation is marked.                                        |
+| ERA version for the domain-bound key | Not set | First ERA version that reads the new key, bound to the domain alone. Leave empty until the ERA team gives it: while empty, keys stay bound to the domain and the server. |
 
 ### Resellers
 
@@ -220,22 +221,21 @@ The codes quoted in the labels (EDI-, CI-08, BCA…) are explained in the [gloss
 
 ### Cash
 
-| Setting                                | Default      | Effect                                                                                                                                                      |
-| -------------------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Pause before payment                   | 48 hours     | How long an automatic payment order stays paused: the administrator or the Direction can suspend or cancel it.                                              |
-| Reminders before the due date          | 30,7 days    | Days before a recurrence's due date (subscription, maintenance, renewal) when the customer gets a reminder, comma-separated.                                |
-| Follow-ups after the due date          | 3,10,20 days | Days after the due date when an unpaid amount is followed up, comma-separated.                                                                              |
-| Grace period                           | 30 days      | After it, an unpaid amount is reported to the Direction, which decides on blocking (section 7).                                                             |
-| Notice before blocking a product       | 7 days       | After the grace period, the ERA or ELEIS customer is told; their product is blocked at the end of this notice if still unpaid.                              |
-| SEDVER team address                    | empty        | An unpaid SEDVER server (VPS, cloud, dedicated) collected by the Caisse is reported to it after the grace period: it decides on the suspension (section 7). |
-| Data return after a hosting suspension | 3 months     | Months a customer's data is kept and returnable once its hosting is suspended for non-payment; quoted in the blocking notice sent to the customer.          |
+The reminder and follow-up days are set by Management, in **Finance > Finance settings**.
+
+| Setting                                | Default  | Effect                                                                                                                                                      |
+| -------------------------------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Pause before payment                   | 48 hours | How long an automatic payment order stays paused: the administrator or the Direction can suspend or cancel it.                                              |
+| Grace period                           | 30 days  | After it, an unpaid amount is reported to the Direction, which decides on blocking (section 7).                                                             |
+| Notice before blocking a product       | 7 days   | After the grace period, the ERA or ELEIS customer is told; their product is blocked at the end of this notice if still unpaid.                              |
+| SEDVER team address                    | empty    | An unpaid SEDVER server (VPS, cloud, dedicated) collected by the Caisse is reported to it after the grace period: it decides on the suspension (section 7). |
+| Data return after a hosting suspension | 3 months | Months a customer's data is kept and returnable once its hosting is suspended for non-payment; quoted in the blocking notice sent to the customer.          |
 
 ### Billing
 
-| Setting            | Default | Effect                                                                                                                                              |
-| ------------------ | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Invoice due period | 15 days | Payment period suggested by default when an invoice is created.                                                                                     |
-| VAT rate           | 0 %     | Prices of the grid and of invoices include VAT: documents show the VAT included. To set once a tax adviser validates it; 0 while it does not apply. |
+| Setting            | Default | Effect                                                          |
+| ------------------ | ------- | --------------------------------------------------------------- |
+| Invoice due period | 15 days | Payment period suggested by default when an invoice is created. |
 
 ### Support
 
@@ -300,9 +300,15 @@ The codes quoted in the labels (EDI-, CI-08, BCA…) are explained in the [gloss
 
 Under **Finance > Billing**:
 
-- **Quotes** and **Proforma invoices**: create them freely, even before any project;
-- **Invoices**: invoices for billable milestones are issued automatically by the Cash module when the milestone is validated. An invoice gets its number when issued; while it's a draft, it can be deleted. An issued invoice is never deleted: it's corrected with a **credit note**;
-- **Delivery notes**: generate the delivery note and the certificate of completion, then send them to the client for signature;
+- **Quotes**, **Proforma invoices**, **Invoices**, **Delivery notes** and **Credit notes**: you prepare them, **Management validates them**. While a document is a draft, it has no number and you can edit or delete it. Validation gives it its number and freezes it: it is no longer edited nor deleted;
+- **Invoice model**: when entering an invoice, choose **Project**, **Licence**, **Subscription**, **SEDVER Web** or **SEDVER Connect**; it sets the layout of the PDF;
+- **Sending**: on a validated document, **Mark as sent** records that it went to the client. The client only sees an invoice once it is sent. Only a validated invoice takes a payment. A confirmed bank transfer or mobile money payment needs the transaction reference and its supporting document; **Confirm** on a pending payment asks for them if missing. What a confirmed payment brings beyond what is due becomes a [client credit](./caissier#collecting-a-payment);
+- **Answer to a quote**: on a validated quote, **Mark accepted** or **Mark refused**;
+- **Next document**, with nothing typed again: from a quote linked to a project, **Create the pro forma** or **Create the invoice**; from a pro forma, **Convert to invoice**; from a validated invoice, **Generate delivery note**. The lines are copied to the invoice when its amount is that of the original document;
+- **Milestone invoices**: when the milestone is validated, the Cash module prepares the invoice as a draft. Once Management validates it, it goes to the client and the payment period starts;
+- **Correcting**: a validated invoice is corrected with a **credit note**, which only reduces what the client owes once Management has validated it. Management can also cancel a document with a reason; the number is kept;
+- **Client statements and reminders**: see what each client owes, generate a statement and suspend a client's reminders (see the [cashier guide](./caissier#statements-and-reminders));
+- **Delivery notes**: once the note is validated, send it with the certificate of completion to the client for signature;
 - **Project commissions** (**Finance > Commissions > Projects**): the former referrer commissions on projects, still to be paid. From now on, a referrer earns nothing on a project.
 
 Also prepare the **amendment** document requested by a project manager, and follow its signature by the client.
@@ -311,13 +317,16 @@ Also prepare the **amendment** document requested by a project manager, and foll
 
 In the Cash module you have the same rights as the cashier (see the [Cashier guide](./caissier)), plus:
 
-- you create, rename and deactivate cash desks;
-- you **validate or refuse expenses** (except your own requests, unless you're the only administrator), **transfers between cash desks** and **daily closings**;
+- you validate or refuse the **social charges and taxes** prepared by the payroll and the **transfers between cash desks** (never your own, unless you're the only administrator). Other expenses are decided by the Unit manager or Management (see [Requesting an expense](./introduction#requesting-an-expense)); [closings](./caissier#transfers-and-closings) are validated by Management, and you do not see the opening balances;
 - you can suspend, resume or cancel a **payment order**, with a reason;
+- once Management has set the date of the commission validation, you can prepare commissions like the cashier: see [Preparing commissions](./caissier.md#preparing-commissions);
+- you [prepare the payment orders](./caissier#payment-orders) of approved expenses; Management validates them;
 - you stop a proposal's recurrences, with a reason;
 - you set the **price on quote** of an offer (GED, ERA modules) from **Settings and access > Brands > Prices on quote**.
 
 Whoever validates an operation doesn't pay it: Naia prevents it.
+
+Cash desks are created and deactivated by Management.
 
 ## Sales
 
@@ -327,11 +336,11 @@ You see and work all **Leads**, assign them with a reason (**Assign** button at 
 
 ## Approved resellers
 
-You keep **Sales & marketing > Reseller management** and **Settings and access > Brands > Reseller prices** like the Direction (see [the Management guide](./direction.md#approved-resellers)), including the **licence catalogue** and the discounts (the reseller price is computed, never typed): creating a reseller (outside Togo), authorizing a brand, sending the reseller's contract (RV-02), approving. You also validate the reseller's **technical training** on its file (**Brands and prices** tab). An activation order form (**BCA**) carries **licence lines** (complete pole or unit licences) subject to the ordering rules; **Add licences** on an installation orders licences without a new key, and the **partner code** entered by the reseller gives the partner 15% when the order is paid (see [the Management guide](./direction.md#approved-resellers)). The **waiver** of the school licence type stays with the Direction. You also activate the **paid activation orders** (reseller's file, **Orders** tab, **Activate and create the key**), follow the **Clients and contracts > Installations** register and receive the alerts for late activations and for a key on two servers. You also record the **exclusivities** (exclusivity amendment RV-03) in the **Exclusivities** tab of the reseller's file and follow the maintenance schedule (**Installations and maintenance** tab); **lifting** an exclusivity or **moving** a white label brand under its minimum **to standard** stays with the Direction. When creating a commercial or a referrer, choose their **target poles**: creation is refused if an exclusive reseller covers that country, brand and poles. The "Approved reseller" role cannot be given from **Users**: it only exists by creating a reseller.
+You keep **Sales & marketing > Reseller management** and **Settings and access > Brands > Offers and prices** (offers, prices, and the **Reseller price lists** tab) like the Direction (see [the Management guide](./direction.md#approved-resellers)), including the **licence catalogue** and the discounts (the reseller price is computed, never typed): creating a reseller (outside Togo), authorizing a brand, sending the reseller's contract (RV-02), approving. You also validate the reseller's **technical training** on its file (**Brands and prices** tab). An activation order form (**BCA**) carries **licence lines** (complete pole or unit licences) subject to the ordering rules; **Add licences** on an installation orders licences without a new key, and the **partner code** entered by the reseller gives the partner 15% when the order is paid (see [the Management guide](./direction.md#approved-resellers)). The **waiver** of the school licence type stays with the Direction. You also activate the **paid activation orders** (reseller's file, **Orders** tab, **Activate and create the key**), follow the **Clients and contracts > Installations** register and receive the alerts for late activations and for a key on two servers. You also record the **exclusivities** (exclusivity amendment RV-03) in the **Exclusivities** tab of the reseller's file and follow the maintenance schedule (**Installations and maintenance** tab); **lifting** an exclusivity or **moving** a white label brand under its minimum **to standard** stays with the Direction. When creating a commercial or a referrer, choose their **target poles**: creation is refused if an exclusive reseller covers that country, brand and poles. The "Approved reseller" role cannot be given from **Users**: it only exists by creating a reseller.
 
 **Register of installations and access settings.** **Clients and contracts > Installations** lists **every** ERA installation, whoever sold it (edPage, the network or a reseller), with the seller, hosting, domain, last verification and status (status filter). An activated direct ERA sale creates the customer's installation there. You can **Fill in the server** (hosting mode, domain, access settings): the settings are encrypted and you **cannot read them back**, since only the Direction and the Support & Operations team read them, with an audit log line for each reading. The side service is called **server preparation of the institution**.
 
-**Signed licence keys.** On an installation's card (**Clients and contracts > Installations**), only the administrator and Management see the licence key; **Register the server** and **Change server** are reserved for the administrator. When the ERA team gives you its server's **domain** and **fingerprint**, use **Register the server**: Naia issues the signed key, you copy it (**Copy the key** button, viewable again later) and hand it to the ERA team. This applies to a direct sale as well as to a reseller that has no fingerprint yet. If the server or the address changes, **Change server** (reason required) issues a new key and revokes the old ones. ERA checks its key with Naia every day: with no check for 3 days, you and the reseller get the "Key not verified" alert; at 7 days the installation goes **Read only**, then back to **Active** at the next check. These alerts are only sent once **Daily verification required** is set to "Yes" (Settings > Licences). Leave it on "No" until the ERA team confirms the daily call is live.
+**Signed licence keys.** In the register (**Clients and contracts > Installations**), **Hosting and key** column, only the administrator and Management see the licence key; **Register the server** and **Change server** are reserved for the administrator. When the ERA team gives you its server's **domain** and **fingerprint**, use **Register the server**: Naia issues the signed key, you copy it (**Copy the key** button, viewable again later) and hand it to the ERA team. This applies to a direct sale as well as to a reseller that has no fingerprint yet. If the server or the address changes, **Change server** (reason required) issues a new key and revokes the old ones. ERA checks its key with Naia every day: with no check for 3 days, you and the reseller get the "Key not verified" alert; at 7 days the installation goes **Read only**, then back to **Active** at the next check. These alerts are only sent once **Daily verification required** is set to "Yes" (Settings > Licences). Leave it on "No" until the ERA team confirms the daily call is live.
 
 **White label and N2 support** (level-2 support takes over what the reseller cannot solve alone). You keep the white label follow-up on the reseller's file (brand elements received, version built and signed, acceptance test; see [the Direction guide](./direction.md#approved-resellers)) and you provide the **N2 support**: **Support and operations > Resellers**. The list of open tickets puts first those late to be taken in charge, then follows priority. Open a ticket, **Take in charge** (at the top of the page), answer, then choose the status after sending. An **internal note** stays between you. For a white label institution, the reseller forwards the answer as it is: name neither edPage, nor Naia, nor a brand (Naia refuses to send it), and never contact the institution.
 
@@ -361,6 +370,16 @@ The message texts and the account in charge of the "Hébergement SEDVER" project
 
 **Settings and access > Platforms > Kura and Sève** is read-only for you, as for Management (see [Kura and Sève](./direction#kura-and-seve)); messages exchanged with Kura are resent from **Settings and access > Platforms > Exchanges**.
 
+## Client records {#client-records}
+
+**Clients and contracts > Clients** shows one record per client, whether they ordered a project or bought a brand. Every brand customer has a record from the moment they are saved: the one their e-mail address designates, otherwise a new one. The list filters by type, client type, status (Prospect, Client, Without maintenance, Inactive), country and brand, and searches by name, number (CLI-00001) or domain.
+
+- **View** opens the record: Identity, Contacts, Attachment, Projects, Purchases by brand, Invoices and balance, Due dates, Installations, Tickets and satisfaction, History. A tab your role may not see does not appear.
+- **New organization** and **Edit**: Management, the finance Administration, Sales and marketing, and you. The other profiles read.
+- **Archive** and **Reactivate** are for Management only, as is **Export to Excel**. Archiving deletes nothing.
+- The first attachment code recorded for a client stays theirs.
+- **Duplicates** and merging two records: Management and the finance Administration (see [the Management guide](./direction#merge-records)).
+
 ## Import clients
 
 **Clients and contracts > Clients > Data takeover** brings in what predates Naia, in five steps: the **clients**, then the **projects**, the **invoices**, the **SEDVER renewals** and the **documents**, each from its own CSV file (semicolon, UTF-8, 2 MB at most). A step stays closed until the previous one has been imported (the renewals only need the clients).
@@ -378,12 +397,14 @@ The counters restart after the last number imported: the next project will be `P
 
 The edPage-ICO documents issued in Naia (specifications, scoping note…) also appear among the **project documents**, with their number and model (an « edPage-ICO » mention), with no second file: the client already received them at the emission. A file filed under the number of such a document joins it instead of creating a second one.
 
+The clients file accepts four optional columns: `type_client`, `ville`, `pays` (two letters, TG for instance) and `representant`. They only fill what is empty.
+
 ## Deposit and classify a document
 
 **Documents > Archives**: **Deposit**, then **Received documents**. The principle: _Naia proposes, a person validates, then Naia files._ Nothing is filed without validation, and the original file is never changed.
 
 1. **Deposit.** Drop a file or a batch (up to 50, 25 MB each; PDF, Word, Excel, PowerPoint, OpenDocument, PNG, JPG). A file already received (same content) is refused as a duplicate, with a link to the existing one.
-2. **Read the proposal.** In **Received documents**, open the document: the preview (PDF, images), what Naia read in it (model reference, project number, issue number, version, date) and its proposal: series, issue number, client, project, folder, confidentiality. The proposed number is the next free one; it is only taken at the validation.
+2. **Read the proposal.** In **Received documents**, open the document. The preview (PDF, images) is shown, with the **Open** (new tab) and **Download the file** buttons. The **Filing** tab holds the proposal: series, issue number, client, project, folder, confidentiality. The **Read by Naia** tab shows what Naia read (model reference, project number, issue number, version, date) and the **The file** tab, who deposited it, when and how. The proposed number is the next free one; it is only taken at the validation.
 3. **Correct if needed.** Change the series, the project, the client, the folder or the confidentiality. Every correction is recorded in the log (who, when, before, after).
 4. **Validate** (one click if the proposal fits) or **Reject** (with a reason). The document is filed under the client and the project; the original file stays as it was.
 5. **Share with the client.** A **client** or **public** document only appears in the client's space once the Direction or the administrator shares it: the client gets an e-mail with a link to Naia, never the file as an attachment.
