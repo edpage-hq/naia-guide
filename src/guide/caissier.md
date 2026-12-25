@@ -4,61 +4,80 @@ layout: doc
 
 # Guide — Caissier
 
-Tenir la Caisse : encaisser, émettre les reçus, payer, clôturer.
+Tenir la Caisse : encaisser, émettre les reçus, payer, arrêter les comptes.
 
 La Caisse est le journal de trésorerie d'edPage group, en FCFA, réparti sur plusieurs caisses : espèces siège, mobile money, banque, NEXTBOXX (compte Kura) et SEDVER. Le caissier enregistre, l'administrateur valide, la Direction lit tout. La double authentification est obligatoire pour vous (voir [Sécurité du compte](./introduction#double-authentification)). Les sigles de cette page (BCA, Kura, WHMCS, SYSCOHADA…) sont expliqués dans le [glossaire](./glossaire).
 
 ## Chaque jour
 
-**Sur Accueil** (bloc « Mes tâches »), quatre groupes : **Dépenses à payer** (validées, que vous n'avez pas validées vous-même), **Ordres de paiement à régler** (prêts, même règle) et **Virements à confirmer** (virements déclarés par des clients) et **Jalons en attente d'un statut de paiement** (voir [Statut de paiement des jalons](#statut-jalons)).
+**Sur Accueil** (bloc « Mes tâches »), quatre groupes : **Dépenses à ordonner ou à payer** (demandes validées dont l'ordre reste à préparer, et charges de la paie à payer), **Ordres de paiement à régler** (validés et arrivés à leur date) et **Virements à confirmer** (virements déclarés par des clients) et **Jalons en attente d'un statut de paiement** (voir [Statut de paiement des jalons](#statut-jalons)).
 
 **Ce que Naia fait seule.** Un ordre de paiement sort de sa pause et devient prêt, vérifié toutes les 5 minutes ; les commissions retenues sont libérées chaque matin vers 6 h ; les rappels avant échéance et les relances après échéance partent chaque jour à 8 h. **Ce qui n'arrive que par notification** : l'alerte d'un ordre de commission libéré mais toujours impayé en fin de jour d'échéance, l'alerte de solde de licence impayé 15 jours après la date, et le rappel et l'alerte d'un revendeur payant en deux tranches.
 
-**Chaque matin.** Ouvrez **Accueil** : confirmez les virements après vérification du relevé, payez les dépenses et les ordres prêts, puis regardez le **Compte d'attente**. **Chaque soir** : comptez la caisse et demandez la **clôture journalière**.
+**Chaque matin.** Ouvrez **Accueil** : confirmez les virements après vérification du relevé, préparez les ordres des dépenses validées, payez les ordres validés, puis regardez le **Compte d'attente**. **Chaque soir** : comptez la caisse et enregistrez son **arrêté**.
 
 **Chaque mois.** Tirez l'**état de caisse** du mois (PDF et Excel) et le journal ; contrôlez les **impayés et échéances** ; vérifiez les tranches NEXTBOXX et leurs rapprochements quotidiens ; remettez à la comptabilité l'export **Comptable SYSCOHADA** (CSV ou Excel).
 
 ## Principes
 
-- Le solde d'une caisse est la somme de son journal : entrées moins sorties. Sa première ligne est le fond de caisse d'ouverture, enregistré une seule fois.
+- Le solde d'une caisse est la somme de son journal : entrées moins sorties. Son point de départ est le **solde d'ouverture**, saisi et validé par la Direction.
 - **Aucune ligne ne se modifie ni ne se supprime.** Une erreur se corrige par une **écriture inverse**, avec son motif, une seule fois par ligne. La ligne corrigée reste visible, barrée.
 - **Celui qui valide ne paie pas** : vous ne pouvez pas payer une dépense ou un ordre que vous avez validé.
 
 ## Encaisser
 
-Depuis la fiche d'une caisse (**Finances > Caisse > Caisse**), **Encaisser** un paiement : montant, mode, date, référence (transaction, reçu Kura…), et ce qu'il paie :
+Depuis la fiche d'une caisse (**Finances > Caisse > Caisse**), **Encaisser** un paiement : montant, mode, date, référence (transaction, reçu Kura…), et ce qu'il paie. La liste **mode** présente les moyens de paiement actifs que la Direction a définis :
 
-- une facture de projet ouverte : elle passe « payée » une fois soldée. Un paiement ne dépasse jamais ce qui reste dû ;
+- une facture de projet ouverte : elle passe « payée » une fois soldée ;
 - une proposition envoyée ;
 - le **droit d'entrée d'un revendeur** (objet « Droit d'entrée revendeur », puis la marque du revendeur) : il se paie en une fois et en entier, au montant du barème en vigueur pour sa formule, et coche l'étape correspondante de son agrément ;
 - l'**échéance de maintenance d'un revendeur** (objet « Maintenance du revendeur », puis l'établissement et sa date) : elle se paie en une fois et pour le **montant exact** ; l'encaissement rétablit la maintenance si elle était coupée ;
 - la **commande d'activation d'un revendeur** (objet « Commande d'activation », puis le bon d'activation `BCA-…` envoyé pour paiement) : elle se paie en une fois et **pour le montant exact** du bon ; le reçu passe la commande à « payée » et lance le délai d'activation de 5 jours ouvrés ;
 - une autre recette (licence, abonnement, maintenance, hébergement, services, tranche NEXTBOXX, commande SEDVER…), avec le nom du payeur.
 
-Chaque paiement identifié reçoit son **reçu** (`REC-AAAA-XXX`), envoyé en PDF au payeur dont l'adresse est connue. Il se renvoie depuis le journal. Un reçu dont la ligne est corrigée s'imprime « annulé ».
+**Référence et justificatif.** Pour un virement ou un paiement mobile money, la référence de la transaction et le **Justificatif** sont obligatoires (PDF, JPG ou PNG, 10 Mo au plus). Pour des espèces, le justificatif est facultatif. Un paiement en ligne confirmé par PayGate n'en demande pas. Un justificatif ne se supprime pas une fois l'encaissement validé ; il se consulte depuis le journal, par le lien **Justificatif**.
+
+**Doublon.** Si le même fichier, la même référence, ou le même client avec le même montant le même jour existe déjà, Naia vous le signale. **Voir l'encaissement qui y ressemble**, puis, si ce n'est pas un doublon, cochez **Ce n'est pas un doublon : enregistrer quand même** et validez à nouveau.
+
+**Paiement partiel et trop-perçu.** Après un paiement partiel, le reçu indique le reste à payer. Si le client paie plus que ce qui reste dû sur une facture ou une proposition, le surplus devient un **crédit client**. Dans **Crédits clients**, **Utiliser le crédit** paie une autre facture ou proposition du même client, dans la même devise : aucun argent nouveau n'entre en caisse. Le droit d'entrée, la commande d'activation et la maintenance d'un revendeur se paient toujours au montant demandé.
+
+Chaque paiement identifié reçoit son **reçu** (`REC-AAAA-XXX`), envoyé en PDF au payeur dont l'adresse est connue. Il se renvoie depuis le journal, sauf s'il est annulé. La même série sert aux clients et au réseau. Chaque encaissement a aussi sa **fiche de recette** (`RCT-AAAA-XXX`), que vous téléchargez depuis le journal.
+
+**Annuler un encaissement.** Sur la ligne du journal, **Annuler l'encaissement**, avec le motif. Naia passe l'écriture inverse, le paiement devient « Annulé », la facture est à nouveau due, les commissions et les crédits SEDVER Connect liés sont repris et la Direction est alertée. Rien n'est supprimé : le reçu garde son numéro et s'imprime « annulé ». Si l'encaissement avait créé un crédit client, ce crédit est annulé, ainsi que les paiements faits avec lui. L'annulation est refusée si un remboursement est demandé ou effectué sur ce paiement. Pour un revendeur, elle ne défait pas les effets du paiement (commande payée ou activée, droit d'entrée, maintenance) : signalez-le à la Direction.
 
 **Compte d'attente** : un paiement que personne ne sait encore identifier entre dans le journal sans reçu. Affectez-le dès que vous savez ce qu'il paie ; le reçu est alors émis.
 
-**Virements des clients** : un client qui déclare un virement joint sa preuve. Vérifiez-la sur le relevé, puis validez (le reçu est émis dans la caisse Banque, ou celle que vous choisissez) ou refusez avec un motif, que le client voit.
+**Virements des clients** : un client qui déclare un virement joint sa preuve. Vérifiez-la sur le relevé ; si un virement en attente n'a pas de référence ou de justificatif, saisissez-les avant de valider. Puis validez (le reçu est émis dans la caisse Banque, ou celle que vous choisissez) ou refusez avec un motif, que le client voit.
+
+## Budgets {#budgets}
+
+Dans **Finances > Budgets**, vous consultez tous les budgets, leur réalisé et leur PDF, sans les modifier. Le réalisé vient de vos écritures : une dépense sans poste apparaît sur la ligne **Non affecté**.
 
 ## Dépenses
 
-Dans **Finances > Dépenses et paiements > Dépenses** :
+Dans **Finances > Dépenses et paiements > Dépenses**, vous voyez toutes les demandes. Les filtres **Toutes les Unités**, dates et montants réduisent la liste.
 
-1. Demandez une dépense (`DEP-AAAA-XXX`) : type (commission, expert, paie, remboursement, impôts et charges, frais), bénéficiaire, objet, montant et, si vous l'avez, le justificatif.
-2. L'administrateur la valide ou la refuse. Au-dessus du seuil de son type, la Direction valide ensuite.
-3. Une fois validée, payez-la depuis une caisse qui contient assez, avec le mode, la date et la référence. Le bénéficiaire reçoit un reçu de paiement.
+- Vous pouvez demander une dépense comme tout le monde (voir [Demander une dépense](./introduction#demander-une-depense)) ou saisir une [dépense déjà payée](./introduction#depense-deja-payee).
+- La demande suit le responsable d'Unité puis la Direction. Les charges sociales et impôts préparés par la paie restent validés par l'administrateur, puis par la Direction au-dessus du seuil.
+- Une fois validée (onglet **À payer**), cliquez sur **Préparer l’ordre de paiement** : choisissez le **Mode** (espèces, virement ou mobile money ; Naia propose le moyen préféré du fournisseur ou de la personne à rembourser, et vous prévient si vous en choisissez un autre) et la date **Payable le**, puis **Préparer l’ordre**. La demande passe à **Ordonnée** ; la Direction valide l'ordre, que vous payez ensuite dans **Ordres de paiement**.
+- Les charges sociales et impôts préparés par la paie se paient directement avec **Payer**.
+- Une fois payée, la **Fiche de dépense** (`DEP-AAAA-XXX`) est disponible en PDF.
+- Pour une dépense déjà payée depuis la caisse, la banque ou le mobile money, la **Date** proposée au paiement de l'ordre est celle du paiement réel. Si la caisse est arrêtée après cette date, Naia le dit : datez après l'arrêté.
+- Une avance payée avec des fonds personnels se paie à la personne qui a avancé : préparer l'ordre crée sa pièce de remboursement (`RMB`).
+- Vous ne payez pas une dépense que vous avez décidée, ni le remboursement de votre propre avance.
 
-Joignez le justificatif à la demande, au paiement ou après. Une dépense payée sans justificatif est signalée.
+**Joindre un justificatif** ajoute un fichier, à la demande, au paiement ou après. Aucun ne se remplace. Un fichier déjà joint ailleurs est signalé : confirmez pour l'enregistrer. Une dépense payée sans justificatif est signalée.
 
 ## Ordres de paiement
 
-Les **Ordres de paiement** (`OP-AAAA-XXX`, **Finances > Dépenses et paiements > Ordres de paiement**) naissent d'un événement validé : facture d'un prestataire externe, fiche de commissions, remboursement approuvé, bulletin de paie.
+Les **Ordres de paiement** (`OPA-AAAA-XXX`, **Finances > Dépenses et paiements > Ordres de paiement**) réunissent tout ce qui est à payer : dépenses, commissions, salaires, prestataires et remboursements. Les anciens ordres gardent leur numéro `OP`. Filtrez par **Statut**, **Objet** et date « payable ».
 
-- L'ordre reste en pause pendant le délai de contrôle (48 h par défaut), puis il est prêt.
-- Payez-le avec le mode de votre choix. Le mode préféré du bénéficiaire est présélectionné, et ses coordonnées s'affichent.
-- Si aucune caisse ne contient assez, l'ordre attend et les administrateurs sont alertés.
-- Une écriture inverse sur le paiement rend l'ordre à nouveau prêt.
+- Les ordres de commission, de prestataire et de salaire sont créés seuls et restent en pause pendant le délai de contrôle. L'ordre d'une dépense, que vous préparez, attend la validation de la Direction. Celui d'un remboursement suit son approbation, puis la pause.
+- Un ordre **Validé, à payer** se paie avec **Payer**, à partir de sa date « payable le », une seule fois. Quand l'ordre porte un mode, c'est ce mode. Le mode préféré du bénéficiaire et ses coordonnées s'affichent.
+- Pour une dépense ou un remboursement par virement ou mobile money, saisissez la **Référence du paiement** et joignez la **Pièce du paiement** : les deux sont obligatoires.
+- **Ordre de paiement (PDF)** donne l'ordre à signer.
+- Si le compte ne contient pas assez, l'ordre attend et les administrateurs sont alertés.
+- Une écriture inverse sur le paiement rend l'ordre à nouveau à payer.
 
 ### Commissions payées à l'encaissement
 
@@ -69,6 +88,18 @@ Après la date de bascule, chaque encaissement client crée **un ordre de paieme
 - Le reçu de décaissement du bénéficiaire détaille commission brute, retenue, reprises déduites et encaissement d'origine.
 - Un ordre de commission **libéré** (échéance J+3 ouvrés) et **toujours impayé** à la fin de son jour d'échéance déclenche une **alerte** pour la Caisse et la Direction, une seule fois par ordre ; elle se referme quand l'ordre est payé.
 - Quand un **membre** conteste un paiement de commission, la **Direction** décide ; vous n'avez rien à trancher. Un **complément** décidé arrive comme un nouvel ordre, à payer comme les autres ; le paiement déjà fait n'est jamais modifié.
+
+### Préparer les commissions {#preparer-commissions}
+
+Quand la Direction a réglé la date de validation des commissions, les lignes créées à partir de cette date n'ont plus d'ordre automatique : c'est à vous de les préparer. Elles apparaissent dans vos tâches (**Commissions à préparer**) le jour de leur création.
+
+1. Ouvrez **Finances > Commissions > Ventes**, filtre d'état **En attente**.
+2. Cochez une ou plusieurs lignes, puis **Préparer** : la fenêtre montre chaque bénéficiaire, chaque montant et le total.
+3. La ligne passe à **Préparée** et la Direction est prévenue. Après sa validation (**Validée**), payez l'ordre à partir de sa date « payable le ».
+
+- Naia refuse tout le lot si une ligne ne peut pas être préparée (code en pause ou non actif, aucun contrat signé, contestation écrite) ou si c'est votre propre commission.
+- Un ordre refusé par la Direction, ou annulé, renvoie la ligne **En attente**.
+- Vous recevez une alerte si une ligne n'est pas validée la veille de son échéance, et une autre si elle n'est pas payée à l'échéance.
 
 ## Statut de paiement des jalons {#statut-jalons}
 
@@ -92,20 +123,96 @@ Pour une licence ERA payée en deux tranches (60 % puis 40 %), encaissez chaque 
 
 Quand la Direction a accepté les deux tranches d'un revendeur (BCA ou droit d'entrée), la Caisse attend **la première tranche** (60 %), puis **le solde** (40 %) : le montant doit être exact. Tant que la Direction n'a pas accepté, ou si elle a refusé, seul le prix complet est accepté. Le rappel 7 jours avant l'échéance (J-7) et l'alerte 15 jours après (J+15) arrivent chez vous (comme chez le revendeur, le responsable commercial et la Direction) ; encaisser le solde rétablit ce que l'impayé avait suspendu.
 
-## Transferts et clôture
+## Transferts et arrêtés {#transferts-et-arretes}
 
-- **Transfert entre caisses** : demandez-le (caisses de départ et d'arrivée, montant, motif) ; un administrateur le valide. Vous pouvez annuler votre demande tant qu'elle n'est pas validée.
-- **Clôture journalière** : comptez ce que contient la caisse. Naia compare votre comptage au solde du journal ; un écart doit être justifié. L'administrateur valide la clôture ou vous la renvoie avec un motif. Après validation, plus aucune ligne datée avant le comptage ne peut être écrite dans cette caisse.
+- **Transfert entre caisses** : demandez-le (caisses de départ et d'arrivée, montant, motif et, si vous l'avez, **Référence bancaire ou mobile money**) ; un autre administrateur le valide. Vous pouvez annuler votre demande tant qu'elle n'est pas validée. Une fois validé, il reçoit son numéro : **APP** pour un approvisionnement vers une caisse en espèces, **VRB** pour un versement vers un autre compte. Cliquez sur le numéro pour le PDF. Un transfert n'est ni une recette ni une dépense.
+- **Arrêter la caisse** : pour une caisse en espèces, saisissez le **nombre de chaque coupure et pièce** (billetage) ; pour les autres comptes, le **Solde du relevé**. Naia compare au solde du journal ; un écart doit être expliqué. La Direction **valide l'arrêté** ou vous le renvoie avec un motif. Après validation, plus aucune ligne datée avant le comptage ne peut être écrite dans ce compte : une erreur se corrige par une écriture inverse, datée après. Le numéro **ARC** ouvre le PDF à signer.
+
+## Journal d'un compte {#journal}
+
+Sur la fiche d'un compte, chaque ligne montre sa pièce, sa **Source** (Naia, Kura, Kura saisie dans Naia, Commande de revendeur (BCA) ou SEDVER) et le **solde** après elle. Filtrez par dates et par type ; **Journal (PDF)** imprime la période affichée par les dates (le jour même sans date), numérotée **JC**. Le filtre par type ne change pas le PDF.
+
+## Sorties à enregistrer {#sorties}
+
+La page **Caisse** liste les **Sorties à enregistrer** : les ordres validés et les charges de la paie validées. **Payer** ouvre la page où vous les réglez. Aucune sortie ne se saisit librement.
+
+## Fournisseurs {#fournisseurs}
+
+**Finances > Dépenses et paiements > Fournisseurs** liste les factures reçues (`EFF-AAAA-XXX`) et les fiches des fournisseurs, tenues par la Direction (onglets **Factures** et **Fiches**). La pièce d'une facture se consulte aussi depuis sa demande de dépense et son ordre de paiement. Vous y voyez les numéros de compte ou de mobile money.
+
+- Sur une facture **À payer**, **Demander le paiement** crée la demande de dépense en FCFA. Elle suit la décision habituelle, puis son ordre. La facture devient **Payée** quand la dépense l'est.
+- **État des factures à payer (PDF)** donne la liste à payer et son total.
+
+## Déclaration de perte {#declaration-de-perte}
+
+Un justificatif est perdu ? **Caisse > Déclarations de perte**, puis **Déclarer une perte** : qui déclare et sa fonction, l'objet, la date du paiement, les circonstances et, si vous les avez, le bénéficiaire, le montant, le moyen, une autre preuve et la fiche de dépense payée. La déclaration (**DPJ**) est envoyée à la Direction ; imprimez son PDF pour les signatures. Elle ne se modifie pas, ne déplace aucun argent, et une dépense n'en a qu'une.
+
+## Crédits SEDVER Connect {#credits-sedver-connect}
+
+**Finances > Facturation > Crédits SEDVER Connect** suit, client par client, les **Codes WhatsApp** et les **SMS**. Les deux soldes ne s'additionnent pas.
+
+- **Créditer** : choisissez la **Ligne de facture**, le **Type** et le **Nombre de crédits**. Seules les factures **SEDVER Connect** entièrement encaissées sont proposées, et une ligne n'est créditée qu'une fois. Naia n'envoie rien à SEDVER : faites aussi le crédit sur SEDVER.
+- **Annulation d'un encaissement** : si la facture n'est plus soldée, les crédits sont repris. Un solde peut alors devenir négatif ; il est signalé à vous et à la Direction.
+- **Saisir un solde relevé** : Naia ne reçoit pas la consommation. Saisissez le solde lu sur SEDVER ; il remplace le solde calculé.
+- **Seuil d'alerte** : par client et par type. Le client est marqué **Stock bas** quand son solde atteint le seuil. Sans seuil, pas d'alerte.
+- **Suivi mensuel** : choisissez le **Mois** et le **Type**, puis **Exporter le suivi** (PDF numéroté **SCR**). La consommation n'y figure que si un solde a été relevé dans le mois.
 
 ## Remboursements
 
-Dans **Finances > Caisse > Remboursements**, demandez le remboursement de tout ou partie d'un paiement confirmé, avec le montant, le motif et le bénéficiaire. La Direction approuve ou refuse ; l'approbation crée un ordre de paiement. Une fois l'ordre payé, l'avoir est émis et la commission calculée sur ce paiement est reprise.
+Dans **Finances > Caisse > Remboursements**, cliquez sur **Demander un remboursement** et choisissez la **Nature** : **Paiement d’un client** (tout ou partie d'un paiement confirmé) ou **Crédit client** (en FCFA), avec le montant, le motif et le bénéficiaire. La Direction approuve ou refuse ; l'approbation crée un ordre de paiement. Pour un paiement, l'avoir est émis au paiement de l'ordre et la commission calculée sur ce paiement est reprise. Pour un crédit, le montant sort du crédit à l'approbation et y revient si l'ordre est annulé.
+
+Le remboursement d'une **Avance d’un membre** apparaît de lui-même quand vous préparez l'ordre de la dépense. Chaque pièce porte un numéro `RMB` et une **Fiche de remboursement (PDF)**.
 
 NEXTBOXX et SEDVER (WHMCS) remboursent dans Kura et dans WHMCS, et Naia l'enregistre.
+
+## Relevés clients et relances {#releves-et-relances}
+
+La page **Finances > Facturation > Relevés clients et relances** a trois onglets.
+
+- **Clients** : ce que chaque client doit, avec **Factures échues**, **Montant dû** et **Dernière relance**. Le filtre **Ancienneté** garde les retards à partir de 30, 60 ou 90 jours.
+- **Relevés** : les relevés établis. **PDF** le télécharge, **Envoyer** l'envoie par e-mail au client.
+- **Relances** : les relances parties, avec la facture, le niveau, le canal et, s'il y en a une, la lettre.
+
+**Générer le relevé** : choisissez le **Client** et les dates **Du** et **Au**. Le relevé reçoit un numéro RLV et ne change plus.
+
+**Suspendre les relances** : un **Motif** est obligatoire. Le client ne reçoit plus de relance jusqu'à **Reprendre les relances**. Les renouvellements SEDVER, la maintenance des revendeurs et l'expiration d'une clé ne sont pas suspendus.
+
+Naia ne relance pas une facture payée, annulée, couverte par un avoir, ou dont un paiement est contesté. Un établissement équipé par un revendeur ne reçoit rien d'edPage : la relance va au revendeur.
+
+## Rapprochement bancaire et mobile money {#rapprochement}
+
+Chaque mois, dans **Finances > États > Rapprochement**, vous comparez le relevé de la banque et du mobile money à la Caisse. Importer un relevé n'écrit rien dans la Caisse.
+
+1. **Rapprocher un mois** : choisissez le compte et le mois. Les mois d'un compte se suivent.
+2. Indiquez le **Solde du relevé à la fin du mois** et son numéro, puis **Enregistrer**.
+3. Ajoutez les lignes du relevé. Choisissez le fichier (CSV ou Excel `.xlsx`, 2 Mo et 2 000 lignes au plus), dites ce que contient chaque colonne, puis **Importer**. Vous pouvez aussi **Ajouter une ligne** à la main. Réimporter le même relevé n'ajoute rien. Si une ligne est illisible, rien n'est importé et Naia la nomme.
+4. Naia propose des rapprochements (même référence, ou même montant à 3 jours près). Décochez ce qui ne correspond pas, puis **Confirmer**. Sinon, **Associer** permet de cocher vous-même les écritures qui font le montant de la ligne ; **Dissocier** annule.
+5. Pour des frais de banque ou de mobile money, **Saisir les frais** : joignez le justificatif et **Demander la dépense**. La dépense suit la validation habituelle et n'entre dans la Caisse qu'au paiement de l'ordre.
+6. Un encaissement du relevé qui manque dans Naia s'enregistre dans la Caisse, comme tout encaissement.
+7. **Marquer comme rapproché** quand vous avez fini. Naia vous signale les rapprochements proposés que vous n'avez pas confirmés, sans vous bloquer. Si l'écart n'est pas nul, expliquez-le.
+
+La Direction valide ensuite, une fois le mois terminé. Jusque-là, tout changement remet le rapprochement à « Ouvert ». Validé, il ne change plus. **PDF** donne l'imprimé à signer. Ce qui n'est pas rapproché est reporté au mois suivant.
 
 ## Suivi
 
 - **Finances > Facturation > Impayés** : tout ce qui est dû, avec les rappels envoyés. Naia envoie lui-même les rappels avant échéance et les relances après échéance, chaque jour à 8 h.
-- **Finances > États** (états de caisse) : pour une période et une caisse (ou toutes), les soldes d'ouverture et de clôture, les entrées et sorties par nature et par mode, les recettes par produit et par client, les dépenses par type, les commissions à payer et les impayés. L'état s'exporte en PDF et en Excel, le journal en PDF, Excel et CSV, et, dans **Rapports**, les exports **Comptable SYSCOHADA (CSV)** et **Comptable SYSCOHADA (Excel)** servent au comptable.
-- **Finances > Caisse > NEXTBOXX** (Kura) : les tranches payées dans Kura, avec leur source : « Lue dans Kura » ou « Saisie manuelle ». Tant que la lecture de Kura n'est pas branchée (l'en-tête de la page le dit), saisissez chaque tranche à la main, avec la référence du reçu Kura ; une fois branchée, Naia lit Kura toutes les heures. Une tranche saisie à la main se corrige avec **Corriger** : « Remboursée dans Kura » (avec le montant remboursé) ou « Annulée dans Kura ». Une tranche lue dans Kura ne se corrige pas dans Naia : Kura la corrige lui-même.
+- **Finances > États > États de caisse** : pour une période et une caisse (ou toutes), les soldes d'ouverture et de clôture, les entrées et sorties par nature et par mode, les recettes par marque et par client, les dépenses par type, les commissions à payer et les impayés. L'état s'exporte en PDF et en Excel, le journal en PDF, Excel et CSV, et, dans **Rapports**, les exports **Comptable SYSCOHADA (CSV)** et **Comptable SYSCOHADA (Excel)** servent au comptable.
+- **Finances > Caisse > NEXTBOXX** (Kura) : les tranches payées dans Kura, avec leur source : « Lue dans Kura » ou « Saisie manuelle ». Tant que la lecture de Kura n'est pas branchée (l'en-tête de la page le dit), saisissez chaque tranche à la main, avec la référence du reçu Kura ; une fois branchée, Naia lit Kura toutes les heures. Une tranche saisie à la main ne se contrepasse pas depuis le journal : elle se corrige ici, avec **Corriger** : « Remboursée dans Kura » (avec le montant remboursé) ou « Annulée dans Kura ». Une tranche lue dans Kura ne se corrige pas dans Naia, ni depuis le journal : Kura la corrige lui-même. Si Kura envoie une tranche déjà saisie à la main, avec la même référence de reçu, elle n'est comptée qu'une fois, au montant de Kura.
 - **Finances > Commissions** (commissions ventes), puis **Factures** et **Avoirs** dans **Finances > Facturation** : en lecture.
+
+## Fiches clients {#fiches-clients}
+
+**Clients et contrats > Clients** : une fiche par client. Vous créez et modifiez les fiches, avec leurs onglets **Achats par marque**, **Factures et solde** et **Échéances**. Avec la Direction, vous fusionnez les doublons depuis l'onglet **Doublons** : suivez [la marche à suivre](./direction#fusion-fiches), et lisez la liste des comptes qui auront accès avant de confirmer.
+
+## Contrats des clients {#contrats}
+
+**Clients et contrats > Contrats et annexes** liste les contrats : numéro, type, client, dates (dont « Établi le », la date d'établissement) et statut.
+
+1. **Établir un contrat** (ou le même bouton dans l'onglet **Contrats** d'une fiche) : choisissez le client et le type (contrat de licence ERA ou contrat ELEIS). La fiche doit être complète : Naia nomme les champs qui manquent. Saisissez ce que le modèle demande, puis cochez les lignes du bon de commande, ou reprenez une proposition envoyée. Cliquez sur **Établir le contrat**.
+2. La Direction doit d'abord [autoriser le texte « projet »](./direction#contrats).
+3. **Envoyer à signer** : les comptes du client sont prévenus. Sans compte, remettez-lui le PDF.
+4. Signé sur papier : **Archiver le contrat signé** (PDF et date de signature).
+
+Un contrat signé ne change plus : **Générer l’avenant** (votre texte et sa date d'effet), que la Direction autorise avant l'envoi. **Noter un courrier** garde un non-renouvellement ou une mise en demeure. Avant signature : **Noter un refus** ou **Classer sans suite**. Quand un client refuse, la Direction et l'Administration (finances) sont prévenues, avec le motif. Après la fin d'un contrat, ses avenants non signés ne peuvent plus qu'être classés sans suite. Si la fiche change ou est fusionnée après l'établissement, classez le contrat et établissez-en un nouveau.
+
+La génération est refusée si la grille n'a pas tous les prix du bon de commande, si une ligne n'est pas à son prix catalogue (promotion), ou si un prix ou un taux diffère de ce que le modèle écrit. Le paiement en deux fois n'existe que pour ERA, quand il est ouvert.

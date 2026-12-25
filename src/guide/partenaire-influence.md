@@ -25,11 +25,11 @@ Vous travaillez dans l'**Espace partenaire d'influence**. Votre menu contient :
 - **Réseau commercial > Ma formation** : la formation à valider ;
 - **Support et opérations** (vos demandes à edPage) : vos questions au support.
 
-Vous ne voyez jamais les données des clients : seulement la liste anonyme des utilisations de votre code (date, produit, état de l'encaissement, votre part) et le compteur du mois.
+Vous ne voyez jamais les données des clients : seulement la liste anonyme des utilisations de votre code (date, marque, état de l'encaissement, votre part) et le compteur du mois.
 
 ## Rejoindre le réseau
 
-1. Déposez votre candidature depuis le lien **Déposer une candidature** de la page de connexion (« Envie de rejoindre le réseau edPage ? »), en choisissant « Partenaire d'influence ».
+1. Déposez votre candidature depuis la page « Rejoindre le réseau edPage » (l'adresse de Naia suivie de `/rejoindre`) ou le formulaire du site d'une marque, en choisissant « Partenaire d'influence ».
 2. Si elle est acceptée, vous recevez par e-mail un lien personnel, valable 7 jours. Vous y vérifiez votre adresse par un code, lisez la charte jusqu'en bas, choisissez votre code, saisissez vos informations et signez avec un second code.
 3. Une fois la charte contre-signée par edPage group, vous créez votre compte. Votre code existe, mais il est **inactif**.
 4. Suivez votre formation (environ 1 h 30) depuis **Ma formation** et réussissez son quiz (80 % de bonnes réponses). Votre code devient alors actif.
@@ -50,7 +50,7 @@ Votre code est de la forme `EDI-NOM`. Il est **public** : vous le diffusez dans 
 - Il donne au client une **remise de 5 %** sur son premier achat, une seule fois. Cette remise est réservée aux clients qu'edPage group n'a jamais connus : Naia le vérifie, et la refuse à un client déjà connu (« Ce code est réservé aux nouveaux clients »).
 - **Nouvelles règles, à partir d'une date fixée par la Direction** (pour les propositions envoyées à partir de cette date) : la remise de 5 % ne porte plus que sur les **licences** d'ERA et d'ELEIS (pôles et modules compris), pas sur le cloud, la maintenance ou l'hébergement, ni sur NEXTBOXX. La Direction vous prévient de la date.
 - Le premier code actif qu'un client donne lui est rattaché pour de bon. Un client déjà rattaché à un autre code ne peut pas utiliser le vôtre, et vous ne pouvez pas utiliser votre propre code.
-- Votre espace donne un **lien personnel** par produit (ERA Admissions, ELEIS CRM, pré-inscription Kura, commande sedver.com) qui pré-remplit votre code dans le formulaire. Copiez le lien du produit voulu dans le cadre **Mon code partenaire** de votre espace et placez-le dans la description de votre vidéo : le client qui l'ouvre trouve votre code déjà saisi.
+- Votre espace donne un **lien personnel** par marque (ERA Admissions, ELEIS CRM, pré-inscription Kura, commande sedver.com) qui pré-remplit votre code dans le formulaire. Copiez le lien de la marque voulue dans le cadre **Mon code partenaire** de votre espace et placez-le dans la description de votre vidéo : le client qui l'ouvre trouve votre code déjà saisi.
 
 ## Vos vidéos
 
@@ -84,6 +84,15 @@ Une ligne de commission peut porter l'un de ces états :
 À la deuxième fraude constatée par la Direction sur votre code, il est suspendu automatiquement.
 :::
 
+### Commissions validées par la Direction {#commissions-validees}
+
+À partir d'une date fixée par la Direction, chaque nouvelle commission payée à l'encaissement est préparée par l'Administration (finances) puis validée par la Direction avant de vous être payée. Les commissions créées avant cette date ne changent pas.
+
+- Vous recevez un avis dans Naia à la création de la commission, avec la date « payable le ».
+- Son état : **En attente**, **Préparée**, **Validée**, puis **Payée**. Elle peut aussi être **Suspendue**, **Contestée** ou **Reprise**.
+- Une commission qui reste **En attente** affiche sa raison quand elle est retenue : code en pause ou non actif, aucun contrat signé, contestation écrite du paiement, pays non validé, délai de rétractation NEXTBOXX.
+- Si la Direction la refuse, elle revient **En attente**.
+
 ## Nouvelle version de votre charte
 
-Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous demande de signer la nouvelle à votre connexion suivante : lisez-la jusqu'en bas, demandez le code reçu par e-mail et signez. Tant que ce n'est pas fait, vous ne pouvez pas continuer dans l'application. Votre ancienne version et sa signature restent consultables dans **Mes documents**. Les produits qui vous sont confiés ne changent pas : ils dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
+Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous demande de signer la nouvelle à votre connexion suivante : lisez-la jusqu'en bas, demandez le code reçu par e-mail et signez. Tant que ce n'est pas fait, vous ne pouvez pas continuer dans l'application. Votre ancienne version et sa signature restent consultables dans **Mes documents**. Les marques qui vous sont confiées ne changent pas : elles dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
