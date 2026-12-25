@@ -4,7 +4,7 @@ layout: doc
 
 # Guide — Independent sales agent
 
-Sell the products entrusted to you, follow your leads and your commissions.
+Sell the brands entrusted to you, follow your leads and your commissions.
 
 First sign-in (code sent by e-mail, general terms, signing your contract): see the [introduction](./introduction#first-sign-in). The abbreviations (ED-, ERA, NEXTBOXX, CI-08…) are in the [glossary](./glossaire).
 
@@ -20,11 +20,11 @@ If a deadline is missed (see [Deadlines to meet](#deadlines-to-meet)), you and t
 
 You work in the **Commercial space**, which gathers everything you need. Your menu contains:
 
-- **Sales network > My activity > My activity** (**Commercial space** page): what is **To do**, your network code and its status, the number of your **Open leads** and **Won leads**, then your entrusted products;
-- **Sales network > My leads > My leads**: your clients in progress, product by product;
+- **Sales network > My activity > My activity** (**Commercial space** page): what is **To do**, your network code and its status, the number of your **Open leads** and **Won leads**, then your entrusted brands;
+- **Sales network > My leads > My leads**: your clients in progress, brand by brand;
 - **Sales network > My activity > Monthly report**: your report for the month gone by;
-- **Sales network > My leads > Field sheet**: the assessment of the schools you visit (see [Field sheet](#field-sheet)), present as soon as a product is entrusted to you;
-- **Sales network > My leads > Prices** (**Price grid** page): one table per brand, with your products' active offers and their price in force;
+- **Sales network > My leads > Field sheet**: the assessment of the schools you visit (see [Field sheet](#field-sheet)), present as soon as a brand is entrusted to you;
+- **Sales network > My leads > Prices** (**Price grid** page): one table per brand, with your brands' active offers and their price in force;
 - **Sales network > My commissions**: your commissions, your monthly sheets or statements (see [Commissions](#commissions));
 - **Sales network > My contracts and entrusted brands** (from your first contract): your contract, your targets and your monthly reviews;
 - **Sales network > My training**: the trainings to pass;
@@ -34,10 +34,10 @@ You only see your own leads. Any other page takes you back to your space.
 
 ## Joining the network
 
-1. Apply from the **Apply** link on the sign-in page ("Want to join the edPage network?"), choosing "Independent sales agent". The sales team validates it by setting your products, your country and your **target poles**; if an approved reseller holds the exclusivity for that country, brand and poles, the application cannot be validated for them.
+1. Apply from the "Join the edPage network" page (Naia's address followed by `/rejoindre`) or from the form of a brand's site, choosing "Independent sales agent". The sales team validates it by setting your brands, your country and your **target poles**; if an approved reseller holds the exclusivity for that country, brand and poles, the application cannot be validated for them.
 2. If your application is accepted, you receive a personal link by e-mail, valid for 7 days. There you confirm your address with a code, read your contract to the end, enter your details (you must be at least 18) and sign with a second code. You can change your code's name there.
-3. Once edPage group has countersigned the contract, you create your account. Your code exists but it's **not active**, and no product is open yet.
-4. Take your trainings from **My training** and pass their quiz (80% correct answers), within **10 days** of your account's creation. Your code then becomes active and your products open.
+3. Once edPage group has countersigned the contract, you create your account. Your code exists but it's **not active**, and no brand is open yet.
+4. Take your trainings from **My training** and pass their quiz (80% correct answers), within **10 days** of your account's creation. Your code then becomes active and your brands open.
 
 ### Quiz and role-play
 
@@ -54,24 +54,24 @@ Your code is in the form `ED-01TG4827`: your entry number in your country, the c
 
 This number stays yours: if you become a referrer, only the prefix changes (`EDA-01TG4827`), and your clients stay linked to you. If Management records another country of practice for you, you receive a new code in that country.
 
-- The first active code a client gives, at their first sign-up or first quote, is linked to them for good, on every product. A client has only one code.
-- An ERA Admissions or ELEIS CRM sign-up with your code creates the lead and assigns it to you, if that product is entrusted to you.
+- The first active code a client gives, at their first sign-up or first quote, is linked to them for good, on every brand. A client has only one code.
+- An ERA Admissions or ELEIS CRM sign-up with your code creates the lead and assigns it to you, if that brand is entrusted to you.
 - A client already linked to another code (network, referrer or partner) can't be linked to you. A client linked to a referrer or influence partner code is followed directly by edPage group.
 - If a client forgot your code, Management can link it within 7 days of their sign-up, provided a contact with them is in your journal.
 
 ## Your leads
 
-A lead follows a client on a product. Each product has its own steps:
+A lead follows a client on a brand. Each brand has its own steps:
 
-| Product    | Steps                                                                       |
+| Brand      | Steps                                                                       |
 | ---------- | --------------------------------------------------------------------------- |
 | ERA, ELEIS | contacted, qualified, demo done, quote sent, signed                         |
 | NEXTBOXX   | contacted, file submitted, interview, test, decision, first instalment paid |
 
 "Lost" closes a lead, with its reason; a lost lead can be reopened.
 
-- **Create a lead**: with **New lead**, at the top of the list, for your direct prospects, on your products. Naia tells you, for information, about an existing client with the same name, phone or e-mail. Enter the client's country (Togo by default).
-- **First declarant**: for an institution and a product, the **first code registered** keeps the lead, for one year at most after its declaration and as long as it has not been released (60 days without contact). If the institution is already followed by another member for that product, Naia refuses the new lead and offers **Ask to take part**: the sales manager accepts or refuses. Taking part changes neither the lead's holder nor the commissions, which follow the code. Approved resellers follow the same rule, both ways: if an approved reseller already follows the institution for that product, Naia refuses your lead ("already followed by an approved reseller") and does **not** offer a request to take part, because a reseller earns no commission. You see neither its code nor its name.
+- **Create a lead**: with **New lead**, at the top of the list, for your direct prospects, on your brands. Naia tells you, for information, about an existing client with the same name, phone or e-mail. Enter the client's country (Togo by default).
+- **First declarant**: for an institution and a brand, the **first code registered** keeps the lead, for one year at most after its declaration and as long as it has not been released (60 days without contact). If the institution is already followed by another member for that brand, Naia refuses the new lead and offers **Ask to take part**: the sales manager accepts or refuses. Taking part changes neither the lead's holder nor the commissions, which follow the code. Approved resellers follow the same rule, both ways: if an approved reseller already follows the institution for that brand, Naia refuses your lead ("already followed by an approved reseller") and does **not** offer a request to take part, because a reseller earns no commission. You see neither its code nor its name.
 - **Follow-up sheet** (**Follow-up** tab): qualification, discovery, demo, objections and next action.
 - **Status**: change it at the top of the lead's page, with **Change status**.
 - **Contact log** (**Contacts** tab): with **Add a contact**, record each call, message, e-mail, meeting or visit. A contact is never edited or deleted.
@@ -81,7 +81,7 @@ A lead follows a client on a product. Each product has its own steps:
 
 The leads list starts with three figures: **Open leads**, **Actions due** (next action planned today or earlier) and **Won leads**. Show it as a **List** or a **Board**.
 
-On a lead's page, the **Summary** and the **Deadlines** come first on a phone, on the right on a computer. What needs your attention is announced above the tabs. The tabs are **Follow-up**, **Contacts**, **Proposals** (when the lead allows it) and **Assignment**: the client's territory, the tied code, participants, activity signals and other products followed for this customer, depending on the lead.
+On a lead's page, the **Summary** and the **Deadlines** come first on a phone, on the right on a computer. What needs your attention is announced above the tabs. The tabs are **Follow-up**, **Contacts**, **Proposals** (when the lead allows it) and **Assignment**: the client's territory, the tied code, participants, activity signals and other brands followed for this customer, depending on the lead.
 
 ### Deadlines to meet
 
@@ -97,13 +97,13 @@ The leads list flags overdue ones and can be filtered on them.
 
 ### Monthly report
 
-In **Sales network > My activity > Monthly report**, Naia draws up your report for the month gone by on its own, on the 1st of each month, product by product: leads created, contacts recorded by type, leads moved to each step, signed or paid, lost (with their reason), reassigned or released. You enter nothing, and you are told when it is ready. You only see your own, and you can **export it to Excel**.
+In **Sales network > My activity > Monthly report**, Naia draws up your report for the month gone by on its own, on the 1st of each month, brand by brand: leads created, contacts recorded by type, leads moved to each step, signed or paid, lost (with their reason), reassigned or released. You enter nothing, and you are told when it is ready. You only see your own, and you can **export it to Excel**.
 
 A lead counts for you at the step you moved it to, while it was yours: if it is reassigned afterwards, it counts as « reassigned », but your contacts and your steps stay yours.
 
 ## Field sheet
 
-When a presentation session is planned (for example the ERA session of 30 January 2027), you assess each school you visit with the **field sheet**, from your phone. It appears under **Sales network > My leads** as soon as a product is entrusted to you.
+When a presentation session is planned (for example the ERA session of 30 January 2027), you assess each school you visit with the **field sheet**, from your phone. It appears under **Sales network > My leads** as soon as a brand is entrusted to you.
 
 1. Open **Field sheet** and go through the screens, one per question: the visit (session, date, visit, call or WhatsApp), the school (name, pole, levels, city), the decision maker (name, function, WhatsApp number, e-mail), then size, need, equipment, influence, attendance at the session, follow-up, and the four mandatory criteria. **Next** stays blocked while a required answer is missing. Your draft is kept on the phone.
 2. The last screen shows the **score out of 10** and the proposed decision. Tap **Send the sheet**. You can also **Copy the summary** to send it by WhatsApp, **Edit the sheet** or start a **New sheet**.
@@ -136,7 +136,7 @@ Do it once, before leaving for your visits, then check that the page opens with 
 
 From an ERA or ELEIS lead, **Proposals** tab, draw up a **proposal** with **New proposal**:
 
-- pick active offers from the grid and their quantity. Prices aren't typed: each line takes the current price;
+- pick active offers from the grid and their quantity. Prices aren't typed: each line takes the current price. An offer with a free amount, or whose price is entered at the sale, isn't offered to you: ask the sales manager to enter its price; you can then edit and send the draft without changing that price;
 - choose the payment: in one go, or in 2 to 6 instalments;
 - for an offer **on quote** (GED, ERA modules), request its price from the draft by describing the client's need. You never announce a price yourself;
 - a draft can be edited and deleted; its PDF serves as a preview.
@@ -171,7 +171,7 @@ You never grant a discount alone. From the draft, request it with a justificatio
 
 You can be shown on a brand's website (the "Find a representative" page) under the title **"Independent edPage sales representative"**, with your name and phone number, never your code or your entry number.
 
-This needs your written agreement: in **Settings > Profile**, section "Publication on the brands' websites", enter the phone number to publish, tick the box and choose "Give my agreement". The date and the version of the text are kept. You can **withdraw your agreement** in the same place: you are then no longer published. Without it, you are not published at all. You only appear for the brands whose product is entrusted to you, while your code is active.
+This needs your written agreement: in **Settings > Profile**, section "Publication on the brands' websites", enter the phone number to publish, tick the box and choose "Give my agreement". The date and the version of the text are kept. You can **withdraw your agreement** in the same place: you are then no longer published. Without it, you are not published at all. You only appear for the brands entrusted to you, while your code is active.
 
 A visitor of the site can choose you: their quotation or contact request then arrives in your leads, and **your code is tied to that customer as if they had entered it** (so your commission), unless they already have a code: the first code stays final.
 
@@ -186,7 +186,7 @@ A visitor of the site can choose you: their quotation or contact request then ar
 
 A commission is paid under one of two regimes. A **switchover date**, set by the administrator on the Direction's decision (setting "Per-payment commissions: switchover date"), separates them. Sheets already issued before that date run their course normally.
 
-**Before the switchover date (old regime).** On the 1st of each month, Naia draws up your **commission sheet** for the previous month, by product. Validate or contest it within 5 business days; without an answer, it's deemed validated. A validated sheet is paid within 5 business days, with its receipt.
+**Before the switchover date (old regime).** On the 1st of each month, Naia draws up your **commission sheet** for the previous month, by brand. Validate or contest it within 5 business days; without an answer, it's deemed validated. A validated sheet is paid within 5 business days, with its receipt.
 
 **From the switchover date.** A commission no longer waits for the monthly sheet: **each payment collected from your client creates its own commission line and its own payment order**.
 
@@ -210,11 +210,11 @@ A commission is paid under one of two regimes. A **switchover date**, set by the
 ## Contract, objectives and reviews
 
 - Your contract starts with a **trial period** (6 months by default; your contract's length is shown on its page), renewable only once for the same length.
-- Your **objectives** are set by month and by product: prospecting, demo and proposal activation, sales.
+- Your **objectives** are set by month and by brand: prospecting, demo and proposal activation, sales.
 - At the end of each month, a **review** compares what you achieved with your targets. You find it in **Sales network > My contracts and entrusted brands**.
 - 15 days before the end of the trial, the sales manager decides whether to renew your contract.
 - At the end of the contract, your account is suspended, your code is withdrawn (it stays attached to your clients) and your open leads are reassigned. Licences collected within 6 months and monthly payments of subscriptions signed during your contract remain due to you, except for serious misconduct.
 
 ## New version of your contract
 
-The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents** (your account menu: your name, at the bottom of the left menu). The products entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.
+The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents** (your account menu: your name, at the bottom of the left menu). The brands entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.
