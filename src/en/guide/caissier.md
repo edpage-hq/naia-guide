@@ -14,32 +14,40 @@ The Cash module is edPage group's cash journal, in FCFA, split across several ca
 
 **What Naia does by itself.** A payment order leaves its pause and becomes ready, checked every 5 minutes; held commissions are released every morning around 6 am; reminders before the due date and follow-ups after it go out every day at 8 am. **What only arrives by notification**: the alert for a released commission order still unpaid at the end of its due day, the alert for an unpaid licence balance 15 days after its date, and the reminder and alert of a reseller paying in two installments.
 
-**Every morning.** Open **Home**: confirm the transfers after checking the statement, pay the expenses and the ready orders, then look at the **Suspense account**. **Every evening**: count the cash and request the **daily closing**.
+**Every morning.** Open **Home**: confirm the transfers after checking the statement, pay the expenses and the ready orders, then look at the **Suspense account**. **Every evening**: count the cash and record its **closing**.
 
 **Every month.** Run the month's **cash statement** (PDF and Excel) and the journal; check **Unpaid and due**; check the NEXTBOXX instalments and their daily reconciliations; hand the **SYSCOHADA accounting** export (CSV or Excel) to the accountant.
 
 ## Principles
 
-- A cash desk's balance is the sum of its journal: inflows minus outflows. Its first line is the opening float, recorded only once.
+- A cash desk's balance is the sum of its journal: inflows minus outflows. It starts from the **opening balance**, entered and validated by Management.
 - **No line is ever edited or deleted.** An error is corrected by a **reverse entry**, with its reason, only once per line. The corrected line stays visible, struck through.
 - **Whoever validates doesn't pay**: you can't pay an expense or an order you validated.
 
 ## Collecting a payment
 
-From a cash desk's page (**Finance > Cash desk > Cash desk**), **Collect** a payment: amount, method, date, reference (transaction, Kura receipt…), and what it pays:
+From a cash desk's page (**Finance > Cash desk > Cash desk**), **Collect** a payment: amount, method, date, reference (transaction, Kura receipt…), and what it pays. The **method** list shows the active payment means that Management has defined:
 
-- an open project invoice: it switches to "paid" once settled. A payment never exceeds what's left to pay;
+- an open project invoice: it switches to "paid" once settled;
 - a sent proposal;
 - a **reseller's entry fee** (purpose "Reseller entry fee", then the reseller's brand): it is paid in one payment, in full, at the amount of the price list in force for its formula, and ticks the matching step of its approval;
 - a **reseller's maintenance due** (purpose "Reseller maintenance", then the institution and its date): it is paid in one payment and for the **exact amount**; the payment restores the maintenance if it was cut off;
 - a **reseller's activation order** (purpose "Activation order", then the `BCA-…` activation order form sent for payment): it is paid in one payment and for the **exact amount** of the form; the receipt turns the order to "paid" and starts the 5-working-day activation delay;
 - another income (licence, subscription, maintenance, hosting, services, NEXTBOXX instalment, SEDVER order…), with the payer's name.
 
-Each identified payment gets its **receipt** (`REC-AAAA-XXX`), sent as a PDF to the payer whose address is known. It can be resent from the journal. A receipt whose line is corrected prints as "cancelled".
+**Reference and supporting document.** For a bank transfer or a mobile money payment, the transaction reference and the **Supporting document** are mandatory (PDF, JPG or PNG, 10 MB at most). For cash, the document is optional. An online payment confirmed by PayGate needs none. A supporting document is never deleted once the collection is validated; open it from the journal with the **Supporting document** link.
+
+**Duplicate.** If the same file, the same reference, or the same client with the same amount on the same day already exists, Naia tells you. **Open the collection it looks like**, then, if it is not a duplicate, tick **It is not a duplicate: record it anyway** and submit again.
+
+**Partial payment and overpayment.** After a partial payment, the receipt states what remains due. If the client pays more than what is left on an invoice or a proposal, the excess becomes a **client credit**. Under **Client credits**, **Use the credit** pays another invoice or proposal of the same client, in the same currency: no new money enters the cash desk. A reseller's entry fee, activation order and maintenance are always paid at the requested amount.
+
+Each identified payment gets its **receipt** (`REC-AAAA-XXX`), sent as a PDF to the payer whose address is known. It can be resent from the journal, unless cancelled. Clients and the network share the same series. Each collection also has its **revenue slip** (`RCT-AAAA-XXX`), which you download from the journal.
+
+**Cancelling a collection.** On the journal line, **Cancel the collection**, with the reason. Naia writes the reverse entry, the payment becomes "Cancelled", the invoice is due again, the related commissions and SEDVER Connect credits are taken back and Management is alerted. Nothing is deleted: the receipt keeps its number and prints as "cancelled". If the collection had created a client credit, that credit is cancelled, with the payments made with it. Cancelling is refused if a refund is asked or made on this payment. For a reseller, it does not undo the effects of the payment (order paid or activated, entry fee, maintenance): tell Management.
 
 **Suspense account**: a payment no one can identify yet enters the journal without a receipt. Allocate it as soon as you know what it pays; the receipt is then issued.
 
-**Client transfers**: a client who declares a transfer attaches its proof. Check it on the statement, then validate (the receipt is issued in the Bank desk, or the one you choose) or refuse with a reason, which the client sees.
+**Client transfers**: a client who declares a transfer attaches its proof. Check it on the statement; if a pending transfer has no reference or supporting document, enter them before validating. Then validate (the receipt is issued in the Bank desk, or the one you choose) or refuse with a reason, which the client sees.
 
 ## Expenses
 
@@ -92,10 +100,32 @@ For an ERA licence paid in two installments (60% then 40%), collect each install
 
 When the Direction has accepted the two installments of a reseller (BCA or entry fee), the Cash desk expects **the first installment** (60%), then **the balance** (40%): the amount must be exact. As long as the Direction has not accepted, or if it refused, only the full price is accepted. The reminder 7 days before the due date (J-7) and the alert 15 days after it (J+15) reach you (as well as the reseller, the sales manager and the Direction); collecting the balance restores what the non-payment had suspended.
 
-## Transfers and closing
+## Transfers and closings {#transfers-and-closings}
 
-- **Transfer between cash desks**: request it (from and to desks, amount, reason); an administrator validates it. You can cancel your request until it's validated.
-- **Daily closing**: count what the desk holds. Naia compares your count with the journal's balance; a gap must be justified. The administrator validates the closing or sends it back to you with a reason. Once validated, no line dated before the count can be written in that desk any more.
+- **Transfer between cash desks**: request it (from and to desks, amount, reason and, if you have it, **Bank or mobile money reference**); another administrator validates it. You can cancel your request until it's validated. Once validated it gets its number: **APP** for a supply to a cash desk holding cash, **VRB** for a payment into another account. Click the number for the PDF. A transfer is neither income nor an expense.
+- **Close the account**: for a cash account, enter the **number of each note and coin** (cash count); for the other accounts, the **Statement balance**. Naia compares it with the journal's balance; a gap must be explained. Management **validates the closing** or sends it back to you with a reason. Once validated, no line dated before the count can be written in that account any more: an error is corrected by a reverse entry, dated after. The **ARC** number opens the PDF to sign.
+
+## Journal of an account {#journal}
+
+On an account's page, each line shows its document and the **balance** after it. Filter by dates and by type; **Journal (PDF)** prints the period set by the dates (today without any), numbered **JC**. The type filter does not change the PDF.
+
+## Outflows to record {#outflows}
+
+The **Cash desk** page lists the **Outflows to record**: validated expenses and ready orders. **Pay** opens the page where you settle them. No outflow is entered freely.
+
+## Declaration of loss {#declaration-of-loss}
+
+A supporting document is lost? **Cash desk > Declarations of loss**, then **Declare a loss**: who declares it and their function, the subject, the payment date, how it was lost and, if you have them, the beneficiary, the amount, how it was paid, another proof and the paid expense. The declaration (**DPJ**) goes to Management; print its PDF for the signatures. It cannot be changed, moves no money, and an expense has only one.
+
+## SEDVER Connect credits {#sedver-connect-credits}
+
+**Finance > Billing > SEDVER Connect credits** follows, client by client, the **WhatsApp codes** and the **SMS**. The two balances are never added up.
+
+- **Add credits**: choose the **Invoice line**, the **Type** and the **Number of credits**. Only **SEDVER Connect** invoices collected in full are offered, and a line is credited only once. Naia sends nothing to SEDVER: make the credit on SEDVER too.
+- **Cancelling a collection**: if the invoice is no longer paid in full, the credits are taken back. A balance can then turn negative; you and Management are told.
+- **Record a balance read**: Naia does not receive consumption. Enter the balance read on SEDVER; it replaces the computed balance.
+- **Alert threshold**: per client and type. The client is marked **Low stock** when the balance reaches the threshold. No threshold, no alert.
+- **Monthly follow-up**: choose the **Month** and the **Type**, then **Export the follow-up** (PDF numbered **SCR**). Consumption only shows if a balance was read during the month.
 
 ## Refunds
 
@@ -103,9 +133,23 @@ In **Finance > Cash desk > Refunds**, request the refund of all or part of a con
 
 NEXTBOXX and SEDVER (WHMCS) refund in Kura and in WHMCS, and Naia records it.
 
+## Client statements and reminders {#statements-and-reminders}
+
+The **Finance > Billing > Client statements and reminders** page has three tabs.
+
+- **Clients**: what each client owes, with **Overdue invoices**, **Amount due** and **Last reminder**. The **Age** filter keeps delays of 30, 60 or 90 days or more.
+- **Statements**: the statements drawn up. **PDF** downloads one, **Send** e-mails it to the client.
+- **Reminders**: the reminders sent, with the invoice, the level, the channel and the letter, if any.
+
+**Generate statement**: choose the **Client** and the **From** and **To** dates. The statement gets an RLV number and no longer changes.
+
+**Suspend reminders**: a **Reason** is required. The client gets no reminder until **Resume reminders**. SEDVER renewals, reseller maintenance and the expiry of a key are not suspended.
+
+Naia does not remind an invoice that is paid, cancelled, covered by a credit note, or has a disputed payment. An establishment equipped by a reseller receives nothing from edPage: the reminder goes to the reseller.
+
 ## Follow-up
 
 - **Finance > Billing > Unpaid invoices**: everything owed, with the reminders sent. Naia sends reminders before the due date and follow-ups after it on its own, every day at 8 am.
-- **Finance > Financial statements** (cash statements): for a period and a desk (or all), opening and closing balances, inflows and outflows by nature and by method, income by product and by client, expenses by type, commissions to pay and unpaid items. The statement exports to PDF and Excel, the journal to PDF, Excel and CSV, and, in **Reports**, the **SYSCOHADA accounting (CSV)** and **SYSCOHADA accounting (Excel)** exports are for the accountant.
-- **Finance > Cash desk > NEXTBOXX** (Kura): the instalments paid in Kura, with their source: "Read in Kura" or "Manual entry". Until the reading of Kura is connected (the page header says so), enter each instalment by hand, with the Kura receipt reference; once connected, Naia reads Kura every hour. An instalment entered by hand is corrected with **Correct**: "Refunded in Kura" (with the refunded amount) or "Cancelled in Kura". An instalment read from Kura is not corrected in Naia: Kura corrects it itself.
+- **Finance > Financial statements** (cash statements): for a period and a desk (or all), opening and closing balances, inflows and outflows by nature and by method, income by brand and by client, expenses by type, commissions to pay and unpaid items. The statement exports to PDF and Excel, the journal to PDF, Excel and CSV, and, in **Reports**, the **SYSCOHADA accounting (CSV)** and **SYSCOHADA accounting (Excel)** exports are for the accountant.
+- **Finance > Cash desk > NEXTBOXX** (Kura): the instalments paid in Kura, with their source: "Read in Kura" or "Manual entry". Until the reading of Kura is connected (the page header says so), enter each instalment by hand, with the Kura receipt reference; once connected, Naia reads Kura every hour. An instalment entered by hand is not reversed from the journal: it is corrected here, with **Correct**: "Refunded in Kura" (with the refunded amount) or "Cancelled in Kura". An instalment read from Kura is not corrected in Naia, not even from the journal: Kura corrects it itself. If Kura sends an instalment already entered by hand, with the same receipt reference, it is counted once, at Kura's amount.
 - **Finance > Commissions** (sales commissions), then **Invoices** and **Credit notes** under **Finance > Billing**: read-only.
