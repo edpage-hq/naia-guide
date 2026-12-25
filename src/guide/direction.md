@@ -330,6 +330,16 @@ Vous avez aussi la page **Relevés clients et relances** (voir le [guide du cais
 
 Aucun montant n'est prérempli : le budget 2027 est à saisir ou à importer.
 
+## État mensuel, rapprochement et export {#etats}
+
+Dans **Finances > États** :
+
+- **État mensuel** : recettes, dépenses, écarts au budget d'edPage (ensemble), soldes des comptes, arrêtés et restes à suivre d'un mois, calculés d'après la Caisse sans rien saisir. Une fois le mois terminé, **Établir le document** crée l'état numéroté `ECM`, en PDF à signer. Il garde ses chiffres ; si la Caisse ou le budget change ensuite, la page le signale et vous pouvez en établir un nouveau. **Fichier Excel** reprend les chiffres affichés. Les écritures inverses sont déduites : les recettes et les dépenses peuvent donc différer des montants des **États de caisse**.
+- **Rapprochement** : l'Administration (finances) prépare chaque mois le rapprochement de la banque et du mobile money (voir [le guide du caissier](./caissier#rapprochement)). Ouvrez-le, vérifiez l'écart et son explication, puis **Valider** (définitif) ou **Renvoyer** avec un motif. Si la Caisse a changé depuis, il doit d'abord être rapproché à nouveau. Vous ne validez pas un rapprochement que vous avez vous-même rapproché.
+- **Export comptable** : choisissez la période (un an au plus), les comptes et les types de pièces, puis **Préparer l'export**. Vous obtenez un **Excel** des écritures, avec les mêmes totaux que l'état mensuel, et les **Justificatifs (ZIP)**. Les liens ne servent qu'à vous et les fichiers sont effacés après 7 jours ; rechargez la page si un lien n'ouvre plus (il dure 30 minutes). Chaque téléchargement est inscrit au journal d'audit. Si vous n'exportez que certains types de pièces, les totaux restent ceux de toutes les pièces de la période. Les reçus produits par Naia ne sont pas dans l'archive.
+
+Votre suppléant du domaine des dépenses peut aussi établir l'état, valider un rapprochement et demander un export. Dans les fichiers CSV et Excel, un texte qui commence par `=`, `+`, `-` ou `@` est précédé d'une apostrophe, pour que le tableur ne le calcule pas ; un téléphone écrit `+` puis des chiffres et des espaces reste tel quel.
+
 ## Comptes, moyens et listes {#comptes-moyens-listes}
 
 **Finances > Paramètres** : seule la Direction y accède. L'écran **Comptes, moyens et listes** a dix onglets :

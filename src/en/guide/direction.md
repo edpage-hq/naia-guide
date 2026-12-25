@@ -330,6 +330,16 @@ You also have the **Client statements and reminders** page (see the [cashier gui
 
 No amount is prefilled: the 2027 budget is to be typed or imported.
 
+## Monthly statement, reconciliation and export {#statements}
+
+In **Finances > Financial statements**:
+
+- **Monthly statement**: receipts, expenses, gaps against the edPage-wide budget, account balances, closings and what is still to follow up for a month, computed from the Cash module with nothing to type. Once the month is over, **Draw up the document** creates the statement numbered `ECM`, as a PDF to sign. It keeps its figures; if the Cash module or the budget changes afterwards, the page says so and you can draw up a new one. **Excel file** holds the figures shown. Reversal entries are deducted, so receipts and expenses may differ from the amounts in **Cash statements**.
+- **Reconciliation**: Administration (finances) prepares the bank and mobile money reconciliation each month (see [the cashier guide](./caissier#reconciliation)). Open it, check the gap and its explanation, then **Validate** (final) or **Send back** with a reason. If the Cash module has changed since, it has to be reconciled again first. You do not validate a reconciliation you reconciled yourself.
+- **Accounting export**: choose the period (one year at most), the accounts and the types of pieces, then **Prepare the export**. You get an **Excel** of the entries, with the same totals as the monthly statement, and the **Supporting documents (ZIP)**. The links work for you only and the files are deleted after 7 days; reload the page if a link no longer opens (it lasts 30 minutes). Each download is written to the audit log. If you export only some types of pieces, the totals stay those of all the pieces of the period. The receipts Naia produces are not in the archive.
+
+Your deputy for expenses can also draw up the statement, validate a reconciliation and ask for an export. In CSV and Excel files, a text starting with `=`, `+`, `-` or `@` is preceded by an apostrophe, so the spreadsheet does not compute it; a telephone number written as `+` then digits and spaces stays as it is.
+
 ## Accounts, means and lists {#accounts-means-lists}
 
 **Finance > Finance settings**: only Management has access. Ten tabs:

@@ -179,9 +179,23 @@ La page **Finances > Facturation > Relevés clients et relances** a trois onglet
 
 Naia ne relance pas une facture payée, annulée, couverte par un avoir, ou dont un paiement est contesté. Un établissement équipé par un revendeur ne reçoit rien d'edPage : la relance va au revendeur.
 
+## Rapprochement bancaire et mobile money {#rapprochement}
+
+Chaque mois, dans **Finances > États > Rapprochement**, vous comparez le relevé de la banque et du mobile money à la Caisse. Importer un relevé n'écrit rien dans la Caisse.
+
+1. **Rapprocher un mois** : choisissez le compte et le mois. Les mois d'un compte se suivent.
+2. Indiquez le **Solde du relevé à la fin du mois** et son numéro, puis **Enregistrer**.
+3. Ajoutez les lignes du relevé. Choisissez le fichier (CSV ou Excel `.xlsx`, 2 Mo et 2 000 lignes au plus), dites ce que contient chaque colonne, puis **Importer**. Vous pouvez aussi **Ajouter une ligne** à la main. Réimporter le même relevé n'ajoute rien. Si une ligne est illisible, rien n'est importé et Naia la nomme.
+4. Naia propose des rapprochements (même référence, ou même montant à 3 jours près). Décochez ce qui ne correspond pas, puis **Confirmer**. Sinon, **Associer** permet de cocher vous-même les écritures qui font le montant de la ligne ; **Dissocier** annule.
+5. Pour des frais de banque ou de mobile money, **Saisir les frais** : joignez le justificatif et **Demander la dépense**. La dépense suit la validation habituelle et n'entre dans la Caisse qu'au paiement de l'ordre.
+6. Un encaissement du relevé qui manque dans Naia s'enregistre dans la Caisse, comme tout encaissement.
+7. **Marquer comme rapproché** quand vous avez fini. Naia vous signale les rapprochements proposés que vous n'avez pas confirmés, sans vous bloquer. Si l'écart n'est pas nul, expliquez-le.
+
+La Direction valide ensuite, une fois le mois terminé. Jusque-là, tout changement remet le rapprochement à « Ouvert ». Validé, il ne change plus. **PDF** donne l'imprimé à signer. Ce qui n'est pas rapproché est reporté au mois suivant.
+
 ## Suivi
 
 - **Finances > Facturation > Impayés** : tout ce qui est dû, avec les rappels envoyés. Naia envoie lui-même les rappels avant échéance et les relances après échéance, chaque jour à 8 h.
-- **Finances > États** (états de caisse) : pour une période et une caisse (ou toutes), les soldes d'ouverture et de clôture, les entrées et sorties par nature et par mode, les recettes par marque et par client, les dépenses par type, les commissions à payer et les impayés. L'état s'exporte en PDF et en Excel, le journal en PDF, Excel et CSV, et, dans **Rapports**, les exports **Comptable SYSCOHADA (CSV)** et **Comptable SYSCOHADA (Excel)** servent au comptable.
+- **Finances > États > États de caisse** : pour une période et une caisse (ou toutes), les soldes d'ouverture et de clôture, les entrées et sorties par nature et par mode, les recettes par marque et par client, les dépenses par type, les commissions à payer et les impayés. L'état s'exporte en PDF et en Excel, le journal en PDF, Excel et CSV, et, dans **Rapports**, les exports **Comptable SYSCOHADA (CSV)** et **Comptable SYSCOHADA (Excel)** servent au comptable.
 - **Finances > Caisse > NEXTBOXX** (Kura) : les tranches payées dans Kura, avec leur source : « Lue dans Kura » ou « Saisie manuelle ». Tant que la lecture de Kura n'est pas branchée (l'en-tête de la page le dit), saisissez chaque tranche à la main, avec la référence du reçu Kura ; une fois branchée, Naia lit Kura toutes les heures. Une tranche saisie à la main ne se contrepasse pas depuis le journal : elle se corrige ici, avec **Corriger** : « Remboursée dans Kura » (avec le montant remboursé) ou « Annulée dans Kura ». Une tranche lue dans Kura ne se corrige pas dans Naia, ni depuis le journal : Kura la corrige lui-même. Si Kura envoie une tranche déjà saisie à la main, avec la même référence de reçu, elle n'est comptée qu'une fois, au montant de Kura.
 - **Finances > Commissions** (commissions ventes), puis **Factures** et **Avoirs** dans **Finances > Facturation** : en lecture.

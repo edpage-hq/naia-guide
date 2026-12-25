@@ -179,6 +179,20 @@ The **Finance > Billing > Client statements and reminders** page has three tabs.
 
 Naia does not remind an invoice that is paid, cancelled, covered by a credit note, or has a disputed payment. An establishment equipped by a reseller receives nothing from edPage: the reminder goes to the reseller.
 
+## Bank and mobile money reconciliation {#reconciliation}
+
+Each month, in **Finances > Financial statements > Reconciliation**, you set the bank and mobile money statement against the Cash module. Importing a statement writes nothing in the Cash journal.
+
+1. **Reconcile a month**: choose the account and the month. The months of an account follow one another.
+2. Give the **Statement balance at the end of the month** and its number, then **Save**.
+3. Add the statement lines. Choose the file (CSV or Excel `.xlsx`, 2 MB and 2,000 lines at most), say what each column holds, then **Import**. You can also **Add a line** by hand. Importing the same statement again adds nothing. If a line cannot be read, nothing is imported and Naia names it.
+4. Naia proposes matches (same reference, or same amount within 3 days). Untick what does not fit, then **Confirm**. Otherwise, **Match** lets you tick the entries that add up to the line yourself; **Unmatch** undoes it.
+5. For bank or mobile money charges, **Record the fee**: attach the supporting document and **Request the expense**. The expense follows the usual approval and enters the Cash module only when the order is paid.
+6. A receipt on the statement that Naia lacks is recorded in the Cash module, like any receipt.
+7. **Mark as reconciled** when you are done. Naia tells you how many proposed matches you have not confirmed, without stopping you. If the gap is not zero, explain it.
+
+The Direction then validates it, once the month is over. Until then, any change sets the reconciliation back to “Open”. Once validated, it no longer changes. **PDF** gives the printout to sign. What is not matched is carried to the next month.
+
 ## Follow-up
 
 - **Finance > Billing > Unpaid invoices**: everything owed, with the reminders sent. Naia sends reminders before the due date and follow-ups after it on its own, every day at 8 am.
