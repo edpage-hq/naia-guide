@@ -74,6 +74,8 @@ Maintenance is optional and paid in advance. Without it, your software keeps wor
 
 A past date without an invoice shows **Awaiting invoice**. You are late only after the payment date of the invoice.
 
+If you accept the maintenance proposed at the end of a project's warranty, its due date appears here every year.
+
 ## Billing and payment
 
 Each billable milestone validated by your project manager produces an invoice: the deposit at the first milestone, an interim invoice next, the balance at the last. Any equipment is invoiced in full before it's ordered.

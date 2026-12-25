@@ -49,6 +49,22 @@ Sur la fiche, les boutons **Passer à l'offre**, **Démarrer le projet**, **Marq
 
 Un document n'est demandé que s'il existe dans le projet, sauf l'attestation ou le bon de livraison à la clôture. **Rouvrir le projet** ou **Revenir à « En cours »** corrige une étape.
 
+Pour clôturer un projet livré, il faut aussi que le Support ait accepté son relais (ou que la Direction vous en ait dispensé).
+
+### Relais vers le Support et garantie {#relais}
+
+Quand un projet est **Livré**, sa fiche montre le **Relais vers le Support**. Ouvrez-le avec **Ouvrir le relais**, ou par **Projets > Projets > Relais vers le Support**.
+
+1. Pour **Accès transmis**, **Documentation**, **Sauvegarde en place** et **Formation du client**, choisissez **Fait** ou **Sans objet**. Pour « Sans objet », écrivez la raison.
+2. Remplissez **Points connus** (écrivez « aucun » s'il n'y en a pas) et **Contact**.
+3. **Enregistrer**, puis **Transmettre au Support**. Le bouton apparaît quand tout est rempli.
+
+Le Support accepte le relais ou le **renvoie** avec un motif : complétez-le et transmettez-le de nouveau. Si vous rouvrez le projet en « En cours », le relais est à refaire.
+
+**Garantie.** Sur la fiche, **Saisir la garantie** : la date de début et la durée en mois écrite dans le contrat du projet. Naia ne propose aucune durée : tant qu'elle n'est pas saisie, la fiche affiche **Durée de garantie à saisir** et personne n'est prévenu de la fin. Un mois avant la fin, le commercial propose la maintenance au client.
+
+Les projets livrés avant la mise en service du relais n'ont ni relais ni garantie à saisir.
+
 ### Créer et piloter un projet
 
 - Créez un projet depuis **Projets > Projets**, avec **Nouveau projet** : client, chef de projet et **type de projet**. Le type choisi pré-remplit les phases et jalons de la méthodologie correspondante (huit types : Site web / présence digitale, Application ou plateforme sur mesure, Conseil en transformation numérique, Architecture des systèmes d'information, Cloud & Infrastructures, Cybersécurité, Intelligence artificielle & données, Formation).

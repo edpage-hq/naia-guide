@@ -49,6 +49,22 @@ On the page, the **Move to offer**, **Start the project**, **Mark as delivered**
 
 A document is only asked for if the project has it, except the certificate or delivery note at closure. **Reopen the project** or **Back to “In progress”** corrects a stage.
 
+To close a delivered project, Support must also have accepted its handover (or the Direction must have waived it).
+
+### Handover to Support and warranty {#handover}
+
+Once a project is **Delivered**, its page shows the **Handover to Support**. Open it with **Open the handover**, or from **Projects > Projects > Handovers to Support**.
+
+1. For **Access handed over**, **Documentation**, **Backup in place** and **Client training**, choose **Done** or **Not applicable**. For “Not applicable”, write why.
+2. Fill in **Known points** (write “none” if there is nothing) and **Contact**.
+3. **Save**, then **Transmit to Support**. The button appears once everything is filled in.
+
+Support accepts the handover or **returns** it with a reason: complete it and transmit it again. If you reopen the project to “In progress”, the handover has to be done again.
+
+**Warranty.** On the project page, **Record the warranty**: the start date and the duration in months written in the contract of the project. Naia suggests no duration: until it is recorded, the page shows **Warranty duration to record** and nobody is told when it ends. A month before the end, sales proposes the maintenance to the client.
+
+Projects delivered before handovers started have neither a handover nor a warranty to record.
+
 ### Creating and running a project
 
 - Create a project from **Projects > Projects**, with **New project**: client, project manager and **project type**. The chosen type pre-fills the phases and milestones of the matching methodology (eight types: Website / digital presence, Custom application or platform, Digital transformation consulting, Information systems architecture, Cloud & infrastructure, Cybersecurity, AI & data, Training).

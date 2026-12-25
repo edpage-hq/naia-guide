@@ -132,6 +132,12 @@ Vous voyez les tickets de la file **NEXTBOXX** : questions pédagogiques et déc
 
 **Clients et contrats > Clients** : vous consultez la fiche d'un client (contacts, rattachement, projets, échéances sans les montants, installations, tickets et satisfaction). Vous ne la modifiez pas.
 
+## Relais des projets livrés {#relais}
+
+**Projets > Projets > Relais vers le Support** liste les projets livrés. Ceux qui attendent votre réponse sont en tête et sur votre **Accueil**. Répond le responsable de l'unité Support et opérations ; s'il n'y en a pas, un agent support ou un chargé de déploiement.
+
+Ouvrez le relais, vérifiez les étapes, les points connus et le contact, puis **Accepter**, ou **Renvoyer** avec un motif. La page montre aussi les tickets liés au projet. Après l'acceptation, vous êtes prévenu des demandes de renfort envoyées au développement sur ce projet.
+
 ## Commandes
 
 **Projets > Commandes** : vous consultez les commandes des clients, leur montant, leur statut et leur projet. Vous ne pouvez ni en créer, ni en valider.

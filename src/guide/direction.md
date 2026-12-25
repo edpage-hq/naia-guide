@@ -181,6 +181,8 @@ Dans **Finances > Paramètres**, onglet **Signature et cachet**, **Charger un fi
 
 **Projets > Commandes** : comme l'Ingénierie et projets, vous enregistrez et validez les commandes ; vous seul les annulez, avec un motif, ce qui annule aussi le projet s'il n'est ni livré ni bloqué pour impayé. Sur la fiche d'un projet, **Annuler le projet** (avec un motif) est à vous seul, jusqu'à la livraison. Les étapes et les documents demandés sont décrits dans [le guide Ingénierie et projets](./chef-projet-collaborateurs.md#etapes).
 
+**Relais vers le Support.** Un projet livré ne se clôture pas sans relais accepté par le Support. Sur la page du relais (**Projets > Projets > Relais vers le Support**), vous seul pouvez **Dispenser du relais**, avec un motif inscrit au journal ; la dispense ne se retire pas. Si personne ne suit le commercial, les tâches de fin de garantie vous reviennent (voir [Fin de garantie et maintenance](./responsable-commercial.md#garanties)).
+
 ## Blocage pour impayé
 
 Quand le caissier signale un paiement **en retard** sur un jalon facturable, vous êtes alerté dans l'application et par e-mail. Rien n'est bloqué automatiquement : vous (ou l'administrateur) décidez, depuis la fiche du projet.

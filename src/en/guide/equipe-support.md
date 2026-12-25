@@ -132,6 +132,12 @@ You see the tickets of the **NEXTBOXX** queue: teaching questions and admission 
 
 **Clients and contracts > Clients**: you read a client's record (contacts, attachment, projects, due dates without the amounts, installations, tickets and satisfaction). You do not change it.
 
+## Handovers of delivered projects {#handover}
+
+**Projects > Projects > Handovers to Support** lists the delivered projects. Those waiting for your answer come first and are on your **Home** page. The manager of the Support and operations Unit answers; if there is none, a support agent or a deployment officer.
+
+Open the handover, check the steps, the known points and the contact, then **Accept**, or **Return** with a reason. The page also lists the tickets of the project. Once it is accepted, you are told about the development requests sent for this project.
+
 ## Orders
 
 **Projects > Orders**: you see the clients' orders, their amount, status and project. You can neither create nor validate one.

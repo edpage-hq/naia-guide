@@ -134,6 +134,16 @@ En haut de la page **Formation**, **Marques sans formation complète** liste les
 
 **Clients et contrats > Contrats et annexes** et l'onglet **Contrats** d'une fiche : vous lisez les contrats, leurs montants et leur PDF. L'Administration (finances) les établit et la Direction les autorise.
 
+## Fin de garantie et maintenance {#garanties}
+
+**Clients et contrats > Échéances et rappels > Garanties des projets** liste les projets sous garantie. Un mois avant la fin, le projet passe à **À proposer** : il est sur votre **Accueil** et vous recevez un avis. Proposez la maintenance au client, puis **Noter la réponse** :
+
+- **Il accepte** : joignez le contrat de maintenance signé, saisissez le montant annuel et la première échéance. Une échéance est créée, puis chaque année. La réponse ne se modifie plus.
+- **Il refuse** : écrivez le motif.
+- **À relancer** : choisissez la date ; le projet revient ce jour-là.
+
+La caisse voit la même liste et peut noter la réponse.
+
 ## Échéances des clients {#echeances}
 
 **Clients et contrats > Échéances et rappels** : toutes les échéances des clients, avec leurs montants, en consultation. Quand les rappels sont actifs, vous êtes prévenu à 30 jours de la fin d'une gratuité.

@@ -181,6 +181,8 @@ Under **Finance > Finance settings**, **Signature and stamp** tab, **Load a file
 
 **Projects > Orders**: like Engineering and projects, you record and validate orders; only you cancel them, with a reason, which also cancels the project unless it is delivered or blocked for non-payment. On a project's page, **Cancel the project** (with a reason) is yours only, until delivery. The stages and the documents asked for are described in [the Engineering and projects guide](./chef-projet-collaborateurs.md#etapes).
 
+**Handover to Support.** A delivered project is not closed without a handover accepted by Support. On the handover page (**Projects > Projects > Handovers to Support**), you alone can **Waive the handover**, with a reason that is logged; the waiver is not withdrawn. If there is nobody in sales, the end-of-warranty tasks come to you (see [End of warranty and maintenance](./responsable-commercial.md#warranties)).
+
 ## Blocking for non-payment
 
 When the cashier reports an **overdue** payment on a billable milestone, you're alerted in the app and by e-mail. Nothing is blocked automatically: you (or the administrator) decide, from the project's page.

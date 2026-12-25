@@ -134,6 +134,16 @@ At the top of the **Training** page, **Brands without a complete training** list
 
 **Clients and contracts > Contracts and appendices** and the **Contracts** tab of a record: you read the contracts, their amounts and their PDF. Administration (finance) draws them up and Management authorises them.
 
+## End of warranty and maintenance {#warranties}
+
+**Clients and contracts > Due dates and reminders > Project warranties** lists the projects under warranty. A month before the end, the project becomes **To propose**: it is on your **Home** page and you receive a notice. Propose the maintenance to the client, then **Record the answer**:
+
+- **They accept**: attach the signed maintenance contract, enter the yearly amount and the first due date. A due date is created, then every year. The answer no longer changes.
+- **They decline**: write the reason.
+- **Ask again**: choose the date; the project comes back that day.
+
+The cashier sees the same list and can record the answer.
+
 ## Client due dates {#echeances}
 
 **Clients and contracts > Due dates and reminders**: all client due dates, with their amounts, read only. When reminders are on, you are told 30 days before a free access ends.

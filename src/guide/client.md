@@ -74,6 +74,8 @@ La maintenance est facultative et se paie d'avance. Sans elle, votre logiciel re
 
 Une date passée sans facture affiche **En attente de facture**. Vous n'êtes en retard qu'après la date de paiement de la facture.
 
+Si vous acceptez la maintenance proposée à la fin de la garantie d'un projet, son échéance apparaît ici chaque année.
+
 ## Facturation et paiement
 
 Chaque jalon facturable validé par votre chef de projet donne une facture : l'acompte au premier jalon, une facture intermédiaire ensuite, le solde au dernier. L'équipement éventuel est facturé en totalité avant sa commande.
