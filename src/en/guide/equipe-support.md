@@ -92,6 +92,12 @@ What to look for:
 - **Read only** or **Revoked**: the licence no longer works normally; also check the maintenance state;
 - maintenance **Included** (first year), **Billed** (due date shown) or **Suspended** (unpaid).
 
+Once a permanent key has been handed over to an institution, its line shows **Permanent key handed over on…** instead of the last verification: expect no more checks from it.
+
+### Domain names
+
+The **Domain names** tab (next to the register) says in whose name the domain of each ERA institution is registered: the institution, the reseller or SEDVER. **Record the holder** saves it for an installation that has a domain. **To transfer** lists the domains managed by SEDVER, with the institution's contact; it warns about institutions whose holder is not recorded yet. If the domain of an installation changes, the holder must be recorded again.
+
 ### Reading a server's access settings
 
 When an institution hosts ERA on its own server, the reseller, the administrator or the contractor concerned has filed the settings needed to connect. They're encrypted and nobody sees them by default.
@@ -121,3 +127,23 @@ You have no access to tickets. Your work goes through projects and the installat
 ## NEXTBOXX team
 
 You see the tickets of the **NEXTBOXX** queue: teaching questions and admission decisions. A ticket is handled the same way as for the support agent (see [Handling a ticket](#handling-a-ticket)). You see neither the other queues nor the installations.
+
+## Client records
+
+**Clients and contracts > Clients**: you read a client's record (contacts, attachment, projects, due dates without the amounts, installations, tickets and satisfaction). You do not change it.
+
+## Orders
+
+**Projects > Orders**: you see the clients' orders, their amount, status and project. You can neither create nor validate one.
+
+## Client contracts {#contracts}
+
+**Clients and contracts > Contracts and appendices**: you see a client's contracts, their status and their dates, without the amounts or the text.
+
+## Client due dates {#echeances}
+
+**Clients and contracts > Due dates and reminders**, filter **To do by Support**: **Set to read only** (ELEIS subscription unpaid for 15 days), **Restore the access** (after payment) and **Close the free access** (free access not renewed). Do it on the product, then click **Record as done**: Naia cuts or restores nothing itself.
+
+You can also **Record the go-live** of a contract and **Record a free access**. Amounts are not shown to you.
+
+A subscription invoiced late is set to read only 15 days after the payment date of its invoice, not before.

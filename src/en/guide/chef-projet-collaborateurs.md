@@ -16,13 +16,38 @@ Open **Home**, under **My tasks**:
 
 - **My ongoing tasks**: your tasks, overdue ones first;
 - **Tasks of my projects coming due** (project manager): the tasks of your projects that are overdue or due within 2 days, whoever carries them;
-- **Documents to validate** (project manager): the documents waiting on your projects.
+- **Documents to validate** (project manager): the documents waiting on your projects;
+- **Orders to validate** and **Projects without a manager**: what is waiting for Engineering and projects.
 
 Watch your notifications (the bell): milestone reached, deliverable submitted, contractor invoice to validate, delay reported, reinforcement request handled.
 
 Due dates: the day before a task's due date, the assignee gets a reminder; the day after, if the task isn't done, you and the assignee are told, once. Nothing is blocked automatically: it's up to you to move the date or follow up. A project blocked for non-payment raises no reminder and no alert.
 
 ## Part A — Engineering and projects (project manager)
+
+### Orders {#commandes}
+
+**Projects > Orders** lists the clients' orders: quote, amount (services and equipment), date, status (**Pending**, **Validated**, **Cancelled**) and project, with filters by status, client and period.
+
+- A client signing a quote creates a validated order and its project.
+- A quote marked accepted without an electronic signature gives a pending order, unless the quote signed on paper is attached. **Validate the order** creates the project; the project type is asked if missing.
+- **New order** records an order without a quote; it stays pending until validated.
+- Only Management cancels an order.
+
+### Project stages {#etapes}
+
+A project goes through **Framing**, **Offer**, **In progress**, **Delivered** then **Closed**. Management can cancel it (**Cancelled**) before delivery. A project born of an order starts at Framing, without a manager: **Appoint the manager**, on its page.
+
+On the page, the **Move to offer**, **Start the project**, **Mark as delivered** and **Close the project** buttons move the project forward. While a document is missing, the button isn't there and the page lists what is needed, with a link:
+
+| To move to  | You need                                                                                    |
+| ----------- | ------------------------------------------------------------------------------------------- |
+| Offer       | the framing note (NC-01) validated                                                          |
+| In progress | SP-01, SP-02 and DV-01 validated, and the order validated                                   |
+| Delivered   | SP-03, MQ-01 and TR-01 validated                                                            |
+| Closed      | LV-01 validated, and the completion certificate (or a delivery note) signed by both parties |
+
+A document is only asked for if the project has it, except the certificate or delivery note at closure. **Reopen the project** or **Back to “In progress”** corrects a stage.
 
 ### Creating and running a project
 
@@ -46,8 +71,9 @@ Due dates: the day before a task's due date, the assignee gets a reminder; the d
 
 ### Milestones and billing
 
+- Give a milestone a **Planned date** (optional). If it isn't reached after that date, it shows as **Overdue** and the project manager gets a notice in Naia, once.
 - When you validate a **non-billable** milestone, add a report visible to the client and, when useful, a demo link.
-- Validating a **billable** milestone triggers its invoice: the Cash module issues it itself, with the milestone's percentage, and sends it to the client. The first billable milestone gives the deposit, the last one the balance.
+- Validating a **billable** milestone prepares its invoice, with the milestone's percentage. It goes to the client once Management has validated it. The first billable milestone gives the deposit, the last one the balance.
 - An overdue invoice is flagged to you for information. Only an overdue payment reported by the cashier can lead to the project being blocked, on the decision of Management or the administrator: you can neither block nor unblock a project.
 - On a project **blocked for non-payment**, tasks already started can finish, but no one can start a new task or validate a milestone until it's unblocked. You can still plan, talk and upload documents.
 
@@ -74,6 +100,7 @@ When an external contractor uploads their invoice (**Billing** tab, **Contractor
 ### Amendments and closing
 
 - Request an amendment from the **Billing** tab, **Amendments** section, if the project's scope, timeline or budget must change. The administrator prepares the document, which the client signs; the budget impact only applies once the amendment is signed.
+- When the project moves to **Delivered**, the completion certificate is prepared.
 - When closing the project, tick its possible **NextBoxx** eligibility and add a free note if the project can serve as a real case for trainings.
 
 ## Part B — Collaborators / Consultants
@@ -91,3 +118,11 @@ The flow is the same whatever your job (Digital transformation consultant, Devel
 ### Your file
 
 If you're an edPage group employee, the **Staff** menu (**My HR file** and **My leave** pages) gives you access to your file, your leaves and your payslips (see the [Human resources guide](./ressources-humaines#part-b-employee)).
+
+## Client records (Engineering and projects)
+
+**Clients and contracts > Clients**: you read a client's record and those of its projects you may open. You do not change it.
+
+## Client contracts {#contracts}
+
+**Clients and contracts > Contracts and appendices**: you see a client's contracts, their status and their dates, without the amounts or the text.
