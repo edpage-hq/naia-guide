@@ -141,7 +141,7 @@ Toute personne qui travaille pour edPage group peut demander une dépense. Les c
 - Tant que les budgets ne sont pas saisis dans Naia, toute dépense est **Hors budget** : la Direction décide.
 - Sans Unité, ou sans responsable dans votre Unité, la demande va à la Direction.
 
-Vous suivez vos demandes dans la même page et recevez une notification à la décision. **Demande (PDF)** donne la demande à signer ; **Fiche de dépense** apparaît après le paiement. Tant que la dépense n'est pas payée, vous pouvez **Annuler la demande**. Vous ajoutez des justificatifs jusqu'à la validation ; aucun ne se retire ensuite.
+Vous suivez vos demandes dans la même page et recevez une notification à la décision. Une demande validée reste **À payer** ; elle passe **Ordonnée** quand son ordre de paiement est préparé, puis **Payée**. **Demande (PDF)** donne la demande à signer ; **Fiche de dépense** apparaît après le paiement. Tant qu'elle n'est ni payée ni ordonnée, vous pouvez **Annuler la demande**. Vous ajoutez des justificatifs jusqu'à la validation ; aucun ne se retire ensuite.
 
 ### Si vous êtes responsable d'Unité {#depenses-responsable-unite}
 

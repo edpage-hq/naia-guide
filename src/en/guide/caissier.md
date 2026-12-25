@@ -10,11 +10,11 @@ The Cash module is edPage group's cash journal, in FCFA, split across several ca
 
 ## Every day
 
-**On Home** ("My tasks" block), four groups: **Expenses to pay** (approved, that you did not approve yourself), **Payment orders to settle** (ready, same rule) and **Bank transfers to confirm** (transfers declared by clients) and **Milestones awaiting a payment status** (see [Milestone payment status](#milestone-status)).
+**On Home** ("My tasks" block), four groups: **Expenses to order or pay** (approved requests whose order is still to prepare, and payroll charges to pay), **Payment orders to settle** (validated and due) and **Bank transfers to confirm** (transfers declared by clients) and **Milestones awaiting a payment status** (see [Milestone payment status](#milestone-status)).
 
 **What Naia does by itself.** A payment order leaves its pause and becomes ready, checked every 5 minutes; held commissions are released every morning around 6 am; reminders before the due date and follow-ups after it go out every day at 8 am. **What only arrives by notification**: the alert for a released commission order still unpaid at the end of its due day, the alert for an unpaid licence balance 15 days after its date, and the reminder and alert of a reseller paying in two installments.
 
-**Every morning.** Open **Home**: confirm the transfers after checking the statement, pay the expenses and the ready orders, then look at the **Suspense account**. **Every evening**: count the cash and record its **closing**.
+**Every morning.** Open **Home**: confirm the transfers after checking the statement, prepare the orders of the approved expenses, pay the validated orders, then look at the **Suspense account**. **Every evening**: count the cash and record its **closing**.
 
 **Every month.** Run the month's **cash statement** (PDF and Excel) and the journal; check **Unpaid and due**; check the NEXTBOXX instalments and their daily reconciliations; hand the **SYSCOHADA accounting** export (CSV or Excel) to the accountant.
 
@@ -55,21 +55,25 @@ In **Finance > Expenses and payments > Expenses**, you see every request. The **
 
 - You can request an expense like anyone else (see [Requesting an expense](./introduction#requesting-an-expense)) or enter an [expense already paid](./introduction#expense-already-paid).
 - The request goes to the Unit manager, then to Management. Social charges and taxes prepared by the payroll are still approved by the administrator, then by Management above the threshold.
-- Once approved (**To pay** tab), click **Pay**: a desk that holds enough, the method, the date and the reference. The beneficiary gets a payment receipt, and the **Expense sheet** (`DEP-YYYY-XXX`) is available as PDF.
-- For an expense already paid from the cash desk, the bank or mobile money, the proposed **Date** is that of the payment. If the desk is closed after that date, Naia says so: date it after the closing.
-- An advance paid with personal funds is paid to the person who advanced it, on the date of the repayment.
-- You do not pay an expense you approved, nor the repayment of your own advance.
+- Once approved (**To pay** tab), click **Prepare the payment order**: choose the **Method** (cash, bank transfer or mobile money; Naia suggests the one the supplier or the person to repay prefers, and tells you if you pick another) and the **Payable on** date, then **Prepare the order**. The request becomes **Ordered**; Management validates the order, which you then pay in **Payment orders**.
+- Social charges and taxes prepared by the payroll are paid directly with **Pay**.
+- Once paid, the **Expense sheet** (`DEP-YYYY-XXX`) is available as PDF.
+- For an expense already paid from the cash desk, the bank or mobile money, the **Date** proposed when paying the order is that of the real payment. If the desk is closed after that date, Naia says so: date it after the closing.
+- An advance paid from personal funds is repaid to the person who advanced it: preparing the order creates its refund document (`RMB`).
+- You do not pay an expense you decided, nor the repayment of your own advance.
 
 **Attach a supporting document** adds a file, at the request, at payment or afterwards. None is replaced. A file already attached elsewhere is flagged: confirm to record it. An expense paid without a document is flagged.
 
 ## Payment orders
 
-**Payment orders** (`OP-AAAA-XXX`, **Finance > Expenses and payments > Payment orders**) come from a validated event: an external contractor's invoice, a commission sheet, an approved refund, a payslip.
+**Payment orders** (`OPA-YYYY-XXX`, **Finance > Expenses and payments > Payment orders**) gather everything to pay: expenses, commissions, salaries, contractors and refunds. Older orders keep their `OP` number. Filter by **Status**, **Subject** and "payable" date.
 
-- The order stays paused during the review period (48 h by default), then it's ready.
-- Pay it with the method of your choice. The beneficiary's preferred method is pre-selected, and their details are shown.
-- If no cash desk holds enough, the order waits and the administrators are alerted.
-- A reverse entry on the payment makes the order ready again.
+- Commission, contractor and salary orders are created on their own and stay paused for the control delay. The order of an expense, which you prepare, waits for Management to validate it. That of a refund follows its approval, then the pause.
+- An order **Validated, to pay** is paid with **Pay**, from its "payable on" date, once only. When the order carries a method, that is the method. The beneficiary's preferred method and details are shown.
+- For an expense or a refund paid by bank transfer or mobile money, enter the **Payment reference** and attach the **Proof of payment**: both are required.
+- **Payment order (PDF)** gives the order to sign.
+- If the account does not hold enough, the order waits and the administrators are alerted.
+- A reverse entry on the payment makes the order payable again.
 
 ### Commissions paid on collection
 
@@ -114,7 +118,14 @@ On an account's page, each line shows its document and the **balance** after it.
 
 ## Outflows to record {#outflows}
 
-The **Cash desk** page lists the **Outflows to record**: validated expenses and ready orders. **Pay** opens the page where you settle them. No outflow is entered freely.
+The **Cash desk** page lists the **Outflows to record**: validated orders and validated payroll charges. **Pay** opens the page where you settle them. No outflow is entered freely.
+
+## Suppliers {#suppliers}
+
+**Finance > Expenses and payments > Suppliers** lists the invoices received (`EFF-YYYY-XXX`) and the supplier records, kept by Management (**Invoices** and **Records** tabs). The document of an invoice can also be opened from its expense request and its payment order. You see the account or mobile money numbers there.
+
+- On an invoice **To pay**, **Request payment** creates the expense request in FCFA. It follows the usual decision, then its order. The invoice becomes **Paid** when the expense is.
+- **Statement of invoices to pay (PDF)** gives the list to pay and its total.
 
 ## Declaration of loss {#declaration-of-loss}
 
@@ -132,7 +143,9 @@ A supporting document is lost? **Cash desk > Declarations of loss**, then **Decl
 
 ## Refunds
 
-In **Finance > Cash desk > Refunds**, request the refund of all or part of a confirmed payment, with the amount, reason and beneficiary. Management approves or refuses; approval creates a payment order. Once the order is paid, the credit note is issued and the commission calculated on that payment is taken back.
+In **Finance > Cash desk > Refunds**, click **Request a refund** and choose the **Type**: **Client payment** (all or part of a confirmed payment) or **Client credit** (in FCFA), with the amount, reason and beneficiary. Management approves or refuses; approval creates a payment order. For a payment, the credit note is issued when the order is paid and the commission calculated on that payment is taken back. For a credit, the amount leaves the credit at approval and returns to it if the order is cancelled.
+
+The refund of a **Member’s advance** appears by itself when you prepare the order of the expense. Each document has an `RMB` number and a **Refund sheet (PDF)**.
 
 NEXTBOXX and SEDVER (WHMCS) refund in Kura and in WHMCS, and Naia records it.
 

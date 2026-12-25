@@ -141,7 +141,7 @@ Anyone working for edPage group can request an expense. External accounts (clien
 - Until budgets are entered in Naia, every expense is **Off budget**: Management decides.
 - With no Unit, or no manager in your Unit, the request goes to Management.
 
-You follow your requests on the same page and get a notification on the decision. **Request (PDF)** gives the request to sign; **Expense sheet** appears once paid. Until the expense is paid, you can **Cancel the request**. You add supporting documents until approval; none can be removed afterwards.
+You follow your requests on the same page and get a notification on the decision. An approved request stays **To pay**; it becomes **Ordered** once its payment order is prepared, then **Paid**. **Request (PDF)** gives the request to sign; **Expense sheet** appears once paid. As long as it is neither paid nor ordered, you can **Cancel the request**. You add supporting documents until approval; none can be removed afterwards.
 
 ### If you are a Unit manager {#unit-manager-expenses}
 

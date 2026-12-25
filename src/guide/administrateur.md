@@ -17,7 +17,7 @@ Vous avez beaucoup de rôles : Naia vous prévient par la page **Accueil**, par 
 **Sur Accueil** (bloc « Mes tâches »). Chaque groupe montre les plus anciens éléments et leur total :
 
 - **Dépenses à approuver** (les charges sociales et impôts préparés par la paie) et **Transferts entre caisses à valider** : les opérations des autres, que vous validez (jamais les vôtres, sauf si vous êtes le seul administrateur) ;
-- **Dépenses à payer**, **Ordres de paiement à régler** et **Virements à confirmer** : ce que la Caisse doit encore faire, comme le caissier ;
+- **Dépenses à ordonner ou à payer**, **Ordres de paiement à régler** et **Virements à confirmer** : ce que la Caisse doit encore faire, comme le caissier ;
 - **Demandes de compte** (envoyées par le gestionnaire RH) et **Soumissions à valider** (envoyées par les pôles) ;
 - **Prix de devis à fixer** (GED, modules).
 
@@ -316,6 +316,7 @@ Vous avez dans la Caisse les mêmes droits que le caissier (voir le [guide Caiss
 
 - vous validez ou refusez les **charges sociales et impôts** préparés par la paie et les **transferts entre caisses** (jamais les vôtres, sauf si vous êtes le seul administrateur). Les autres dépenses sont décidées par le responsable d'Unité ou la Direction (voir [Demander une dépense](./introduction#demander-une-depense)) ; les [arrêtés](./caissier#transferts-et-arretes) sont validés par la Direction, et vous ne voyez pas les soldes d'ouverture ;
 - vous pouvez suspendre, reprendre ou annuler un **ordre de paiement**, avec un motif ;
+- vous [préparez les ordres de paiement](./caissier#ordres-de-paiement) des dépenses validées ; la Direction les valide ;
 - vous arrêtez les récurrences d'une proposition, avec un motif ;
 - vous fixez le **prix sur devis** d'une offre (GED, modules ERA) depuis **Paramétrage et accès > Marques > Prix sur devis**.
 

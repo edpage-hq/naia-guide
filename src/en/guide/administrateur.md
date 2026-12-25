@@ -17,7 +17,7 @@ You hold many roles: Naia warns you through the **Home** page, through notificat
 **On Home** ("My tasks" block). Each group shows the oldest items and their total:
 
 - **Expenses to approve** (social charges and taxes prepared by the payroll) and **Register transfers to approve**: other people's operations, which you validate (never your own, unless you are the only administrator);
-- **Expenses to pay**, **Payment orders to settle** and **Bank transfers to confirm**: what Cash still has to do, like the cashier;
+- **Expenses to order or pay**, **Payment orders to settle** and **Bank transfers to confirm**: what Cash still has to do, like the cashier;
 - **Account requests** (sent by the HR manager) and **Submissions to approve** (sent by the poles);
 - **Quote prices to set** (GED, modules).
 
@@ -316,6 +316,7 @@ In the Cash module you have the same rights as the cashier (see the [Cashier gui
 
 - you validate or refuse the **social charges and taxes** prepared by the payroll and the **transfers between cash desks** (never your own, unless you're the only administrator). Other expenses are decided by the Unit manager or Management (see [Requesting an expense](./introduction#requesting-an-expense)); [closings](./caissier#transfers-and-closings) are validated by Management, and you do not see the opening balances;
 - you can suspend, resume or cancel a **payment order**, with a reason;
+- you [prepare the payment orders](./caissier#payment-orders) of approved expenses; Management validates them;
 - you stop a proposal's recurrences, with a reason;
 - you set the **price on quote** of an offer (GED, ERA modules) from **Settings and access > Brands > Prices on quote**.
 

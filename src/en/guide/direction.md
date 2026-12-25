@@ -54,7 +54,7 @@ Naia tells you what needs you in three ways: the **To decide** list, notificatio
 - **Disputes**: contested commission sheets;
 - **Assignments**: leads left without a sales agent (**Assign** button at the top of the lead's page);
 - **Discounts**: partner code discounts to settle, discount requests (as long as no other sales manager is appointed), appeals against a refusal;
-- **Expense requests** sent on by a Unit manager, or with no manager; **payment orders and refunds** above the validation threshold;
+- **Expense requests** sent on by a Unit manager, or with no manager; **payment orders to validate**;
 - **Blocks**: project payments reported overdue, announced ERA or ELEIS blocks;
 - **Renewals**: independent sales agent contracts ending within 15 days, with no decision;
 - **Prices on quote** to set or refuse;
@@ -127,8 +127,11 @@ The page also shows the **at-risk projects**: those for which the cashier report
 - **Prices** (**Price grid** page): prices come first, one table per brand, with **New offer** and, on each offer, **Change the price**, **Edit** and **History**. Only you enter a promotional period (**Change the price**, then **Promotion (Direction)**). See [Offers and prices](#offers-and-prices). Your settings come after the tables: the partner code discount rate (**Edit**) and the influence partner rules.
 - **Expense requests**: in **Finance > Expenses and payments > Expenses**, **Validate** or **Reject** (reason required). You decide everything the Unit manager does not. A request of your own that you validate is marked **Validated by its author**; your deputy never validates their own. See [Requesting an expense](./introduction#requesting-an-expense).
 - **Unit manager ceiling**: **Finance > Finance settings**, **Expenses** tab (25,000 FCFA to start with).
-- **Thresholds of payment orders and payroll charges**: same tab, one amount per type (commission, expert, payroll, refund, taxes and charges). **Change**, at once or from a date, with a reason.
-- **Refunds**: approve or refuse them.
+- **Thresholds of payment orders and payroll charges**: same tab, one amount per type (commission, expert, payroll, taxes and charges). **Change**, at once or from a date, with a reason.
+- **Payment orders**: **Finance > Expenses and payments > Payment orders**, **Validate**. You validate every expense order, whatever the amount, except those you prepared. You can also suspend or cancel an order, with a reason.
+- **Suppliers**: **Finance > Expenses and payments > Suppliers**. **Add a supplier** (**Records** tab) and **Enter an invoice** (**Invoices** tab): reference, subject, due date, currency, amount and, for a foreign currency, the rate in FCFA. **Cancel the invoice** as long as its payment is not requested. An account number already entered is not shown to you again; enter a new one to replace it.
+- **Alert before a supplier invoice falls due**: **Finance > Finance settings**, **Expenses** tab, in days. While it is 0, no alert is sent.
+- **Refunds**: approve or refuse them, including those of a client credit.
 - **SEDVER direct clients**: create them, with a reason (SEDVER: website hosting; see the [glossary](./glossaire)).
 
 ## Cash desk: closings and opening balances {#cash}

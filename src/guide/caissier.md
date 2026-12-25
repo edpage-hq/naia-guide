@@ -10,11 +10,11 @@ La Caisse est le journal de trésorerie d'edPage group, en FCFA, réparti sur pl
 
 ## Chaque jour
 
-**Sur Accueil** (bloc « Mes tâches »), quatre groupes : **Dépenses à payer** (validées, que vous n'avez pas validées vous-même), **Ordres de paiement à régler** (prêts, même règle) et **Virements à confirmer** (virements déclarés par des clients) et **Jalons en attente d'un statut de paiement** (voir [Statut de paiement des jalons](#statut-jalons)).
+**Sur Accueil** (bloc « Mes tâches »), quatre groupes : **Dépenses à ordonner ou à payer** (demandes validées dont l'ordre reste à préparer, et charges de la paie à payer), **Ordres de paiement à régler** (validés et arrivés à leur date) et **Virements à confirmer** (virements déclarés par des clients) et **Jalons en attente d'un statut de paiement** (voir [Statut de paiement des jalons](#statut-jalons)).
 
 **Ce que Naia fait seule.** Un ordre de paiement sort de sa pause et devient prêt, vérifié toutes les 5 minutes ; les commissions retenues sont libérées chaque matin vers 6 h ; les rappels avant échéance et les relances après échéance partent chaque jour à 8 h. **Ce qui n'arrive que par notification** : l'alerte d'un ordre de commission libéré mais toujours impayé en fin de jour d'échéance, l'alerte de solde de licence impayé 15 jours après la date, et le rappel et l'alerte d'un revendeur payant en deux tranches.
 
-**Chaque matin.** Ouvrez **Accueil** : confirmez les virements après vérification du relevé, payez les dépenses et les ordres prêts, puis regardez le **Compte d'attente**. **Chaque soir** : comptez la caisse et enregistrez son **arrêté**.
+**Chaque matin.** Ouvrez **Accueil** : confirmez les virements après vérification du relevé, préparez les ordres des dépenses validées, payez les ordres validés, puis regardez le **Compte d'attente**. **Chaque soir** : comptez la caisse et enregistrez son **arrêté**.
 
 **Chaque mois.** Tirez l'**état de caisse** du mois (PDF et Excel) et le journal ; contrôlez les **impayés et échéances** ; vérifiez les tranches NEXTBOXX et leurs rapprochements quotidiens ; remettez à la comptabilité l'export **Comptable SYSCOHADA** (CSV ou Excel).
 
@@ -55,21 +55,25 @@ Dans **Finances > Dépenses et paiements > Dépenses**, vous voyez toutes les de
 
 - Vous pouvez demander une dépense comme tout le monde (voir [Demander une dépense](./introduction#demander-une-depense)) ou saisir une [dépense déjà payée](./introduction#depense-deja-payee).
 - La demande suit le responsable d'Unité puis la Direction. Les charges sociales et impôts préparés par la paie restent validés par l'administrateur, puis par la Direction au-dessus du seuil.
-- Une fois validée (onglet **À payer**), cliquez sur **Payer** : une caisse qui contient assez, le mode, la date et la référence. Le bénéficiaire reçoit un reçu de paiement, et la **Fiche de dépense** (`DEP-AAAA-XXX`) est disponible en PDF.
-- Pour une dépense déjà payée depuis la caisse, la banque ou le mobile money, la **Date** proposée est celle du paiement. Si la caisse est arrêtée après cette date, Naia le dit : datez après l'arrêté.
-- Une avance payée avec des fonds personnels se paie à la personne qui a avancé, à la date du remboursement.
-- Vous ne payez pas une dépense que vous avez validée, ni le remboursement de votre propre avance.
+- Une fois validée (onglet **À payer**), cliquez sur **Préparer l’ordre de paiement** : choisissez le **Mode** (espèces, virement ou mobile money ; Naia propose le moyen préféré du fournisseur ou de la personne à rembourser, et vous prévient si vous en choisissez un autre) et la date **Payable le**, puis **Préparer l’ordre**. La demande passe à **Ordonnée** ; la Direction valide l'ordre, que vous payez ensuite dans **Ordres de paiement**.
+- Les charges sociales et impôts préparés par la paie se paient directement avec **Payer**.
+- Une fois payée, la **Fiche de dépense** (`DEP-AAAA-XXX`) est disponible en PDF.
+- Pour une dépense déjà payée depuis la caisse, la banque ou le mobile money, la **Date** proposée au paiement de l'ordre est celle du paiement réel. Si la caisse est arrêtée après cette date, Naia le dit : datez après l'arrêté.
+- Une avance payée avec des fonds personnels se paie à la personne qui a avancé : préparer l'ordre crée sa pièce de remboursement (`RMB`).
+- Vous ne payez pas une dépense que vous avez décidée, ni le remboursement de votre propre avance.
 
 **Joindre un justificatif** ajoute un fichier, à la demande, au paiement ou après. Aucun ne se remplace. Un fichier déjà joint ailleurs est signalé : confirmez pour l'enregistrer. Une dépense payée sans justificatif est signalée.
 
 ## Ordres de paiement
 
-Les **Ordres de paiement** (`OP-AAAA-XXX`, **Finances > Dépenses et paiements > Ordres de paiement**) naissent d'un événement validé : facture d'un prestataire externe, fiche de commissions, remboursement approuvé, bulletin de paie.
+Les **Ordres de paiement** (`OPA-AAAA-XXX`, **Finances > Dépenses et paiements > Ordres de paiement**) réunissent tout ce qui est à payer : dépenses, commissions, salaires, prestataires et remboursements. Les anciens ordres gardent leur numéro `OP`. Filtrez par **Statut**, **Objet** et date « payable ».
 
-- L'ordre reste en pause pendant le délai de contrôle (48 h par défaut), puis il est prêt.
-- Payez-le avec le mode de votre choix. Le mode préféré du bénéficiaire est présélectionné, et ses coordonnées s'affichent.
-- Si aucune caisse ne contient assez, l'ordre attend et les administrateurs sont alertés.
-- Une écriture inverse sur le paiement rend l'ordre à nouveau prêt.
+- Les ordres de commission, de prestataire et de salaire sont créés seuls et restent en pause pendant le délai de contrôle. L'ordre d'une dépense, que vous préparez, attend la validation de la Direction. Celui d'un remboursement suit son approbation, puis la pause.
+- Un ordre **Validé, à payer** se paie avec **Payer**, à partir de sa date « payable le », une seule fois. Quand l'ordre porte un mode, c'est ce mode. Le mode préféré du bénéficiaire et ses coordonnées s'affichent.
+- Pour une dépense ou un remboursement par virement ou mobile money, saisissez la **Référence du paiement** et joignez la **Pièce du paiement** : les deux sont obligatoires.
+- **Ordre de paiement (PDF)** donne l'ordre à signer.
+- Si le compte ne contient pas assez, l'ordre attend et les administrateurs sont alertés.
+- Une écriture inverse sur le paiement rend l'ordre à nouveau à payer.
 
 ### Commissions payées à l'encaissement
 
@@ -114,7 +118,14 @@ Sur la fiche d'un compte, chaque ligne montre sa pièce, sa **Source** (Naia, Ku
 
 ## Sorties à enregistrer {#sorties}
 
-La page **Caisse** liste les **Sorties à enregistrer** : les dépenses validées et les ordres prêts. **Payer** ouvre la page où vous les réglez. Aucune sortie ne se saisit librement.
+La page **Caisse** liste les **Sorties à enregistrer** : les ordres validés et les charges de la paie validées. **Payer** ouvre la page où vous les réglez. Aucune sortie ne se saisit librement.
+
+## Fournisseurs {#fournisseurs}
+
+**Finances > Dépenses et paiements > Fournisseurs** liste les factures reçues (`EFF-AAAA-XXX`) et les fiches des fournisseurs, tenues par la Direction (onglets **Factures** et **Fiches**). La pièce d'une facture se consulte aussi depuis sa demande de dépense et son ordre de paiement. Vous y voyez les numéros de compte ou de mobile money.
+
+- Sur une facture **À payer**, **Demander le paiement** crée la demande de dépense en FCFA. Elle suit la décision habituelle, puis son ordre. La facture devient **Payée** quand la dépense l'est.
+- **État des factures à payer (PDF)** donne la liste à payer et son total.
 
 ## Déclaration de perte {#declaration-de-perte}
 
@@ -132,7 +143,9 @@ Un justificatif est perdu ? **Caisse > Déclarations de perte**, puis **Déclare
 
 ## Remboursements
 
-Dans **Finances > Caisse > Remboursements**, demandez le remboursement de tout ou partie d'un paiement confirmé, avec le montant, le motif et le bénéficiaire. La Direction approuve ou refuse ; l'approbation crée un ordre de paiement. Une fois l'ordre payé, l'avoir est émis et la commission calculée sur ce paiement est reprise.
+Dans **Finances > Caisse > Remboursements**, cliquez sur **Demander un remboursement** et choisissez la **Nature** : **Paiement d’un client** (tout ou partie d'un paiement confirmé) ou **Crédit client** (en FCFA), avec le montant, le motif et le bénéficiaire. La Direction approuve ou refuse ; l'approbation crée un ordre de paiement. Pour un paiement, l'avoir est émis au paiement de l'ordre et la commission calculée sur ce paiement est reprise. Pour un crédit, le montant sort du crédit à l'approbation et y revient si l'ordre est annulé.
+
+Le remboursement d'une **Avance d’un membre** apparaît de lui-même quand vous préparez l'ordre de la dépense. Chaque pièce porte un numéro `RMB` et une **Fiche de remboursement (PDF)**.
 
 NEXTBOXX et SEDVER (WHMCS) remboursent dans Kura et dans WHMCS, et Naia l'enregistre.
 

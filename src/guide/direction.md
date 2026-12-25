@@ -54,7 +54,7 @@ Naia vous prévient de trois façons : la liste **À décider**, les notificatio
 - **Litiges** : fiches de commissions contestées ;
 - **Attributions** : pistes restées sans commercial (bouton **Attribuer** en haut de la fiche de la piste) ;
 - **Remises** : remises de code partenaire à trancher, demandes de remise (tant qu'aucun autre responsable commercial n'est désigné), recours sur un refus ;
-- **Demandes de dépense** transmises par un responsable d'Unité, ou sans responsable ; **ordres de paiement et remboursements** au-dessus du seuil de validation ;
+- **Demandes de dépense** transmises par un responsable d'Unité, ou sans responsable ; **ordres de paiement à valider** ;
 - **Blocages** : paiements de projet signalés en retard, blocages d'ERA ou d'ELEIS annoncés ;
 - **Renouvellements** : contrats de commerciaux indépendants dont l'échéance tombe dans les 15 jours, sans décision ;
 - **Prix sur devis** à fixer ou refuser ;
@@ -127,8 +127,11 @@ La page montre aussi les **projets à risque** : ceux dont le caissier a signal�
 - **Tarifs** (page **Grille de prix**) : les prix viennent d'abord, une table par marque, avec **Nouvelle offre** et, sur chaque offre, **Modifier le prix**, **Modifier** et **Historique**. Vous seul saisissez une période promotionnelle (**Modifier le prix**, puis **Promotion (Direction)**). Voir [Offres et prix](#offres-et-prix). Vos réglages sont après les tables : le taux de la remise du code partenaire (**Modifier**) et les règles du partenaire d'influence.
 - **Demandes de dépense** : dans **Finances > Dépenses et paiements > Dépenses**, **Valider** ou **Refuser** (motif obligatoire). Vous décidez tout ce que le responsable d'Unité ne décide pas. Une demande que vous validez alors qu'elle est la vôtre porte la mention **Validée par son auteur** ; votre suppléant ne valide jamais la sienne. Voir [Demander une dépense](./introduction#demander-une-depense).
 - **Plafond du responsable d'Unité** : **Finances > Paramètres**, onglet **Dépenses** (25 000 FCFA au départ).
-- **Seuils des ordres de paiement et des charges de la paie** : même onglet, un montant par type (commission, expert, paie, remboursement, impôts et charges). **Modifier**, tout de suite ou à partir d'une date, avec un motif.
-- **Remboursements** : les approuver ou les refuser.
+- **Seuils des ordres de paiement et des charges de la paie** : même onglet, un montant par type (commission, expert, paie, impôts et charges). **Modifier**, tout de suite ou à partir d'une date, avec un motif.
+- **Ordres de paiement** : **Finances > Dépenses et paiements > Ordres de paiement**, **Valider**. Vous validez tous les ordres de dépense, quel que soit le montant, sauf ceux que vous avez préparés. Vous pouvez aussi suspendre ou annuler un ordre, avec un motif.
+- **Fournisseurs** : **Finances > Dépenses et paiements > Fournisseurs**. **Ajouter un fournisseur** (onglet **Fiches**) et **Saisir une facture** (onglet **Factures**) : référence, objet, échéance, devise, montant et, pour une devise étrangère, le taux en FCFA. **Annuler la facture** tant que son paiement n'est pas demandé. Un numéro de compte déjà saisi ne vous est pas réaffiché ; saisissez-en un nouveau pour le remplacer.
+- **Alerte avant l'échéance d'une facture fournisseur** : **Finances > Paramètres**, onglet **Dépenses**, en jours. Tant qu'il vaut 0, aucune alerte.
+- **Remboursements** : les approuver ou les refuser, y compris ceux d'un crédit client.
 - **Clients directs SEDVER** : les créer, avec un motif (SEDVER : hébergement de sites ; voir le [glossaire](./glossaire)).
 
 ## Caisse : arrêtés et soldes d'ouverture {#caisse}
