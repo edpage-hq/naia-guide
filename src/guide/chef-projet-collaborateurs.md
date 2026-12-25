@@ -95,3 +95,7 @@ Si vous êtes salarié d'edPage group, le menu **Personnel** (pages **Mon dossie
 ## Fiches clients (Ingénierie et projets)
 
 **Clients et contrats > Clients** : vous consultez la fiche d'un client et ses projets que vous pouvez ouvrir. Vous ne la modifiez pas.
+
+## Contrats des clients {#contrats}
+
+**Clients et contrats > Contrats et annexes** : vous voyez les contrats d'un client, leur statut et leurs dates, sans les montants ni le texte.

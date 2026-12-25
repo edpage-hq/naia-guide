@@ -420,6 +420,16 @@ The **Duplicates** tab lists the records that share a name, e-mail, telephone nu
 
 A merge cannot be undone in the application. No issued piece, commission or discount changes. The merged record is not deleted: it leads to the kept one. Two records are not merged if one is the organization of an approved reseller, if both have a SEDVER hosting on the same domain, or SEDVER Connect balances that cannot be added up.
 
+## Client contracts {#contracts}
+
+**Clients and contracts > Contracts and appendices** (see [the steps](./caissier#contracts)). Only you, as Management itself (not a deputy):
+
+- **Authorise the draft text**: with a reason. Without this decision, a contract or an amendment is neither sent nor signed. The edPage signatory written in the text is the Director.
+- **Sign**: with the code sent by e-mail, once the contract has been sent.
+- **End the contract**: end date, reference of your written decision and reason. Then record each step with **Record as done** (you or Administration (finance)): data handed over, copies, deletion from servers and backups, written confirmation. Naia deletes no data. The window names the amendments in progress: after the end, they can only be closed without follow-up.
+
+When a client refuses a contract, you are told, with the reason.
+
 ## Import clients
 
 **Clients and contracts > Clients** ("Import clients" screen) brings in what predates Naia, in five steps: clients, projects, invoices, SEDVER renewals and documents, each from a CSV file. The administrator and you can run it; the import is recorded under the name of whoever launches it, and for documents it is the Direction's validation. The full instructions (simulation, report, rules of each step) are in [the administrator's guide](./administrateur#import-clients).

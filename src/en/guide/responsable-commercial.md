@@ -126,3 +126,7 @@ You can be the trainer of a session and validate sales actors' trainings (see th
 ## Client records
 
 **Clients and contracts > Clients**: one record per client, projects and brands together. You create a record (**New organization**) and edit it. Every new brand customer already has one: look for it before creating another. The first attachment code recorded stays the client's. Merging two records belongs to Management and the finance Administration.
+
+## Client contracts
+
+**Clients and contracts > Contracts and appendices** and the **Contracts** tab of a record: you read the contracts, their amounts and their PDF. Administration (finance) draws them up and Management authorises them.

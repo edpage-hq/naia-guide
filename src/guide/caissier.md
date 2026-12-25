@@ -203,3 +203,16 @@ La Direction valide ensuite, une fois le mois terminé. Jusque-là, tout changem
 ## Fiches clients {#fiches-clients}
 
 **Clients et contrats > Clients** : une fiche par client. Vous créez et modifiez les fiches, avec leurs onglets **Achats par marque**, **Factures et solde** et **Échéances**. Avec la Direction, vous fusionnez les doublons depuis l'onglet **Doublons** : suivez [la marche à suivre](./direction#fusion-fiches), et lisez la liste des comptes qui auront accès avant de confirmer.
+
+## Contrats des clients {#contrats}
+
+**Clients et contrats > Contrats et annexes** liste les contrats : numéro, type, client, dates (dont « Établi le », la date d'établissement) et statut.
+
+1. **Établir un contrat** (ou le même bouton dans l'onglet **Contrats** d'une fiche) : choisissez le client et le type (contrat de licence ERA ou contrat ELEIS). La fiche doit être complète : Naia nomme les champs qui manquent. Saisissez ce que le modèle demande, puis cochez les lignes du bon de commande, ou reprenez une proposition envoyée. Cliquez sur **Établir le contrat**.
+2. La Direction doit d'abord [autoriser le texte « projet »](./direction#contrats).
+3. **Envoyer à signer** : les comptes du client sont prévenus. Sans compte, remettez-lui le PDF.
+4. Signé sur papier : **Archiver le contrat signé** (PDF et date de signature).
+
+Un contrat signé ne change plus : **Générer l’avenant** (votre texte et sa date d'effet), que la Direction autorise avant l'envoi. **Noter un courrier** garde un non-renouvellement ou une mise en demeure. Avant signature : **Noter un refus** ou **Classer sans suite**. Quand un client refuse, la Direction et l'Administration (finances) sont prévenues, avec le motif. Après la fin d'un contrat, ses avenants non signés ne peuvent plus qu'être classés sans suite. Si la fiche change ou est fusionnée après l'établissement, classez le contrat et établissez-en un nouveau.
+
+La génération est refusée si la grille n'a pas tous les prix du bon de commande, si une ligne n'est pas à son prix catalogue (promotion), ou si un prix ou un taux diffère de ce que le modèle écrit. Le paiement en deux fois n'existe que pour ERA, quand il est ouvert.

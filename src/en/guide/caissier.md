@@ -203,3 +203,16 @@ The Direction then validates it, once the month is over. Until then, any change 
 ## Client records {#client-records}
 
 **Clients and contracts > Clients**: one record per client. You create and edit records, with their **Purchases by brand**, **Invoices and balance** and **Due dates** tabs. With Management, you merge duplicates from the **Duplicates** tab: follow [the steps](./direction#merge-records), and read the list of accounts that will have access before confirming.
+
+## Client contracts {#contracts}
+
+**Clients and contracts > Contracts and appendices** lists the contracts: number, type, client, dates (including “Drawn up on”) and status.
+
+1. **Draw up a contract** (or the same button on the **Contracts** tab of a record): choose the client and the type (ERA licence contract or ELEIS contract). The record must be complete: Naia names the missing fields. Fill in what the model asks for, then tick the lines of the order form, or take them from a sent proposal. Click **Draw up the contract**.
+2. Management must first [authorise the draft text](./direction#contracts).
+3. **Send for signature**: the client's accounts are told. Without an account, give them the PDF.
+4. Signed on paper: **Archive the signed copy** (PDF and signature date).
+
+A signed contract no longer changes: **Draw up an amendment** (your text and its effective date), which Management authorises before it is sent. **Record a notice** keeps a non-renewal or a formal notice. Before signature: **Record a refusal** or **Close without follow-up**. When a client refuses, Management and Administration (finance) are told, with the reason. Once a contract has ended, its unsigned amendments can only be closed without follow-up. If the record changes or is merged after the contract was drawn up, close it and draw up a new one.
+
+Generation is refused when the price grid lacks a price of the order form, when a line is not at its catalogue price (promotion), or when a price or rate differs from what the model writes. Payment in two instalments exists for ERA only, when it is open.

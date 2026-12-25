@@ -95,3 +95,7 @@ If you're an edPage group employee, the **Staff** menu (**My HR file** and **My 
 ## Client records (Engineering and projects)
 
 **Clients and contracts > Clients**: you read a client's record and those of its projects you may open. You do not change it.
+
+## Client contracts {#contracts}
+
+**Clients and contracts > Contracts and appendices**: you see a client's contracts, their status and their dates, without the amounts or the text.

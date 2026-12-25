@@ -125,3 +125,7 @@ You see the tickets of the **NEXTBOXX** queue: teaching questions and admission 
 ## Client records
 
 **Clients and contracts > Clients**: you read a client's record (contacts, attachment, projects, due dates without the amounts, installations, tickets and satisfaction). You do not change it.
+
+## Client contracts {#contracts}
+
+**Clients and contracts > Contracts and appendices**: you see a client's contracts, their status and their dates, without the amounts or the text.

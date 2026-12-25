@@ -420,6 +420,16 @@ L'onglet **Doublons** liste les fiches qui partagent un nom, un e-mail, un tél�
 
 La fusion ne se défait pas depuis l'application. Aucune pièce émise, commission ni remise n'est modifiée. La fiche fusionnée n'est pas supprimée : elle mène à la fiche conservée. Deux fiches ne se fusionnent pas si l'une est l'organisation d'un revendeur agréé, si elles ont un hébergement SEDVER sur le même domaine, ou des soldes SEDVER Connect qui ne s'additionnent pas.
 
+## Contrats des clients {#contrats}
+
+**Clients et contrats > Contrats et annexes** (voir [la marche à suivre](./caissier#contrats)). Vous seul, en titre (pas un suppléant) :
+
+- **Autoriser le texte « projet »** : avec un motif. Sans cette décision, un contrat ou un avenant ne s'envoie pas et ne se signe pas. Le signataire d'edPage écrit dans le texte est le Directeur.
+- **Signer** : avec le code reçu par e-mail, une fois le contrat envoyé.
+- **Mettre fin au contrat** : date de fin, référence de votre décision écrite et motif. Notez ensuite chaque étape avec **Noter comme faite** (vous ou l'Administration (finances)) : données remises, copies, suppression des serveurs et des sauvegardes, confirmation écrite. Naia ne supprime aucune donnée. La fenêtre nomme les avenants en cours : après la fin, ils ne peuvent plus qu'être classés sans suite.
+
+Quand un client refuse un contrat, vous êtes prévenu, avec le motif.
+
 ## Importer des clients
 
 **Clients et contrats > Clients** (écran « Importer des clients ») reprend ce qui précède Naia, en cinq étapes : clients, projets, factures, renouvellements SEDVER et documents, chacune depuis un fichier CSV. L'administrateur et vous pouvez le faire ; l'import est enregistré au nom de celui qui le lance, et pour les documents c'est la validation de la Direction. Le mode d'emploi complet (simulation, rapport, règles de chaque étape) est dans [le guide de l'administrateur](./administrateur#importer-des-clients).

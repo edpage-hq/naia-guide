@@ -60,6 +60,12 @@ Some documents need your signature, from your project's **Documents** tab (the a
 
 You sign with a code sent by e-mail: open the document, read it to the end, click **Get my signing code**, enter the code, then **Sign**. You can also **Refuse** with a reason. Once edPage has signed too, you receive the sealed PDF copy by e-mail. A signed progress report (RA) validates its milestone. A quote not signed after 30 days expires.
 
+## Your contracts {#contracts}
+
+**Clients and contracts > Contracts and appendices**: the contracts edPage sent you, and only those. Open one to read its text and **Read the PDF**. The text is in French and marked “Version projet” (draft); the data agreement (appendix 3) is part of it.
+
+To sign: **Send me my code by e-mail**, type the code, then **Sign**. You can also **Refuse** with a reason. Once edPage's Management has signed too, you receive the sealed copy by e-mail, and find it under **Download the signed copy**. A signed contract no longer changes: a change is made by an amendment.
+
 ## Billing and payment
 
 Each billable milestone validated by your project manager produces an invoice: the deposit at the first milestone, an interim invoice next, the balance at the last. Any equipment is invoiced in full before it's ordered.
