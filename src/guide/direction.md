@@ -20,9 +20,12 @@ Naia vous prévient de trois façons : la liste **À décider**, les notificatio
 
 **Sur Accueil > Mon tableau.** Le bloc « Mes tâches » vous montre les « Décisions de la Direction » : les cinq plus anciennes, avec le total. **Tout voir** ouvre **À décider** (voir ci-dessous). Si vous avez désigné un suppléant, il ne voit que le périmètre que vous lui avez confié. Plus bas, vous retrouvez vos propres tâches en cours.
 
+**Caisse.** « Mes tâches » montre aussi les **Arrêtés de caisse à valider**.
+
 **Ce qui n'arrive que par notification** (dans l'application et par e-mail, jamais dans À décider). Ouvrez vos notifications chaque matin :
 
 - l'**annulation d'un encaissement** par l'Administration (finances), avec son auteur et son motif ;
+- une **déclaration de perte** d'un justificatif ;
 - la facture de renouvellement SEDVER **prête à valider**, puis ses rappels si elle n'est toujours pas validée ;
 - les demandes de **paiement en deux tranches** d'un revendeur, à accepter ou refuser sur sa fiche ;
 - un membre en place d'une exclusivité **sans vente ni piste depuis 12 mois**, à retirer ou non de la liste ;
@@ -125,6 +128,13 @@ La page montre aussi les **projets à risque** : ceux dont le caissier a signal�
 - **Seuils de validation des dépenses**, par type, que vous réglez vous-même depuis **Finances > Dépenses et paiements > Dépenses** (l'administrateur ne les voit pas).
 - **Remboursements** : les approuver ou les refuser.
 - **Clients directs SEDVER** : les créer, avec un motif (SEDVER : hébergement de sites ; voir le [glossaire](./glossaire)).
+
+## Caisse : arrêtés et soldes d'ouverture {#caisse}
+
+- **Arrêtés** : sur la page **Caisse**, **Arrêtés à valider** liste les comptages. Ouvrez le numéro **ARC** pour lire le billetage et l'écart, puis **Valider l'arrêté** (le compte est verrouillé jusqu'au comptage et l'arrêté ne change plus) ou renvoyez le comptage avec un motif. Naia demande de confirmer, en rappelant l'écart et le verrouillage.
+- **Soldes d'ouverture** (**Caisse > Soldes d'ouverture**, vous seul, pas votre suppléant) : saisissez la date de mise en service, le solde de chaque compte et sa preuve et, pour mémoire, les factures clients impayées et les factures fournisseurs à payer. **Enregistrer le brouillon**, relisez le PDF (**PVO**), puis **Valider et figer**, que Naia fait confirmer en rappelant les montants. Si un compte sans solde d'ouverture a déjà un arrêté, la date de mise en service doit être après cet arrêté. Un solde déjà au journal est marqué « à confirmer » : il est repris tel quel, sans seconde écriture. Un compte laissé vide n'est pas compris.
+- **Corriger** un solde validé : saisissez le solde exact et le motif ; la différence est écrite au journal à la date du jour, et le procès-verbal garde son montant.
+- **Billetage** : la liste des coupures et des pièces comptées se règle dans **Finances > Paramètres**, onglet **Billetage**.
 
 ## Réglages que vous décidez
 
@@ -288,13 +298,14 @@ Vous avez aussi la page **Relevés clients et relances** (voir le [guide du cais
 
 ## Comptes, moyens et listes {#comptes-moyens-listes}
 
-**Finances > Paramètres** : seule la Direction y accède. L'écran **Comptes, moyens et listes** a sept onglets :
+**Finances > Paramètres** : seule la Direction y accède. L'écran **Comptes, moyens et listes** a huit onglets :
 
 - **Comptes** : les caisses d'edPage group. **Ajouter un compte** demande un **Nom**, un **Type** et, si vous voulez, un **Numéro**, que seuls la Direction et le caissier voient. Les comptes sont en FCFA.
 - **Moyens de paiement** : **Ajouter un moyen** demande un **Libellé**, un **Type** (virement, mobile money, carte ou espèces) et un **Compte d'arrivée**. Le moyen est proposé à l'encaissement et au paiement.
 - **Postes du budget** : les recettes et les dépenses du budget annuel. Un poste peut être rattaché à un autre, du même sens.
 - **Échéanciers** : **Comptant**, **60/40** et **30/40/30** au départ. Saisissez les **Tranches** séparées par « / » ; leur total doit faire 100.
 - **Relances** : voir [Relances des impayés](#relances).
+- **Billetage** : voir [Caisse](#caisse).
 - **Signature et cachet** : voir [Signature et cachet](#signature-et-cachet).
 - **Modèles** : voir [Modèles Word](#modeles-word).
 

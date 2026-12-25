@@ -4,7 +4,7 @@ layout: doc
 
 # Guide — Caissier
 
-Tenir la Caisse : encaisser, émettre les reçus, payer, clôturer.
+Tenir la Caisse : encaisser, émettre les reçus, payer, arrêter les comptes.
 
 La Caisse est le journal de trésorerie d'edPage group, en FCFA, réparti sur plusieurs caisses : espèces siège, mobile money, banque, NEXTBOXX (compte Kura) et SEDVER. Le caissier enregistre, l'administrateur valide, la Direction lit tout. La double authentification est obligatoire pour vous (voir [Sécurité du compte](./introduction#double-authentification)). Les sigles de cette page (BCA, Kura, WHMCS, SYSCOHADA…) sont expliqués dans le [glossaire](./glossaire).
 
@@ -14,13 +14,13 @@ La Caisse est le journal de trésorerie d'edPage group, en FCFA, réparti sur pl
 
 **Ce que Naia fait seule.** Un ordre de paiement sort de sa pause et devient prêt, vérifié toutes les 5 minutes ; les commissions retenues sont libérées chaque matin vers 6 h ; les rappels avant échéance et les relances après échéance partent chaque jour à 8 h. **Ce qui n'arrive que par notification** : l'alerte d'un ordre de commission libéré mais toujours impayé en fin de jour d'échéance, l'alerte de solde de licence impayé 15 jours après la date, et le rappel et l'alerte d'un revendeur payant en deux tranches.
 
-**Chaque matin.** Ouvrez **Accueil** : confirmez les virements après vérification du relevé, payez les dépenses et les ordres prêts, puis regardez le **Compte d'attente**. **Chaque soir** : comptez la caisse et demandez la **clôture journalière**.
+**Chaque matin.** Ouvrez **Accueil** : confirmez les virements après vérification du relevé, payez les dépenses et les ordres prêts, puis regardez le **Compte d'attente**. **Chaque soir** : comptez la caisse et enregistrez son **arrêté**.
 
 **Chaque mois.** Tirez l'**état de caisse** du mois (PDF et Excel) et le journal ; contrôlez les **impayés et échéances** ; vérifiez les tranches NEXTBOXX et leurs rapprochements quotidiens ; remettez à la comptabilité l'export **Comptable SYSCOHADA** (CSV ou Excel).
 
 ## Principes
 
-- Le solde d'une caisse est la somme de son journal : entrées moins sorties. Sa première ligne est le fond de caisse d'ouverture, enregistré une seule fois.
+- Le solde d'une caisse est la somme de son journal : entrées moins sorties. Son point de départ est le **solde d'ouverture**, saisi et validé par la Direction.
 - **Aucune ligne ne se modifie ni ne se supprime.** Une erreur se corrige par une **écriture inverse**, avec son motif, une seule fois par ligne. La ligne corrigée reste visible, barrée.
 - **Celui qui valide ne paie pas** : vous ne pouvez pas payer une dépense ou un ordre que vous avez validé.
 
@@ -100,10 +100,22 @@ Pour une licence ERA payée en deux tranches (60 % puis 40 %), encaissez chaque 
 
 Quand la Direction a accepté les deux tranches d'un revendeur (BCA ou droit d'entrée), la Caisse attend **la première tranche** (60 %), puis **le solde** (40 %) : le montant doit être exact. Tant que la Direction n'a pas accepté, ou si elle a refusé, seul le prix complet est accepté. Le rappel 7 jours avant l'échéance (J-7) et l'alerte 15 jours après (J+15) arrivent chez vous (comme chez le revendeur, le responsable commercial et la Direction) ; encaisser le solde rétablit ce que l'impayé avait suspendu.
 
-## Transferts et clôture
+## Transferts et arrêtés {#transferts-et-arretes}
 
-- **Transfert entre caisses** : demandez-le (caisses de départ et d'arrivée, montant, motif) ; un administrateur le valide. Vous pouvez annuler votre demande tant qu'elle n'est pas validée.
-- **Clôture journalière** : comptez ce que contient la caisse. Naia compare votre comptage au solde du journal ; un écart doit être justifié. L'administrateur valide la clôture ou vous la renvoie avec un motif. Après validation, plus aucune ligne datée avant le comptage ne peut être écrite dans cette caisse.
+- **Transfert entre caisses** : demandez-le (caisses de départ et d'arrivée, montant, motif et, si vous l'avez, **Référence bancaire ou mobile money**) ; un autre administrateur le valide. Vous pouvez annuler votre demande tant qu'elle n'est pas validée. Une fois validé, il reçoit son numéro : **APP** pour un approvisionnement vers une caisse en espèces, **VRB** pour un versement vers un autre compte. Cliquez sur le numéro pour le PDF. Un transfert n'est ni une recette ni une dépense.
+- **Arrêter la caisse** : pour une caisse en espèces, saisissez le **nombre de chaque coupure et pièce** (billetage) ; pour les autres comptes, le **Solde du relevé**. Naia compare au solde du journal ; un écart doit être expliqué. La Direction **valide l'arrêté** ou vous le renvoie avec un motif. Après validation, plus aucune ligne datée avant le comptage ne peut être écrite dans ce compte : une erreur se corrige par une écriture inverse, datée après. Le numéro **ARC** ouvre le PDF à signer.
+
+## Journal d'un compte {#journal}
+
+Sur la fiche d'un compte, chaque ligne montre sa pièce et le **solde** après elle. Filtrez par dates et par type ; **Journal (PDF)** imprime la période affichée par les dates (le jour même sans date), numérotée **JC**. Le filtre par type ne change pas le PDF.
+
+## Sorties à enregistrer {#sorties}
+
+La page **Caisse** liste les **Sorties à enregistrer** : les dépenses validées et les ordres prêts. **Payer** ouvre la page où vous les réglez. Aucune sortie ne se saisit librement.
+
+## Déclaration de perte {#declaration-de-perte}
+
+Un justificatif est perdu ? **Caisse > Déclarations de perte**, puis **Déclarer une perte** : qui déclare et sa fonction, l'objet, la date du paiement, les circonstances et, si vous les avez, le bénéficiaire, le montant, le moyen, une autre preuve et la fiche de dépense payée. La déclaration (**DPJ**) est envoyée à la Direction ; imprimez son PDF pour les signatures. Elle ne se modifie pas, ne déplace aucun argent, et une dépense n'en a qu'une.
 
 ## Remboursements
 

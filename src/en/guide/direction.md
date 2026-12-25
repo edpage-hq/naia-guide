@@ -20,8 +20,11 @@ Naia tells you what needs you in three ways: the **To decide** list, notificatio
 
 **On Home > My board.** The "My tasks" block shows the "Direction decisions": the five oldest, with the total. **View all** opens **To decide** (see below). If you have appointed a delegate, they only see the scope you gave them. Further down you find your own tasks in progress.
 
+**Cash desk.** "My tasks" also shows the **Register closings to approve**.
+
 **What only arrives as a notification** (in the app and by e-mail, never in To decide). Open your notifications every morning:
 
+- a **declaration of loss** of a supporting document;
 - a **collection cancelled** by Administration (finance), with its author and reason;
 - the SEDVER renewal invoice **ready to validate**, then its reminders if it is still not validated;
 - a reseller's requests to **pay in two installments**, to accept or refuse on its page;
@@ -125,6 +128,13 @@ The page also shows the **at-risk projects**: those for which the cashier report
 - **Expense validation thresholds**, by type, which you set yourself from **Finance > Expenses and payments > Expenses** (the administrator does not see them).
 - **Refunds**: approve or refuse them.
 - **SEDVER direct clients**: create them, with a reason (SEDVER: website hosting; see the [glossary](./glossaire)).
+
+## Cash desk: closings and opening balances {#cash}
+
+- **Closings**: on the **Cash desk** page, **Closings to validate** lists the counts. Open the **ARC** number to read the cash count and the gap, then **Validate the closing** (the account is locked up to the count and the closing no longer changes) or send the count back with a reason. Naia asks you to confirm, recalling the gap and the lock.
+- **Opening balances** (**Cash desk > Opening balances**, you only, not your deputy): enter the date of entry into service, each account's balance and its proof and, for the record, the unpaid client invoices and the supplier bills to pay. **Save the draft**, read the PDF (**PVO**), then **Validate and freeze**, which Naia asks you to confirm, recalling the amounts. If an account with no opening balance already has a closing, the date of entry into service must be after that closing. A balance already in the journal is marked "to confirm": it is kept as it is, with no second entry. An account left empty is not included.
+- **Correct** a validated balance: enter the right balance and the reason; the difference is written in the journal, dated today, and the statement keeps its amount.
+- **Cash count**: the list of notes and coins counted is set in **Finance > Finance settings**, **Cash count** tab.
 
 ## Settings you decide
 
@@ -288,13 +298,14 @@ You also have the **Client statements and reminders** page (see the [cashier gui
 
 ## Accounts, means and lists {#accounts-means-lists}
 
-**Finance > Finance settings**: only Management has access. Seven tabs:
+**Finance > Finance settings**: only Management has access. Eight tabs:
 
 - **Accounts**: the cash desks of edPage group. **Add an account** asks for a **Name**, a **Type** and, if you wish, a **Number**, which only Management and the cashier see. Accounts are in FCFA.
 - **Payment means**: **Add a means** asks for a **Label**, a **Type** (bank transfer, mobile money, card or cash) and a **Receiving account**. The means is offered when collecting and paying.
 - **Budget posts**: the income and expense lines of the annual budget. A post can sit under another one of the same side.
 - **Payment schedules**: **Comptant**, **60/40** and **30/40/30** to start with. Type the **Parts** separated by “/”; they must add up to 100.
 - **Reminders**: see [Payment reminders](#reminders).
+- **Cash count**: see [Cash desk](#cash).
 - **Signature and stamp**: see [Signature and stamp](#signature-and-stamp).
 - **Models**: see [Word models](#word-models).
 

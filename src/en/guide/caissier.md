@@ -14,13 +14,13 @@ The Cash module is edPage group's cash journal, in FCFA, split across several ca
 
 **What Naia does by itself.** A payment order leaves its pause and becomes ready, checked every 5 minutes; held commissions are released every morning around 6 am; reminders before the due date and follow-ups after it go out every day at 8 am. **What only arrives by notification**: the alert for a released commission order still unpaid at the end of its due day, the alert for an unpaid licence balance 15 days after its date, and the reminder and alert of a reseller paying in two installments.
 
-**Every morning.** Open **Home**: confirm the transfers after checking the statement, pay the expenses and the ready orders, then look at the **Suspense account**. **Every evening**: count the cash and request the **daily closing**.
+**Every morning.** Open **Home**: confirm the transfers after checking the statement, pay the expenses and the ready orders, then look at the **Suspense account**. **Every evening**: count the cash and record its **closing**.
 
 **Every month.** Run the month's **cash statement** (PDF and Excel) and the journal; check **Unpaid and due**; check the NEXTBOXX instalments and their daily reconciliations; hand the **SYSCOHADA accounting** export (CSV or Excel) to the accountant.
 
 ## Principles
 
-- A cash desk's balance is the sum of its journal: inflows minus outflows. Its first line is the opening float, recorded only once.
+- A cash desk's balance is the sum of its journal: inflows minus outflows. It starts from the **opening balance**, entered and validated by Management.
 - **No line is ever edited or deleted.** An error is corrected by a **reverse entry**, with its reason, only once per line. The corrected line stays visible, struck through.
 - **Whoever validates doesn't pay**: you can't pay an expense or an order you validated.
 
@@ -100,10 +100,22 @@ For an ERA licence paid in two installments (60% then 40%), collect each install
 
 When the Direction has accepted the two installments of a reseller (BCA or entry fee), the Cash desk expects **the first installment** (60%), then **the balance** (40%): the amount must be exact. As long as the Direction has not accepted, or if it refused, only the full price is accepted. The reminder 7 days before the due date (J-7) and the alert 15 days after it (J+15) reach you (as well as the reseller, the sales manager and the Direction); collecting the balance restores what the non-payment had suspended.
 
-## Transfers and closing
+## Transfers and closings {#transfers-and-closings}
 
-- **Transfer between cash desks**: request it (from and to desks, amount, reason); an administrator validates it. You can cancel your request until it's validated.
-- **Daily closing**: count what the desk holds. Naia compares your count with the journal's balance; a gap must be justified. The administrator validates the closing or sends it back to you with a reason. Once validated, no line dated before the count can be written in that desk any more.
+- **Transfer between cash desks**: request it (from and to desks, amount, reason and, if you have it, **Bank or mobile money reference**); another administrator validates it. You can cancel your request until it's validated. Once validated it gets its number: **APP** for a supply to a cash desk holding cash, **VRB** for a payment into another account. Click the number for the PDF. A transfer is neither income nor an expense.
+- **Close the account**: for a cash account, enter the **number of each note and coin** (cash count); for the other accounts, the **Statement balance**. Naia compares it with the journal's balance; a gap must be explained. Management **validates the closing** or sends it back to you with a reason. Once validated, no line dated before the count can be written in that account any more: an error is corrected by a reverse entry, dated after. The **ARC** number opens the PDF to sign.
+
+## Journal of an account {#journal}
+
+On an account's page, each line shows its document and the **balance** after it. Filter by dates and by type; **Journal (PDF)** prints the period set by the dates (today without any), numbered **JC**. The type filter does not change the PDF.
+
+## Outflows to record {#outflows}
+
+The **Cash desk** page lists the **Outflows to record**: validated expenses and ready orders. **Pay** opens the page where you settle them. No outflow is entered freely.
+
+## Declaration of loss {#declaration-of-loss}
+
+A supporting document is lost? **Cash desk > Declarations of loss**, then **Declare a loss**: who declares it and their function, the subject, the payment date, how it was lost and, if you have them, the beneficiary, the amount, how it was paid, another proof and the paid expense. The declaration (**DPJ**) goes to Management; print its PDF for the signatures. It cannot be changed, moves no money, and an expense has only one.
 
 ## Refunds
 
