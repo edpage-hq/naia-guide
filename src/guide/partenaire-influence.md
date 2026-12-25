@@ -21,12 +21,13 @@ Les délais : 3 vidéos par mois au minimum, enregistrées sous 3 jours ouvrés.
 Vous travaillez dans l'**Espace partenaire d'influence**. Votre menu contient :
 
 - **Réseau commercial > Mon activité** (page **Espace partenaire d'influence**) : votre code et son statut, son état pour chaque marque (lien **Mes marques**), vos liens personnels, les utilisations de votre code et vos vidéos ;
+- **Réseau commercial > Mes clients et ventes** : les clients rattachés à votre code, sans leurs coordonnées (voir [Mes clients et ventes](#mes-clients-et-ventes)) ;
 - **Réseau commercial > Mes commissions** : vos relevés mensuels ;
 - **Réseau commercial > Ma formation** : la formation à valider ;
 - **Réseau commercial > Mes contrats et marques confiées > Mes marques** : l'annexe, la formation et le code de chaque marque ;
 - **Support et opérations** (vos demandes à edPage) : vos questions au support.
 
-Vous ne voyez jamais les données des clients : seulement la liste anonyme des utilisations de votre code (date, marque, état de l'encaissement, votre part) et le compteur du mois.
+La page **Mon activité** reste anonyme : la liste des utilisations de votre code (date, marque, état de l'encaissement, votre part) et le compteur du mois. Le nom de vos clients est dans **Mes clients et ventes**, jamais leurs coordonnées.
 
 ## Rejoindre le réseau
 
@@ -62,6 +63,18 @@ Publiez au moins **3 vidéos par mois** avec la mention « Code partenaire EDI-�
 Dans **Mes vidéos**, enregistrez chaque vidéo (lien et date de publication) : c'est la preuve demandée. Enregistrez-la dans les 3 jours ouvrés qui suivent la publication ; au-delà, elle est marquée « En retard » mais compte quand même. Le chiffre **Vidéos ce mois-ci** vous indique où vous en êtes, et la liste montre pour chaque vidéo sa preuve : **Dans le délai** ou **En retard**. Si vous démarrez en cours de mois, le minimum complet ne s'applique pas ce mois-là.
 
 Les vidéos doivent être publiées sur **au moins 2 canaux** par mois (YouTube, TikTok, Instagram…) : Naia déduit le canal du lien. Si vous restez **60 jours sans enregistrer de vidéo**, votre code est **mis en pause** : il n'est plus partageable (un client qui le saisit voit « Code non actif ») et vous en êtes prévenu ainsi que le responsable commercial. Il redevient actif dès votre prochaine vidéo enregistrée.
+
+## Mes clients et ventes
+
+**Réseau commercial > Mes clients et ventes** réunit les clients rattachés à votre code.
+
+- L'onglet **Clients** donne une ligne par client et par marque : nom, ville et pays, **Encaissé**, **Statut** et **Ma commission**. **Encaissé** est ce que le client a payé, remboursements déduits ; **Ma commission** est le montant brut, reprises déduites. Vous filtrez par marque, par statut ou par mois ; avec un mois, les montants sont ceux de ce mois.
+- L'onglet **Apprenants NEXTBOXX** montre le nom, la formation et le statut (**Candidat**, **Admis**, **Non admis**, **Rétracté**) de chaque apprenant rattaché à votre code. Un apprenant rétracté ou non admis quitte la liste quand plus aucune commission sur lui n'est à payer.
+- **Exporter en Excel** télécharge la liste affichée.
+
+Les téléphones, e-mails et adresses des clients ne sont pas dans cette page ni dans ses exports. Vous ne voyez jamais les clients d'un autre code.
+
+Dès qu'un document vous a été envoyé à signer, **Mes documents** figure aussi dans **Réseau commercial > Mes contrats et marques confiées**.
 
 ## Vos commissions
 

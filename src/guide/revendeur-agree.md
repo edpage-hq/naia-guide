@@ -17,7 +17,7 @@ Vous travaillez dans **Mon espace revendeur**. Votre menu contient :
 - **Réseau commercial > Mes clients et ventes** (page **Commandes et installations**) : la grille de vos prix, vos commandes d'activation, vos installations et vos lignes dédiées ;
 - **Réseau commercial > Mes clients et ventes**, page **Mes commissions** : visible si vous recommandez NEXTBOXX ;
 - **Support et opérations** (Support N2) : vos tickets de support de niveau 2 ;
-- **Réseau commercial > Mes contrats et marques confiées** : la page **Mes marques** (vos formules, l'état de votre entrée, votre volume, vos exclusivités) et la page **Mes documents**, les documents qu'edPage group vous adresse, à signer ou signés. Pour vous, **Mes documents** figure dans ce menu ; les autres rôles le trouvent dans le menu de leur compte.
+- **Réseau commercial > Mes contrats et marques confiées** : la page **Mes marques** (vos formules, l'état de votre entrée, votre volume, vos exclusivités) et la page **Mes documents**, les documents qu'edPage group vous adresse, à signer ou signés. Pour vous, **Mes documents** figure dans ce menu et dans le menu de votre compte.
 
 Première connexion (code reçu par e-mail, conditions générales, signature de votre contrat) : voir l'[introduction](./introduction#premiere-connexion). Les sigles (BCA, RV-02, EDR-, N2…) sont expliqués dans le [glossaire](./glossaire).
 
@@ -64,6 +64,10 @@ Sans les étapes ci-dessus, une commande est refusée. Une marque sans offre rev
 NEXTBOXX ne donne lieu à aucune commande, aucune marque blanche, aucune exclusivité et aucune remise. Une fois agréé, communiquez votre code aux apprenants : quand un apprenant qui l'a donné s'inscrit après la signature de votre annexe, vous touchez **10 %** de chaque tranche encaissée sur sa **première inscription**.
 
 La page **Mes commissions** liste vos lignes, une par tranche encaissée, avec vos fiches de commission et vos reçus. Vous pouvez y contester une ligne. Vous ne voyez que vos propres lignes.
+
+### Mes apprenants
+
+Quand vous recommandez NEXTBOXX, **Réseau commercial > Mes clients et ventes**, page **Mes apprenants**, montre le nom, la formation et le statut de chaque apprenant rattaché à votre code, sans coordonnées ni paiements. **Exporter en Excel** télécharge cette liste.
 
 ## Commander l'activation d'un établissement
 

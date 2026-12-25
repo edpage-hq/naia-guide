@@ -14,7 +14,7 @@ Two-factor authentication is mandatory for you (see [Account security](./introdu
 
 - **Leads to assign**: leads with no sales agent;
 - **Applications to review**;
-- **Discounts to decide** (24 h to answer);
+- **Discounts to decide** (left unanswered, they close on the 3rd working day);
 - **Contested commission statements**: the old-regime monthly sheets contested by their beneficiary; you settle them;
 - **Contested commission payments**: you see them, but **only Management decides** on a payment contest.
 
@@ -86,7 +86,7 @@ A quotation or contact request sent from a brand's website becomes a lead (sourc
 
 ## Discounts to decide
 
-Sales agents request their discounts in Naia; you decide, from **Sales & marketing > Leads, prospects and discounts > Discounts**. You're told of each request, and you have **24 h** to answer.
+Sales agents request their discounts in Naia; you decide, from **Sales & marketing > Leads, prospects and discounts > Discounts**. You're told of each request, then reminded after **24 h**. Management is alerted on the **2nd working day**; on the **3rd**, the request becomes **No answer**: it is neither granted nor refused, and the person may ask again.
 
 Each waiting request has a **View the proposal** link and the **Approve** and **Refuse** buttons.
 

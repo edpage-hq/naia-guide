@@ -49,6 +49,18 @@ You signed the **business referral agreement (AA-03)** when you applied. It sets
 
 Your code is active **brand by brand**: the common agreement and the brand's annex signed, then its training and quiz passed. The page **Sales network > My contracts and entrusted brands > My brands** shows the state of each brand and what is left to do; **Read and sign the annex** opens the annex, **Ask for the brand** sends your request. A sale earns you a commission only if your code was active for the brand at the date of the sale. ELEIS has no module or quiz: the brand cannot be active. A brand **To decide** carries on as before until the Direction decides.
 
+## My clients and sales
+
+**Sales network > My clients and sales** gathers the customers tied to your code.
+
+- The **Customers** tab gives one line per customer and per brand: name, city and country, **Collected**, **Status** and **My commission**. **Collected** is what the customer has paid, refunds deducted; **My commission** is the gross amount, take-backs deducted. You filter by brand, status or month; with a month, the amounts are those of that month.
+- The **NEXTBOXX learners** tab shows the name, programme and status (**Candidate**, **Admitted**, **Not admitted**, **Withdrawn**) of each learner tied to your code. A withdrawn or non-admitted learner leaves the list once no commission on them is left to pay.
+- **Export to Excel** downloads the list shown.
+
+Customers' telephones, e-mails and addresses are not on this page or in its exports. You never see the customers of another code.
+
+Once a document has been sent to you to sign, **My documents** also appears in **Sales network > My contracts and entrusted brands**.
+
 ## Your commissions
 
 - You earn a commission on the **first purchase** of each client you bring, calculated on what the client actually paid, at each payment: 10% by default on ERA and ELEIS licences, and on NEXTBOXX instalments according to the current scale.

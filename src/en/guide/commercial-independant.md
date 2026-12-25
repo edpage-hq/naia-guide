@@ -25,6 +25,7 @@ You work in the **Commercial space**, which gathers everything you need. Your me
 - **Sales network > My activity > Monthly report**: your report for the month gone by;
 - **Sales network > My leads > Field sheet**: the assessment of the schools you visit (see [Field sheet](#field-sheet)), present as soon as a brand is entrusted to you;
 - **Sales network > My leads > Prices** (**Price grid** page): one table per brand, with your brands' active offers and their price in force;
+- **Sales network > My clients and sales**: the customers tied to your code and your learners (see [My clients and sales](#my-clients-and-sales));
 - **Sales network > My commissions**: your commissions, your monthly sheets or statements (see [Commissions](#commissions));
 - **Sales network > My contracts and entrusted brands**: **My brands** (the annex, training and code of each brand, see [Your brands](#your-brands)) and, from your first contract, your contract, your targets and your monthly reviews;
 - **Sales network > My training**: the trainings to pass;
@@ -173,7 +174,8 @@ You never grant a discount alone. From the draft, request it with a justificatio
 
 - 5% at most, only on an ERA licence or an ELEIS offer, never on maintenance or NEXTBOXX;
 - only one open request per proposal, and none on a proposal that already carries a partner code discount;
-- the sales manager answers within 24 h. Until they decide, the proposal can't be sent. You can withdraw your request.
+- the sales manager gets a reminder after 24 h, and Management is alerted on the 2nd working day. While the request is pending, the proposal can't be sent. You can withdraw your request.
+- left undecided on the 3rd working day, the request becomes **No answer**: the discount is neither granted nor refused. You are told; you may send the proposal without a discount or ask again.
 
 ## Publication on the brands' websites
 
@@ -182,6 +184,20 @@ You can be shown on a brand's website (the "Find a representative" page) under t
 This needs your written agreement: in **Settings > Profile**, section "Publication on the brands' websites", enter the phone number to publish, tick the box and choose "Give my agreement". The date and the version of the text are kept. You can **withdraw your agreement** in the same place: you are then no longer published. Without it, you are not published at all. You only appear for the brands entrusted to you, while your code is active.
 
 A visitor of the site can choose you: their quotation or contact request then arrives in your leads, and **your code is tied to that customer as if they had entered it** (so your commission), unless they already have a code: the first code stays final.
+
+## My clients and sales
+
+**Sales network > My clients and sales** gathers the customers tied to your code.
+
+- The **Customers** tab gives one line per customer and per brand: name, city and country, **Collected**, **Status** and **My commission**. **Collected** is what the customer has paid, refunds deducted; **My commission** is the gross amount, take-backs deducted. You filter by brand, status or month; with a month, the amounts are those of that month.
+- The **NEXTBOXX learners** tab shows the name, programme and status (**Candidate**, **Admitted**, **Not admitted**, **Withdrawn**) of each learner tied to your code. A withdrawn or non-admitted learner leaves the list once no commission on them is left to pay.
+- **Export to Excel** downloads the list shown.
+
+Customers' telephones, e-mails and addresses are not on this page or in its exports. You never see the customers of another code.
+
+On the page of a lead whose customer is a NEXTBOXX learner, their contact details (telephone, e-mail, address) are not shown, nor is the payment link of their proposal.
+
+Once a document has been sent to you to sign, **My documents** also appears in **Sales network > My contracts and entrusted brands**.
 
 ## Commissions
 

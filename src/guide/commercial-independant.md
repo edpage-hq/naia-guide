@@ -25,6 +25,7 @@ Vous travaillez dans l'**Espace commercial**, qui regroupe tout ce dont vous ave
 - **Réseau commercial > Mon activité > Bilan mensuel** : votre bilan du mois écoulé ;
 - **Réseau commercial > Mes pistes > Fiche terrain** : l'évaluation des écoles visitées (voir [Fiche terrain](#fiche-terrain)), présente dès qu'une marque vous est confiée ;
 - **Réseau commercial > Mes pistes > Tarifs** (page **Grille de prix**) : un tableau par marque, avec les offres actives de vos marques et leur prix en vigueur ;
+- **Réseau commercial > Mes clients et ventes** : les clients rattachés à votre code et vos apprenants (voir [Mes clients et ventes](#mes-clients-et-ventes)) ;
 - **Réseau commercial > Mes commissions** : vos commissions, vos fiches mensuelles ou vos relevés (voir [Commissions](#commissions)) ;
 - **Réseau commercial > Mes contrats et marques confiées** : **Mes marques** (l'annexe, la formation et le code de chaque marque, voir [Vos marques](#vos-marques)) et, dès votre premier contrat, votre contrat, vos cibles et vos bilans mensuels ;
 - **Réseau commercial > Ma formation** : les formations à valider ;
@@ -173,7 +174,8 @@ Vous n'accordez jamais seul une remise. Depuis le brouillon, demandez-la avec un
 
 - 5 % au plus, uniquement sur une licence ERA ou une offre ELEIS, jamais sur la maintenance ni NEXTBOXX ;
 - une seule demande ouverte par proposition, et aucune sur une proposition qui porte déjà la remise d'un code partenaire ;
-- le responsable commercial répond sous 24 h. Tant qu'il n'a pas décidé, la proposition ne peut pas partir. Vous pouvez retirer votre demande.
+- le responsable commercial reçoit un rappel après 24 h, et la Direction est alertée au 2e jour ouvré. Tant que la demande est en attente, la proposition ne peut pas partir. Vous pouvez retirer votre demande.
+- sans décision au 3e jour ouvré, la demande passe **Sans réponse** : la remise n'est ni accordée ni refusée. Vous en êtes prévenu ; vous pouvez envoyer la proposition sans remise ou redemander la remise.
 
 ## Publication sur les sites des marques
 
@@ -182,6 +184,20 @@ Vous pouvez être présenté sur le site d'une marque (page « Trouver un repré
 Cela demande votre accord écrit : dans **Paramètres > Profil**, section « Publication sur les sites des marques », saisissez le téléphone à publier, cochez la case puis « Donner mon accord ». La date et la version du texte sont conservées. Vous pouvez **retirer votre accord** au même endroit : vous n'êtes alors plus publié. Sans accord, vous n'êtes pas publié du tout. Vous n'apparaissez que pour les marques qui vous sont confiées, tant que votre code est actif.
 
 Un visiteur du site peut vous choisir : sa demande de devis ou de contact arrive alors dans vos pistes, et **votre code est rattaché à ce client comme s'il l'avait saisi** (donc votre commission), sauf s'il a déjà un code : le premier code reste définitif.
+
+## Mes clients et ventes
+
+**Réseau commercial > Mes clients et ventes** réunit les clients rattachés à votre code.
+
+- L'onglet **Clients** donne une ligne par client et par marque : nom, ville et pays, **Encaissé**, **Statut** et **Ma commission**. **Encaissé** est ce que le client a payé, remboursements déduits ; **Ma commission** est le montant brut, reprises déduites. Vous filtrez par marque, par statut ou par mois ; avec un mois, les montants sont ceux de ce mois.
+- L'onglet **Apprenants NEXTBOXX** montre le nom, la formation et le statut (**Candidat**, **Admis**, **Non admis**, **Rétracté**) de chaque apprenant rattaché à votre code. Un apprenant rétracté ou non admis quitte la liste quand plus aucune commission sur lui n'est à payer.
+- **Exporter en Excel** télécharge la liste affichée.
+
+Les téléphones, e-mails et adresses des clients ne sont pas dans cette page ni dans ses exports. Vous ne voyez jamais les clients d'un autre code.
+
+Sur la fiche d'une piste dont le client est un apprenant NEXTBOXX, ses coordonnées (téléphone, e-mail, adresse) ne sont pas affichées, et le lien de paiement de sa proposition non plus.
+
+Dès qu'un document vous a été envoyé à signer, **Mes documents** figure aussi dans **Réseau commercial > Mes contrats et marques confiées**.
 
 ## Commissions
 

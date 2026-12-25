@@ -49,6 +49,18 @@ Vous avez signé la **convention d'apport d'affaires (AA-03)** à votre candidat
 
 Votre code est actif **marque par marque** : la convention commune et l'annexe de la marque signées, puis sa formation et son quiz réussis. La page **Réseau commercial > Mes contrats et marques confiées > Mes marques** montre l'état de chaque marque et ce qui reste à faire ; **Lire et signer l'annexe** ouvre l'annexe, **Demander la marque** envoie votre demande. Une vente vous donne une commission seulement si votre code était actif pour la marque à la date de la vente. ELEIS n'a ni module ni quiz : la marque ne peut pas être active. Une marque **À trancher** continue comme avant jusqu'à la décision de la Direction.
 
+## Mes clients et ventes
+
+**Réseau commercial > Mes clients et ventes** réunit les clients rattachés à votre code.
+
+- L'onglet **Clients** donne une ligne par client et par marque : nom, ville et pays, **Encaissé**, **Statut** et **Ma commission**. **Encaissé** est ce que le client a payé, remboursements déduits ; **Ma commission** est le montant brut, reprises déduites. Vous filtrez par marque, par statut ou par mois ; avec un mois, les montants sont ceux de ce mois.
+- L'onglet **Apprenants NEXTBOXX** montre le nom, la formation et le statut (**Candidat**, **Admis**, **Non admis**, **Rétracté**) de chaque apprenant rattaché à votre code. Un apprenant rétracté ou non admis quitte la liste quand plus aucune commission sur lui n'est à payer.
+- **Exporter en Excel** télécharge la liste affichée.
+
+Les téléphones, e-mails et adresses des clients ne sont pas dans cette page ni dans ses exports. Vous ne voyez jamais les clients d'un autre code.
+
+Dès qu'un document vous a été envoyé à signer, **Mes documents** figure aussi dans **Réseau commercial > Mes contrats et marques confiées**.
+
 ## Vos commissions
 
 - Vous touchez une commission sur le **premier achat** de chaque client apporté, calculée sur ce que le client a réellement payé, à chaque encaissement : 10 % par défaut sur les licences ERA et ELEIS, et sur les tranches NEXTBOXX selon le barème en vigueur.

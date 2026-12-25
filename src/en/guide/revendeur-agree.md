@@ -65,6 +65,10 @@ NEXTBOXX involves no order, no white label, no exclusivity and no discount. Once
 
 The **My commissions** page lists your lines, one per tranche collected, with your commission sheets and receipts. You can contest a line there. You only see your own lines.
 
+### My learners
+
+When you recommend NEXTBOXX, **Sales network > My clients and sales**, page **My learners**, shows the name, programme and status of each learner tied to your code, without contact details or payments. **Export to Excel** downloads that list.
+
 ## Ordering the activation of an institution
 
 An activation order, or **order form (BCA)**, concerns **one institution only**. In **Sales network > My clients and sales**, section **Activation orders**:

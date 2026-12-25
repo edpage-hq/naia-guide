@@ -21,12 +21,13 @@ Deadlines: at least 3 videos a month, recorded within 3 business days. With no v
 You work in the **Ambassador space**. Your menu contains:
 
 - **Sales network > My activity** (**Ambassador space** page): your code and its status, its state for each brand (**My brands** link), your personal links, the uses of your code and your videos;
+- **Sales network > My clients and sales**: the customers tied to your code, without their contact details (see [My clients and sales](#my-clients-and-sales));
 - **Sales network > My commissions**: your monthly statements;
 - **Sales network > My training**: the training to pass;
 - **Sales network > My contracts and entrusted brands > My brands**: the annex, training and code of each brand;
 - **Support and operations** (your requests to edPage): your questions to support.
 
-You never see clients' data: only the anonymous list of your code's uses (date, brand, payment status, your share) and the month's counter.
+The **My activity** page stays anonymous: the list of your code's uses (date, brand, payment status, your share) and the month's counter. Your customers' names are in **My clients and sales**, never their contact details.
 
 ## Joining the network
 
@@ -62,6 +63,18 @@ Publish at least **3 videos a month** with the mention "Partner code EDI-…: I 
 In **My videos**, record each video (link and publication date): it's the required proof. Record it within 3 business days of publishing; after that, it's marked "Late" but still counts. The **Videos this month** figure tells you where you stand, and the list shows each video's proof: **On time** or **Late**. If you start mid-month, the full minimum doesn't apply that month.
 
 Videos must appear on **at least 2 channels** a month (YouTube, TikTok, Instagram…): Naia works out the channel from the link. If you go **60 days without recording a video**, your code is **paused**: it can no longer be shared (a client who enters it sees "Code not active") and both you and the sales manager are notified. It becomes active again with your next recorded video.
+
+## My clients and sales
+
+**Sales network > My clients and sales** gathers the customers tied to your code.
+
+- The **Customers** tab gives one line per customer and per brand: name, city and country, **Collected**, **Status** and **My commission**. **Collected** is what the customer has paid, refunds deducted; **My commission** is the gross amount, take-backs deducted. You filter by brand, status or month; with a month, the amounts are those of that month.
+- The **NEXTBOXX learners** tab shows the name, programme and status (**Candidate**, **Admitted**, **Not admitted**, **Withdrawn**) of each learner tied to your code. A withdrawn or non-admitted learner leaves the list once no commission on them is left to pay.
+- **Export to Excel** downloads the list shown.
+
+Customers' telephones, e-mails and addresses are not on this page or in its exports. You never see the customers of another code.
+
+Once a document has been sent to you to sign, **My documents** also appears in **Sales network > My contracts and entrusted brands**.
 
 ## Your commissions
 

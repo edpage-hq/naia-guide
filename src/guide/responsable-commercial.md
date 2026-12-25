@@ -14,7 +14,7 @@ La double authentification est obligatoire pour vous (voir [Sécurité du compte
 
 - **Leads à attribuer** : les pistes sans commercial ;
 - **Candidatures à examiner** ;
-- **Remises à décider** (24 h pour répondre) ;
+- **Remises à décider** (sans réponse de votre part, elles sont closes au 3e jour ouvré) ;
 - **Relevés de commissions contestés** : les fiches mensuelles de l'ancien régime contestées par leur bénéficiaire ; vous les tranchez ;
 - **Paiements de commissions contestés** : vous les voyez, mais **seule la Direction décide** d'une contestation de paiement.
 
@@ -86,7 +86,7 @@ Une demande de devis ou de contact envoyée depuis le site d'une marque devient 
 
 ## Remises à valider
 
-Les commerciaux demandent leurs remises dans Naia ; c'est vous qui décidez, depuis **Ventes et marketing > Pistes, prospects et remises > Remises**. Vous êtes prévenu de chaque demande, et vous avez **24 h** pour répondre.
+Les commerciaux demandent leurs remises dans Naia ; c'est vous qui décidez, depuis **Ventes et marketing > Pistes, prospects et remises > Remises**. Vous êtes prévenu de chaque demande, puis relancé après **24 h**. La Direction est alertée au **2e jour ouvré** ; au **3e**, la demande passe **Sans réponse** : elle n'est ni accordée ni refusée, et la personne peut la redemander.
 
 Chaque demande en attente a un lien **Voir la proposition** et les boutons **Valider** et **Refuser**.
 
