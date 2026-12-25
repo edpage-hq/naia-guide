@@ -121,3 +121,7 @@ You have no access to tickets. Your work goes through projects and the installat
 ## NEXTBOXX team
 
 You see the tickets of the **NEXTBOXX** queue: teaching questions and admission decisions. A ticket is handled the same way as for the support agent (see [Handling a ticket](#handling-a-ticket)). You see neither the other queues nor the installations.
+
+## Client records
+
+**Clients and contracts > Clients**: you read a client's record (contacts, attachment, projects, due dates without the amounts, installations, tickets and satisfaction). You do not change it.
