@@ -132,6 +132,10 @@ Vous voyez les tickets de la file **NEXTBOXX** : questions pédagogiques et déc
 
 **Clients et contrats > Clients** : vous consultez la fiche d'un client (contacts, rattachement, projets, échéances sans les montants, installations, tickets et satisfaction). Vous ne la modifiez pas.
 
+## Commandes
+
+**Projets > Commandes** : vous consultez les commandes des clients, leur montant, leur statut et leur projet. Vous ne pouvez ni en créer, ni en valider.
+
 ## Contrats des clients {#contrats}
 
 **Clients et contrats > Contrats et annexes** : vous voyez les contrats d'un client, leur statut et leurs dates, sans les montants ni le texte.

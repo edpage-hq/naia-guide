@@ -177,6 +177,10 @@ Under **Finance > Finance settings**, **Signature and stamp** tab, **Load a file
 - A document validated by a deputy carries their name and the stamp, without the signature.
 - Loading a new image does not change documents already validated.
 
+## Orders and project stages
+
+**Projects > Orders**: like Engineering and projects, you record and validate orders; only you cancel them, with a reason, which also cancels the project unless it is delivered or blocked for non-payment. On a project's page, **Cancel the project** (with a reason) is yours only, until delivery. The stages and the documents asked for are described in [the Engineering and projects guide](./chef-projet-collaborateurs.md#etapes).
+
 ## Blocking for non-payment
 
 When the cashier reports an **overdue** payment on a billable milestone, you're alerted in the app and by e-mail. Nothing is blocked automatically: you (or the administrator) decide, from the project's page.

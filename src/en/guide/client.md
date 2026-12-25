@@ -24,17 +24,17 @@ The deadlines to know:
 
 After signing in, the home page (**Home** menu) gathers:
 
-- your projects, by status (active, blocked for non-payment, completed), with direct access to their page;
+- your projects, by stage (framing, offer, in progress, delivered, closed, cancelled), and those blocked for non-payment, with direct access to their page;
 - your milestones reached and pending;
 - your upcoming billing due dates, with overdue invoices highlighted;
 - the documents waiting for your approval.
 
 ## Following a project's progress
 
-At the top of a project's page: its reference, status and amount. Below, tabs group the information:
+At the top of a project's page: its reference, status and amount. Below, tabs group the information (signing your quote opens the project):
 
-- **Milestones**: the project's phases and milestones, then a Gantt view of the whole. **Tasks**: the details of tasks in progress.
-- **Documents**: the project documents, your signatures, the reports and the shared files. **Team**: the people assigned to your project. **Messages**: messaging.
+- **Milestones**: the project's phases and milestones, then a Gantt view of the whole.
+- **Documents**: the project documents, your signatures, the reports and the shared files. **Messages**: messaging.
 - **Billing**: your invoices, your payments and, if there is one, the amendment.
 
 At each non-billable milestone reached, your project manager can leave a **report**, visible from the **Milestones** tab. Some milestones also include a **demo link** to a working version of the project at that stage.

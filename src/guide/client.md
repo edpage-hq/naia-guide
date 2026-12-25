@@ -24,17 +24,17 @@ Les délais à connaître :
 
 Après connexion, la page d'accueil (menu **Accueil**) regroupe :
 
-- vos projets, par statut (actif, bloqué pour impayé, terminé), avec un accès direct à leur fiche ;
+- vos projets, par étape (cadrage, offre, en cours, livré, clôturé, annulé), et ceux bloqués pour impayé, avec un accès direct à leur fiche ;
 - vos jalons atteints et en attente ;
 - vos échéances de facturation à venir, avec les factures en retard mises en évidence ;
 - les documents qui attendent votre validation.
 
 ## Suivre l'avancement d'un projet
 
-En haut de la fiche d'un projet : sa référence, son statut et son montant. Dessous, des onglets regroupent les informations :
+En haut de la fiche d'un projet : sa référence, son statut et son montant. Dessous, des onglets regroupent les informations (la signature de votre devis ouvre le projet) :
 
-- **Jalons** : les phases du projet et leurs jalons, puis une vue Gantt de l'ensemble. **Tâches** : le détail des tâches en cours.
-- **Documents** : les documents du projet, vos signatures, les rapports et les fichiers partagés. **Équipe** : les personnes affectées à votre projet. **Messages** : la messagerie.
+- **Jalons** : les phases du projet et leurs jalons, puis une vue Gantt de l'ensemble.
+- **Documents** : les documents du projet, vos signatures, les rapports et les fichiers partagés. **Messages** : la messagerie.
 - **Facturation** : vos factures, vos paiements et, s'il y en a un, l'avenant.
 
 À chaque jalon non facturable atteint, votre chef de projet peut laisser un **compte rendu**, visible depuis l'onglet **Jalons**. Certains jalons incluent aussi un **lien de démo** vers une version fonctionnelle du projet à cette étape.
