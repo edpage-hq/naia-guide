@@ -49,7 +49,7 @@ Les rôles externes (client, prestataire externe, apporteur, commercial indépen
 
 ### Responsable d'Unité et titres {#responsable-unite}
 
-**Responsable d'Unité** est un rôle : il désigne la personne qui dirige une des trois Unités. Il se cumule avec les autres rôles internes, demande une Unité sur le compte et exige la double authentification. L'administrateur le demande, la Direction le valide. Une fois le rôle actif, seul un membre permanent de la Direction change l'Unité de la personne (jamais la sienne) ; sinon, on retire le rôle puis on le redemande avec la nouvelle Unité. Pour l'instant, il n'ouvre à lui seul ni menu ni donnée.
+**Responsable d'Unité** est un rôle : il désigne la personne qui dirige une des trois Unités. Il se cumule avec les autres rôles internes, demande une Unité sur le compte et exige la double authentification. L'administrateur le demande, la Direction le valide. Une fois le rôle actif, seul un membre permanent de la Direction change l'Unité de la personne (jamais la sienne) ; sinon, on retire le rôle puis on le redemande avec la nouvelle Unité. Il ouvre les dépenses de son Unité (voir [Si vous êtes responsable d'Unité](#depenses-responsable-unite)) et ses budgets (voir [Les budgets de votre Unité](#budgets-unite)).
 
 Selon le rôle de métier et l'Unité, Naia affiche un **titre** dans la liste des utilisateurs et sur le dossier du personnel. Un titre n'est pas un rôle et n'ouvre aucun droit :
 
@@ -138,7 +138,8 @@ Toute personne qui travaille pour edPage group peut demander une dépense. Les c
 - Votre demande va d'abord à votre **responsable d'Unité** : la ligne indique **Chez le responsable d'Unité**.
 - Il la transmet à la Direction ou la refuse avec un motif.
 - Il la décide seul seulement si la dépense est prévue au budget, concerne son Unité et ne dépasse pas le plafond (25 000 FCFA au départ). Les demandes au même bénéficiaire le même jour comptent ensemble.
-- Tant que les budgets ne sont pas saisis dans Naia, toute dépense est **Hors budget** : la Direction décide.
+- Une dépense est prévue au budget quand son poste figure au budget annuel de votre Unité, validé au moment de la demande. Sinon elle est **Hors budget** : la Direction décide. Valider ou réviser un budget ensuite ne change pas les demandes déjà faites.
+- La mention **Poste dépassé** signale un poste dont les dépenses dépassent le prévu ; elle ne bloque rien.
 - Sans Unité, ou sans responsable dans votre Unité, la demande va à la Direction.
 
 Vous suivez vos demandes dans la même page et recevez une notification à la décision. Une demande validée reste **À payer** ; elle passe **Ordonnée** quand son ordre de paiement est préparé, puis **Payée**. **Demande (PDF)** donne la demande à signer ; **Fiche de dépense** apparaît après le paiement. Tant qu'elle n'est ni payée ni ordonnée, vous pouvez **Annuler la demande**. Vous ajoutez des justificatifs jusqu'à la validation ; aucun ne se retire ensuite.
@@ -152,6 +153,19 @@ Les demandes de votre Unité sont dans **Mes tâches** et dans **Dépenses**. Su
 Réservé au responsable d'Unité, au caissier, à l'administrateur et à la Direction. Dans la demande, cochez **Dépense déjà payée (régularisation)**, puis saisissez la **Date du paiement** et **Payée par**. Joignez le justificatif, ou cochez la déclaration de perte avec **Votre fonction** et les **Circonstances de la perte**. Sans l'un des deux, Naia refuse.
 
 Saisissez-la sous 3 jours ouvrés. Au-delà, elle reste possible, avec la mention **Saisie hors délai**. La Direction décide. Si vous avez payé avec des **Fonds personnels**, la somme est remboursée à la personne qui a avancé.
+
+## Les budgets de votre Unité {#budgets-unite}
+
+Le responsable d'Unité les prépare dans **Finances > Budgets** et ne voit que ceux de son Unité. La Direction les valide.
+
+- **Nouveau budget** : choisissez le **Type** (**Budget annuel**, **Budget mensuel** ou **Budget d’activité**), puis **Ajouter une ligne** pour chaque poste et montant, pour toute l'année ou pour un mois. **Enregistrer le projet**.
+- **Importer un fichier CSV** : colonnes `poste;mois;prevu`, séparées par des points-virgules, montants en FCFA sans décimales. **Voir l’aperçu**, puis **Reprendre ces N ligne(s)**. Rien n'est enregistré avant **Enregistrer le projet**.
+- **Soumettre à validation** prévient la Direction. **Modifier le projet** après la soumission la retire : soumettez à nouveau.
+- Un budget **Validé** ne change plus. **Réviser** ouvre la version suivante ; l'ancienne reste en vigueur jusqu'à la validation de la nouvelle. L'onglet **Versions** les garde toutes. La liste et l'export montrent les montants de la version en vigueur et signalent en petit le projet en cours (**Version 2 en projet**).
+- Le **Réalisé** vient de la Caisse : les dépenses payées de votre Unité, par poste. Un poste dépensé sans ligne est marqué **Hors budget**, une dépense sans poste est sur la ligne **Non affecté**.
+- À 80 % d'une ligne de dépense, puis au dépassement, vous et la Direction recevez une alerte. Les dépenses restent possibles.
+- **Budget d’activité** : choisissez la **Ligne du budget annuel** (il faut un budget annuel validé), les dates et le **Responsable**. Avec les autres activités validées, il ne peut pas dépasser cette ligne. Après une révision du budget annuel, il reprend la même ligne (poste et mois) de la version en vigueur ; si elle n'existe plus, choisissez-en une autre avant la validation. Son réalisé n'est pas suivi.
+- **PDF** imprime le budget avec la place des signatures.
 
 ## Conditions générales et vos documents
 

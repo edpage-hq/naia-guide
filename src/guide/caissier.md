@@ -49,6 +49,10 @@ Chaque paiement identifié reçoit son **reçu** (`REC-AAAA-XXX`), envoyé en PD
 
 **Virements des clients** : un client qui déclare un virement joint sa preuve. Vérifiez-la sur le relevé ; si un virement en attente n'a pas de référence ou de justificatif, saisissez-les avant de valider. Puis validez (le reçu est émis dans la caisse Banque, ou celle que vous choisissez) ou refusez avec un motif, que le client voit.
 
+## Budgets {#budgets}
+
+Dans **Finances > Budgets**, vous consultez tous les budgets, leur réalisé et leur PDF, sans les modifier. Le réalisé vient de vos écritures : une dépense sans poste apparaît sur la ligne **Non affecté**.
+
 ## Dépenses
 
 Dans **Finances > Dépenses et paiements > Dépenses**, vous voyez toutes les demandes. Les filtres **Toutes les Unités**, dates et montants réduisent la liste.

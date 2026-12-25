@@ -49,6 +49,10 @@ Each identified payment gets its **receipt** (`REC-AAAA-XXX`), sent as a PDF to 
 
 **Client transfers**: a client who declares a transfer attaches its proof. Check it on the statement; if a pending transfer has no reference or supporting document, enter them before validating. Then validate (the receipt is issued in the Bank desk, or the one you choose) or refuse with a reason, which the client sees.
 
+## Budgets {#budgets}
+
+In **Finance > Budgets**, you read every budget, its actual figures and its PDF, without changing them. Actual figures come from your entries: an expense with no post appears on the **Unassigned** line.
+
 ## Expenses
 
 In **Finance > Expenses and payments > Expenses**, you see every request. The **All Units**, date and amount filters narrow the list.

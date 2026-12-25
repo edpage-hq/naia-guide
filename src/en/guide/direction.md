@@ -55,6 +55,7 @@ Naia tells you what needs you in three ways: the **To decide** list, notificatio
 - **Assignments**: leads left without a sales agent (**Assign** button at the top of the lead's page);
 - **Discounts**: partner code discounts to settle, discount requests (as long as no other sales manager is appointed), appeals against a refusal;
 - **Expense requests** sent on by a Unit manager, or with no manager; **payment orders to validate**;
+- **Budgets to validate**;
 - **Blocks**: project payments reported overdue, announced ERA or ELEIS blocks;
 - **Renewals**: independent sales agent contracts ending within 15 days, with no decision;
 - **Prices on quote** to set or refuse;
@@ -315,6 +316,19 @@ You also have the **Client statements and reminders** page (see the [cashier gui
 - You validate neither an order you prepared, nor your own commission.
 - A deputy with the expenses area can validate and refuse.
 - You are alerted if a line is not validated the day before it is due, or not paid when due. The **Overview** also counts these lines in **Commissions to pay** (take-backs to deduct included) and the prepared lines in **Commissions to validate**, and shows the share of **Commissions paid on time**.
+
+## Budgets {#budgets}
+
+**Finance > Budgets** gathers every Unit's budgets, with filters for year, Unit, type and status.
+
+- You prepare any budget, including **edPage (whole)**, like a Unit manager (see [Your Unit's budgets](./introduction#unit-budgets)).
+- **Validate** on a submitted budget makes it unchangeable. Only a Unit's **annual** budget makes later requests planned in the budget. Not to validate it, leave it as a draft: there is no reject button.
+- **Close** is only offered at the end of the period, and cannot be undone.
+- Money received carries no post nor Unit: it is on the **Unassigned** line of the edPage (whole) budget.
+- **Export to Excel** gives the list on screen.
+- Your delegate for expenses also validates, except budgets they entered or submitted.
+
+No amount is prefilled: the 2027 budget is to be typed or imported.
 
 ## Accounts, means and lists {#accounts-means-lists}
 

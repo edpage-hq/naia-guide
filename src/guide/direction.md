@@ -55,6 +55,7 @@ Naia vous prévient de trois façons : la liste **À décider**, les notificatio
 - **Attributions** : pistes restées sans commercial (bouton **Attribuer** en haut de la fiche de la piste) ;
 - **Remises** : remises de code partenaire à trancher, demandes de remise (tant qu'aucun autre responsable commercial n'est désigné), recours sur un refus ;
 - **Demandes de dépense** transmises par un responsable d'Unité, ou sans responsable ; **ordres de paiement à valider** ;
+- **Budgets à valider** ;
 - **Blocages** : paiements de projet signalés en retard, blocages d'ERA ou d'ELEIS annoncés ;
 - **Renouvellements** : contrats de commerciaux indépendants dont l'échéance tombe dans les 15 jours, sans décision ;
 - **Prix sur devis** à fixer ou refuser ;
@@ -315,6 +316,19 @@ Vous avez aussi la page **Relevés clients et relances** (voir le [guide du cais
 - Vous ne validez ni un ordre que vous avez préparé, ni votre propre commission.
 - Un suppléant ayant le domaine des dépenses peut valider et refuser.
 - Une alerte vous est adressée si une ligne n'est pas validée la veille de son échéance, ou pas payée à l'échéance. La **Vue d'ensemble** compte aussi ces lignes dans **Commissions à payer** (reprises à déduire comprises) et les lignes préparées dans **Commissions à valider**, et affiche la part des **Commissions payées à temps**.
+
+## Budgets {#budgets}
+
+**Finances > Budgets** réunit les budgets de toutes les Unités, avec les filtres d'exercice, d'Unité, de type et de statut.
+
+- Vous préparez tout budget, dont celui d'**edPage (ensemble)**, comme un responsable d'Unité (voir [Les budgets de votre Unité](./introduction#budgets-unite)).
+- **Valider** un budget soumis le rend non modifiable. Seul le budget **annuel** d'une Unité fait passer les demandes suivantes « prévues au budget ». Pour ne pas valider, laissez-le en Projet : il n'y a pas de bouton de refus.
+- **Clore** n'est proposé qu'à la fin de la période, et ne s'annule pas.
+- Les encaissements ne portent ni poste ni Unité : ils sont sur la ligne **Non affecté** du budget d'edPage (ensemble).
+- **Exporter en Excel** donne la liste affichée.
+- Votre suppléant du domaine des dépenses valide aussi, sauf les budgets qu'il a saisis ou soumis.
+
+Aucun montant n'est prérempli : le budget 2027 est à saisir ou à importer.
 
 ## Comptes, moyens et listes {#comptes-moyens-listes}
 
