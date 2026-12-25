@@ -178,11 +178,12 @@ The codes quoted in the labels (EDI-, CI-08, BCA…) are explained in the [gloss
 
 ### Licences
 
-| Setting                     | Default | Effect                                                                                                                            |
-| --------------------------- | ------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| "Key not verified" alert    | 3 days  | Days without a verification of the key before the administrator and the reseller are alerted (once).                              |
-| Switch to read only         | 7 days  | Days without a verification of the key before the installation goes "Read only"; the next verification restores it.               |
-| Daily verification enforced | No      | Leave on "No" until the ERA team has put the daily call into service: while "No", no alert is sent and no installation is marked. |
+| Setting                              | Default | Effect                                                                                                                                                                   |
+| ------------------------------------ | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| "Key not verified" alert             | 3 days  | Days without a verification of the key before the administrator and the reseller are alerted (once).                                                                     |
+| Switch to read only                  | 7 days  | Days without a verification of the key before the installation goes "Read only"; the next verification restores it.                                                      |
+| Daily verification enforced          | No      | Leave on "No" until the ERA team has put the daily call into service: while "No", no alert is sent and no installation is marked.                                        |
+| ERA version for the domain-bound key | Not set | First ERA version that reads the new key, bound to the domain alone. Leave empty until the ERA team gives it: while empty, keys stay bound to the domain and the server. |
 
 ### Resellers
 

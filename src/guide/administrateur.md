@@ -178,11 +178,12 @@ Les codes cités dans les libellés (EDI-, CI-08, BCA…) sont expliqués dans l
 
 ### Licences
 
-| Réglage                         | Défaut  | Effet                                                                                                                                                                          |
-| ------------------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Alerte « Clé non vérifiée »     | 3 jours | Jours sans vérification de la clé avant l'alerte à l'administrateur et au revendeur (une seule fois).                                                                          |
-| Passage en lecture seule        | 7 jours | Jours sans vérification de la clé avant que l'installation passe en « Lecture seule » ; la vérification suivante la rétablit.                                                  |
-| Vérification quotidienne exigée | Non     | Laisser sur « Non » tant que l'équipe ERA n'a pas mis l'appel quotidien en service : tant que c'est « Non », aucune alerte n'est envoyée et aucune installation n'est marquée. |
+| Réglage                                   | Défaut         | Effet                                                                                                                                                                                              |
+| ----------------------------------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Alerte « Clé non vérifiée »               | 3 jours        | Jours sans vérification de la clé avant l'alerte à l'administrateur et au revendeur (une seule fois).                                                                                              |
+| Passage en lecture seule                  | 7 jours        | Jours sans vérification de la clé avant que l'installation passe en « Lecture seule » ; la vérification suivante la rétablit.                                                                      |
+| Vérification quotidienne exigée           | Non            | Laisser sur « Non » tant que l'équipe ERA n'a pas mis l'appel quotidien en service : tant que c'est « Non », aucune alerte n'est envoyée et aucune installation n'est marquée.                     |
+| Version d'ERA pour la clé liée au domaine | Non renseignée | Première version d'ERA qui lit la nouvelle clé, liée au seul domaine. Laisser vide tant que l'équipe ERA ne l'a pas donnée : tant que c'est vide, les clés restent liées au domaine et au serveur. |
 
 ### Revendeurs
 
