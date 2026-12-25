@@ -216,3 +216,16 @@ La Direction valide ensuite, une fois le mois terminé. Jusque-là, tout changem
 Un contrat signé ne change plus : **Générer l’avenant** (votre texte et sa date d'effet), que la Direction autorise avant l'envoi. **Noter un courrier** garde un non-renouvellement ou une mise en demeure. Avant signature : **Noter un refus** ou **Classer sans suite**. Quand un client refuse, la Direction et l'Administration (finances) sont prévenues, avec le motif. Après la fin d'un contrat, ses avenants non signés ne peuvent plus qu'être classés sans suite. Si la fiche change ou est fusionnée après l'établissement, classez le contrat et établissez-en un nouveau.
 
 La génération est refusée si la grille n'a pas tous les prix du bon de commande, si une ligne n'est pas à son prix catalogue (promotion), ou si un prix ou un taux diffère de ce que le modèle écrit. Le paiement en deux fois n'existe que pour ERA, quand il est ouvert.
+
+## Échéances des clients {#echeances}
+
+**Clients et contrats > Échéances et rappels** liste la maintenance, les abonnements ELEIS cloud, les gratuités, les renouvellements SEDVER et les tranches. Filtrez par type, période, statut, marque, ou **À facturer**. Chaque montant est celui de la seule échéance.
+
+- **Facturer** : sur une échéance, puis **Préparer la facture**. La facture reste en brouillon jusqu'à la validation de la Direction. Pour une maintenance, les années passées non facturées sont réunies sur la même facture.
+- **Noter le non-renouvellement** : quand le client ne renouvelle pas la maintenance, avec le motif. La fiche passe « Sans maintenance » ; elle redevient « Client » au paiement.
+- **Noter la mise en ligne** : un contrat signé sans date apparaît sous **Contrats sans date de mise en ligne**. Rien n'est calculé avant.
+- **Enregistrer une gratuité** : ERA Admissions ou ELEIS CRM, avec sa date d'ouverture. **Enregistrer une demande de renouvellement** la prolonge d'un an, jusqu'à trois mois après sa fin.
+
+Les montants d'un contrat signé sont ceux du bon de commande. Sans contrat, ils viennent du prix catalogue ; « Prix absent de la grille » empêche la facturation.
+
+Une date passée affiche **À facturer**, **Facture à valider**, puis **Facture à envoyer** une fois la facture validée : c'est l'administrateur qui l'envoie, comme les autres factures. **Échue** désigne ce que Naia ne facture pas lui-même (tranche, maintenance d'un revendeur, gratuité). Les retards se comptent depuis la date de paiement de la facture si elle est plus tardive que l'échéance.

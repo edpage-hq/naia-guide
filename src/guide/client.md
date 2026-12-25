@@ -66,6 +66,14 @@ Vous signez avec un code reçu par e-mail : ouvrez le document, lisez-le jusqu'a
 
 Pour signer : **Recevoir mon code par e-mail**, saisissez le code puis **Signer**. Vous pouvez aussi **Refuser** avec un motif. Quand la Direction d'edPage a signé à son tour, vous recevez l'exemplaire scellé par e-mail ; vous le retrouvez avec **Télécharger l’exemplaire signé**. Un contrat signé ne change plus : une modification fait l'objet d'un avenant.
 
+## Vos échéances {#echeances}
+
+**Clients et contrats > Échéances et rappels** : ce qui arrive à son terme pour vous (maintenance, abonnement ELEIS cloud, fin de gratuité, renouvellement SEDVER, tranche), en liste ou en **Calendrier**. Ouvrez une échéance pour voir son montant, sa facture et ses rappels.
+
+La maintenance est facultative et se paie d'avance. Sans elle, votre logiciel reste utilisable dans sa version installée, sans mises à jour ni support. Pour la reprendre, il faut payer les années non réglées : leur détail et leur total sont affichés sous **Pour reprendre la maintenance**.
+
+Une date passée sans facture affiche **En attente de facture**. Vous n'êtes en retard qu'après la date de paiement de la facture.
+
 ## Facturation et paiement
 
 Chaque jalon facturable validé par votre chef de projet donne une facture : l'acompte au premier jalon, une facture intermédiaire ensuite, le solde au dernier. L'équipement éventuel est facturé en totalité avant sa commande.

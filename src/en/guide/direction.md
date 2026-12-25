@@ -430,6 +430,16 @@ A merge cannot be undone in the application. No issued piece, commission or disc
 
 When a client refuses a contract, you are told, with the reason.
 
+## Client due dates {#echeances}
+
+**Clients and contracts > Due dates and reminders**, **Settings** button:
+
+- **Reminders and invoices prepared automatically**: **Off** at first. Once **On**, the client is told 90 days before their maintenance, the invoice is prepared 30 days before, and nothing already past is caught up.
+- **Manager of the invoicing projects**: without one, no due date invoice is prepared automatically.
+- The delays: notice, invoice, read only, alert and renewal of a free access.
+
+Each prepared invoice waits for your validation before anything is sent. Only you can **Cancel the due date**, with a reason: it is no longer reminded nor created again. Naia cuts nothing at a brand: it asks Support to do it.
+
 ## Import clients
 
 **Clients and contracts > Clients** ("Import clients" screen) brings in what predates Naia, in five steps: clients, projects, invoices, SEDVER renewals and documents, each from a CSV file. The administrator and you can run it; the import is recorded under the name of whoever launches it, and for documents it is the Direction's validation. The full instructions (simulation, report, rules of each step) are in [the administrator's guide](./administrateur#import-clients).

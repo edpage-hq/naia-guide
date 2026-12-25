@@ -216,3 +216,16 @@ The Direction then validates it, once the month is over. Until then, any change 
 A signed contract no longer changes: **Draw up an amendment** (your text and its effective date), which Management authorises before it is sent. **Record a notice** keeps a non-renewal or a formal notice. Before signature: **Record a refusal** or **Close without follow-up**. When a client refuses, Management and Administration (finance) are told, with the reason. Once a contract has ended, its unsigned amendments can only be closed without follow-up. If the record changes or is merged after the contract was drawn up, close it and draw up a new one.
 
 Generation is refused when the price grid lacks a price of the order form, when a line is not at its catalogue price (promotion), or when a price or rate differs from what the model writes. Payment in two instalments exists for ERA only, when it is open.
+
+## Client due dates {#echeances}
+
+**Clients and contracts > Due dates and reminders** lists maintenance, ELEIS cloud subscriptions, free accesses, SEDVER renewals and installments. Filter by type, period, status, brand, or **To invoice**. Each amount is that of the due date shown only.
+
+- **Invoice**: on a due date, then **Prepare the invoice**. The invoice stays a draft until the Direction validates it. For maintenance, past years not yet invoiced go on the same invoice.
+- **Record the non-renewal**: when the client does not renew the maintenance, with the reason. The record becomes “Without maintenance”; it goes back to “Client” on payment.
+- **Record the go-live**: a signed contract without a date appears under **Contracts without a go-live date**. Nothing is worked out before.
+- **Record a free access**: ERA Admissions or ELEIS CRM, with the day it was opened. **Record a renewal request** extends it by one year, up to three months after its end.
+
+The amounts of a signed contract are those of the order form. Without a contract, they come from the catalogue price; “Price missing from the grid” prevents invoicing.
+
+A past date shows **To invoice**, **Invoice to validate**, then **Invoice to send** once the invoice is validated: the administrator sends it, like other invoices. **Past due** is for what Naia does not invoice itself (installment, a reseller's maintenance, free access). Delays are counted from the payment date of the invoice when it is later than the due date.

@@ -129,3 +129,11 @@ Vous voyez les tickets de la file **NEXTBOXX** : questions pédagogiques et déc
 ## Contrats des clients {#contrats}
 
 **Clients et contrats > Contrats et annexes** : vous voyez les contrats d'un client, leur statut et leurs dates, sans les montants ni le texte.
+
+## Échéances des clients {#echeances}
+
+**Clients et contrats > Échéances et rappels**, filtre **À faire par le Support** : **Passer en lecture seule** (abonnement ELEIS impayé depuis 15 jours), **Rétablir l'accès** (après paiement) et **Fermer l'accès gratuit** (gratuité non renouvelée). Faites-le sur le produit, puis cliquez sur **Noter que c'est fait** : Naia ne coupe ni ne rétablit rien lui-même.
+
+Vous pouvez aussi **Noter la mise en ligne** d'un contrat et **Enregistrer une gratuité**. Les montants ne vous sont pas affichés.
+
+Un abonnement facturé en retard ne passe en lecture seule que 15 jours après la date de paiement de sa facture.

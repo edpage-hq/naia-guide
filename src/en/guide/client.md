@@ -66,6 +66,14 @@ You sign with a code sent by e-mail: open the document, read it to the end, clic
 
 To sign: **Send me my code by e-mail**, type the code, then **Sign**. You can also **Refuse** with a reason. Once edPage's Management has signed too, you receive the sealed copy by e-mail, and find it under **Download the signed copy**. A signed contract no longer changes: a change is made by an amendment.
 
+## Your due dates {#echeances}
+
+**Clients and contracts > Due dates and reminders**: what falls due for you (maintenance, ELEIS cloud subscription, end of free access, SEDVER renewal, installment), as a list or a **Calendar**. Open a due date to see its amount, its invoice and its reminders.
+
+Maintenance is optional and paid in advance. Without it, your software keeps working in its installed version, without updates or support. To resume it, the unpaid years have to be paid: their detail and total are shown under **To resume the maintenance**.
+
+A past date without an invoice shows **Awaiting invoice**. You are late only after the payment date of the invoice.
+
 ## Billing and payment
 
 Each billable milestone validated by your project manager produces an invoice: the deposit at the first milestone, an interim invoice next, the balance at the last. Any equipment is invoiced in full before it's ordered.

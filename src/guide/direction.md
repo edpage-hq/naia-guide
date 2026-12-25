@@ -430,6 +430,16 @@ La fusion ne se défait pas depuis l'application. Aucune pièce émise, commissi
 
 Quand un client refuse un contrat, vous êtes prévenu, avec le motif.
 
+## Échéances des clients {#echeances}
+
+**Clients et contrats > Échéances et rappels**, bouton **Réglages** :
+
+- **Rappels et factures préparées d'office** : **Inactifs** au départ. Une fois **Actifs**, le client est prévenu 90 jours avant sa maintenance, la facture est préparée 30 jours avant, et rien de ce qui est déjà passé n'est rattrapé.
+- **Responsable des projets de facturation** : sans lui, aucune facture d'échéance ne se prépare d'office.
+- Les délais : préavis, facture, lecture seule, alerte et renouvellement d'une gratuité.
+
+Chaque facture préparée attend votre validation avant tout envoi. Vous seul pouvez **Annuler l'échéance**, avec un motif : elle n'est plus rappelée ni recréée. Naia ne coupe rien chez une marque : il demande au Support de le faire.
+
 ## Importer des clients
 
 **Clients et contrats > Clients** (écran « Importer des clients ») reprend ce qui précède Naia, en cinq étapes : clients, projets, factures, renouvellements SEDVER et documents, chacune depuis un fichier CSV. L'administrateur et vous pouvez le faire ; l'import est enregistré au nom de celui qui le lance, et pour les documents c'est la validation de la Direction. Le mode d'emploi complet (simulation, rapport, règles de chaque étape) est dans [le guide de l'administrateur](./administrateur#importer-des-clients).

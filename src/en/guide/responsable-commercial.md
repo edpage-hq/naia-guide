@@ -130,3 +130,7 @@ You can be the trainer of a session and validate sales actors' trainings (see th
 ## Client contracts
 
 **Clients and contracts > Contracts and appendices** and the **Contracts** tab of a record: you read the contracts, their amounts and their PDF. Administration (finance) draws them up and Management authorises them.
+
+## Client due dates {#echeances}
+
+**Clients and contracts > Due dates and reminders**: all client due dates, with their amounts, read only. When reminders are on, you are told 30 days before a free access ends.

@@ -130,3 +130,7 @@ Vous pouvez être formateur d'une session et valider les formations des acteurs 
 ## Contrats des clients
 
 **Clients et contrats > Contrats et annexes** et l'onglet **Contrats** d'une fiche : vous lisez les contrats, leurs montants et leur PDF. L'Administration (finances) les établit et la Direction les autorise.
+
+## Échéances des clients {#echeances}
+
+**Clients et contrats > Échéances et rappels** : toutes les échéances des clients, avec leurs montants, en consultation. Quand les rappels sont actifs, vous êtes prévenu à 30 jours de la fin d'une gratuité.
