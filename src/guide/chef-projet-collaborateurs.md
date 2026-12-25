@@ -16,13 +16,54 @@ Ouvrez **Accueil**, dans **Mes tâches** :
 
 - **Mes tâches en cours** : vos tâches, celles en retard en tête ;
 - **Tâches de mes projets à échéance** (chef de projet) : les tâches de vos projets en retard ou à rendre dans les 2 jours, quel que soit leur assigné ;
-- **Documents à valider** (chef de projet) : les documents en attente sur vos projets.
+- **Documents à valider** (chef de projet) : les documents en attente sur vos projets ;
+- **Commandes à valider** et **Projets sans chef de projet** : ce qui attend l'Ingénierie et projets.
 
 Surveillez les notifications (la cloche) : jalon atteint, livrable soumis, facture de prestataire à valider, retard signalé, demande de renfort traitée.
 
 Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un rappel ; le lendemain, si la tâche n'est pas terminée, vous et l'assigné êtes prévenus, une seule fois. Rien n'est bloqué automatiquement : c'est à vous de décaler la date ou de relancer. Un projet bloqué pour impayé ne déclenche ni rappel ni alerte.
 
 ## Partie A — Ingénierie et projets (chef de projet)
+
+### Commandes {#commandes}
+
+**Projets > Commandes** liste les commandes des clients : devis, montant (prestations et équipements), date, statut (**En attente**, **Validée**, **Annulée**) et projet, avec des filtres par statut, client et période.
+
+- La signature d'un devis par le client crée une commande validée et son projet.
+- Un devis marqué accepté sans signature électronique donne une commande en attente, sauf si le devis signé sur papier est joint. **Valider la commande** crée le projet ; le type de projet est demandé s'il manque.
+- **Nouvelle commande** enregistre une commande sans devis ; elle reste en attente tant qu'elle n'est pas validée.
+- Seule la Direction annule une commande.
+
+### Étapes d'un projet {#etapes}
+
+Un projet passe par **Cadrage**, **Offre**, **En cours**, **Livré** puis **Clôturé**. Il peut être **Annulé** avant la livraison, par la Direction. Un projet né d'une commande commence au Cadrage, sans chef de projet : **Désigner le chef de projet**, sur sa fiche.
+
+Sur la fiche, les boutons **Passer à l'offre**, **Démarrer le projet**, **Marquer livré** et **Clôturer le projet** font avancer le projet. Tant qu'un document manque, le bouton n'apparaît pas et la fiche liste ce qu'il faut, avec un lien :
+
+| Pour passer à | Il faut                                                                                      |
+| ------------- | -------------------------------------------------------------------------------------------- |
+| Offre         | la note de cadrage (NC-01) validée                                                           |
+| En cours      | SP-01, SP-02 et DV-01 validés, et la commande validée                                        |
+| Livré         | SP-03, MQ-01 et TR-01 validés                                                                |
+| Clôturé       | LV-01 validé, et l'attestation de bonne fin (ou un bon de livraison) signée des deux parties |
+
+Un document n'est demandé que s'il existe dans le projet, sauf l'attestation ou le bon de livraison à la clôture. **Rouvrir le projet** ou **Revenir à « En cours »** corrige une étape.
+
+Pour clôturer un projet livré, il faut aussi que le Support ait accepté son relais (ou que la Direction vous en ait dispensé).
+
+### Relais vers le Support et garantie {#relais}
+
+Quand un projet est **Livré**, sa fiche montre le **Relais vers le Support**. Ouvrez-le avec **Ouvrir le relais**, ou par **Projets > Projets > Relais vers le Support**.
+
+1. Pour **Accès transmis**, **Documentation**, **Sauvegarde en place** et **Formation du client**, choisissez **Fait** ou **Sans objet**. Pour « Sans objet », écrivez la raison.
+2. Remplissez **Points connus** (écrivez « aucun » s'il n'y en a pas) et **Contact**.
+3. **Enregistrer**, puis **Transmettre au Support**. Le bouton apparaît quand tout est rempli.
+
+Le Support accepte le relais ou le **renvoie** avec un motif : complétez-le et transmettez-le de nouveau. Si vous rouvrez le projet en « En cours », le relais est à refaire.
+
+**Garantie.** Sur la fiche, **Saisir la garantie** : la date de début et la durée en mois écrite dans le contrat du projet. Naia ne propose aucune durée : tant qu'elle n'est pas saisie, la fiche affiche **Durée de garantie à saisir** et personne n'est prévenu de la fin. Un mois avant la fin, le commercial propose la maintenance au client.
+
+Les projets livrés avant la mise en service du relais n'ont ni relais ni garantie à saisir.
 
 ### Créer et piloter un projet
 
@@ -46,8 +87,9 @@ Les échéances : la veille d'une échéance de tâche, l'assigné reçoit un ra
 
 ### Jalons et facturation
 
+- Donnez à un jalon une **Date prévue** (facultative). S'il n'est pas atteint après cette date, il est affiché **En retard** et le chef de projet reçoit un avis dans Naia, une fois.
 - À la validation d'un jalon **non facturable**, ajoutez un compte rendu visible par le client et, quand c'est utile, un lien de démo.
-- La validation d'un jalon **facturable** déclenche sa facture : la Caisse l'émet elle-même, avec le pourcentage du jalon, et l'envoie au client. Le premier jalon facturable donne l'acompte, le dernier le solde.
+- La validation d'un jalon **facturable** prépare sa facture, avec le pourcentage du jalon. Elle part au client quand la Direction l'a validée. Le premier jalon facturable donne l'acompte, le dernier le solde.
 - Une facture en retard vous est signalée à titre d'information. Seul un retard de paiement signalé par le caissier peut mener au blocage du projet, sur décision de la Direction ou de l'administrateur : vous ne pouvez ni bloquer ni débloquer un projet.
 - Sur un projet **bloqué pour impayé**, les tâches déjà démarrées peuvent se terminer, mais personne ne peut démarrer de nouvelle tâche ni valider de jalon avant le déblocage. Vous pouvez toujours planifier, échanger et déposer des documents.
 
@@ -74,6 +116,7 @@ Quand un prestataire dépose sa facture (onglet **Facturation**, section **Paiem
 ### Avenants et clôture
 
 - Demandez un avenant depuis l'onglet **Facturation**, section **Avenants**, si le périmètre, le délai ou le budget du projet doit changer. L'administrateur prépare le document, que le client signe ; l'impact budgétaire ne s'applique qu'une fois l'avenant signé.
+- Au passage à **Livré**, l'attestation de bonne fin est préparée.
 - À la clôture du projet, cochez l'éventuelle éligibilité **NextBoxx** et ajoutez une note libre si le projet peut servir de cas réel pour les formations.
 
 ## Partie B — Collaborateurs / Consultants
@@ -91,3 +134,11 @@ Le parcours est le même quel que soit votre métier (Consultant en transformati
 ### Votre dossier
 
 Si vous êtes salarié d'edPage group, le menu **Personnel** (pages **Mon dossier RH** et **Mes congés**) vous donne accès à votre dossier, vos congés et vos bulletins de paie (voir le [guide Ressources humaines](./ressources-humaines#partie-b-salarie)).
+
+## Fiches clients (Ingénierie et projets)
+
+**Clients et contrats > Clients** : vous consultez la fiche d'un client et ses projets que vous pouvez ouvrir. Vous ne la modifiez pas.
+
+## Contrats des clients {#contrats}
+
+**Clients et contrats > Contrats et annexes** : vous voyez les contrats d'un client, leur statut et leurs dates, sans les montants ni le texte.

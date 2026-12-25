@@ -92,6 +92,12 @@ Chaque ligne donne l'établissement, son vendeur, la marque et la formule (le no
 - **Lecture seule** ou **Révoquée** : la licence ne fonctionne plus normalement ; regardez aussi l'état de la maintenance ;
 - maintenance **Incluse** (première année), **Facturée** (échéance affichée) ou **Suspendue** (impayée).
 
+Quand une clé permanente a été remise à un établissement, la ligne affiche **Clé permanente remise le…** à la place de la dernière vérification : n'attendez plus de vérification de sa part.
+
+### Noms de domaine
+
+L'onglet **Noms de domaine** (à côté du registre) indique au nom de qui le domaine de chaque établissement ERA est enregistré : l'établissement, le revendeur ou SEDVER. Avec **Renseigner le titulaire**, vous l'enregistrez pour une installation qui a un domaine. **À transférer** liste les domaines gérés par SEDVER, avec le contact de l'établissement ; il signale les établissements dont le titulaire n'est pas encore renseigné. Si le domaine d'une installation change, le titulaire est à renseigner de nouveau.
+
 ### Lire les paramètres d'accès d'un serveur
 
 Quand un établissement héberge ERA sur son propre serveur, le revendeur, l'administrateur ou le prestataire concerné a déposé les paramètres pour s'y connecter. Ils sont chiffrés et personne ne les affiche par défaut.
@@ -121,3 +127,29 @@ Vous n'avez pas accès aux tickets. Votre travail passe par les projets et le re
 ## Équipe NEXTBOXX
 
 Vous voyez les tickets de la file **NEXTBOXX** : questions pédagogiques et décisions d'admission. Le traitement d'un ticket est le même que pour l'agent support (voir [Traiter un ticket](#traiter-un-ticket)). Vous ne voyez ni les autres files, ni les installations.
+
+## Fiches clients
+
+**Clients et contrats > Clients** : vous consultez la fiche d'un client (contacts, rattachement, projets, échéances sans les montants, installations, tickets et satisfaction). Vous ne la modifiez pas.
+
+## Relais des projets livrés {#relais}
+
+**Projets > Projets > Relais vers le Support** liste les projets livrés. Ceux qui attendent votre réponse sont en tête et sur votre **Accueil**. Répond le responsable de l'unité Support et opérations ; s'il n'y en a pas, un agent support ou un chargé de déploiement.
+
+Ouvrez le relais, vérifiez les étapes, les points connus et le contact, puis **Accepter**, ou **Renvoyer** avec un motif. La page montre aussi les tickets liés au projet. Après l'acceptation, vous êtes prévenu des demandes de renfort envoyées au développement sur ce projet.
+
+## Commandes
+
+**Projets > Commandes** : vous consultez les commandes des clients, leur montant, leur statut et leur projet. Vous ne pouvez ni en créer, ni en valider.
+
+## Contrats des clients {#contrats}
+
+**Clients et contrats > Contrats et annexes** : vous voyez les contrats d'un client, leur statut et leurs dates, sans les montants ni le texte.
+
+## Échéances des clients {#echeances}
+
+**Clients et contrats > Échéances et rappels**, filtre **À faire par le Support** : **Passer en lecture seule** (abonnement ELEIS impayé depuis 15 jours), **Rétablir l'accès** (après paiement) et **Fermer l'accès gratuit** (gratuité non renouvelée). Faites-le sur le produit, puis cliquez sur **Noter que c'est fait** : Naia ne coupe ni ne rétablit rien lui-même.
+
+Vous pouvez aussi **Noter la mise en ligne** d'un contrat et **Enregistrer une gratuité**. Les montants ne vous sont pas affichés.
+
+Un abonnement facturé en retard ne passe en lecture seule que 15 jours après la date de paiement de sa facture.
