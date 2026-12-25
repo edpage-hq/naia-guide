@@ -20,8 +20,12 @@ Naia tells you what needs you in three ways: the **To decide** list, notificatio
 
 **On Home > My board.** The "My tasks" block shows the "Direction decisions": the five oldest, with the total. **View all** opens **To decide** (see below). If you have appointed a delegate, they only see the scope you gave them. Further down you find your own tasks in progress.
 
+**Cash desk.** "My tasks" also shows the **Register closings to approve**.
+
 **What only arrives as a notification** (in the app and by e-mail, never in To decide). Open your notifications every morning:
 
+- a **declaration of loss** of a supporting document;
+- a **collection cancelled** by Administration (finance), with its author and reason;
 - the SEDVER renewal invoice **ready to validate**, then its reminders if it is still not validated;
 - a reseller's requests to **pay in two installments**, to accept or refuse on its page;
 - a member in place under an exclusivity with **no sale or lead for 12 months**, to remove from the list or not;
@@ -40,7 +44,7 @@ Naia tells you what needs you in three ways: the **To decide** list, notificatio
 
 **Every morning.** Open **Home > My board**, then **To decide** (oldest first), then your notifications. Look at the projects at risk. If you are away, set up a [delegation](#delegation).
 
-**Every month.** Read **Indicators** and the **monthly report**, the commissions **Overview** (lines to pay, suspended, contested), the payroll batch to validate, **Brands** and, every quarter, the resellers' support indicators. Also review the SEDVER renewals of the next three months.
+**Every month.** Read **Indicators** and the **monthly report**, the commissions **Overview** (lines to pay, suspended, contested), the payroll batch to validate, **Sales by brand** and, every quarter, the resellers' support indicators. Also review the SEDVER renewals of the next three months.
 
 ## To decide
 
@@ -62,6 +66,8 @@ Whoever prepared or validated an operation can't validate it again at your level
 ## Role approval {#role-approval}
 
 A requested role opens nothing until you approve it. **Settings and access > Users and roles > Users**, **To approve** tab, lists each request: the person, the role, the Unit, who asked and when. **Approve** opens the role at once; **Refuse** asks for a reason. The person and whoever asked are told.
+
+The **Accounts** tab is browsed by family (**All**, **Internal team**, **Sales network**, **Resellers**, **Clients**, **Contractors**); the **Internal team** is arranged by Unit. To suspend, close or reactivate an account, open the actions menu (⋯) of its row.
 
 - Only the Direction changes the Unit of a person who holds the **Unit manager** role (never your own), from their user page or their staff file, if you also have the role that opens that form. The change is in the audit log.
 - The **Unit manager** role can only be approved when the account has a Unit (see [Unit manager and titles](./introduction#unit-manager)).
@@ -89,24 +95,24 @@ The **Direction** decides the invitations to presentation sessions like the sale
 
 **Indicators** shows, month by month:
 
-- receipts by product, outflows and cash by desk;
+- receipts by brand, outflows and cash by desk;
 - unpaid items;
 - commissions to pay and to validate;
 - leads and conversion by sales agent;
 - tickets open, overdue and resolved, with satisfaction;
 - refused partner code discounts and appeals in progress.
 
-Your **Home > My board** page also shows projects at risk: those for which the cashier reported an overdue payment awaiting a decision, and those already blocked.
+The page also shows the **at-risk projects**: those for which the cashier reported an overdue payment awaiting a decision, and those already blocked. If there are any, they are at the top of the page; otherwise the section is at the bottom.
 
 ## Monthly lead report
 
-**Monthly report** (**Sales & marketing > Sales results**; also open to the administrator and the sales manager) shows the report of the month gone by, product by product and member by member, drawn up on its own on the 1st of the month. You read it and export it to Excel; you enter nothing. Without a sales manager, you are the one told when it is ready.
+**Monthly report** (**Sales & marketing > Sales results**; also open to the administrator and the sales manager) shows the report of the month gone by, brand by brand and member by member, drawn up on its own on the 1st of the month. You read it and export it to Excel; you enter nothing. Without a sales manager, you are the one told when it is ready.
 
 ## Decisions reserved for you
 
 - **Codes**: change the code locked on a client, or link a code to a client who has none within 7 days of their sign-up, from their lead's page, **Assignment** tab. Always with a reason.
 - **Partner code discount**: grant it as an exception or refuse it (fraud found), from the lead's page, **Assignment** tab.
-- **Contractor objectives**: **Settings and access > General settings** (contractor objectives) sets the objectives copied to each new independent contractor contract (one per product, month and indicator), like the administrator; contracts already opened keep theirs. The trial length ("Contractor trial length") is decided by you and applied by the administrator.
+- **Contractor objectives**: **Settings and access > General settings** (contractor objectives) sets the objectives copied to each new independent contractor contract (one per brand, month and indicator), like the administrator; contracts already opened keep theirs. The trial length ("Contractor trial length") is decided by you and applied by the administrator.
 - **Territory**: give the written approval that lets an independent sales agent send a proposal to a client outside their country of practice: a box at the top of the lead's page reports it, with **Approve the sale outside the territory**.
 - **Country of practice**: change a network member's country, with **Change country** at the top of their commercial contract page (**Sales & marketing > Network management > Contracts**, **Open**). A country other than Togo needs the "outside Togo" document: Naia sends it to the member to sign and the country changes once it is signed, or you record a document signed outside Naia (title, signing date, signatory). You also accept applications from outside Togo, choosing the country. The member receives a new code in that country and keeps their clients; their former number is never given again. The "outside Togo" authorisations can be read in the contract's **Documents and authorisations** tab.
 - **Legal validation of a country**: from **Sales & marketing > Network management > Countries**, on the country's row, **Record the validation** (date, counsel's reference, mandatory attachment). **Edit the points** keeps its currency, withholding, support hours and language. Until it is recorded, the commission sheets of that country are blocked; they restart with a new 5-working-day delay as soon as it is recorded.
@@ -117,11 +123,18 @@ Your **Home > My board** page also shows projects at risk: those for which the c
 - **Quiz waiver**: a code is activated only after a passed quiz (and, for a sales agent, the role-play validated). Only Management can waive this: from **Codes** (**Waive the quiz and activate** button) or from the application (**Applications**, **Handle**, reason field next to **Validate the training and activate**). The reason is mandatory and goes in the audit log.
 - **70/30 commission split**: on a lead's page, **Assignment** tab, record the decision (two active codes, reference, date). It applies to later sales by proposal, not to NEXTBOXX.
 - **Contractual notices**: the sales manager prepares the draft; you send it from the member's contract, **Documents and authorisations** tab (**Sign and send**). It is counter-signed in your name and the member receives it with its PDF.
-- **Influence partner rules**: in **Sales & marketing > Leads, prospects and discounts > Prices**, at the bottom of the page, under **Influence partner rules**, click **Edit** and enter the **effective date** (empty: nothing changes), the ELEIS cloud rate (15% by default) and whether ELEIS is open to the network. The effective date must be after today; once reached, it can no longer be changed or emptied, while the other settings still can. Opening or closing ELEIS applies to proposals sent afterwards, not to past sales. Tell the influence partners. Commissions already created are not recalculated.
-- **Prices** (**Price grid** page): prices come first, one table per brand, with **New offer** and, on each offer, **New price**, **Edit** and **History**. Only you enter a promotional period (**New price**, then **Promotion (Direction)**). Your settings come after the tables: the partner code discount rate (**Edit**) and the influence partner rules.
+- **Influence partner rules**: in **Sales & marketing > Leads, prospects and discounts > Prices**, at the bottom of the page, under **Influence partner rules**, click **Edit** and enter the **effective date** (empty: nothing changes) and whether ELEIS is open to the network. The effective date must be after today; once reached, it can no longer be changed or emptied, while the other settings still can. Opening or closing ELEIS applies to proposals sent afterwards, not to past sales. Tell the influence partners. Commissions already created are not recalculated.
+- **Prices** (**Price grid** page): prices come first, one table per brand, with **New offer** and, on each offer, **Change the price**, **Edit** and **History**. Only you enter a promotional period (**Change the price**, then **Promotion (Direction)**). See [Offers and prices](#offers-and-prices). Your settings come after the tables: the partner code discount rate (**Edit**) and the influence partner rules.
 - **Expense validation thresholds**, by type, which you set yourself from **Finance > Expenses and payments > Expenses** (the administrator does not see them).
 - **Refunds**: approve or refuse them.
 - **SEDVER direct clients**: create them, with a reason (SEDVER: website hosting; see the [glossary](./glossaire)).
+
+## Cash desk: closings and opening balances {#cash}
+
+- **Closings**: on the **Cash desk** page, **Closings to validate** lists the counts. Open the **ARC** number to read the cash count and the gap, then **Validate the closing** (the account is locked up to the count and the closing no longer changes) or send the count back with a reason. Naia asks you to confirm, recalling the gap and the lock.
+- **Opening balances** (**Cash desk > Opening balances**, you only, not your deputy): enter the date of entry into service, each account's balance and its proof and, for the record, the unpaid client invoices and the supplier bills to pay. **Save the draft**, read the PDF (**PVO**), then **Validate and freeze**, which Naia asks you to confirm, recalling the amounts. If an account with no opening balance already has a closing, the date of entry into service must be after that closing. A balance already in the journal is marked "to confirm": it is kept as it is, with no second entry. An account left empty is not included.
+- **Correct** a validated balance: enter the right balance and the reason; the difference is written in the journal, dated today, and the statement keeps its amount.
+- **Cash count**: the list of notes and coins counted is set in **Finance > Finance settings**, **Cash count** tab.
 
 ## Settings you decide
 
@@ -130,9 +143,27 @@ The **Settings** screen is reserved to the administrator. For the settings below
 - **Commission switchover date**: "Per-payment commissions: switchover date" (Commissions tab). Empty until you have chosen the date.
 - **Payment in two installments** (Payments tab): the "Payment in two installments" setting stays **off** until the ERA team has confirmed that ERA reads the key's expiry date. The other settings of the group (first installment, balance delay, reminder, grace days) are set the same way.
 - **Daily licence verification** (Licences tab): "Daily verification enforced" stays on **No** until ERA has put the daily call into service; no alert goes out before. The alert and read-only delays are set in the same tab.
-- **Other network delays and rates**: contractor trial length, quiz threshold and delays, commission rates, contest windows, reseller delays, lead protection. All are listed, with their default value, in the [back-office settings](./administrateur#back-office-settings).
+- **Other network delays and rates**: contractor trial length, quiz threshold and delays, contest windows, reseller delays, lead protection. All are listed, with their default value, in the [back-office settings](./administrateur#back-office-settings).
 
 **What you set yourself, without the administrator** (these settings do not appear in Settings): the expense validation thresholds (**Expenses**), the partner code discount rate (**Prices**), the payment details printed on the SEDVER renewal invoice and the account in charge of the "Hébergement SEDVER" projects (**SEDVER messages**).
+
+## Sales documents
+
+You validate the quotes, proforma invoices, invoices, delivery notes and credit notes prepared by the administrator or by Naia. They wait in **To decide**, under **Sales pieces to validate**; the pages are in **Finance > Billing**.
+
+- **Validate**: the document gets its number and is no longer edited. A milestone invoice then goes to the client, and its payment period starts.
+- You don't validate a document you prepared, unless yours is the only Management account.
+- Your deputy validates sales documents if you give them the **Validating sales pieces** scope. The document carries their name. They don't validate what they prepared, and they don't cancel. The SEDVER renewal invoice is still validated from **Renewals**.
+- **Cancel the piece**: with a reason; the number is kept. An invoice with a payment, a credit note or a delivery note, and a signed delivery note, are not cancelled. A validated credit note is not cancelled.
+
+### Signature and stamp {#signature-and-stamp}
+
+Under **Finance > Finance settings**, **Signature and stamp** tab, **Load a file** takes a PNG or JPEG image (1 MB and 2000 pixels at most) for the **Signature** and for the **Stamp**. Only a permanent Management member loads them. The images are not shown anywhere on screen; every version is kept.
+
+- A draft says "Brouillon", with no signature or stamp.
+- A document validated afterwards carries the stamp. It carries the signature only if you validate it with the account that loaded it.
+- A document validated by a deputy carries their name and the stamp, without the signature.
+- Loading a new image does not change documents already validated.
 
 ## Blocking for non-payment
 
@@ -158,11 +189,12 @@ When the cashier reports an **overdue** payment on a billable milestone, you're 
 
 ## Delegation
 
-From **Settings and access > Users and roles > Delegations**, delegate your decisions to an internal account during your absence: choose the period, the scope (disputes, sales, expenses and payments, blocks, contracts, prices on quote, payroll, accounts and roles) and the reason.
+From **Settings and access > Users and roles > Delegations**, appoint an internal account during your absence. Choose **Deputy of** (**Director** or **Administration (finance)**), the **From** and **To** dates and the **Reason**. The end date is required.
 
-- During the period, your delegate holds the Management role for that scope only, and their "To decide" list only shows that scope.
-- The delegation starts and ends at the planned time. You can revoke it at any time.
-- You can't delegate to yourself, to another Management member, or to an external account.
+- **Director**: also choose the **Scope** (disputes, sales, expenses and payments, blocks, contracts, prices on quote, payroll, accounts and roles, validating sales pieces). Your deputy holds the Management role for that scope only, and their "To decide" list only shows that scope.
+- **Administration (finance)**: the account holds the Cashier role for the period.
+- The appointment starts and ends at the planned time. You can revoke it at any time.
+- You can't appoint yourself, another Management member, or an external account.
 
 ## Approved resellers
 
@@ -191,7 +223,7 @@ A reseller's code is only visible on its file: it does not appear in the list of
 
 **Partner code.** The reseller may enter the `EDI-` code of an influence partner who introduced the institution. If the code exists and its attachment or lead is **earlier than the order**, a **15%** commission on the reseller price (without discount; setting **Settings > Commercial**, "Influence partner — reseller order") is created **when the order is paid**, for the partner alone. The partner must have a **contract in force** when the order is paid (same rules as its other commissions): without one, no commission is created and you are alerted. If the code is unknown, of another type or later, no commission is created and you are alerted at the order. The partner never sees the reseller or its formula.
 
-Reseller prices are kept in **Settings and access > Brands > Reseller prices**, in two tabs: **Price list** (entry fee, switch to white label, the 25 % and 15 % discounts, the 20 % maintenance rate, hosting, on-site day) and **Licence catalogue** (normal price of each licence, catalogue price of the poles). The price of a complete pole is the sum of its licences and recalculates by itself. Reseller prices are **computed** and shown under the price list, never typed. A change creates a new dated line, the old one is closed on that date and stays visible; orders already paid keep their price. The amounts of the ERA **direct** catalogue (public offer) are entered separately, in the price grid.
+Reseller prices are kept in **Settings and access > Brands > Offers and prices**, **Reseller price lists** tab, in two parts: **Price list** (entry fee, switch to white label, the 25 % and 15 % discounts, the 20 % maintenance rate, hosting, on-site day) and **Licence catalogue** (normal price of each licence, catalogue price of the poles). The price of a complete pole is the sum of its licences and recalculates by itself. Reseller prices are **computed** and shown under the price list, never typed. A change creates a new dated line, the old one is closed on that date and stays visible; orders already paid keep their price. The amounts of the ERA **direct** catalogue (public offer) are entered separately, in the price grid.
 
 **Maintenance, volume and exclusivity.** The reseller's file shows the **maintenance schedule** (due date, amount, paid or cut off) in **Installations and maintenance**, the **volume over 12 months** by pole under each brand in **Brands and prices**, and its exclusivities in **Exclusivities**. Maintenance is billed to the reseller every year from the 2nd; unpaid 15 days after the due date, it is cut off and resumes when collected (delays in **Settings > Resellers**).
 
@@ -230,21 +262,92 @@ The **administrator** keeps the list of SEDVER clients' hostings (**Settings and
 
 - **Validate and send** (you alone, not the administrator): review the PDF, then validate. The invoice gets its number and goes to the client with its PDF. **No invoice goes out without your validation.**
 - Then, while it is unpaid: reminders at one month, two weeks (e-mail and WhatsApp), three days and on the renewal date, when the hosting moves to "Cut off" and the administrator is told to cut it off by hand in SEDVER. A payment stops the reminders and moves the renewal date a year on. WhatsApp is not connected yet: the attempt is noted "not sent" and the e-mail goes.
-- **SEDVER messages** (Platforms section): you edit the texts (subject and body, with variables such as `{domaine}` or `{date_renouvellement}`) and the **account in charge of the "Hébergement SEDVER" projects**, to set before the first preparation.
+- **SEDVER messages** (Platforms section): the page has two tabs. **Message texts**: you edit the subject and body, with variables such as `{domaine}` or `{date_renouvellement}`. **Manager and payment**: the **account in charge of the "Hébergement SEDVER" projects**, to set before the first preparation, and the payment details.
 - **Invoice not validated**: if it is still not validated one month, two weeks and three days before the renewal date, you get an alert (one per date). Until it is validated, nothing goes to the client.
-- **Payment details**: on the Messages screen, enter the details (bank, IBAN, Mobile Money): they are printed on the renewal invoice, under "Payment terms". Empty, nothing is printed.
+- **Payment details**: on the Messages screen, **Manager and payment** tab, enter the details (bank, IBAN, Mobile Money): they are printed on the renewal invoice, under "Payment terms". Empty, nothing is printed.
 - The **neutral** texts (white label reseller) are marked "Written by Naia, to be reviewed by the Direction" until you have saved them.
 - For a reseller's establishment, everything goes to the **reseller alone**; in white label, the text is neutral and the invoice attached.
 
-## Brands
+## Sales by brand
 
-**Settings and access > Brands > Brands** (you only) shows, for ERA, ELEIS and NEXTBOXX, the brand's network, sales, subscriptions and licences. The three cards at the top sum up each brand; click one to read its four tables. **Every total is the sum of the rows of its table** (the "Total" line at the bottom).
+**Settings and access > Brands > Sales by brand** (you only) shows, for ERA, ELEIS and NEXTBOXX, the brand's network, sales, subscriptions and licences. The three cards at the top sum up each brand; click one to read its four tables. **Every total is the sum of the rows of its table** (the "Total" line at the bottom).
 
 - **Filters**: a month, a country, a sales channel (direct, contractor, referrer, influence partner, standard reseller, white-label reseller). "Reset" shows everything again.
-- **Brand network**: the independent contractors who carry the product and the resellers approved for the brand, as they stand today (the month filter does not touch them).
+- **Brand network**: the independent contractors who carry the brand and the resellers approved for it, as they stand today (the month filter does not touch them).
 - **Sales**: one row per paid proposal, at its first payment, with its country and channel. For NEXTBOXX, one row per learner's file, with the installments read in Kura for the month, net of refunds.
 - **Subscriptions**: paid proposals with a monthly or yearly line, as long as their recurrences are not stopped; the monthly and yearly totals stay apart. NEXTBOXX is paid in installments, with no subscription.
 - **Licences**: the resellers' installations and the licences sold on proposals.
+
+## Brand list {#brand-list}
+
+**Settings and access > Brands > Brand list**: the administrator prepares brands and their changes, you approve them. A waiting row shows **Creation to approve** or **Change to approve**, with the requested values. Click **Approve** or **Refuse**. Refusing a creation removes it from the list; refusing a change keeps the values in force.
+
+You cannot approve your own request, and approval is reserved for permanent members of the Direction (not a stand-in).
+
+## Payment reminders {#reminders}
+
+In **Finance > Finance settings**, **Reminders** tab, you set yourself:
+
+- **Reminders before the due date (days)**: 30 and 7 to start with;
+- **Follow-ups after the due date (days)**: 3, 10 and 20 to start with;
+- **Delay given by the reminder letter (days)**: 0 to start with, no letter. Enter a number of days to attach the numbered letter to the follow-up after the due date.
+
+A changed delay applies from today: days already past are not caught up.
+
+You also have the **Client statements and reminders** page (see the [cashier guide](./caissier#statements-and-reminders)).
+
+## Accounts, means and lists {#accounts-means-lists}
+
+**Finance > Finance settings**: only Management has access. Eight tabs:
+
+- **Accounts**: the cash desks of edPage group. **Add an account** asks for a **Name**, a **Type** and, if you wish, a **Number**, which only Management and the cashier see. Accounts are in FCFA.
+- **Payment means**: **Add a means** asks for a **Label**, a **Type** (bank transfer, mobile money, card or cash) and a **Receiving account**. The means is offered when collecting and paying.
+- **Budget posts**: the income and expense lines of the annual budget. A post can sit under another one of the same side.
+- **Payment schedules**: **Comptant**, **60/40** and **30/40/30** to start with. Type the **Parts** separated by “/”; they must add up to 100.
+- **Reminders**: see [Payment reminders](#reminders).
+- **Cash count**: see [Cash desk](#cash).
+- **Signature and stamp**: see [Signature and stamp](#signature-and-stamp).
+- **Models**: see [Word models](#word-models).
+
+**Deactivate** removes an element from the choices without erasing anything; **Reactivate** puts it back. **Delete** only appears on an element that was never used.
+
+## Word models {#word-models}
+
+Under **Finance > Finance settings**, **Models** tab, **Import a model** takes a Word document (.docx, 5 MB at most) whose fields are between braces, such as `{date}` or `{montant_total}`. Enter the **Reference**, the **Title**, the **Number prefix** (2 to 6 capital letters, not one Naia already uses) and, if you wish, the **Signatories**.
+
+- Only the fields of the Finance module forms are accepted. An unknown field gets the file refused, and so does a document with macros.
+- Importing the same reference again makes a new version; the old one is deactivated. A model is not deleted.
+- **Generate** gives a numbered document, such as `RCT-2026-001`; the counter restarts at 001 each year. Naia fills in the date, the number and the amount in words; choosing a customer fills in their name, address and phone.
+- Under **Generated documents**, **Word** downloads the document. Make its PDF yourself, then **Deposit the PDF** (10 MB at most): it cannot be replaced.
+- A generated document has no effect on the cash desk and carries no signature or stamp.
+
+## Offers and prices {#offers-and-prices}
+
+**Settings and access > Brands > Offers and prices** shows the offers of each brand, one tab per brand. SEDVER is split into **SEDVER Web** and **SEDVER Connect**. You can also get there from the **Brand list**, through a brand's number of offers.
+
+- **Creating**: **New offer**, then the name, the family and the **How it is sold**: **Paid once**, **Once or in instalments**, **Subscription** (with its **Period**), **Credits** or **Free amount**. Then **Create (draft)**. The offer can be proposed once **Active** (**Edit** button).
+- **Changing a price**: **Change the price** on the row, then the amount, the **Effective date** (empty: right away) and the **Reason**. A coming price shows under **Next price**. Documents already sent don't change.
+- **History**: all the prices of the offer, with their reason and author.
+- **Withdrawing**: **Edit**, then the status **Withdrawn**. An offer is never deleted.
+- **Price entered at the sale**: for a **Free amount**, or when you tick **Price typed at the sale while the grid gives none**, the price is entered on the proposal by you, the administrator or the sales manager. These lines take no discount.
+- **Share of the catalogue (maintenance)**: it is shown on the offer; Naia doesn't compute the amount from it.
+
+CREOPSE and edPage have offers in the catalogue, but Naia draws up no proposal for these brands.
+
+The catalogue of the Finance forms can be created in one go by a command, run by whoever operates the server. It changes no existing offer and shows you the prices that differ. Offers with no price in the document are created as **Draft**.
+
+## Commission rates {#commission-rates}
+
+Only you set the commission rates, brand by brand and role by role: **Settings and access > Brands > Brand list**, then **Commission rates** on the brand's row. The administrator does not see them. The page shows the values **To approve**, those **In force and scheduled** and the **History**.
+
+- **Sale**: licences, poles and modules; cloud subscription; training; addition outside Togo (paid once or recurring); maintenance outside Togo; hosting outside Togo; reseller activation order.
+- **Add a value**: **New value**, then the sale, the role, the **Rate (%)** from 0 to 50, the **Duration (months)** when asked, the **Effective date** (today or later) and the **Reason**, then **Save**. An empty rate stops the commission from the effective date. Two values cannot have the same date for the same sale and role.
+- **Base** (influence partner, licences): **Price invoiced, after discount** or **Price before the code's discount**. The second applies only to sales sent from the effective date of the partner rules.
+- **Approve** or **Refuse**: a value has no effect before it is approved. If another permanent member of Management exists, they decide on your request; otherwise you approve it yourself. A deputy does not decide. A value approved after its effective date applies from the approval.
+- **What a new value changes**: the commissions worked out from its date, including on payments still to come of a sale already sent. Commission lines already written are not recalculated.
+- **New brand**: it has no rate and earns no commission until you have approved one.
+
+The texts of the agreements and charters state their own rates: they do not follow this page.
 
 ## Kura and Sève
 
