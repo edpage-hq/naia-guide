@@ -66,7 +66,8 @@ La séance ne change jamais le statut d'une piste : la démo, le devis et la sig
 
 Ces écrans sont dans **Ventes et marketing > Gestion du réseau**.
 
-- **Codes** : la liste commence par les codes actifs, à activer et suspendus. Un code s'active quand la formation est validée : le **quiz** réussi et, pour un commercial indépendant, la **mise en situation** validée. Vous suspendez et réactivez un code, chaque fois avec un motif. Seule la **Direction** peut lever le quiz (« Lever le quiz et activer »). Les codes commencent par `ED-` (commercial indépendant), `EDA-` (apporteur d'affaires), `EDI-` (partenaire d'influence) ou `EDR-` (revendeur).
+- **Codes** : la liste commence par les codes actifs, à activer et suspendus. Le code s'active marque par marque, après l'annexe signée et la formation réussie : le **quiz** et, pour un commercial indépendant, la **mise en situation** validée. Vous suspendez et réactivez un code, chaque fois avec un motif. Seule la **Direction** peut lever le quiz (« Lever le quiz et activer »). Les codes commencent par `ED-` (commercial indépendant), `EDA-` (apporteur d'affaires), `EDI-` (partenaire d'influence) ou `EDR-` (revendeur).
+- **Marques d'un membre** : dans **Codes**, le bouton **Marques** d'une ligne montre, pour chaque marque, son état et ce qui reste à faire. **Ajouter la marque** (ou **Envoyer l'annexe**) confie la marque et envoie son annexe à signer ; le contrat commun du 9 décembre doit être signé. Le code n'y devient actif qu'après la signature, la formation et le quiz. La mise en pause, la reprise et la fermeture d'une marque sont à la Direction. Quand un membre demande une marque, vous en êtes notifié.
 - **Publications** (vidéos des partenaires) : suivez, mois par mois, le nombre de vidéos et de preuves en retard de chaque partenaire d'influence. Un manque lève une alerte ; suspendre le code reste votre décision.
 
 ## Revendeurs
@@ -117,11 +118,13 @@ La Direction fixe une **date d'effet**. Pour les propositions envoyées à parti
 
 - la remise du code partenaire ne porte que sur les licences d'ERA et d'ELEIS ;
 - le partenaire est commissionné sur le prix initial des licences, et sur le cloud ELEIS pendant 12 mois ; le commercial et l'apporteur restent commissionnés sur le prix après remise ;
-- une vente ELEIS envoyée alors qu'ELEIS n'était pas ouvert au réseau ne donne aucune commission, à personne. La page de la piste, onglet **Propositions**, l'indique sous la vente.
+- une vente ne donne une commission que si le code était actif pour la marque à la date de la vente (voir **Marques** dans **Codes**). ELEIS n'a ni module ni quiz : un code ne peut pas y être activé. La page de la piste, onglet **Propositions**, indique sous la vente qu'elle ne donne aucune commission.
 
 ## Formation
 
 Vous pouvez être formateur d'une session et valider les formations des acteurs commerciaux (voir le [guide Formation](./formation)).
+
+En haut de la page **Formation**, **Marques sans formation complète** liste les publics et les marques sans formation active ou sans banque de quiz : aucun nouveau code ne peut y être actif. Naia ne crée rien à votre place.
 
 ## Fiches clients
 

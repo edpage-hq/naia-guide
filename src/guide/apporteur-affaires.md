@@ -14,7 +14,7 @@ Première connexion (code reçu par e-mail, conditions générales, signature de
 
 ## Chaque jour
 
-Ouvrez **Accueil** : votre code et son statut, les clients que vous avez apportés, vos commissions. Surveillez les notifications : fiche de commissions à valider (avant la date de bascule), nouvelle version de votre convention à signer.
+Ouvrez **Accueil** : votre code, son statut et son état pour chaque marque (lien **Mes marques**), les clients que vous avez apportés, vos commissions. Surveillez les notifications : fiche de commissions à valider (avant la date de bascule), nouvelle version de votre convention à signer.
 
 Les délais : une fiche de commissions se valide ou se conteste sous 5 jours ouvrés (sans réponse, elle est validée) ; un paiement se conteste sous 5 jours ouvrés après la date de son reçu (voir [Vos commissions](#vos-commissions)). Une convention à re-signer bloque l'application tant qu'elle n'est pas signée.
 
@@ -46,6 +46,8 @@ Vous avez signé la **convention d'apport d'affaires (AA-03)** à votre candidat
 - Un client déjà rattaché à un autre code ne peut pas vous être rattaché. Un code inactif ou suspendu ne rattache personne.
 - Si un client a oublié votre code, la Direction peut le rattacher dans les 7 jours qui suivent son inscription, à condition qu'un contact avec ce client ait été enregistré par vous. Passé ce délai, ce n'est plus possible.
 - Votre code ne donne pas de remise au client.
+
+Votre code est actif **marque par marque** : la convention commune et l'annexe de la marque signées, puis sa formation et son quiz réussis. La page **Réseau commercial > Mes contrats et marques confiées > Mes marques** montre l'état de chaque marque et ce qui reste à faire ; **Lire et signer l'annexe** ouvre l'annexe, **Demander la marque** envoie votre demande. Une vente vous donne une commission seulement si votre code était actif pour la marque à la date de la vente. ELEIS n'a ni module ni quiz : la marque ne peut pas être active. Une marque **À trancher** continue comme avant jusqu'à la décision de la Direction.
 
 ## Vos commissions
 
@@ -93,3 +95,5 @@ Si l'administrateur vous en a donné le droit, la page **Inviter** apparaît dan
 ## Nouvelle version de votre convention
 
 Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous demande de signer la nouvelle à votre connexion suivante : lisez-la jusqu'en bas, demandez le code reçu par e-mail et signez. Tant que ce n'est pas fait, vous ne pouvez pas continuer dans l'application. Votre ancienne version et sa signature restent consultables dans **Mes documents**. Les marques qui vous sont confiées ne changent pas : elles dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
+
+Une version du **9 décembre 2026** sépare la convention commune et une annexe par marque. La Direction l'envoie à signer quand elle le décide : vous la trouvez dans **Mes documents**, vous n'êtes pas bloqué en attendant. Ces textes sont aussi en version « projet ».

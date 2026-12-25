@@ -20,13 +20,13 @@ If a deadline is missed (see [Deadlines to meet](#deadlines-to-meet)), you and t
 
 You work in the **Commercial space**, which gathers everything you need. Your menu contains:
 
-- **Sales network > My activity > My activity** (**Commercial space** page): what is **To do**, your network code and its status, the number of your **Open leads** and **Won leads**, then your entrusted brands;
+- **Sales network > My activity > My activity** (**Commercial space** page): what is **To do**, your network code and its status, the number of your **Open leads** and **Won leads**, then your entrusted brands, each with the state of its code, and a **My brands** link;
 - **Sales network > My leads > My leads**: your clients in progress, brand by brand;
 - **Sales network > My activity > Monthly report**: your report for the month gone by;
 - **Sales network > My leads > Field sheet**: the assessment of the schools you visit (see [Field sheet](#field-sheet)), present as soon as a brand is entrusted to you;
 - **Sales network > My leads > Prices** (**Price grid** page): one table per brand, with your brands' active offers and their price in force;
 - **Sales network > My commissions**: your commissions, your monthly sheets or statements (see [Commissions](#commissions));
-- **Sales network > My contracts and entrusted brands** (from your first contract): your contract, your targets and your monthly reviews;
+- **Sales network > My contracts and entrusted brands**: **My brands** (the annex, training and code of each brand, see [Your brands](#your-brands)) and, from your first contract, your contract, your targets and your monthly reviews;
 - **Sales network > My training**: the trainings to pass;
 - **Support and operations** (your requests to edPage): your questions to support.
 
@@ -36,8 +36,8 @@ You only see your own leads. Any other page takes you back to your space.
 
 1. Apply from the "Join the edPage network" page (Naia's address followed by `/rejoindre`) or from the form of a brand's site, choosing "Independent sales agent". The sales team validates it by setting your brands, your country and your **target poles**; if an approved reseller holds the exclusivity for that country, brand and poles, the application cannot be validated for them.
 2. If your application is accepted, you receive a personal link by e-mail, valid for 7 days. There you confirm your address with a code, read your contract to the end, enter your details (you must be at least 18) and sign with a second code. You can change your code's name there.
-3. Once edPage group has countersigned the contract, you create your account. Your code exists but it's **not active**, and no brand is open yet.
-4. Take your trainings from **My training** and pass their quiz (80% correct answers), within **10 days** of your account's creation. Your code then becomes active and your brands open.
+3. Once edPage group has countersigned the contract, you create your account. Your code exists but it's **not active**, and no brand is open yet. Naia sends you the **annex** of each of your brands (ERA, NEXTBOXX) to sign.
+4. Take your trainings from **My training** and pass their quiz (80% correct answers), within **10 days** of your account's creation. Your code then becomes active and your brands open. For each brand, it is active once its annex is signed and its training passed.
 
 ### Quiz and role-play
 
@@ -58,6 +58,14 @@ This number stays yours: if you become a referrer, only the prefix changes (`EDA
 - An ERA Admissions or ELEIS CRM sign-up with your code creates the lead and assigns it to you, if that brand is entrusted to you.
 - A client already linked to another code (network, referrer or partner) can't be linked to you. A client linked to a referrer or influence partner code is followed directly by edPage group.
 - If a client forgot your code, Management can link it within 7 days of their sign-up, provided a contact with them is in your journal.
+
+## Your brands {#your-brands}
+
+Your code is active **brand by brand**. A brand needs: your code active, the common contract signed, the brand's annex signed, the brand's training and quiz passed, and the role-play validated. A brand with no module or quiz cannot be active: this is the case of ELEIS.
+
+In **Sales network > My contracts and entrusted brands > My brands**, each brand shows its state (**Code active**, **Code inactive**, **Paused**, **To decide**) and what is left to do. **Read and sign the annex** opens the annex sent. **Ask for the brand** sends your request to the sales manager; the button is also there for a brand **To decide** that is not entrusted to you.
+
+A sale earns you a commission only if your code was active for the brand at the date of the sale. If a brand is withdrawn or paused, the others stay. **To decide** concerns a brand in use before this rule: it carries on as before until the Direction decides.
 
 ## Your leads
 
@@ -227,3 +235,5 @@ From a date set by Management, each new commission paid on collection is prepare
 ## New version of your contract
 
 The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents** (your account menu: your name, at the bottom of the left menu). The brands entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.
+
+A version of **9 December 2026** separates the common contract from one annex per brand. The Direction sends it for signature when it decides to: you find it in **My documents**, and you are not blocked meanwhile. It is needed to add a brand, or to activate one that is not active yet. These texts are also "draft" versions.

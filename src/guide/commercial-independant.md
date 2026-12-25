@@ -20,13 +20,13 @@ Si un délai est dépassé (voir [Délais à respecter](#delais-a-respecter)), v
 
 Vous travaillez dans l'**Espace commercial**, qui regroupe tout ce dont vous avez besoin. Votre menu contient :
 
-- **Réseau commercial > Mon activité > Mon activité** (page **Espace commercial**) : ce qui est **À faire**, votre code réseau et son statut, le nombre de vos **Pistes en cours** et **Pistes gagnées**, puis vos marques confiées ;
+- **Réseau commercial > Mon activité > Mon activité** (page **Espace commercial**) : ce qui est **À faire**, votre code réseau et son statut, le nombre de vos **Pistes en cours** et **Pistes gagnées**, puis vos marques confiées, chacune avec l'état de son code, et un lien **Mes marques** ;
 - **Réseau commercial > Mes pistes > Mes pistes** : vos clients en cours, marque par marque ;
 - **Réseau commercial > Mon activité > Bilan mensuel** : votre bilan du mois écoulé ;
 - **Réseau commercial > Mes pistes > Fiche terrain** : l'évaluation des écoles visitées (voir [Fiche terrain](#fiche-terrain)), présente dès qu'une marque vous est confiée ;
 - **Réseau commercial > Mes pistes > Tarifs** (page **Grille de prix**) : un tableau par marque, avec les offres actives de vos marques et leur prix en vigueur ;
 - **Réseau commercial > Mes commissions** : vos commissions, vos fiches mensuelles ou vos relevés (voir [Commissions](#commissions)) ;
-- **Réseau commercial > Mes contrats et marques confiées** (dès votre premier contrat) : votre contrat, vos cibles et vos bilans mensuels ;
+- **Réseau commercial > Mes contrats et marques confiées** : **Mes marques** (l'annexe, la formation et le code de chaque marque, voir [Vos marques](#vos-marques)) et, dès votre premier contrat, votre contrat, vos cibles et vos bilans mensuels ;
 - **Réseau commercial > Ma formation** : les formations à valider ;
 - **Support et opérations** (vos demandes à edPage) : vos questions au support.
 
@@ -36,8 +36,8 @@ Vous ne voyez que vos propres pistes. Toute autre page vous ramène à votre esp
 
 1. Déposez votre candidature depuis la page « Rejoindre le réseau edPage » (l'adresse de Naia suivie de `/rejoindre`) ou le formulaire du site d'une marque, en choisissant « Commercial indépendant ». L'équipe commerciale la valide en fixant vos marques, votre pays et vos **pôles visés** ; si un revendeur agréé détient l'exclusivité de ce pays, de cette marque et de ces pôles, la candidature ne peut pas être validée pour eux.
 2. Si elle est acceptée, vous recevez par e-mail un lien personnel, valable 7 jours. Vous y vérifiez votre adresse par un code, lisez votre contrat jusqu'en bas, saisissez vos informations (vous devez avoir au moins 18 ans) et signez avec un second code. Vous pouvez y changer le nom de votre code.
-3. Une fois le contrat contre-signé par edPage group, vous créez votre compte. Votre code existe mais il est **inactif**, et aucune marque n'est encore ouverte.
-4. Suivez vos formations depuis **Ma formation** et réussissez leur quiz (80 % de bonnes réponses), dans les **10 jours** qui suivent la création de votre compte. Votre code devient alors actif et vos marques s'ouvrent.
+3. Une fois le contrat contre-signé par edPage group, vous créez votre compte. Votre code existe mais il est **inactif**, et aucune marque n'est encore ouverte. Naia vous envoie l'**annexe** de chacune de vos marques (ERA, NEXTBOXX), à signer.
+4. Suivez vos formations depuis **Ma formation** et réussissez leur quiz (80 % de bonnes réponses), dans les **10 jours** qui suivent la création de votre compte. Votre code devient alors actif. Pour chaque marque, il l'est une fois son annexe signée et sa formation réussie.
 
 ### Quiz et mise en situation
 
@@ -58,6 +58,14 @@ Ce numéro vous reste : si vous devenez apporteur d'affaires, seul le préfixe c
 - Une inscription ERA Admissions ou ELEIS CRM avec votre code crée la piste et vous l'attribue, si cette marque vous est confiée.
 - Un client déjà rattaché à un autre code (réseau, apporteur ou partenaire) ne peut pas vous être rattaché. Un client rattaché à un code d'apporteur ou de partenaire d'influence est suivi directement par edPage group.
 - Si un client a oublié votre code, la Direction peut le rattacher dans les 7 jours qui suivent son inscription, à condition qu'un contact avec lui figure dans votre journal.
+
+## Vos marques {#vos-marques}
+
+Votre code est actif **marque par marque**. Pour une marque, il faut : votre code actif, le contrat commun signé, l'annexe de la marque signée, la formation et le quiz de la marque réussis, et la mise en situation validée. Une marque sans module ni quiz ne peut pas être active : c'est le cas d'ELEIS.
+
+Dans **Réseau commercial > Mes contrats et marques confiées > Mes marques**, chaque marque affiche son état (**Code actif**, **Code inactif**, **En pause**, **À trancher**) et ce qui reste à faire. **Lire et signer l'annexe** ouvre l'annexe envoyée. **Demander la marque** envoie votre demande au responsable commercial ; le bouton est aussi proposé pour une marque **À trancher** qui ne vous est pas confiée.
+
+Une vente vous donne une commission seulement si votre code était actif pour la marque à la date de la vente. Si une marque vous est retirée ou mise en pause, les autres restent. **À trancher** concerne une marque en usage avant cette règle : elle continue comme avant jusqu'à la décision de la Direction.
 
 ## Vos pistes
 
@@ -227,3 +235,5 @@ La commission se paie selon l'un de deux régimes. Une **date de bascule**, fix�
 ## Nouvelle version de votre contrat
 
 Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous demande de signer la nouvelle à votre connexion suivante : lisez-la jusqu'en bas, demandez le code reçu par e-mail et signez. Tant que ce n'est pas fait, vous ne pouvez pas continuer dans l'application. Votre ancienne version et sa signature restent consultables dans **Mes documents** (menu de votre compte : votre nom, en bas du menu de gauche). Les marques qui vous sont confiées ne changent pas : elles dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
+
+Une version du **9 décembre 2026** sépare le contrat commun et une annexe par marque. La Direction l'envoie à signer quand elle le décide : vous la trouvez dans **Mes documents**, vous n'êtes pas bloqué en attendant. Elle est nécessaire pour ajouter une marque ou activer une marque qui ne l'est pas encore. Ces textes sont aussi en version « projet ».

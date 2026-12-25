@@ -20,9 +20,10 @@ Les délais : 3 vidéos par mois au minimum, enregistrées sous 3 jours ouvrés.
 
 Vous travaillez dans l'**Espace partenaire d'influence**. Votre menu contient :
 
-- **Réseau commercial > Mon activité** (page **Espace partenaire d'influence**) : votre code et son statut, vos liens personnels, les utilisations de votre code et vos vidéos ;
+- **Réseau commercial > Mon activité** (page **Espace partenaire d'influence**) : votre code et son statut, son état pour chaque marque (lien **Mes marques**), vos liens personnels, les utilisations de votre code et vos vidéos ;
 - **Réseau commercial > Mes commissions** : vos relevés mensuels ;
 - **Réseau commercial > Ma formation** : la formation à valider ;
+- **Réseau commercial > Mes contrats et marques confiées > Mes marques** : l'annexe, la formation et le code de chaque marque ;
 - **Support et opérations** (vos demandes à edPage) : vos questions au support.
 
 Vous ne voyez jamais les données des clients : seulement la liste anonyme des utilisations de votre code (date, marque, état de l'encaissement, votre part) et le compteur du mois.
@@ -51,6 +52,8 @@ Votre code est de la forme `EDI-NOM`. Il est **public** : vous le diffusez dans 
 - **Nouvelles règles, à partir d'une date fixée par la Direction** (pour les propositions envoyées à partir de cette date) : la remise de 5 % ne porte plus que sur les **licences** d'ERA et d'ELEIS (pôles et modules compris), pas sur le cloud, la maintenance ou l'hébergement, ni sur NEXTBOXX. La Direction vous prévient de la date.
 - Le premier code actif qu'un client donne lui est rattaché pour de bon. Un client déjà rattaché à un autre code ne peut pas utiliser le vôtre, et vous ne pouvez pas utiliser votre propre code.
 - Votre espace donne un **lien personnel** par marque (ERA Admissions, ELEIS CRM, pré-inscription Kura, commande sedver.com) qui pré-remplit votre code dans le formulaire. Copiez le lien de la marque voulue dans le cadre **Mon code partenaire** de votre espace et placez-le dans la description de votre vidéo : le client qui l'ouvre trouve votre code déjà saisi.
+
+Votre code est actif **marque par marque** : la charte commune et l'annexe de la marque signées (ERA, NEXTBOXX, ELEIS), puis sa formation et son quiz réussis. ELEIS n'a ni module ni quiz : la marque ne peut pas être active. La page **Mes marques** montre l'état de chaque marque ; **Lire et signer l'annexe** ouvre l'annexe, **Demander la marque** envoie votre demande. La remise et la commission ne valent que pour une marque active à la date de la vente. Une marque **À trancher** continue comme avant jusqu'à la décision de la Direction.
 
 ## Vos vidéos
 
@@ -96,3 +99,5 @@ Une ligne de commission peut porter l'un de ces états :
 ## Nouvelle version de votre charte
 
 Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous demande de signer la nouvelle à votre connexion suivante : lisez-la jusqu'en bas, demandez le code reçu par e-mail et signez. Tant que ce n'est pas fait, vous ne pouvez pas continuer dans l'application. Votre ancienne version et sa signature restent consultables dans **Mes documents**. Les marques qui vous sont confiées ne changent pas : elles dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
+
+Une version du **9 décembre 2026** sépare la charte commune et une annexe par marque. La Direction l'envoie à signer quand elle le décide : vous la trouvez dans **Mes documents**, vous n'êtes pas bloqué en attendant. Ces textes sont aussi en version « projet ».

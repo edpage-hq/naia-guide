@@ -14,7 +14,7 @@ First sign-in (code sent by e-mail, general terms, signing your agreement): see 
 
 ## Every day
 
-Open **Home**: your code and its status, the clients you've brought, your commissions. Watch your notifications: commission sheet to validate (before the switchover date), new version of your agreement to sign.
+Open **Home**: your code and its status and its state for each brand (**My brands** link), the clients you've brought, your commissions. Watch your notifications: commission sheet to validate (before the switchover date), new version of your agreement to sign.
 
 Deadlines: a commission sheet is validated or contested within 5 business days (without an answer it's validated); a payment is contested within 5 business days of its receipt date (see [Your commissions](#your-commissions)). An agreement to sign again blocks the application until it's signed.
 
@@ -46,6 +46,8 @@ You signed the **business referral agreement (AA-03)** when you applied. It sets
 - A client already linked to another code can't be linked to you. A code that is not active or suspended links no one.
 - If a client forgot your code, Management can link it within 7 days of their sign-up, provided you recorded a contact with that client. After that, it's no longer possible.
 - Your code gives the client no discount.
+
+Your code is active **brand by brand**: the common agreement and the brand's annex signed, then its training and quiz passed. The page **Sales network > My contracts and entrusted brands > My brands** shows the state of each brand and what is left to do; **Read and sign the annex** opens the annex, **Ask for the brand** sends your request. A sale earns you a commission only if your code was active for the brand at the date of the sale. ELEIS has no module or quiz: the brand cannot be active. A brand **To decide** carries on as before until the Direction decides.
 
 ## Your commissions
 
@@ -93,3 +95,5 @@ If the administrator gave you the right, the **Invite** page appears in the **Se
 ## New version of your agreement
 
 The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents**. The brands entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.
+
+A version of **9 December 2026** separates the common agreement from one annex per brand. The Direction sends it for signature when it decides to: you find it in **My documents**, and you are not blocked meanwhile. These texts are also "draft" versions.

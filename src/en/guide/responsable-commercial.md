@@ -66,7 +66,8 @@ A session never changes a lead's status: the demo, the quote and the signature f
 
 These screens are under **Sales & marketing > Network management**.
 
-- **Codes**: the list starts with the active codes, those to activate and the suspended ones. A code is activated once the training is validated: the **quiz** passed and, for an independent sales agent, the **role-play** validated. You suspend and reactivate a code, each time with a reason. Only **Management** can waive the quiz ("Waive the quiz and activate"). Codes start with `ED-` (independent sales agent), `EDA-` (referrer), `EDI-` (influence partner) or `EDR-` (reseller).
+- **Codes**: the list starts with the active codes, those to activate and the suspended ones. A code is activated brand by brand, once the annex is signed and the training passed: the **quiz** and, for an independent sales agent, the **role-play** validated. You suspend and reactivate a code, each time with a reason. Only **Management** can waive the quiz ("Waive the quiz and activate"). Codes start with `ED-` (independent sales agent), `EDA-` (referrer), `EDI-` (influence partner) or `EDR-` (reseller).
+- **A member's brands**: in **Codes**, the **Brands** button of a row shows, for each brand, its state and what is left to do. **Add the brand** (or **Send the annex**) entrusts the brand and sends its annex for signature; the common contract of 9 December must be signed. The code turns active for it only after the signature, the training and the quiz. Pausing, resuming and closing a brand belong to the Direction. You are notified when a member asks for a brand.
 - **Publications** (partner videos): follow, month by month, each influence partner's number of videos and late proofs. A shortfall raises an alert; suspending the code remains your decision.
 
 ## Resellers
@@ -117,11 +118,13 @@ Management sets an **effective date**. For proposals sent from that date:
 
 - the partner code's discount applies only to ERA and ELEIS licences;
 - the partner is commissioned on the initial price of licences, and on the ELEIS cloud for 12 months; the contractor and the referrer are still commissioned on the price after discount;
-- an ELEIS sale sent while ELEIS was not open to the network earns no commission for anyone. The lead's page, **Proposals** tab, says so under the sale.
+- a sale earns a commission only if the code was active for the brand at the date of the sale (see **Brands** in **Codes**). ELEIS has no module or quiz: a code cannot be activated for it. The lead's page, **Proposals** tab, says under the sale that it earns no commission.
 
 ## Training
 
 You can be the trainer of a session and validate sales actors' trainings (see the [Training guide](./formation)).
+
+At the top of the **Training** page, **Brands without a complete training** lists the audiences and brands with no active course or no quiz bank: no new code can be active there. Naia creates nothing for you.
 
 ## Client records
 
