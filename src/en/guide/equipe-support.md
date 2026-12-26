@@ -14,7 +14,7 @@ This guide is for three roles, which don't have the same screens:
 | **Deployment officer** | Set-up projects, your tasks, ERA installations, no tickets | [Deployment officer](#deployment-officer)                                           |
 | **NEXTBOXX team**      | Only the NEXTBOXX ticket queue                             | [Handling a ticket](#handling-a-ticket)                                             |
 
-The three roles can be combined on one account: you then have each one's screens. First sign-in (code sent by e-mail, general terms, document to sign): see the [introduction](./introduction#first-sign-in). The abbreviations (ERA, ELEIS, NEXTBOXX, N1 to N3…) are explained in the [glossary](./glossaire).
+The three roles can be combined on one account: you then have each one's screens. First sign-in (code sent by e-mail, general terms, document to sign): see the [introduction](./introduction#first-sign-in). The abbreviations (ERA, ELEIS, NEXTBOXX, N1, N2…) are explained in the [glossary](./glossaire).
 
 ## Every day
 
@@ -46,11 +46,11 @@ Approved resellers don't write in these queues: their technical requests go thro
 
 ## Handling a ticket
 
-In **Support and operations**, the list shows the **Open tickets**. One filter shows the **Closed tickets** or **All tickets**, another chooses the queue. Tickets **Past its deadline** (deadline passed with no answer) come first, then the **Critical** ones, then the others by deadline. Closed tickets are ordered by deadline. The **New ticket** button records a request received by phone or in person.
+In **Support and operations**, the list shows the **Open tickets**. Filters show the closed tickets or all tickets, and choose the queue, the priority (or **Priority to choose**), the level, the **Late** tickets only or those with a **Report owed**; the search covers the number, the subject and the requester. Late tickets come first, then the **P1** and **Critical** ones, then the others by deadline. The **New ticket** button records a request received by phone, WhatsApp, e-mail or in person: choose the **Channel**, the **Type** (request, anomaly, change, incident on data) and the **Priority**. An **incident on data** is always a P1.
 
-On a ticket's page, the **Follow-up** panel shows the deadline, the agent, the level, the severity (when the ticket has one) and the category. It is on the right of the conversation on a computer, above it on a phone.
+On a ticket’s page, the **Follow-up** panel shows the priority, the type, the deadline, the agent, the level, the severity (when the ticket has one) and the category. It is on the right of the conversation on a computer, above it on a phone.
 
-1. **Take it on**: click **Edit the follow-up**, then choose the agent, then the status, the level (N1 to N3) and the category (incident, request, question, product bug, visit, teaching, appeal against a refused discount). The level (N1 to N3) places the ticket in the handling; escalating to development moves it to N3 automatically.
+1. **Take it on**: click **Take in charge**; an open ticket becomes **Taken in charge** and, if it had no agent, is assigned to you. If the ticket shows **Priority to choose** (a request from the portal or by e-mail), choose it with **Edit the follow-up**: its deadline depends on it, counted from the creation. **Edit the follow-up** also changes the agent, the status, the priority, the type and the category (incident, request, question, product bug, visit, teaching, appeal against a refused discount). A chosen priority can be changed, not removed. The level (N1 or N2) is not changed here: see [Escalation to the N2](#escalation-n2).
 2. **Check the support entitlement**, shown on the ticket. It follows the client's payment:
    - **Full support**: licence and maintenance up to date, or subscription up to date;
    - **In demo: full support**;
@@ -58,11 +58,28 @@ On a ticket's page, the **Follow-up** panel shows the deadline, the agent, the l
    - **Handled in WHMCS**: SEDVER clients are served in WHMCS, except direct clients;
    - **Unpaid: support suspended**: a payment due date of the client has passed. Support is suspended until it's paid; if in doubt, ask Management.
 3. **Reply** to the client, or add an **internal note** they don't see.
-4. **Resolve**: the client can rate the answer from 1 to 5 in their customer area.
+4. **Resolve**: the requester is asked to confirm. They do so in their customer area (**Confirm the resolution** button, or a rating from 1 to 5); they get an e-mail if their address is not the customer area’s. Without an answer within **3 business days**, the ticket is closed automatically. A reply from them reopens it. With no known address, the ticket stays **Resolved**: close it yourself.
 
 ### Deadlines
 
-Deadlines are counted in business hours: working days, excluding public holidays, from 8:30 a.m. to 5:30 p.m. (Lomé time). A 24 h deadline is one business day: a ticket opened on Tuesday at 5:15 p.m. is due on Wednesday at 5:15 p.m., a ticket opened on Sunday is due on Monday at 5:30 p.m. Depending on severity (**Critical**, **Major** or **Minor**), 4 h, 24 h or 72 h for an ELEIS licence; 5 business days for an evaluation visit; 24 h for the rest. Exception: critical severity is counted day and night, on working days. You're alerted before the deadline passes, Management when it does. A requalified ticket recalculates its deadline.
+Tickets of the **Clients** queue have a priority, which sets the commitment:
+
+| Priority                           | Commitment                        | How it is counted           | Kept when the ticket is      |
+| ---------------------------------- | --------------------------------- | --------------------------- | ---------------------------- |
+| P1 · Blocked, leak or loss of data | intervention within 4 h           | day and night, weekends too | taken in charge, or answered |
+| P2 · Trouble or anomaly            | correction within 5 business days | business days               | resolved                     |
+| P3 · Question of use               | answer within 1 business day      | business days               | answered                     |
+| P4 · Request for a change          | answer within 10 business days    | business days               | answered                     |
+
+Business days exclude public holidays, and the day runs from 8:30 a.m. to 5:30 p.m. (Lomé time): a P3 opened on Tuesday at 5:15 p.m. is due on Wednesday at 5:15 p.m. A P1 opened at 10 p.m. is due at 2 a.m. The administrator sets these delays.
+
+With the status **Waiting for the requester**, the delay of a P2, P3 or P4 is suspended, and resumes with their reply. A P1’s never stops. A ticket handled after its deadline shows **Handled late**, even once closed.
+
+Other tickets keep their delay: 5 business days for an evaluation visit, one business day for a ticket without a priority and for the commercial network and NEXTBOXX queues. For an ELEIS licence, the severity gives the priority, and its own delay (4 h, 24 h or 72 h) applies when it is shorter. You’re alerted before the deadline passes, Management when it does.
+
+### Client without maintenance or subscription
+
+When Naia finds no maintenance, subscription or warranty in force, the ticket says so. The request is recorded all the same. Check, explain it to the requester, then click **Pass on to Sales**, once per ticket.
 
 ## Customer area
 
@@ -72,10 +89,53 @@ From the ticket, **Send the customer the link to their area** sends the client a
 
 **Plan a visit**, on the ticket's page, sets the date; then write its report and costing, travel costs included.
 
-## Escalation and appeals
+## Escalation to the N2 {#escalation-n2}
 
-- **Escalate to development**: a product bug that needs development becomes, with the **Escalate** button, a task on the chosen project, with the **Support** badge. The ticket moves to N3.
-- **Appeal against a refused discount**: Management decides. If granted, the discount applies to the proposal still in draft.
+**N1** is Support, **N2** Engineering and projects. On the ticket, under **Escalation**, click **Escalate to the N2** and fill in the **treatment report**: **Findings**, **Steps tried**, **Result**, **Hypothesis**, with up to 5 files if needed (PDF, JPG or PNG, 10 MB each). Without a report, the ticket does not go to the N2. For a **P1**, the findings and the steps are enough: **Complete the report** afterwards. Only an open ticket can be escalated.
+
+Engineering can **Send back to the N1**, with a note; escalating again asks for a new report. The requester never sees the report, the notes or their files.
+
+- **Escalate to development**: once the ticket is at the N2, a product bug becomes, with the **Escalate** button, a task on the chosen project, with the **Support** badge.
+
+## Incident report of a P1 {#incident-report}
+
+A **P1** does not close without an **incident report**. Click **File the incident report**: what happened, the cause, what was done and, if you wish, how to stop it happening again. It is due **5 business days** after the resolution; after that, a reminder is sent once. It can be corrected until the ticket closes.
+
+If the requester confirms before it is filed, their confirmation is recorded and the ticket closes as soon as the report is filed.
+
+## Incident on data {#data-incident}
+
+As soon as a ticket gets the type **incident on data**, Naia alerts the Direction. The ticket shows two delays, counted in real hours, nights and weekends included: **Inform the Direction** (12 hours) and **Inform the clients concerned** (72 hours). Once it has really been done, record it with **Note that the Direction is informed** or **Note that the clients are informed**: this cannot be undone.
+
+**Naia sends nothing to clients.** Open **Message prepared for the clients concerned**, fill in the blanks, have the Direction validate it, then send it yourself.
+
+If the ticket says Naia alerted neither the Direction nor anyone, inform the Direction yourself.
+
+## On-call duty {#on-call}
+
+In the **Support and operations** menu, **On-call duty** has two tabs: **On-call schedule** and **Night alerts**. Support agents act; the Direction reads. The NEXTBOXX team and the deployment officer have no access.
+
+### Schedule
+
+A week runs from **Monday 8:30 to the next Monday 8:30**, Lomé time.
+
+1. **Plan**: choose who is **On call** and the **Deputy**, two different people.
+2. **Publish**, at least a week ahead: both are told. Later, publishing is still possible, with a warning.
+3. Once published, **Replace**: choose the place, the new person and the **Reason**. The person replaced and the newcomer are told; the replacement stays shown on the week. Before publication, use **Change**.
+
+A week with nobody is reported to the head of Support and the Direction as soon as it is less than 7 days away. So is a planned person who is on leave, has left or has no active account.
+
+### Alerts of a P1
+
+A **P1** ticket (opened, become P1 or reopened) alerts the person on call, **at any hour**, in the application and by e-mail. **WhatsApp is not connected**: keep your e-mail at hand at night.
+
+Answer with one of these three: **Acknowledge** (**Night alerts** tab), **Take in charge** (ticket page) or a reply to the requester. An internal note does not count. **Acknowledge** takes the ticket in charge in your name.
+
+Without acknowledgement after **30 minutes** (the administrator can change the delay), the deputy is alerted, then, after the same delay, the head of Support, or else the Direction. A person on leave or without an active account is passed over, and the screen says so. The resellers’ tickets (TKN) do not go through on-call duty.
+
+## Appeal against a refused discount
+
+Management decides. If granted, the discount applies to the proposal still in draft.
 
 ## ERA installations
 
@@ -91,6 +151,12 @@ What to look for:
 - **Key on two servers**: the same key is seen on two servers. That's abnormal: report it to the administrator;
 - **Read only** or **Revoked**: the licence no longer works normally; also check the maintenance state;
 - maintenance **Included** (first year), **Billed** (due date shown) or **Suspended** (unpaid).
+
+Once a permanent key has been handed over to an institution, its line shows **Permanent key handed over on…** instead of the last verification: expect no more checks from it.
+
+### Domain names
+
+The **Domain names** tab (next to the register) says in whose name the domain of each ERA institution is registered: the institution, the reseller or SEDVER. **Record the holder** saves it for an installation that has a domain. **To transfer** lists the domains managed by SEDVER, with the institution's contact; it warns about institutions whose holder is not recorded yet. If the domain of an installation changes, the holder must be recorded again.
 
 ### Reading a server's access settings
 
@@ -121,3 +187,31 @@ You have no access to tickets. Your work goes through projects and the installat
 ## NEXTBOXX team
 
 You see the tickets of the **NEXTBOXX** queue: teaching questions and admission decisions. A ticket is handled the same way as for the support agent (see [Handling a ticket](#handling-a-ticket)). You see neither the other queues nor the installations.
+
+## Client records
+
+**Clients and contracts > Clients**: you read a client's record (contacts, attachment, projects, due dates without the amounts, installations, tickets and satisfaction). You do not change it.
+
+## Handovers of delivered projects {#handover}
+
+**Projects > Projects > Handovers to Support** lists the delivered projects. Those waiting for your answer come first and are on your **Home** page. The manager of the Support and operations Unit answers; if there is none, a support agent or a deployment officer.
+
+Open the handover, check the steps, the known points and the contact, then **Accept**, or **Return** with a reason. The page also lists the tickets of the project. Once it is accepted, you are told about the development requests sent for this project.
+
+The project's external contractors see neither the handover nor the warranty; the access their mission gave them ends when it is delivered.
+
+## Orders
+
+**Projects > Orders**: you see the clients' orders, their amount, status and project. You can neither create nor validate one.
+
+## Client contracts {#contracts}
+
+**Clients and contracts > Contracts and appendices**: you see a client's contracts, their status and their dates, without the amounts or the text.
+
+## Client due dates {#echeances}
+
+**Clients and contracts > Due dates and reminders**, filter **To do by Support**: **Set to read only** (ELEIS subscription unpaid for 15 days), **Restore the access** (after payment) and **Close the free access** (free access not renewed). Do it on the product, then click **Record as done**: Naia cuts or restores nothing itself.
+
+You can also **Record the go-live** of a contract and **Record a free access**. Amounts are not shown to you.
+
+A subscription invoiced late is set to read only 15 days after the payment date of its invoice, not before.

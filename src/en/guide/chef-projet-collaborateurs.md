@@ -16,13 +16,54 @@ Open **Home**, under **My tasks**:
 
 - **My ongoing tasks**: your tasks, overdue ones first;
 - **Tasks of my projects coming due** (project manager): the tasks of your projects that are overdue or due within 2 days, whoever carries them;
-- **Documents to validate** (project manager): the documents waiting on your projects.
+- **Documents to validate** (project manager): the documents waiting on your projects;
+- **Orders to validate** and **Projects without a manager**: what is waiting for Engineering and projects.
 
 Watch your notifications (the bell): milestone reached, deliverable submitted, contractor invoice to validate, delay reported, reinforcement request handled.
 
 Due dates: the day before a task's due date, the assignee gets a reminder; the day after, if the task isn't done, you and the assignee are told, once. Nothing is blocked automatically: it's up to you to move the date or follow up. A project blocked for non-payment raises no reminder and no alert.
 
 ## Part A — Engineering and projects (project manager)
+
+### Orders {#commandes}
+
+**Projects > Orders** lists the clients' orders: quote, amount (services and equipment), date, status (**Pending**, **Validated**, **Cancelled**) and project, with filters by status, client and period.
+
+- A client signing a quote creates a validated order and its project.
+- A quote marked accepted without an electronic signature gives a pending order, unless the quote signed on paper is attached. **Validate the order** creates the project; the project type is asked if missing.
+- **New order** records an order without a quote; it stays pending until validated.
+- Only Management cancels an order.
+
+### Project stages {#etapes}
+
+A project goes through **Framing**, **Offer**, **In progress**, **Delivered** then **Closed**. Management can cancel it (**Cancelled**) before delivery. A project born of an order starts at Framing, without a manager: **Appoint the manager**, on its page.
+
+On the page, the **Move to offer**, **Start the project**, **Mark as delivered** and **Close the project** buttons move the project forward. While a document is missing, the button isn't there and the page lists what is needed, with a link:
+
+| To move to  | You need                                                                                    |
+| ----------- | ------------------------------------------------------------------------------------------- |
+| Offer       | the framing note (NC-01) validated                                                          |
+| In progress | SP-01, SP-02 and DV-01 validated, and the order validated                                   |
+| Delivered   | SP-03, MQ-01 and TR-01 validated                                                            |
+| Closed      | LV-01 validated, and the completion certificate (or a delivery note) signed by both parties |
+
+A document is only asked for if the project has it, except the certificate or delivery note at closure. **Reopen the project** or **Back to “In progress”** corrects a stage.
+
+To close a delivered project, Support must also have accepted its handover (or the Direction must have waived it).
+
+### Handover to Support and warranty {#handover}
+
+Once a project is **Delivered**, its page shows the **Handover to Support**. Open it with **Open the handover**, or from **Projects > Projects > Handovers to Support**.
+
+1. For **Access handed over**, **Documentation**, **Backup in place** and **Client training**, choose **Done** or **Not applicable**. For “Not applicable”, write why.
+2. Fill in **Known points** (write “none” if there is nothing) and **Contact**.
+3. **Save**, then **Transmit to Support**. The button appears once everything is filled in.
+
+Support accepts the handover or **returns** it with a reason: complete it and transmit it again. If you reopen the project to “In progress”, the handover has to be done again.
+
+**Warranty.** On the project page, **Record the warranty**: the start date and the duration in months written in the contract of the project. Naia suggests no duration: until it is recorded, the page shows **Warranty duration to record** and nobody is told when it ends. A month before the end, sales proposes the maintenance to the client.
+
+Projects delivered before handovers started have neither a handover nor a warranty to record.
 
 ### Creating and running a project
 
@@ -46,14 +87,27 @@ Due dates: the day before a task's due date, the assignee gets a reminder; the d
 
 ### Milestones and billing
 
+- Give a milestone a **Planned date** (optional). If it isn't reached after that date, it shows as **Overdue** and the project manager gets a notice in Naia, once.
 - When you validate a **non-billable** milestone, add a report visible to the client and, when useful, a demo link.
-- Validating a **billable** milestone triggers its invoice: the Cash module issues it itself, with the milestone's percentage, and sends it to the client. The first billable milestone gives the deposit, the last one the balance.
+- Validating a **billable** milestone prepares its invoice, with the milestone's percentage. It goes to the client once Management has validated it. The first billable milestone gives the deposit, the last one the balance.
 - An overdue invoice is flagged to you for information. Only an overdue payment reported by the cashier can lead to the project being blocked, on the decision of Management or the administrator: you can neither block nor unblock a project.
 - On a project **blocked for non-payment**, tasks already started can finish, but no one can start a new task or validate a milestone until it's unblocked. You can still plan, talk and upload documents.
 
+### External contractors and missions {#contractors}
+
+**Projects > External contractors** has three pages: **Missions**, **Contractors** and **To regularize**.
+
+- **Register a contractor** (**Contractors** page) opens the invitation of an account, if you have the right to invite. A contractor's file shows their contact details, framework contract, confidentiality agreement and missions; **Send the contracts** sends them.
+- **Entrust a mission**: choose the contractor, the project (yours), the milestone or the whole project, the title and the pay. Their framework contract must be signed and their onboarding training validated. Adding a contractor from a project's **Team** tab also creates a mission.
+- On the mission page: **Send the mission sheet**, then, once signed, **Start the mission** (you or the contractor) and **Mark as delivered**. The delivery sets the payment due date and closes the contractor's access to the project through this mission. **Take up the mission again** undoes a delivery while no invoice is validated. **Cancel the mission** asks for a reason.
+- **Set the amount** corrects the total while no invoice is deposited. A lump sum written on a sent sheet is not changed.
+- You only give a task to a contractor with a mission under way on the project (or one assigned there earlier).
+- The Direction or the administrator can **Suspend**, **Reactivate** or **End the collaboration**. A suspended or ended contractor reaches no project.
+- **To regularize** lists the contractors and missions under way that lack something (mission, contract, signed sheet, amount), with what to do. Nothing is cut off for them.
+
 ### Contractor invoices
 
-When an external contractor uploads their invoice (**Billing** tab, **Contractor payments** section), check it and validate it. Validation creates a payment order in the Cash module; the invoice switches to "paid" on its own once the cashier has paid the order. The partner can withdraw their invoice until it's validated; after that, it's the payment order that gets cancelled.
+When an external contractor uploads their invoice (mission page, or the project's **Billing** tab, **Contractor payments** section), check it and validate it. A mission invoice is only validated once the mission is delivered. Validation creates a payment order in the Cash module; the invoice switches to "paid" on its own once the cashier has paid the order. The partner can withdraw their invoice until it's validated; after that, it's the payment order that gets cancelled.
 
 ### Reports, signatures and contractor contracts
 
@@ -63,7 +117,7 @@ When an external contractor uploads their invoice (**Billing** tab, **Contractor
 - The client validates the framing note, the functional specification, the content proposal and the mock-ups by signing with a code. The other documents are validated in Naia (**Validate** button) by you or the administrator. The technical specification and the developer guide are internal by default: the client does not see them unless you open them when issuing.
 - On an issued test plan, **Create the test report from this plan** prepares the RP-02 report with the test cases.
 - Project documents are numbered PF (pro forma), AVT (amendment), ATT (certificate, created when the project closes); new projects are PRJ-YYYY-NNN. Numbers already issued are kept.
-- Before adding an external contractor to a project, they must have signed the **framework contract (CT-01)** and the **confidentiality agreement (CT-02)**: the **Team** tab offers to send them. To give them tasks, send their **mission sheet (CT-03)** (scope, dates, expenses, conditions) and wait for their signature. The refusal message always names the missing document.
+- Before adding an external contractor to a project, they must have signed the **framework contract (CT-01)** and the **confidentiality agreement (CT-02)**: the **Team** tab offers to send them. Then send the **mission sheet (CT-03)** (scope, dates, expenses, conditions): their mission does not start until they sign it. The refusal message always names the missing document.
 
 ### Deposit and classify a document
 
@@ -74,7 +128,14 @@ When an external contractor uploads their invoice (**Billing** tab, **Contractor
 ### Amendments and closing
 
 - Request an amendment from the **Billing** tab, **Amendments** section, if the project's scope, timeline or budget must change. The administrator prepares the document, which the client signs; the budget impact only applies once the amendment is signed.
+- When the project moves to **Delivered**, the completion certificate is prepared.
 - When closing the project, tick its possible **NextBoxx** eligibility and add a free note if the project can serve as a real case for trainings.
+
+## Tickets at the N2 {#tickets-n2}
+
+The **Support and operations** menu shows you the tickets Support has escalated to the **N2**, and only those. You are told in Naia and by e-mail. Read the **Treatment report**, take the ticket in charge and answer the requester or add an internal note. If it is not Engineering’s matter, **Send back to the N1** with a note.
+
+A **P1** does not close without an **incident report**, due 5 business days after the resolution: **File the incident report**.
 
 ## Part B — Collaborators / Consultants
 
@@ -91,3 +152,11 @@ The flow is the same whatever your job (Digital transformation consultant, Devel
 ### Your file
 
 If you're an edPage group employee, the **Staff** menu (**My HR file** and **My leave** pages) gives you access to your file, your leaves and your payslips (see the [Human resources guide](./ressources-humaines#part-b-employee)).
+
+## Client records (Engineering and projects)
+
+**Clients and contracts > Clients**: you read a client's record and those of its projects you may open. You do not change it.
+
+## Client contracts {#contracts}
+
+**Clients and contracts > Contracts and appendices**: you see a client's contracts, their status and their dates, without the amounts or the text.
