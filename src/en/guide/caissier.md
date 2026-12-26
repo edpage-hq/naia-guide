@@ -144,7 +144,7 @@ The **Cash desk** page lists the **Outflows to record**: validated orders and va
 - On an invoice **To pay**, **Request payment** creates the expense request in FCFA. It follows the usual decision, then its order. The invoice becomes **Paid** when the expense is.
 - **Statement of invoices to pay (PDF)** gives the list to pay and its total.
 
-**Finance > Expenses and payments > Contractors** shows, for each mission, the agreed amount, what is **paid** and what is **still owed**, with a total per contractor. Filter by contractor, by project or on **Still owed**. Only a paid invoice counts as paid; a cancelled payment goes back to what is owed. An amount not fixed yet shows **To be set** and is left out of the totals. This screen is read only: payments still go through **Payment orders**.
+**Finance > Expenses and payments > Contractors** shows, for each mission, the agreed amount, what is **paid** and what is **still owed**, with a total per contractor. Filter by contractor, by project or on **Still owed**. Only a paid invoice counts as paid; a cancelled payment goes back to what is owed. An amount not fixed yet shows **To be set** and is left out of the totals. Payments still go through **Payment orders**. Management may withhold an amount from a validated invoice: the order then carries the rest only. If the amount changes while your page is open, Naia refuses the payment and gives you the new amount.
 
 ## Declaration of loss {#declaration-of-loss}
 

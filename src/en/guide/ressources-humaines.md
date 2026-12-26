@@ -83,17 +83,17 @@ For an arrival or a departure, send an **account creation or removal request** t
 
 ### Payroll
 
-In **Staff > Payroll**, the list of batches shows the period, reference, status, number of payslips and net pay. Open a batch to see its totals (**Net**, **Gross**, **Employee CNSS**, **Income tax**); its buttons are at the top of the page. Each month:
+In **Staff > Payroll**, the list of batches shows the period, reference, status, number of payslips and net pay. Open a batch to see its totals (**Net**, **Gross**, **Withholdings**); its buttons are at the top of the page. Each month:
 
 1. **Open the month**: each employee in post with a base salary gets a payslip.
-2. **Enter the variables**: bonuses, overtime, deductions. Naia calculates gross pay, CNSS, IRPP and net pay, with the rates in force.
+2. **Complete each payslip**: the amount of the **Bonuses and overtime**, then the withholdings given by your accountant. **Add a withholding** asks for an organisation or a reason, and an amount. Keep **To remit to this organisation** ticked for a contribution or a tax; untick it for a salary advance. With nothing entered, the withholding is zero. **Save** updates the net pay: the gross less the withholdings.
 3. **Send the batch** to Management (**Send to the Direction**), who validates it or sends it back with a reason. You never validate a batch you prepared.
 
 A batch goes through three states: **Being prepared** (you complete it), **To validate by the Direction**, then **Validated**. If Management sends it back, it returns to preparation with the mention **Sent back by the Direction** and its reason: correct it, then send it again.
 
-On validation, payslips (`BUL-AAAA-XXX`) are issued on the letterhead, each payslip gets its payment order in the Cash module, and social charges and IRPP become expenses to pay the following month.
+On validation, payslips (`BUL-AAAA-XXX`) are issued on the letterhead, each payslip gets its payment order in the Cash module, and the withholdings to remit become expenses to pay the following month, one per organisation. Naia holds no rate and does not calculate the employer's share: request it as an ordinary expense.
 
-Naia also produces the returns to file in Excel (monthly CNSS and IRPP, annual statement) and the **work certificate** (PDF), available at the top of the employee's file. E-filing happens outside Naia. For an employee who joins mid-year, enter their **opening payroll totals** in the **Payroll** tab of their file: choose the year, enter the totals, then **Save the totals**.
+On a validated batch, **Salaries and contractors statement (PDF)** gives the amounts paid, the withholdings and the sums to remit; the contractors' invoices of the month are listed there. **Month statement (Excel)** and **Yearly statement (Excel)** help you prepare your returns. Naia also produces the **work certificate** (PDF), available at the top of the employee's file. E-filing happens outside Naia. For an employee who joins mid-year, enter their **opening payroll totals** in the **Payroll** tab of their file: choose the year, enter the totals, then **Save the totals**.
 
 ## Part B — Employee {#part-b-employee}
 

@@ -321,15 +321,9 @@ Les jours des rappels et des relances sont réglés par la Direction, dans **Fin
 
 ### Paie
 
-| Réglage                                     | Défaut         | Effet                                                                                                         |
-| ------------------------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------- |
-| CNSS salarié (Togo)                         | 4 %            | Part salariale des cotisations sociales, sur le brut. À faire valider par un expert de la paie.               |
-| CNSS employeur (Togo)                       | 17.5 %         | Part patronale des cotisations sociales, sur le brut, planifiée comme dépense. À faire valider par un expert. |
-| Abattement pour frais professionnels (Togo) | 28 %           | Part du salaire imposable déduite avant le barème de l'IRPP. À faire valider par un expert.                   |
-| Barème annuel de l'IRPP (Togo)              | barème du Togo | Tranches « à partir de : taux », en FCFA par an, séparées par des virgules. À faire valider par un expert.    |
-| Majoration des heures supplémentaires       | 25 %           | Majoration appliquée au taux horaire (salaire de base ÷ heures mensuelles).                                   |
-| Heures mensuelles                           | 173.33 h       | Base du taux horaire.                                                                                         |
-| Échéance des charges sociales et impôts     | 15             | Jour du mois suivant où les cotisations et l'impôt retenu sont dus.                                           |
+| Réglage                                 | Défaut | Effet                                                               |
+| --------------------------------------- | ------ | ------------------------------------------------------------------- |
+| Échéance des charges sociales et impôts | 15     | Jour du mois suivant où les cotisations et l'impôt retenu sont dus. |
 
 ## Facturation
 
