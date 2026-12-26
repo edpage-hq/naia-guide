@@ -82,7 +82,7 @@ Les sigles et les mots du métier que vous croisez dans Naia et dans ce guide. P
 
 | Terme          | Ce que c'est                                                                                                                                                          |
 | -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **N1, N2, N3** | Niveau de traitement d'un ticket. N2 est le support de niveau 2 d'edPage group, ouvert aux revendeurs ; une escalade en développement passe le ticket en N3.          |
+| **N1, N2**     | Niveau de traitement d’un ticket. N1 : Support ; N2 : Ingénierie et projets. Les revendeurs ont leur propre support de niveau 2 (N2), auprès d’edPage group.          |
 | **P1 à P4**    | Priorité d’un ticket. Clients : P1 blocage ou données, P2 anomalie, P3 question, P4 évolution. Revendeurs (niveau 2) : P1 bloquant, P2 majeur, P3 mineur, P4 demande. |
 | **Jour ouvré** | Du lundi au vendredi, hors jours fériés. Pour les tickets de support, les heures ouvrées vont de 8 h 30 à 17 h 30 (heure de Lomé).                                    |
 | **J-7, J+15**  | 7 jours avant, 15 jours après une date. Exemple : rappel 7 jours avant la date du solde, suspension 15 jours après.                                                   |

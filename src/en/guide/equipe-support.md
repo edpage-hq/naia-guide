@@ -14,7 +14,7 @@ This guide is for three roles, which don't have the same screens:
 | **Deployment officer** | Set-up projects, your tasks, ERA installations, no tickets | [Deployment officer](#deployment-officer)                                           |
 | **NEXTBOXX team**      | Only the NEXTBOXX ticket queue                             | [Handling a ticket](#handling-a-ticket)                                             |
 
-The three roles can be combined on one account: you then have each one's screens. First sign-in (code sent by e-mail, general terms, document to sign): see the [introduction](./introduction#first-sign-in). The abbreviations (ERA, ELEIS, NEXTBOXX, N1 to N3…) are explained in the [glossary](./glossaire).
+The three roles can be combined on one account: you then have each one's screens. First sign-in (code sent by e-mail, general terms, document to sign): see the [introduction](./introduction#first-sign-in). The abbreviations (ERA, ELEIS, NEXTBOXX, N1, N2…) are explained in the [glossary](./glossaire).
 
 ## Every day
 
@@ -46,11 +46,11 @@ Approved resellers don't write in these queues: their technical requests go thro
 
 ## Handling a ticket
 
-In **Support and operations**, the list shows the **Open tickets**. Filters show the closed tickets or all tickets, and choose the queue, the priority (or **Priority to choose**), the level, or only the **Late** tickets; the search covers the number, the subject and the requester. Late tickets come first, then the **P1** and **Critical** ones, then the others by deadline. The **New ticket** button records a request received by phone, WhatsApp, e-mail or in person: choose the **Channel**, the **Type** (request, anomaly, change, incident on data) and the **Priority**. An **incident on data** is always a P1.
+In **Support and operations**, the list shows the **Open tickets**. Filters show the closed tickets or all tickets, and choose the queue, the priority (or **Priority to choose**), the level, the **Late** tickets only or those with a **Report owed**; the search covers the number, the subject and the requester. Late tickets come first, then the **P1** and **Critical** ones, then the others by deadline. The **New ticket** button records a request received by phone, WhatsApp, e-mail or in person: choose the **Channel**, the **Type** (request, anomaly, change, incident on data) and the **Priority**. An **incident on data** is always a P1.
 
 On a ticket’s page, the **Follow-up** panel shows the priority, the type, the deadline, the agent, the level, the severity (when the ticket has one) and the category. It is on the right of the conversation on a computer, above it on a phone.
 
-1. **Take it on**: click **Take in charge**; an open ticket becomes **Taken in charge** and, if it had no agent, is assigned to you. If the ticket shows **Priority to choose** (a request from the portal or by e-mail), choose it with **Edit the follow-up**: its deadline depends on it, counted from the creation. **Edit the follow-up** also changes the agent, the status, the priority, the type, the level (N1 to N3) and the category (incident, request, question, product bug, visit, teaching, appeal against a refused discount). A chosen priority can be changed, not removed. The level places the ticket in the handling; escalating to development moves it to N3 automatically.
+1. **Take it on**: click **Take in charge**; an open ticket becomes **Taken in charge** and, if it had no agent, is assigned to you. If the ticket shows **Priority to choose** (a request from the portal or by e-mail), choose it with **Edit the follow-up**: its deadline depends on it, counted from the creation. **Edit the follow-up** also changes the agent, the status, the priority, the type and the category (incident, request, question, product bug, visit, teaching, appeal against a refused discount). A chosen priority can be changed, not removed. The level (N1 or N2) is not changed here: see [Escalation to the N2](#escalation-n2).
 2. **Check the support entitlement**, shown on the ticket. It follows the client's payment:
    - **Full support**: licence and maintenance up to date, or subscription up to date;
    - **In demo: full support**;
@@ -89,10 +89,31 @@ From the ticket, **Send the customer the link to their area** sends the client a
 
 **Plan a visit**, on the ticket's page, sets the date; then write its report and costing, travel costs included.
 
-## Escalation and appeals
+## Escalation to the N2 {#escalation-n2}
 
-- **Escalate to development**: a product bug that needs development becomes, with the **Escalate** button, a task on the chosen project, with the **Support** badge. The ticket moves to N3.
-- **Appeal against a refused discount**: Management decides. If granted, the discount applies to the proposal still in draft.
+**N1** is Support, **N2** Engineering and projects. On the ticket, under **Escalation**, click **Escalate to the N2** and fill in the **treatment report**: **Findings**, **Steps tried**, **Result**, **Hypothesis**, with up to 5 files if needed (PDF, JPG or PNG, 10 MB each). Without a report, the ticket does not go to the N2. For a **P1**, the findings and the steps are enough: **Complete the report** afterwards. Only an open ticket can be escalated.
+
+Engineering can **Send back to the N1**, with a note; escalating again asks for a new report. The requester never sees the report, the notes or their files.
+
+- **Escalate to development**: once the ticket is at the N2, a product bug becomes, with the **Escalate** button, a task on the chosen project, with the **Support** badge.
+
+## Incident report of a P1 {#incident-report}
+
+A **P1** does not close without an **incident report**. Click **File the incident report**: what happened, the cause, what was done and, if you wish, how to stop it happening again. It is due **5 business days** after the resolution; after that, a reminder is sent once. It can be corrected until the ticket closes.
+
+If the requester confirms before it is filed, their confirmation is recorded and the ticket closes as soon as the report is filed.
+
+## Incident on data {#data-incident}
+
+As soon as a ticket gets the type **incident on data**, Naia alerts the Direction. The ticket shows two delays, counted in real hours, nights and weekends included: **Inform the Direction** (12 hours) and **Inform the clients concerned** (72 hours). Once it has really been done, record it with **Note that the Direction is informed** or **Note that the clients are informed**: this cannot be undone.
+
+**Naia sends nothing to clients.** Open **Message prepared for the clients concerned**, fill in the blanks, have the Direction validate it, then send it yourself.
+
+If the ticket says Naia alerted neither the Direction nor anyone, inform the Direction yourself.
+
+## Appeal against a refused discount
+
+Management decides. If granted, the discount applies to the proposal still in draft.
 
 ## ERA installations
 

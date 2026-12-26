@@ -131,6 +131,12 @@ When an external contractor uploads their invoice (mission page, or the project'
 - When the project moves to **Delivered**, the completion certificate is prepared.
 - When closing the project, tick its possible **NextBoxx** eligibility and add a free note if the project can serve as a real case for trainings.
 
+## Tickets at the N2 {#tickets-n2}
+
+The **Support and operations** menu shows you the tickets Support has escalated to the **N2**, and only those. You are told in Naia and by e-mail. Read the **Treatment report**, take the ticket in charge and answer the requester or add an internal note. If it is not Engineering’s matter, **Send back to the N1** with a note.
+
+A **P1** does not close without an **incident report**, due 5 business days after the resolution: **File the incident report**.
+
 ## Part B — Collaborators / Consultants
 
 The flow is the same whatever your job (Digital transformation consultant, Developer, IS architect, Cloud & infrastructure expert, Cybersecurity expert, AI & data expert, Trainer): only the expected deliverable changes.

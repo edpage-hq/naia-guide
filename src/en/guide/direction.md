@@ -137,6 +137,10 @@ The page also shows the **at-risk projects**: those for which the cashier report
 - **Refunds**: approve or refuse them, including those of a client credit.
 - **SEDVER direct clients**: create them, with a reason (SEDVER: website hosting; see the [glossary](./glossaire)).
 
+## Incidents on data and P1 {#incidents}
+
+When a ticket is an **incident on data**, you are alerted in Naia and by e-mail. You are to be informed within **12 hours**, and the clients concerned within **72 hours**, real hours; a reminder goes out as each delay nears and when it is passed. The **message prepared for the clients concerned** is for you to validate: Naia does not send it. An overdue **P1** incident report is flagged to you.
+
 ## Cash desk: closings and opening balances {#cash}
 
 - **Closings**: on the **Cash desk** page, **Closings to validate** lists the counts. Open the **ARC** number to read the cash count and the gap, then **Validate the closing** (the account is locked up to the count and the closing no longer changes) or send the count back with a reason. Naia asks you to confirm, recalling the gap and the lock.

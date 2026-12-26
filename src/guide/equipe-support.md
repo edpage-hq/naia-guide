@@ -14,7 +14,7 @@ Ce guide concerne trois rôles, qui n'ont pas les mêmes écrans :
 | **Chargé de déploiement** | Les projets de mise en service, vos tâches, les installations ERA, pas les tickets | [Chargé de déploiement](#charge-de-deploiement)                          |
 | **Équipe NEXTBOXX**       | Uniquement la file des tickets NEXTBOXX                                            | [Tickets](#traiter-un-ticket)                                            |
 
-Les trois rôles peuvent se combiner sur un même compte : vous avez alors les écrans de chacun. Première connexion (code reçu par e-mail, conditions d'utilisation, document à signer) : voir l'[introduction](./introduction#premiere-connexion). Les sigles (ERA, ELEIS, NEXTBOXX, N1 à N3…) sont expliqués dans le [glossaire](./glossaire).
+Les trois rôles peuvent se combiner sur un même compte : vous avez alors les écrans de chacun. Première connexion (code reçu par e-mail, conditions d'utilisation, document à signer) : voir l'[introduction](./introduction#premiere-connexion). Les sigles (ERA, ELEIS, NEXTBOXX, N1, N2…) sont expliqués dans le [glossaire](./glossaire).
 
 ## Chaque jour
 
@@ -46,11 +46,11 @@ Les revendeurs agréés n'écrivent pas dans ces files : leurs demandes techniqu
 
 ## Traiter un ticket
 
-Dans **Support et opérations**, la liste montre les **Tickets ouverts**. Des filtres affichent les tickets clos ou tous les tickets, et choisissent la file, la priorité (ou **Priorité à choisir**), le niveau ou les seuls tickets **En retard** ; la recherche porte sur le numéro, l’objet et le demandeur. Les tickets en retard viennent en tête, puis les **P1** et les tickets **Critique**, puis les autres par échéance. Le bouton **Nouveau ticket** enregistre une demande reçue par téléphone, WhatsApp, e-mail ou de vive voix : choisissez le **Canal d’entrée**, le **Type** (demande, anomalie, évolution, incident sur des données) et la **Priorité**. Un **incident sur des données** est toujours en P1.
+Dans **Support et opérations**, la liste montre les **Tickets ouverts**. Des filtres affichent les tickets clos ou tous les tickets, et choisissent la file, la priorité (ou **Priorité à choisir**), le niveau, les seuls tickets **En retard** ou ceux dont le **Compte rendu dû** ; la recherche porte sur le numéro, l’objet et le demandeur. Les tickets en retard viennent en tête, puis les **P1** et les tickets **Critique**, puis les autres par échéance. Le bouton **Nouveau ticket** enregistre une demande reçue par téléphone, WhatsApp, e-mail ou de vive voix : choisissez le **Canal d’entrée**, le **Type** (demande, anomalie, évolution, incident sur des données) et la **Priorité**. Un **incident sur des données** est toujours en P1.
 
 Sur la fiche d’un ticket, le panneau **Suivi** montre la priorité, le type, l’échéance, l’agent, le niveau, la gravité (quand le ticket en a une) et la catégorie. Il est à droite de la conversation sur ordinateur, au-dessus sur téléphone.
 
-1. **Prenez-le en charge** : cliquez sur **Prendre en charge** ; le ticket ouvert passe à **Pris en charge** et, s’il n’avait pas d’agent, vous est attribué. Si le ticket porte **Priorité à choisir** (demande venue du portail ou par e-mail), choisissez-la avec **Modifier le suivi** : son échéance en dépend, comptée depuis la création. **Modifier le suivi** change aussi l’agent, le statut, la priorité, le type, le niveau (N1 à N3) et la catégorie (incident, demande, question, bug produit, visite, pédagogique, recours sur un refus de remise). Une priorité choisie se change, mais ne se retire pas. Le niveau situe le ticket dans le traitement ; l’escalade en développement le passe d’office en N3.
+1. **Prenez-le en charge** : cliquez sur **Prendre en charge** ; le ticket ouvert passe à **Pris en charge** et, s’il n’avait pas d’agent, vous est attribué. Si le ticket porte **Priorité à choisir** (demande venue du portail ou par e-mail), choisissez-la avec **Modifier le suivi** : son échéance en dépend, comptée depuis la création. **Modifier le suivi** change aussi l’agent, le statut, la priorité, le type et la catégorie (incident, demande, question, bug produit, visite, pédagogique, recours sur un refus de remise). Une priorité choisie se change, mais ne se retire pas. Le niveau (N1 ou N2) ne se change pas ici : voir [Escalade au N2](#escalade-n2).
 2. **Vérifiez le droit au support**, affiché sur le ticket. Il suit le paiement du client :
    - **Support complet** : licence et maintenance à jour, ou abonnement à jour ;
    - **En démo : support complet** ;
@@ -89,10 +89,31 @@ Depuis le ticket, **Envoyer au client le lien de son espace** lui adresse un **l
 
 **Planifier une visite**, sur la fiche du ticket, fixe la date ; ensuite rédigez son compte rendu et son chiffrage, frais de déplacement inclus.
 
-## Escalade et recours
+## Escalade au N2 {#escalade-n2}
 
-- **Escalader en développement** : un bug produit qui demande du développement devient, avec le bouton **Escalader**, une tâche du projet choisi, avec le badge **Support**. Le ticket passe en N3.
-- **Recours sur un refus de remise** : la Direction décide. Accordé, la remise s'applique à la proposition encore en brouillon.
+Le **N1** est le Support, le **N2** l’Ingénierie et projets. Sur la fiche, dans **Escalade**, cliquez sur **Escalader au N2** et remplissez le **rapport de traitement** : **Constat**, **Étapes essayées**, **Résultat**, **Hypothèse**, avec au besoin 5 pièces au plus (PDF, JPG ou PNG, 10 Mo chacune). Sans rapport, le ticket ne passe pas au N2. Pour un **P1**, le constat et les étapes suffisent : **Compléter le rapport** ensuite. Seul un ticket ouvert s’escalade.
+
+L’Ingénierie peut **Renvoyer au N1**, avec une note ; une nouvelle escalade demande un nouveau rapport. Le demandeur ne voit jamais le rapport, les notes ni leurs pièces.
+
+- **Escalader en développement** : une fois le ticket au N2, un bug produit devient, avec le bouton **Escalader**, une tâche du projet choisi, avec le badge **Support**.
+
+## Compte rendu d’un P1 {#compte-rendu}
+
+Un **P1** ne se clôt pas sans **compte rendu d’incident**. Cliquez sur **Déposer le compte rendu** : ce qui s’est passé, la cause, ce qui a été fait et, si vous le souhaitez, comment éviter que cela se reproduise. Il est dû **5 jours ouvrés** après la résolution ; passé ce délai, un rappel est envoyé une fois. Il se corrige jusqu’à la clôture.
+
+Si le demandeur confirme avant le dépôt, sa confirmation est enregistrée et le ticket se clôt dès que le compte rendu est déposé.
+
+## Incident sur des données {#incident-donnees}
+
+Dès qu’un ticket reçoit le type **incident sur des données**, Naia alerte la Direction. La fiche montre deux délais, comptés en heures réelles, nuits et week-ends compris : **Informer la Direction** (12 heures) et **Informer les clients concernés** (72 heures). Une fois l’information réellement faite, notez-la avec **Noter que la Direction est informée** ou **Noter que les clients sont informés** : cette note ne s’annule pas.
+
+**Naia n’envoie rien aux clients.** Ouvrez **Message préparé pour les clients concernés**, complétez les zones vides, faites-le valider par la Direction, puis envoyez-le vous-même.
+
+Si la fiche dit que Naia n’a alerté ni la Direction, ni personne, prévenez la Direction vous-même.
+
+## Recours sur un refus de remise
+
+La Direction décide. Accordé, la remise s’applique à la proposition encore en brouillon.
 
 ## Installations ERA
 

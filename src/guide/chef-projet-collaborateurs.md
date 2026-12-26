@@ -131,6 +131,12 @@ Quand un prestataire dépose sa facture (page de la mission, ou onglet **Factura
 - Au passage à **Livré**, l'attestation de bonne fin est préparée.
 - À la clôture du projet, cochez l'éventuelle éligibilité **NextBoxx** et ajoutez une note libre si le projet peut servir de cas réel pour les formations.
 
+## Tickets au N2 {#tickets-n2}
+
+Le menu **Support et opérations** vous montre les tickets que le Support a escaladés au **N2**, et seulement ceux-là. Vous en êtes prévenu dans Naia et par e-mail. Lisez le **Rapport de traitement**, prenez le ticket en charge et répondez au demandeur ou ajoutez une note interne. S’il ne relève pas de l’Ingénierie, **Renvoyer au N1** avec une note.
+
+Un **P1** ne se clôt pas sans **compte rendu d’incident**, dû 5 jours ouvrés après la résolution : **Déposer le compte rendu**.
+
 ## Partie B — Collaborateurs / Consultants
 
 Le parcours est le même quel que soit votre métier (Consultant en transformation numérique, Développeur, Architecte SI, Expert Cloud & Infrastructures, Expert Cybersécurité, Expert IA & Données, Formateur) : seul le livrable attendu change.
