@@ -45,6 +45,12 @@ For an offer with a **Free amount**, or whose price is entered at the sale (doma
 
 **Monthly report** (**Sales & marketing > Sales results**) gives, for each month gone by, the report of each brand (ERA, ELEIS, NEXTBOXX, SEDVER): the network's total, then each member. It is drawn up on its own on the 1st of the month at 6 a.m. and you are told when it is ready. Filter by month, brand and member; **Export to Excel** takes the view on screen. Reassigned and released leads are counted for the member who held them before. The months before this report went live are not fully rebuilt.
 
+## Sales results {#results}
+
+**Sales & marketing > Sales results > Sales** gives the **Sales amount** and the **Number of sales** of the chosen period (from 1 January to today if you choose nothing), then their detail **By brand**, **By member**, **By channel**, **By country** and **By month**, and the **List of sales**. Amounts are in FCFA. Filter by brand, member, channel and country. Only the Direction can export.
+
+A sale is a proposal with a confirmed payment, a NEXTBOXX learner's file with a paid installment, or a paid reseller order. It is counted once, at the date of its first payment. Refunds paid are taken off; a sale refunded in full is not counted. The **Not set** line gathers the sales without a brand (SEDVER), without a member (direct sale) or without a country. Project invoices and WHMCS hosting invoices are not counted.
+
 ## Sales activities {#activities}
 
 **Sales & marketing > Sales actions > Activities** lists the sessions, contests, events, interviews, offers, campaigns and other actions, with their type, brand, dates and status: **Draft**, **To validate**, **Validated**, **In progress**, **Report due**, **Completed** or **Cancelled**. Three filters: type, brand, status.
@@ -105,6 +111,16 @@ These screens are under **Sales & marketing > Network management**.
 ### Terminated reseller: direct follow-up
 
 The establishments of a terminated reseller are followed by edPage. When their maintenance falls due, you receive an alert: propose the yearly maintenance to them (20 % of the catalogue price). When the establishment accepts, open the reseller's page, **Installations and maintenance** tab, and click **Maintenance renewal accepted**: for a white-label installation, this asks the ERA team to switch it to the edPage brand. **Write to the establishment** sends an e-mail to its contact and records it in the audit log.
+
+## Reseller demos {#demos}
+
+**Sales & marketing > Reseller management > Demos** lists the demo requests (a reseller's record shows their own, under their orders). You are notified of a new request.
+
+1. Create the trial account at the brand: Naia does not create it.
+2. **Record the trial account**: address, login and start date. Write no password and give it to the reseller outside Naia. The trial lasts 60 days, the first day included.
+3. Otherwise, **Refuse the request**, with a reason the reseller will read.
+
+The demo is **Created** before its first day, then **Running**, then **Ended** after its last day. You and the reseller are told once before the end. When an order of this institution, for this brand, is paid, **Attach the sale** makes the demo **Converted**.
 
 ## Requests from the brands' websites
 

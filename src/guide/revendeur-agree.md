@@ -103,6 +103,14 @@ Chaque installation affiche sa clé, ses **licences**, le **type de licence scol
 
 **Clé de licence et vérification quotidienne.** La clé de licence de chaque installation est remise à l'activation de la commande ; le serveur ERA la présente chaque jour à Naia, avec son empreinte et son adresse. Vous ne voyez pas la clé signée : elle est enregistrée par edPage (l'administrateur) à partir du domaine et de l'empreinte que l'équipe ERA lui donne. Si un serveur change d'adresse ou de machine, demandez à edPage d'utiliser « Changer de serveur » : l'ancienne clé est révoquée. Sans vérification depuis 3 jours, vous recevez l'alerte « Clé non vérifiée » ; à 7 jours, l'installation passe en **Lecture seule** jusqu'à la vérification suivante (ces alertes ne partent qu'une fois que l'administrateur a activé « Vérification quotidienne exigée », c'est-à-dire quand l'appel quotidien d'ERA est en service ; d'ici là, rien n'est signalé).
 
+## Demander une démo {#demos}
+
+**Réseau commercial > Mes clients et ventes**, page **Démos** : **Demander une démo** pour un établissement (marque, nom, pays, contact et besoin à montrer), puis **Envoyer la demande**. edPage crée le compte d'essai à la main auprès de la marque, pour 60 jours.
+
+Vous ne pouvez demander une démo que pour une marque agréée dont le contrat est signé. Si vous êtes suspendu ou si la marque n'est pas ouverte, la page dit pourquoi ; une suspension pour un solde impayé ferme la page. Une seule démo est ouverte à la fois pour un établissement et une marque, et pas pour un établissement déjà suivi par un autre.
+
+La page montre vos seules démos : **Demandée**, **Créée**, **En cours**, **Terminée**, **Convertie** (l'établissement a commandé) ou **Refusée**, avec le motif. Quand le compte est prêt, vous êtes prévenu ; son adresse, son identifiant et ses dates sont sur la page. Naia n'enregistre aucun mot de passe : edPage vous le transmet directement. Vous êtes aussi prévenu une fois avant la fin de l'essai.
+
 ## Payer en deux tranches
 
 Si l'option est ouverte par la Direction, vous pouvez demander à payer **un BCA** ou **le droit d'entrée** d'une marque en deux tranches : **60 %** maintenant, **40 %** à la date de solde que vous choisissez, **entre 3 et 6 mois** après la demande.

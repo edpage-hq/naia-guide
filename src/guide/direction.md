@@ -94,6 +94,12 @@ Toutes les activités de vente vous sont soumises, quel que soit leur montant : 
 
 Le reste (préparation, participants, publication, bilan) est décrit dans [le guide du responsable commercial](./responsable-commercial.md#activites).
 
+## Résultats des ventes et démos {#resultats}
+
+**Ventes et marketing > Résultats > Ventes** montre les ventes par marque, membre, canal, pays et mois. **Exporter (Excel)**, réservé à la Direction, reprend les filtres choisis ; chaque export est noté au journal. Ce qui compte comme une vente est décrit dans [le guide du responsable commercial](./responsable-commercial.md#resultats).
+
+Les [démos des revendeurs](./responsable-commercial.md#demos) sont sous **Ventes et marketing > Gestion des revendeurs > Démos** ; vous pouvez les traiter. Sans responsable commercial actif, c'est la Direction qui est prévenue des demandes.
+
 ## Séances
 
 La **Direction** décide des invitations aux séances de présentation comme le responsable commercial (**Ventes et marketing > Actions de vente > Séances**). Chaque séance liste les écoles évaluées sur le terrain, la meilleure note d'abord, avec la décision proposée par la grille : vous choisissez **Invitée**, **Attente** ou **Non retenue**, avec une note, ou **Appliquer la décision proposée** en une fois. Chaque décision est au journal d'audit (qui, quand, avant, après), et Naia prévient si les invitées dépassent les places. **Exporter les invitées** donne la liste Excel des écoles invitées. Voir [le guide du responsable commercial](./responsable-commercial.md#seances).

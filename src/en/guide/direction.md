@@ -94,6 +94,12 @@ Every sales activity is submitted to you, whatever its amount: they appear in yo
 
 The rest (preparation, participants, publication, report) is described in [the sales manager's guide](./responsable-commercial.md#activities).
 
+## Sales results and demos {#results}
+
+**Sales & marketing > Sales results > Sales** shows the sales by brand, member, channel, country and month. **Export (Excel)**, reserved for the Direction, follows the chosen filters; each export is written to the activity log. What counts as a sale is described in [the sales manager's guide](./responsable-commercial.md#results).
+
+The [resellers' demos](./responsable-commercial.md#demos) are under **Sales & marketing > Reseller management > Demos**; you can handle them. Without an active sales manager, the Direction is told of the requests.
+
 ## Sessions
 
 The **Direction** decides the invitations to presentation sessions like the sales manager (**Sales & marketing > Sales actions > Sessions**). Each session lists the schools assessed in the field, best score first, with the decision the grid proposes: you choose **Invited**, **Waiting** or **Not retained**, with a note, or **Apply the proposed decision** in one go. Every decision is in the audit log (who, when, before, after), and Naia warns when the invitations exceed the seats. **Export the invited schools** gives the Excel list of the invited schools. See [the sales manager's guide](./responsable-commercial.md#sessions).

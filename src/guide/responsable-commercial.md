@@ -45,6 +45,12 @@ Pour une offre à **Montant libre**, ou dont le prix est saisi à la vente (doma
 
 **Bilan mensuel** (**Ventes et marketing > Résultats**) donne, pour chaque mois écoulé, le bilan de chaque marque (ERA, ELEIS, NEXTBOXX, SEDVER) : le total du réseau, puis chaque membre. Il est établi tout seul le 1er du mois à 6 h et vous êtes prévenu quand il est prêt. Filtrez par mois, marque et membre ; **Exporter en Excel** reprend la vue affichée. Les pistes réattribuées et libérées y sont comptées pour le membre qui les détenait avant. Les mois d'avant la mise en service de ce bilan ne sont pas reconstitués en entier.
 
+## Résultats des ventes {#resultats}
+
+**Ventes et marketing > Résultats > Ventes** donne le **Montant des ventes** et le **Nombre de ventes** de la période choisie (du 1er janvier à aujourd'hui si vous ne choisissez rien), puis leur détail **Par marque**, **Par membre**, **Par canal**, **Par pays** et **Par mois**, et la **Liste des ventes**. Les montants sont en FCFA. Filtrez par marque, membre, canal et pays. La Direction seule peut exporter.
+
+Une vente est une proposition avec un paiement confirmé, un dossier d'apprenant NEXTBOXX avec une tranche payée, ou une commande de revendeur payée. Elle est comptée une seule fois, à la date de son premier paiement. Les remboursements versés en sont retirés ; une vente entièrement remboursée n'est pas comptée. La ligne **Non renseigné** réunit les ventes sans marque (SEDVER), sans membre (vente directe) ou sans pays. Les factures de projets et les factures d'hébergement de WHMCS ne sont pas comptées.
+
 ## Activités de vente {#activites}
 
 **Ventes et marketing > Actions de vente > Activités** liste les séances, concours, événements, interviews, offres, campagnes et autres actions, avec leur type, leur marque, leurs dates et leur statut : **Brouillon**, **À valider**, **Validée**, **En cours**, **Bilan à faire**, **Terminée** ou **Annulée**. Trois filtres : type, marque, statut.
@@ -105,6 +111,16 @@ Ces écrans sont dans **Ventes et marketing > Gestion du réseau**.
 ### Revendeur résilié : suivi direct
 
 Les établissements d'un revendeur résilié sont suivis par edPage. À l'échéance de leur maintenance, vous recevez une alerte : proposez-leur la maintenance annuelle (20 % du prix catalogue). Quand l'établissement accepte, ouvrez la fiche du revendeur, onglet **Installations et maintenance**, et cliquez **Renouvellement de maintenance accepté** : pour une installation en marque blanche, cela demande à l'équipe ERA le passage à la marque d'edPage. **Écrire à l'établissement** envoie un e-mail à son contact et le consigne au journal.
+
+## Démos des revendeurs {#demos}
+
+**Ventes et marketing > Gestion des revendeurs > Démos** liste les demandes de démo (la fiche d'un revendeur montre les siennes, sous ses commandes). Une nouvelle demande vous est notifiée.
+
+1. Créez le compte d'essai auprès de la marque : Naia ne le crée pas.
+2. **Enregistrer le compte d'essai** : adresse, identifiant et date de début. N'écrivez aucun mot de passe et transmettez-le au revendeur en dehors de Naia. L'essai dure 60 jours, premier jour compris.
+3. Sinon, **Refuser la demande**, avec un motif que le revendeur lira.
+
+La démo est **Créée** avant son premier jour, puis **En cours**, puis **Terminée** après le dernier jour. Vous et le revendeur êtes prévenus une fois avant la fin. Quand une commande de cet établissement, pour cette marque, est payée, **Rattacher à la vente** fait passer la démo à **Convertie**.
 
 ## Demandes des sites des marques
 

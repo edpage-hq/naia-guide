@@ -103,6 +103,14 @@ Each installation shows its key, its **licences**, the **school licence type**, 
 
 **Licence key and daily verification.** Each installation's licence key is handed over when the order is activated; the ERA server presents it to Naia every day, with its fingerprint and address. You do not see the signed key: edPage (the administrator) registers it from the domain and fingerprint the ERA team provides. If a server changes address or machine, ask edPage to use "Change server": the old key is revoked. With no check for 3 days, you get the "Key not verified" alert; at 7 days the installation goes **Read only** until the next check (these alerts only go out once the administrator has switched on "Daily verification required", i.e. when ERA's daily call is in service; until then nothing is flagged).
 
+## Asking for a demo {#demos}
+
+**Sales network > My clients and sales**, **Demos** page: **Ask for a demo** for an institution (brand, name, country, contact and what to show), then **Send the request**. edPage creates the trial account by hand at the brand, for 60 days.
+
+You can only ask for a demo of an approved brand whose contract is signed. If you are suspended or the brand is not open, the page says why; a suspension for an unpaid balance closes the page. Only one demo is open at a time for an institution and a brand, and none for an institution someone else already follows.
+
+The page shows your demos only: **Requested**, **Created**, **Running**, **Ended**, **Converted** (the institution ordered) or **Refused**, with the reason. You are told when the account is ready; its address, login and dates are on the page. Naia keeps no password: edPage gives it to you directly. You are also told once before the trial ends.
+
 ## Paying in two installments
 
 If the Direction has opened the option, you can ask to pay **an activation order (BCA)** or the **entry fee** of a brand in two installments: **60%** now, **40%** on the balance date you choose, **3 to 6 months** after the request.
