@@ -220,6 +220,8 @@ The bell shows your ten latest notifications. **See all notifications** opens th
 - click a notification to open the page concerned. If the item has been deleted since, Naia tells you and leaves you on the list;
 - **Mark all as read**.
 
+**A notification left unopened is sent again.** If you do not open a notification shown only in Naia, it also reaches you by e-mail after 6 hours (this delay is a setting). The on-call alert and incidents on data do not wait. Sign-in codes and security messages are unchanged. Naia sends no message by WhatsApp today.
+
 Each project also has built-in messaging to talk with the other participants without leaving Naia.
 
 ## Language

@@ -220,6 +220,8 @@ La cloche montre vos dix dernières notifications. **Voir toutes les notificatio
 - cliquer sur une notification pour ouvrir la page concernée. Si l'élément a été supprimé depuis, Naia vous le dit et vous laisse sur la liste ;
 - **Tout marquer comme lu**.
 
+**Une notification non ouverte est renvoyée.** Si vous n'ouvrez pas une notification affichée seulement dans Naia, elle vous arrive aussi par e-mail après 6 heures (ce délai se règle). L'alerte d'astreinte et les incidents sur des données n'attendent pas. Les codes de connexion et les messages de sécurité ne changent pas. Naia n'envoie aujourd'hui aucun message par WhatsApp.
+
 Chaque projet a aussi une messagerie intégrée pour échanger avec les autres intervenants sans quitter Naia.
 
 ## Langue

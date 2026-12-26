@@ -86,6 +86,12 @@ These screens are spread over the menus:
 
 **Contractor objectives.** The objectives copied to each new independent contractor contract are set in **Settings and access > General settings > Contractor objectives** (administrator and Direction): one line per brand, month and indicator, with an optional reason; each change keeps its history. A month with no line has no target, only the monthly review, and months beyond the trial length are not copied. Contracts already opened keep their objectives: edit them contract by contract.
 
+## Notifications: texts and sendings {#notification-texts}
+
+- **Settings and access > General settings > Notification texts**: choose the language, then **Edit**. Use only the offered fields, between curly brackets; an unknown field is refused. A saved text is **Waiting for validation**: it is used once the Direction has clicked **Validate**. **Back to the text of Naia** removes your text. Sign-in codes, passwords and security messages are not editable.
+- **Settings and access > General settings > Sendings**: the **Failed sendings**, to follow up, and the **Proof of contractual sendings** (date, recipient, channel). The content of the messages is not shown there.
+- In **Settings**, tab **Notifications**: the delay before the next channel (6 hours; 0 to send nothing again). In the **Commercial** tab: the number of days of warning before a lead is released (0: no warning).
+
 ## Back-office settings
 
 The **Settings** screen (**Settings and access > General settings > Settings**) is reserved for the administrator. Values are grouped by tab. A change takes effect immediately or at a future date, never in the past; you give a reason, and the old value stays in the history with its author. Screens and messages that mention a setting display the value in force.

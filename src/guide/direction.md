@@ -179,6 +179,12 @@ L'écran **Paramètres** est réservé à l'administrateur. Pour les réglages c
 
 **Ce que vous réglez vous-même, sans passer par l'administrateur** (ces réglages n'apparaissent pas dans Paramètres) : le plafond du responsable d'Unité et les seuils des ordres de paiement et des charges de la paie (**Comptes, moyens et listes**), le taux de la remise du code partenaire (**Tarifs**), les coordonnées de paiement imprimées sur la facture de renouvellement SEDVER et le compte responsable des projets « Hébergement SEDVER » (**Messages SEDVER**).
 
+## Textes des notifications
+
+Dans **Paramétrage et accès > Paramètres généraux > Textes des notifications**, l'administrateur propose un nouveau texte ; il ne sert qu'après votre clic sur **Valider**. Vous pouvez aussi **Revenir au texte de Naia**. La page **Envois**, à côté, montre les envois en échec et la preuve des envois contractuels.
+
+Vous recevez aussi une notification pour une candidature reçue, une remise demandée et une pièce de vente qui attend votre validation.
+
 ## Pièces de vente
 
 Vous validez les devis, les factures pro forma, les factures, les bons de livraison et les avoirs préparés par l'administrateur ou par Naia. Ils attendent dans **À décider**, sous **Pièces de vente à valider** ; les pages sont dans **Finances > Facturation**.

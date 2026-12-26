@@ -86,6 +86,12 @@ Ces écrans sont répartis dans les menus :
 
 **Objectifs des contractants.** Les objectifs recopiés dans chaque nouveau contrat de commercial indépendant se règlent dans **Paramétrage et accès > Paramètres généraux > Objectifs des contractants** (administrateur et Direction) : une ligne par marque, mois et indicateur, avec un motif facultatif ; chaque modification garde son historique. Un mois sans ligne n'a pas d'objectif, seulement le bilan mensuel, et les mois au-delà de la durée de l'essai ne sont pas recopiés. Les contrats déjà ouverts gardent leurs objectifs : modifiez-les contrat par contrat.
 
+## Notifications : textes et envois {#notifications-textes}
+
+- **Paramétrage et accès > Paramètres généraux > Textes des notifications** : choisissez la langue, puis **Modifier**. Écrivez seulement les champs proposés, entre accolades ; un champ inconnu est refusé. Le texte enregistré est **En attente de validation** : il sert une fois que la Direction a cliqué sur **Valider**. **Revenir au texte de Naia** retire votre texte. Les codes de connexion, les mots de passe et les messages de sécurité ne se modifient pas.
+- **Paramétrage et accès > Paramètres généraux > Envois** : les **Envois en échec**, à suivre, et la **Preuve des envois contractuels** (date, destinataire, canal). Le contenu des messages n'y figure pas.
+- Dans **Réglages**, onglet **Notifications** : « Délai avant le canal suivant » (6 heures ; 0 pour ne rien renvoyer). Dans l'onglet **Commercial** : le nombre de jours d'avertissement avant la libération d'une piste (0 : pas d'avertissement).
+
 ## Réglages du back-office
 
 L'écran **Paramètres** (**Paramétrage et accès > Paramètres généraux > Réglages**) est réservé à l'administrateur. Les valeurs sont rangées par onglet. Un changement prend effet tout de suite ou à une date future, jamais dans le passé ; vous indiquez un motif, et l'ancienne valeur reste dans l'historique avec son auteur. Les écrans et messages qui citent un réglage affichent la valeur en vigueur.

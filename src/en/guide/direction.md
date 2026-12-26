@@ -179,6 +179,12 @@ The **Settings** screen is reserved to the administrator. For the settings below
 
 **What you set yourself, without the administrator** (these settings do not appear in Settings): the Unit manager ceiling and the thresholds of payment orders and payroll charges (**Accounts, means and lists**), the partner code discount rate (**Prices**), the payment details printed on the SEDVER renewal invoice and the account in charge of the "Hébergement SEDVER" projects (**SEDVER messages**).
 
+## Notification texts
+
+In **Settings and access > General settings > Notification texts**, the administrator proposes a new text; it is used only after you click **Validate**. You can also go **Back to the text of Naia**. The **Sendings** page next to it shows the failed sendings and the proof of contractual sendings.
+
+You are also notified of an application received, a discount asked for and a sales document waiting for your validation.
+
 ## Sales documents
 
 You validate the quotes, proforma invoices, invoices, delivery notes and credit notes prepared by the administrator or by Naia. They wait in **To decide**, under **Sales pieces to validate**; the pages are in **Finance > Billing**.
