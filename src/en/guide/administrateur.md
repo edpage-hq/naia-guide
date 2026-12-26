@@ -30,9 +30,9 @@ You hold many roles: Naia warns you through the **Home** page, through notificat
 
 **What Naia does by itself.** A database backup around 1:30 am; unpaid reminders, task deadline reminders and the preparation of SEDVER renewals around 8 am; the release of payment orders after their pause, every 5 minutes; the release of held commissions around 6 am; the monthly lead report on the 1st of the month.
 
-**Every morning.** Open **Home** and handle the Cash validations, then the account requests and the submissions. Read your notifications. If a message to or from a product failed, resend it from **Settings and access > Platforms > Exchanges**.
+**Every morning.** Open **Home** and handle the Cash validations, then the account requests and the submissions. Read your notifications. If a message to or from a platform is in error, deal with it from **Settings and access > Platforms > Exchanges**.
 
-**Every month.** Review the active accounts and their roles (suspend those no longer needed), the WHMCS products waiting to be sorted, failed messages, SEDVER hostings whose renewal date is near, and the recent history of **Settings**. Read the audit log (**Settings and access > Activity log**) if something surprised you.
+**Every month.** Review the active accounts and their roles (suspend those no longer needed), the WHMCS products waiting to be sorted, messages in error, SEDVER hostings whose renewal date is near, and the recent history of **Settings**. Read the audit log (**Settings and access > Activity log**) if something surprised you.
 
 ## Accounts and access
 
@@ -80,7 +80,7 @@ These screens are spread over the menus:
 - **Settings and access > General settings > Letterhead**: the footer text of every issued document. Each change creates a new dated version; a document keeps the version in force when it was issued;
 - **Documents > Templates** (legal templates): the independent sales agent contract, referrer agreement, influence partner charter, product agreements. A published version is never edited: publish a new one, with a reason. The signatories concerned then sign it again;
 - **Projects > Projects > Submissions** (pole submissions): see below;
-- **Settings and access > Platforms > Exchanges**: the messages exchanged with ERA, ELEIS, Kura and SEDVER. A failed or pending message can be resent from here;
+- **Settings and access > Platforms > Exchanges**: the state of the platforms and the messages exchanged with them (see [Exchanges with the platforms](#platform-exchanges));
 - **Settings and access > Platforms > WHMCS products**: the mapping between WHMCS products and the grid's offers. An unknown product waits to be sorted here;
 - **Documents > Codification register > Series**: the read-only register of document series and number prefixes (FAC for an invoice, ANT for a document from before 2026, CCI, CAA…). For each: what it stands for, an example, whether Naia manages it or it is only a reference card, its confidentiality level (public, client, internal or restricted) and the next number of the year, shown without being used up. The Direction can open it too. Documents from before 2026 carry an earlier reference `ANT-AAAA-NNN`.
 
@@ -91,6 +91,21 @@ These screens are spread over the menus:
 - **Settings and access > General settings > Notification texts**: choose the language, then **Edit**. Use only the offered fields, between curly brackets; an unknown field is refused. A saved text is **Waiting for validation**: it is used once the Direction has clicked **Validate**. **Back to the text of Naia** removes your text. Sign-in codes, passwords and security messages are not editable.
 - **Settings and access > General settings > Sendings**: the **Failed sendings**, to follow up, and the **Proof of contractual sendings** (date, recipient, channel). The content of the messages is not shown there.
 - In **Settings**, tab **Notifications**: the delay before the next channel (6 hours; 0 to send nothing again). In the **Commercial** tab: the number of days of warning before a lead is released (0: no warning).
+
+## Exchanges with the platforms {#platform-exchanges}
+
+**Settings and access > Platforms > Exchanges** (administrator; Management reads).
+
+- **State of the platforms**: for each one, what is configured (never showing a key), the last message received and the last error. **No message yet** does not mean the platform is down. **Not connected**: nothing is configured.
+- **Messages**: one line per message, with its status: **Received**, **Error**, **Corrected** or **Ignored** for those a platform sends; **Delivered**, **Waiting for connection**, **Pending** or **Error** for those Naia sends. Filter by platform, status or period, then **Open**.
+- **Content**: the field names are the platform's. Secrets and fields Naia does not know are never shown. Personal data is masked; **Show the personal data** shows it once, and that is written to the log.
+- **Replay** a message in error, with a reason, once the cause is fixed (for instance after linking the client). Naia makes the same checks again. A message already treated, replaced by a newer one or whose data was corrected since is marked **Ignored**: nothing is counted twice.
+- **Cannot be replayed**: a message with an invalid signature, a key check, an e-mail to support, a reading of Kura (Naia reads Kura every hour), an incomplete or unkept content, and messages in error received before this screen. The page says why.
+- **Send again** a message of Naia that did not leave, with a reason.
+- **Correct**, with a reason: the server, physical infrastructure, renewal date or last invoice of a hosting; the name, organization or phone of a lead (show the personal data first). The content received stays as it came. The amount and the e-mail address are corrected on their record.
+- **Value changed by the platform**: if a later message changes a value corrected by hand, a box says so at the top of the page. Check the record, then click **Change seen**.
+
+A notification tells you, at most once a day per platform, when a message is in error.
 
 ## Back-office settings
 
@@ -379,7 +394,7 @@ The **Projects > Projects > Submissions** page gathers the requests that need yo
 SEDVER is edPage's website hosting activity. **Settings and access > Platforms > SEDVER** (administrator and Direction) lists the hostings of SEDVER's clients, by renewal date: client, domain, renewal date, yearly amount, **source and date of reception** (WHMCS, reprise or entry by hand) and state (active, suspended, ended). Filter by state or source, or search a domain or a client.
 
 - **A hosting's card**: domain, server, SSL certificate, backups, physical infrastructure, last invoice, and where the information comes from. The history below keeps the receptions and corrections, with the value before and after.
-- **Correct** a received value: the correction is written to the log (who, when, before, after). The source and the date of reception stay those of the last message received.
+- **Correct** a received value: for a hosting that came from SEDVER, a **Reason** is asked. The correction is written to the log (who, when, before, after). The source and the date of reception stay those of the last message received.
 - **Enter a hosting**: for a hosting SEDVER did not send (source "Entered by hand"). A client cannot have the same domain twice; a line can carry several domains, as the client is invoiced.
 - The **client's record** (**Clients and contracts > Clients > Clients**) lists its hostings and their renewal date. A client with hostings cannot be deleted.
 - New hostings do not arrive on their own yet: WHMCS sends no domain or renewal date, a flow on SEDVER's side is needed (see the API). Until then, enter them by hand. The renewal cycle starts from the renewal date: see **SEDVER renewals** below.
@@ -390,7 +405,7 @@ SEDVER is edPage's website hosting activity. **Settings and access > Platforms >
 
 The message texts and the account in charge of the "Hébergement SEDVER" projects are edited by Management alone (**Settings and access > Platforms > SEDVER messages**); you read them. The detail of the cycle (three-month alert, validation, reminders, resellers) is in [the Management guide](./direction#sedver-renewals).
 
-**Settings and access > Platforms > Kura and Sève** is read-only for you, as for Management (see [Kura and Sève](./direction#kura-and-seve)); messages exchanged with Kura are resent from **Settings and access > Platforms > Exchanges**.
+**Settings and access > Platforms > Kura and Sève** is read-only for you, as for Management (see [Kura and Sève](./direction#kura-and-seve)); messages exchanged with Kura are listed in **Settings and access > Platforms > Exchanges**.
 
 ## Access inventory
 

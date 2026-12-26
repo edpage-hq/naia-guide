@@ -451,6 +451,12 @@ Les textes des conventions et des chartes citent leurs propres taux : ils ne sui
 - **Décisions reçues** : admission, refus, **rétractation**, annulation, remboursement, de la plus récente à la plus ancienne, avec la date de la décision quand Kura la donne et la date de réception.
 - Une rétractation est enregistrée et visible ici. Naia **reprend alors la commission** des tranches déjà encaissées : une ligne de reprise est déduite de la fiche de commissions suivante, sans modifier les fiches déjà émises. Le délai de rétractation (15 jours après l'admission par défaut, réglage « Délai de rétractation NEXTBOXX », onglet Commissions) se règle par l'administrateur dans **Paramétrage et accès > Paramètres généraux > Réglages** ; la commission de la première tranche reste « en attente » jusqu'à sa fin.
 
+## Échanges avec les plateformes {#echanges-plateformes}
+
+**Paramétrage et accès > Plateformes > Échanges** (en lecture pour vous) montre l'état de chaque plateforme et les messages échangés avec elle : **Reçu**, **Erreur**, **Corrigé** ou **Ignoré**, avec la cause d'une erreur et les corrections faites à la main, avec leur motif. Les données personnelles restent masquées. Rejouer, corriger et afficher les données personnelles reviennent à l'administrateur.
+
+Quand Kura rembourse ou annule une tranche, vous recevez un avis **Encaissement annulé** : l'argent sort de la caisse NEXTBOXX et la commission est reprise sur la fiche suivante.
+
 ## Options CREOPSE et infrastructure physique
 
 - **Licence de contenus CREOPSE** : option d'un **devis de projet** de site web (« Site vitrine / présence digitale » ou « Présence digitale + application mobile »), pas des propositions ERA et ELEIS. Sur le devis (**Finances > Facturation > Devis**, côté administrateur), choisissez le **type de projet prévu** : si c'est l'un des deux, un champ « Option : licence de contenus CREOPSE » apparaît ; son montant reste hors total et le PDF l'indique « en option ». Quand le client a répondu, passez le devis à « Accepté » et **notez s'il a pris l'option** : oui, la ligne est ajoutée au devis (total, PDF, projet) ; non, elle disparaît. Ce choix est tracé au journal. Aucune commission. Les starters des applications sont un outil interne : ils ne figurent sur aucun devis.

@@ -32,7 +32,7 @@ Vous avez beaucoup de rôles : Naia vous prévient par la page **Accueil**, par 
 
 **Chaque matin.** Ouvrez **Accueil** et traitez les validations de la Caisse, puis les demandes de compte et les soumissions. Lisez vos notifications. Si un envoi ou un échange avec un produit a échoué, renvoyez-le depuis **Paramétrage et accès > Plateformes > Échanges**.
 
-**Chaque mois.** Passez en revue les comptes actifs et leurs rôles (suspendez ceux qui ne servent plus), les produits WHMCS à classer, les messages en échec, les hébergements SEDVER dont l'échéance approche et l'historique récent des **Paramètres**. Relisez le journal d'audit (**Paramétrage et accès > Journal d’activité**) si quelque chose vous a surpris.
+**Chaque mois.** Passez en revue les comptes actifs et leurs rôles (suspendez ceux qui ne servent plus), les produits WHMCS à classer, les messages en erreur, les hébergements SEDVER dont l'échéance approche et l'historique récent des **Paramètres**. Relisez le journal d'audit (**Paramétrage et accès > Journal d’activité**) si quelque chose vous a surpris.
 
 ## Comptes et accès
 
@@ -80,7 +80,7 @@ Ces écrans sont répartis dans les menus :
 - **Paramétrage et accès > Paramètres généraux > Papier à en-tête** : le texte du pied de page de tous les documents émis. Chaque modification crée une nouvelle version datée ; un document garde la version en vigueur à son émission ;
 - **Documents > Modèles** (modèles juridiques) : contrat du commercial indépendant, convention d'apport, charte du partenaire d'influence, conventions des produits. Une version publiée ne se modifie jamais : publiez-en une nouvelle, avec un motif. Les signataires concernés la signent alors de nouveau ;
 - **Projets > Projets > Soumissions** (soumissions des pôles) : voir ci-dessous ;
-- **Paramétrage et accès > Plateformes > Échanges** : les messages échangés avec ERA, ELEIS, Kura et SEDVER. Un message en échec ou en attente se renvoie d'ici ;
+- **Paramétrage et accès > Plateformes > Échanges** : l'état des plateformes et les messages échangés avec elles (voir [Échanges avec les plateformes](#echanges-plateformes)) ;
 - **Paramétrage et accès > Plateformes > Produits WHMCS** : la correspondance entre les produits WHMCS et les offres de la grille. Un produit inconnu attend d'être classé ici ;
 - **Documents > Registre de codification > Séries** : le registre des séries de documents et des préfixes de numéros (FAC pour une facture, ANT pour un document d'avant 2026, CCI, CAA…), en lecture seule. Pour chacun : ce qu'il désigne, un exemple, s'il est géré dans Naia ou seulement une fiche de référence, son niveau de confidentialité (public, client, interne ou restreint) et le prochain numéro de l'année, affiché sans être consommé. La Direction y a aussi accès. Les pièces hors 2026 portent une référence antérieure `ANT-AAAA-NNN`.
 
@@ -91,6 +91,21 @@ Ces écrans sont répartis dans les menus :
 - **Paramétrage et accès > Paramètres généraux > Textes des notifications** : choisissez la langue, puis **Modifier**. Écrivez seulement les champs proposés, entre accolades ; un champ inconnu est refusé. Le texte enregistré est **En attente de validation** : il sert une fois que la Direction a cliqué sur **Valider**. **Revenir au texte de Naia** retire votre texte. Les codes de connexion, les mots de passe et les messages de sécurité ne se modifient pas.
 - **Paramétrage et accès > Paramètres généraux > Envois** : les **Envois en échec**, à suivre, et la **Preuve des envois contractuels** (date, destinataire, canal). Le contenu des messages n'y figure pas.
 - Dans **Réglages**, onglet **Notifications** : « Délai avant le canal suivant » (6 heures ; 0 pour ne rien renvoyer). Dans l'onglet **Commercial** : le nombre de jours d'avertissement avant la libération d'une piste (0 : pas d'avertissement).
+
+## Échanges avec les plateformes {#echanges-plateformes}
+
+**Paramétrage et accès > Plateformes > Échanges** (administrateur ; la Direction consulte).
+
+- **État des plateformes** : pour chacune, ce qui est configuré (sans jamais montrer une clé), le dernier message reçu et la dernière erreur. **Aucun message pour l'instant** ne veut pas dire que la plateforme est en panne. **Non branchée** : rien n'est configuré.
+- **Messages** : une ligne par message, avec son statut : **Reçu**, **Erreur**, **Corrigé** ou **Ignoré** pour ceux qu'une plateforme envoie ; **Remis**, **En attente de connexion**, **En cours** ou **Erreur** pour ceux que Naia envoie. Filtrez par plateforme, statut ou période, puis **Ouvrir**.
+- **Contenu** : les noms des champs sont ceux de la plateforme. Les secrets et les champs que Naia ne connaît pas ne sont jamais affichés. Les données personnelles sont masquées ; **Afficher les données personnelles** les montre une fois, et l'affichage est inscrit au journal.
+- **Rejouer** un message en erreur, avec un motif, quand la cause est réglée (par exemple après avoir relié le client). Naia refait les mêmes contrôles. Un message déjà traité, remplacé par un plus récent ou dont la donnée a été corrigée depuis est classé **Ignoré** : rien n'est compté deux fois.
+- **Ne se rejouent pas** : un message à la signature invalide, une vérification de clé, un e-mail au support, une lecture de Kura (Naia relit Kura toutes les heures), un contenu incomplet ou non conservé, et les messages en erreur reçus avant cet écran. La page dit pourquoi.
+- **Renvoyer** un message de Naia qui n'est pas parti, avec un motif.
+- **Corriger**, avec un motif : le serveur, l'infrastructure physique, la date d'échéance ou la dernière facture d'un hébergement ; le nom, l'organisation ou le téléphone d'une piste (affichez d'abord les données personnelles). Le contenu reçu reste tel qu'il est arrivé. Le montant et l'adresse e-mail se corrigent sur leur fiche.
+- **Valeur changée par la plateforme** : si un message suivant change une valeur corrigée à la main, un encadré le signale en haut de la page. Vérifiez la fiche, puis cliquez sur **Changement vu**.
+
+Un avis vous prévient, au plus une fois par jour et par plateforme, quand un message est en erreur.
 
 ## Réglages du back-office
 
@@ -379,7 +394,7 @@ La page **Projets > Projets > Soumissions** rassemble les demandes qui attendent
 SEDVER est l'activité d'hébergement de sites d'edPage. **Paramétrage et accès > Plateformes > SEDVER** (administrateur et Direction) liste les hébergements des clients de SEDVER, par échéance : client, domaine, échéance, montant annuel, **source et date de réception** (WHMCS, reprise ou saisie à la main) et état (actif, suspendu, terminé). Filtrez par état ou par source, ou cherchez un domaine ou un client.
 
 - **Fiche d'un hébergement** : domaine, serveur, certificat SSL, sauvegardes, infrastructure physique, dernière facture, et l'origine de l'information. L'historique dessous garde les réceptions et les corrections, avec la valeur avant et après.
-- **Corriger** une donnée reçue : la correction est enregistrée au journal (qui, quand, avant, après). La source et la date de réception restent celles du dernier message reçu.
+- **Corriger** une donnée reçue : pour un hébergement venu de SEDVER, un **Motif** est demandé. La correction est enregistrée au journal (qui, quand, avant, après). La source et la date de réception restent celles du dernier message reçu.
 - **Saisir un hébergement** : pour un hébergement que SEDVER n'a pas envoyé (source « Saisie à la main »). Un client ne peut pas avoir deux fois le même domaine ; une ligne peut porter plusieurs domaines, tels que le client est facturé.
 - La **fiche du client** (**Clients et contrats > Clients > Clients**) liste ses hébergements et leur échéance. Un client qui a des hébergements ne peut pas être supprimé.
 - Les hébergements nouveaux n'arrivent pas encore tout seuls : WHMCS n'envoie ni domaine ni échéance, il faut un flux côté SEDVER (voir l'API). D'ici là, saisissez-les à la main. Le cycle de renouvellement part de l'échéance : voir **Renouvellements SEDVER** ci-dessous.
@@ -390,7 +405,7 @@ La **Direction** valide les factures de renouvellement SEDVER ; vous les lisez (
 
 Les textes des messages et le compte responsable des projets « Hébergement SEDVER » sont modifiés par la Direction seule (**Paramétrage et accès > Plateformes > Messages SEDVER**) ; vous les lisez. Le détail du cycle (alerte à trois mois, validation, rappels, revendeurs) est dans [le guide de la Direction](./direction#renouvellements-sedver).
 
-**Paramétrage et accès > Plateformes > Kura et Sève** est en lecture pour vous comme pour la Direction (voir [Kura et Sève](./direction#kura-et-seve)) ; les messages échangés avec Kura se renvoient depuis **Paramétrage et accès > Plateformes > Échanges**.
+**Paramétrage et accès > Plateformes > Kura et Sève** est en lecture pour vous comme pour la Direction (voir [Kura et Sève](./direction#kura-et-seve)) ; les messages échangés avec Kura sont listés dans **Paramétrage et accès > Plateformes > Échanges**.
 
 ## Inventaire des accès
 

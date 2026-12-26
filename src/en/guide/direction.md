@@ -451,6 +451,12 @@ The texts of the agreements and charters state their own rates: they do not foll
 - **Decisions received**: admission, refusal, **withdrawal**, cancellation, refund, most recent first, with the decision date when Kura gives it and the date of reception.
 - A withdrawal is recorded and shown here. Naia then **takes the commission back** on the installments already collected: a reversal line is deducted from the next commission sheet, without changing the sheets already issued. The withdrawal period (15 days after admission by default, "NEXTBOXX withdrawal period" setting, Commissions tab) is set by the administrator in **Settings and access > General settings > Settings**; the first installment's commission stays "pending" until it ends.
 
+## Exchanges with the platforms {#platform-exchanges}
+
+**Settings and access > Platforms > Exchanges** (read only for you) shows the state of each platform and the messages exchanged with it: **Received**, **Error**, **Corrected** or **Ignored**, with the cause of an error and the corrections made by hand, with their reason. Personal data stays masked. Replaying, correcting and showing personal data are the administrator's.
+
+When Kura refunds or cancels an installment, you get a **Payment received cancelled** notification: the money leaves the NEXTBOXX register and the commission is taken back on the next sheet.
+
 ## CREOPSE option and physical infrastructure
 
 - **CREOPSE content licence**: an option of a website **project quote** ("Showcase website / digital presence" or "Digital presence + mobile app"), not of ERA or ELEIS proposals. On the quote (**Finance > Billing > Quotes**, on the administrator's side), choose the **planned project type**: for one of those two, an "Option: CREOPSE content licence" field appears; its amount stays outside the total and the PDF marks it "optional". Once the customer has answered, set the quote to "Accepted" and **note whether they took the option**: yes, the line is added to the quote (total, PDF, project); no, it disappears. The choice is logged. No commission. The apps' starters are an internal tool: they appear on no quote.
