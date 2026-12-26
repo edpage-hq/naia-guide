@@ -321,15 +321,9 @@ The reminder and follow-up days are set by Management, in **Finance > Finance se
 
 ### Payroll
 
-| Setting                                | Default    | Effect                                                                                                     |
-| -------------------------------------- | ---------- | ---------------------------------------------------------------------------------------------------------- |
-| Employee CNSS (Togo)                   | 4 %        | Employee share of the social contributions, on the gross. To validate by a payroll expert.                 |
-| Employer CNSS (Togo)                   | 17.5 %     | Employer share of the social contributions, on the gross, planned as an expense. To validate by an expert. |
-| Professional expenses deduction (Togo) | 28 %       | Share of the taxable pay deducted before the income tax scale. To validate by an expert.                   |
-| Yearly income tax scale (Togo)         | Togo scale | 'from: rate' brackets, in FCFA per year, comma-separated. To validate by an expert.                        |
-| Overtime increase                      | 25 %       | Increase applied to the hourly rate (base salary ÷ monthly hours).                                         |
-| Monthly hours                          | 173.33 h   | Basis of the hourly rate.                                                                                  |
-| Social charges and taxes due day       | 15         | Day of the next month when the contributions and the withheld tax are due.                                 |
+| Setting                          | Default | Effect                                                                     |
+| -------------------------------- | ------- | -------------------------------------------------------------------------- |
+| Social charges and taxes due day | 15      | Day of the next month when the contributions and the withheld tax are due. |
 
 ## Billing
 

@@ -144,7 +144,7 @@ La page **Caisse** liste les **Sorties à enregistrer** : les ordres validés et
 - Sur une facture **À payer**, **Demander le paiement** crée la demande de dépense en FCFA. Elle suit la décision habituelle, puis son ordre. La facture devient **Payée** quand la dépense l'est.
 - **État des factures à payer (PDF)** donne la liste à payer et son total.
 
-**Finances > Dépenses et paiements > Prestataires** montre, par mission, le montant convenu, ce qui est **payé** et ce qui **reste dû**, avec un total par prestataire. Filtrez par prestataire, par projet ou sur **Reste dû**. Seule une facture payée compte comme payée ; un paiement annulé revient dans le reste dû. Un montant non fixé s'affiche **À fixer** et n'entre pas dans les totaux. Cet écran se consulte seulement : le paiement passe toujours par les **Ordres de paiement**.
+**Finances > Dépenses et paiements > Prestataires** montre, par mission, le montant convenu, ce qui est **payé** et ce qui **reste dû**, avec un total par prestataire. Filtrez par prestataire, par projet ou sur **Reste dû**. Seule une facture payée compte comme payée ; un paiement annulé revient dans le reste dû. Un montant non fixé s'affiche **À fixer** et n'entre pas dans les totaux. Le paiement passe toujours par les **Ordres de paiement**. La Direction peut retenir une somme sur une facture validée : l'ordre ne porte plus que le reste. Si le montant change pendant que votre page est ouverte, Naia refuse le paiement et vous donne le nouveau montant.
 
 ## Déclaration de perte {#declaration-de-perte}
 

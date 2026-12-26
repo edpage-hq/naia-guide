@@ -83,17 +83,17 @@ Pour une arrivée ou un départ, envoyez une **demande de création ou de retrai
 
 ### Paie
 
-Dans **Personnel > Paie**, la liste des lots montre la période, la référence, l'état, le nombre de bulletins et le net. Ouvrez un lot pour voir ses totaux (**Net**, **Brut**, **CNSS salarié**, **IRPP**) ; ses boutons sont en haut de la page. Chaque mois :
+Dans **Personnel > Paie**, la liste des lots montre la période, la référence, l'état, le nombre de bulletins et le net. Ouvrez un lot pour voir ses totaux (**Net**, **Brut**, **Retenues**) ; ses boutons sont en haut de la page. Chaque mois :
 
 1. **Ouvrez le mois** : chaque salarié en poste qui a un salaire de base reçoit un bulletin.
-2. **Saisissez les variables** : primes, heures supplémentaires, retenues. Naia calcule le brut, la CNSS, l'IRPP et le net, avec les taux en vigueur.
+2. **Complétez chaque bulletin** : le montant des **Primes et heures supplémentaires**, puis les retenues données par votre comptable. **Ajouter une retenue** demande un organisme ou un motif et un montant. Laissez cochée **À reverser à cet organisme** pour une cotisation ou un impôt ; décochez-la pour une avance sur salaire. Sans saisie, la retenue est de zéro. **Enregistrer** recalcule le net : le brut moins les retenues.
 3. **Envoyez le lot** à la Direction (**Envoyer à la Direction**), qui le valide ou vous le renvoie avec un motif. Vous ne validez jamais un lot que vous avez préparé.
 
 Un lot passe par trois états : **En préparation** (vous le complétez), **À valider par la Direction**, puis **Validé**. Si la Direction le renvoie, il repasse en préparation avec la mention **Renvoyé par la Direction** et son motif : corrigez, puis envoyez-le de nouveau.
 
-À la validation, les bulletins (`BUL-AAAA-XXX`) sont émis sur le papier en-tête, chaque bulletin reçoit son ordre de paiement dans la Caisse, et les charges sociales et l'IRPP deviennent des dépenses à payer le mois suivant.
+À la validation, les bulletins (`BUL-AAAA-XXX`) sont émis sur le papier en-tête, chaque bulletin reçoit son ordre de paiement dans la Caisse, et les retenues à reverser deviennent des dépenses à payer le mois suivant, une par organisme. Naia ne contient aucun taux et ne calcule pas la part patronale : demandez-la comme une dépense ordinaire.
 
-Naia produit aussi les états à déclarer en Excel (CNSS et IRPP du mois, état annuel) et l'**attestation de travail** (PDF), disponible en haut du dossier du salarié. La télédéclaration se fait hors de Naia. Pour un salarié qui arrive en cours d'année, saisissez ses **cumuls de paie d'ouverture** dans l'onglet **Paie** de son dossier : choisissez l'année, saisissez les cumuls, puis **Enregistrer les cumuls**.
+Sur un lot validé, **État des salaires et prestataires (PDF)** donne les montants payés, les retenues et les sommes à reverser ; les factures des prestataires du mois y figurent. **État du mois (Excel)** et **État annuel (Excel)** servent à préparer vos déclarations. Naia produit aussi l'**attestation de travail** (PDF), disponible en haut du dossier du salarié. La télédéclaration se fait hors de Naia. Pour un salarié qui arrive en cours d'année, saisissez ses **cumuls de paie d'ouverture** dans l'onglet **Paie** de son dossier : choisissez l'année, saisissez les cumuls, puis **Enregistrer les cumuls**.
 
 ## Partie B — Employé {#partie-b-salarie}
 
