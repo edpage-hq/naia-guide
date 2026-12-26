@@ -29,17 +29,22 @@ Les sigles (CI-07…) sont expliqués dans le [glossaire](./glossaire).
 
 La page **Formation** a trois onglets : **À valider**, **Sessions** et **Catalogue**. Elle s'ouvre sur **À valider** quand des inscriptions attendent, sinon sur **Sessions**. En haut de la page, **Nouvelle formation** et, pour l'administrateur et le gestionnaire formation, **Quiz**.
 
-- Chaque formation a un intitulé, un public (acteurs commerciaux, prestataires externes et experts, clients, employés…), un produit éventuel, une durée et un mode.
+- Chaque formation a un intitulé, un public (acteurs commerciaux, prestataires externes et experts, clients, employés…), une marque éventuelle, une durée et un mode.
 - Dans **Catalogue**, **Planifier une session** crée ses sessions : dates, lieu ou lien visio, formateur et nombre de places.
 - **Ajouter un support** dépose les supports de la formation. Ils sont versionnés et lisibles par les participants.
 - **Désactiver** retire une formation du catalogue actif.
 - L'onglet **Sessions** liste les sessions de toutes les formations : celles à venir d'abord, puis les passées.
+- Sur une session à venir, **Modifier** change ses dates, son lieu ou son lien visio, et **Annuler la session** l'annule avec un motif (mêmes personnes que pour la planification). Les inscrits dont l'inscription est encore ouverte sont prévenus. Une session annulée reste listée et ne reçoit plus d'inscription ; inscrivez à nouveau les participants dans une autre session.
 
 ## Inscriptions
 
 - Dans **Catalogue**, **Inscrire** ajoute à la formation un compte, ou un participant sans compte, dans une session ou individuellement.
-- Les acteurs commerciaux sont inscrits automatiquement aux formations de leur rôle et de leurs produits.
+- Les acteurs commerciaux sont inscrits automatiquement aux formations de leur rôle et de leurs marques.
 - Pour une session de mise en service d'un client ERA ou ELEIS, rattachée à son projet de déploiement, le client inscrit lui-même ses participants depuis son espace client, dans la limite des places.
+
+## Messages aux inscrits
+
+À chaque inscription, la personne est prévenue dans Naia et par e-mail : formation, dates, lieu ou lien visio et supports à lire. Sans session, le message le dit. Un participant sans compte reçoit seulement l'e-mail, sans lien vers Naia ; sans adresse e-mail, il ne reçoit rien. Inscrire deux fois la même personne ne crée pas de seconde inscription et n'envoie rien de plus.
 
 ## Présence et validation
 
@@ -51,7 +56,7 @@ Dans l'onglet **À valider** :
 
 La validation a des effets ailleurs dans Naia :
 
-- un acteur commercial qui a validé toutes ses formations voit son **code activé** et ses produits ouverts. Le commercial indépendant doit le faire dans les 10 jours qui suivent la création de son compte (au-delà, seule une alerte est levée) ;
+- un acteur commercial qui a validé toutes ses formations voit son **code activé** et ses marques ouvertes. Le commercial indépendant doit le faire dans les 10 jours qui suivent la création de son compte (au-delà, seule une alerte est levée) ;
 - un commercial indépendant hors Togo ne peut déclarer une préparation du serveur qu'après avoir validé un cours marqué **Habilitation : préparation du serveur** (réglage du cours) ;
 - un prestataire externe ne peut rejoindre un premier projet qu'après avoir validé une formation « Prestataires externes et experts ».
 
@@ -73,7 +78,7 @@ Sur la fiche d'un revendeur agréé (**Ventes et marketing > Gestion des revende
 
 ## Nouvelle version d'une formation
 
-Quand un produit change beaucoup, passez la formation à une nouvelle version avec **Demander une revalidation** (onglet **Catalogue**) : ceux qui l'avaient validée sont réinscrits.
+Quand une marque change beaucoup, passez la formation à une nouvelle version avec **Demander une revalidation** (onglet **Catalogue**) : ceux qui l'avaient validée sont réinscrits.
 
 ## Côté participant
 

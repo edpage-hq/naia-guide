@@ -26,7 +26,22 @@ Deadlines: a reminder is sent the day before each due date, and an alert if it's
 
 ## Your contracts
 
-Before being added to a project, you sign the **framework contract (CT-01)** and the **confidentiality agreement (CT-02)**, with a single code. For each project, a **mission sheet (CT-03)** sets your scope, dates and expenses: tasks can only be given to you once it is signed. These documents are in **My documents**, in your account menu (your name, at the bottom of the left menu); you sign with a code sent by e-mail.
+You sign two documents once, with a single code: the **framework contract (CT-01)** and the **confidentiality agreement (CT-02)**. Without a signed framework contract, no mission can be entrusted to you. Without a signed agreement, you do not reach the projects of your missions.
+
+Each mission then has its **mission sheet (CT-03)**: your work, your dates and your expenses. The mission only starts once the sheet is signed. These documents are in **My documents**, in your account menu (your name, at the bottom of the left menu); you sign with a code sent by e-mail.
+
+## Your missions {#missions}
+
+Open **Projects > External contractors**. The **Missions** page lists your missions: their number, project, total amount, payment due date and status.
+
+1. **Entrusted**: sign the mission sheet.
+2. Click **Start the mission**. The mission is **In progress**. It does not start if the project is blocked, closed or cancelled.
+3. When the work is handed in, click **Mark as delivered**. The mission is **Delivered** and the payment date is set 10 working days later (this delay is a setting).
+4. After the payment, the mission is **Paid**. A mission that is stopped is **Cancelled**.
+
+During a mission, you see of the project: your tasks, the milestones of your mission, your files, those of your tasks and the technical documents. You see neither the client's amounts, nor their contact details, nor the discussions with them. Once the mission is delivered or cancelled, you no longer reach the project; the mission page and your invoices stay readable.
+
+If you were already assigned to a project before the missions existed, you keep your access to it, without the amounts nor the other people's tasks.
 
 ## Your tasks
 
@@ -38,12 +53,14 @@ Your **Home** page and **Projects > Milestones and tasks** gather the assignment
 
 ## Your pay
 
-How you're paid (flat fee, percentage of a milestone or daily rate) is agreed with the project manager for each project. See your service contract for the details.
+It is agreed for each mission: lump sum, percentage of a milestone or daily rate, with a total amount.
 
-1. Upload your invoice for the agreed pay from the project's **Billing** tab, **Contractor payments** section.
-2. The project manager (or the administrator) validates it. This validation creates a payment order in edPage group's Cash module. Until it's validated, you can withdraw your invoice.
+1. Once the mission is **Delivered**, open it and click **Deposit the invoice**. The invoice is of the total amount of the mission, and there is only one per mission. If the amount due differs, ask the project manager to correct the mission.
+2. The project manager (or the administrator) validates it. This validation creates a payment order in edPage group's Cash module. Until it is validated, you can delete it.
 3. After a review period (48 h by default), the cashier pays you with the method saved in your profile.
-4. Your invoice switches to "paid" on its own. You receive a **payment receipt** by e-mail, which you can also download.
+4. Your invoice switches to "Paid" on its own, and so does the mission. You receive a **payment receipt** by e-mail, which you can also download.
+
+All your invoices, older ones included, are under **My invoices**, at the bottom of the **Missions** page. On a project without a mission where you have long been assigned, the invoice is still deposited from the project's **Billing** tab.
 
 Remember to save your [payment details](./introduction#payment-details) in your profile.
 
