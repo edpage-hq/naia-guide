@@ -163,6 +163,8 @@ Si vous êtes salarié d'edPage group, le menu **Personnel** (pages **Mon dossie
 
 **Clients et contrats > Clients** : vous consultez la fiche d'un client et ses projets que vous pouvez ouvrir. Vous ne la modifiez pas.
 
+L'onglet **Documents** d'une fiche réunit les documents du client et de ses projets, dans leur dernière version. Chacun n'y voit que ceux que son compte peut déjà ouvrir. Les documents à accès restreint (pièces d'identité, statuts) n'y figurent pas.
+
 ## Contrats des clients {#contrats}
 
 **Clients et contrats > Contrats et annexes** : vous voyez les contrats d'un client, leur statut et leurs dates, sans les montants ni le texte.

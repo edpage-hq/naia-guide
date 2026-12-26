@@ -63,7 +63,7 @@ Contracts deposited earlier stay in the **Documents** tab: they get no number an
 The **Staff > Leave** sub-menu has three pages:
 
 - **Types and holidays**: define leave types (days per year, paid or not, counted against the balance or not) and public holidays.
-- **Requests and calendar**: the requests and the calendar of absences for the next two months. A request is decided by the [Unit manager](./introduction#unit-leave); you read it. You can still decide the requests made before decisions by Unit, and cancel an approved leave of that time. A leave approved by the new route is cancelled by Management only.
+- **Requests and calendar**: the requests and the calendar of absences for the next two months. A request is decided by the [Unit manager](./introduction#unit-leave); you read it. You can still decide the requests made before decisions by Unit, and cancel an approved leave of that time. A leave approved by the new route is cancelled by Management only. Filter by **Unit**, **status** or **period**: the page becomes a list with each person's balance. **Reset** brings back the usual view.
 - **My leave**: your own leaves (see [Part B](#part-b-employee)).
 
 Good to know:

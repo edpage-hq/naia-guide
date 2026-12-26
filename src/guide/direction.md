@@ -176,6 +176,7 @@ Son chiffre **Commissions payées dans le mois, à temps** porte sur les commiss
 - **Seuils des ordres de paiement et des charges de la paie** : même onglet, un montant par type (commission, expert, paie, impôts et charges). **Modifier**, tout de suite ou à partir d'une date, avec un motif.
 - **Ordres de paiement** : **Finances > Dépenses et paiements > Ordres de paiement**, **Valider**. Vous validez tous les ordres de dépense, quel que soit le montant, sauf ceux que vous avez préparés. Vous pouvez aussi suspendre ou annuler un ordre, avec un motif.
 - **Fournisseurs** : **Finances > Dépenses et paiements > Fournisseurs**. **Ajouter un fournisseur** (onglet **Fiches**) et **Saisir une facture** (onglet **Factures**) : référence, objet, échéance, devise, montant et, pour une devise étrangère, le taux en FCFA. **Annuler la facture** tant que son paiement n'est pas demandé. Un numéro de compte déjà saisi ne vous est pas réaffiché ; saisissez-en un nouveau pour le remplacer.
+- **Prestataires** : **Finances > Dépenses et paiements > Prestataires** montre, par mission, le montant convenu, ce qui est **payé** et ce qui **reste dû**, avec un total par prestataire. Filtrez par prestataire, par projet ou sur **Reste dû**. Seule une facture payée compte comme payée ; un paiement annulé revient dans le reste dû. Un montant non fixé s'affiche **À fixer** et n'entre pas dans les totaux. Cet écran se consulte seulement : le paiement passe toujours par les **Ordres de paiement**.
 - **Alerte avant l'échéance d'une facture fournisseur** : **Finances > Paramètres**, onglet **Dépenses**, en jours. Tant qu'il vaut 0, aucune alerte.
 - **Remboursements** : les approuver ou les refuser, y compris ceux d'un crédit client.
 - **Clients directs SEDVER** : les créer, avec un motif (SEDVER : hébergement de sites ; voir le [glossaire](./glossaire)).
@@ -507,6 +508,8 @@ Quand Kura rembourse ou annule une tranche, vous recevez un avis **Encaissement 
 ## Fiches clients et fusion {#fusion-fiches}
 
 **Clients et contrats > Clients** montre une fiche par client (voir [le guide de l'administrateur](./administrateur#fiches-clients)). Vous créez, modifiez, **Archiver** ou **Réactiver** une fiche, et **Exporter vers Excel** la liste affichée.
+
+L'onglet **Documents** d'une fiche réunit les documents du client et de ses projets, dans leur dernière version. Chacun n'y voit que ceux que son compte peut déjà ouvrir. Les documents à accès restreint (pièces d'identité, statuts) n'y figurent pas.
 
 L'onglet **Doublons** liste les fiches qui partagent un nom, un e-mail, un téléphone ou un domaine. Rien n'est fusionné tout seul. Pour fusionner (vous et l'Administration (finances)) :
 

@@ -179,6 +179,11 @@ Un refus demande un motif. Vous pouvez annuler votre demande tant qu'elle est en
 
 **Si vous êtes responsable d'Unité**, les demandes à décider sont sur votre page **Accueil** et sur **Mes congés**. Vous suivez aussi les [arrivées et les départs](./direction#arrivees-departs) des personnes de votre Unité, sur **Personnel > Arrivées et départs** : vous ouvrez une arrivée, marquez les étapes faites et cliquez sur **Clore**. La Direction enregistre les départs.
 
+Sur **Mes congés**, vous pouvez aussi :
+
+- **Saisir un congé pour mon équipe** : choisissez la personne, le type et les dates, puis **Enregistrer la demande**. Elle est enregistrée « En attente » : validez-la ou refusez-la ensuite. Vous ne pouvez pas saisir ainsi votre propre congé, ni celui d'un autre responsable d'Unité ;
+- lire les **Congés de mon Unité** : choisissez un statut ou une période. La liste montre le solde de chaque personne.
+
 ## Conditions générales et vos documents
 
 À votre première connexion, et chaque fois qu'une nouvelle version est publiée, Naia vous demande d'accepter les **conditions générales** : lisez-les, cochez la case puis validez. Vous les retrouvez à tout moment dans le menu de votre compte.

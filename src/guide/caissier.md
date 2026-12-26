@@ -144,6 +144,8 @@ La page **Caisse** liste les **Sorties à enregistrer** : les ordres validés et
 - Sur une facture **À payer**, **Demander le paiement** crée la demande de dépense en FCFA. Elle suit la décision habituelle, puis son ordre. La facture devient **Payée** quand la dépense l'est.
 - **État des factures à payer (PDF)** donne la liste à payer et son total.
 
+**Finances > Dépenses et paiements > Prestataires** montre, par mission, le montant convenu, ce qui est **payé** et ce qui **reste dû**, avec un total par prestataire. Filtrez par prestataire, par projet ou sur **Reste dû**. Seule une facture payée compte comme payée ; un paiement annulé revient dans le reste dû. Un montant non fixé s'affiche **À fixer** et n'entre pas dans les totaux. Cet écran se consulte seulement : le paiement passe toujours par les **Ordres de paiement**.
+
 ## Déclaration de perte {#declaration-de-perte}
 
 Un justificatif est perdu ? **Caisse > Déclarations de perte**, puis **Déclarer une perte** : qui déclare et sa fonction, l'objet, la date du paiement, les circonstances et, si vous les avez, le bénéficiaire, le montant, le moyen, une autre preuve et la fiche de dépense payée. La déclaration (**DPJ**) est envoyée à la Direction ; imprimez son PDF pour les signatures. Elle ne se modifie pas, ne déplace aucun argent, et une dépense n'en a qu'une.

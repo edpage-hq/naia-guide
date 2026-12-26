@@ -415,6 +415,8 @@ Sous **Support et opérations > Accès**, vous pouvez **Ajouter un accès** et *
 
 **Clients et contrats > Clients** montre une fiche par client, qu'il ait commandé un projet ou acheté une marque. Chaque client d'une marque a sa fiche dès son enregistrement : celle que désigne son e-mail, sinon une nouvelle. La liste se filtre par type, type de client, statut (Prospect, Client, Sans maintenance, Inactif), pays et marque, et se cherche par nom, numéro (CLI-00001) ou domaine.
 
+L'onglet **Documents** d'une fiche réunit les documents du client et de ses projets, dans leur dernière version. Chacun n'y voit que ceux que son compte peut déjà ouvrir. Les documents à accès restreint (pièces d'identité, statuts) n'y figurent pas.
+
 - **Voir** ouvre la fiche : Identité, Contacts, Rattachement, Projets, Achats par marque, Factures et solde, Échéances, Installations, Tickets et satisfaction, Historique. Un onglet que votre rôle ne permet pas de voir n'apparaît pas.
 - **Nouvelle organisation** et **Modifier** : la Direction, l'Administration (finances), Commercial et marketing et vous. Les autres profils consultent.
 - **Archiver** et **Réactiver** sont réservés à la Direction, comme **Exporter vers Excel**. Rien n'est supprimé par l'archivage.

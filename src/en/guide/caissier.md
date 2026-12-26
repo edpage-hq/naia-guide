@@ -144,6 +144,8 @@ The **Cash desk** page lists the **Outflows to record**: validated orders and va
 - On an invoice **To pay**, **Request payment** creates the expense request in FCFA. It follows the usual decision, then its order. The invoice becomes **Paid** when the expense is.
 - **Statement of invoices to pay (PDF)** gives the list to pay and its total.
 
+**Finance > Expenses and payments > Contractors** shows, for each mission, the agreed amount, what is **paid** and what is **still owed**, with a total per contractor. Filter by contractor, by project or on **Still owed**. Only a paid invoice counts as paid; a cancelled payment goes back to what is owed. An amount not fixed yet shows **To be set** and is left out of the totals. This screen is read only: payments still go through **Payment orders**.
+
 ## Declaration of loss {#declaration-of-loss}
 
 A supporting document is lost? **Cash desk > Declarations of loss**, then **Declare a loss**: who declares it and their function, the subject, the payment date, how it was lost and, if you have them, the beneficiary, the amount, how it was paid, another proof and the paid expense. The declaration (**DPJ**) goes to Management; print its PDF for the signatures. It cannot be changed, moves no money, and an expense has only one.

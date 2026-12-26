@@ -228,6 +228,8 @@ A commission is paid under one of two regimes. A **switchover date**, set by the
 - Each month Naia draws up your **statement** ("Monthly statements", in **Commissions**): the lines of the past month with their state, the take-backs and the net. It is a **document**: there is **nothing to validate**.
 - You can **contest a payment** from the paid line ("Contest this payment" button, next to its receipt), with a reason, **within 5 working days of the receipt date**; the last day counts, and the button disappears afterwards. Your referent and the Direction are notified, and the Direction answers with a reason **within 10 working days**: payment stands, complement to pay (a new line, paid like the others) or overpayment to take back (deducted from your next order). The paid line itself is never changed.
 
+**Export**, at the top of the **My commissions** page, downloads your lines as an Excel file, with the filters you chose. The file gives the client's name, never their contact details.
+
 ### Commissions validated by Management {#validated-commissions}
 
 From a date set by Management, each new commission paid on collection is prepared by Administration (finance) and then validated by Management before you are paid. Commissions created before that date do not change.
