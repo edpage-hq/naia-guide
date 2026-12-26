@@ -482,6 +482,10 @@ Quand un client refuse un contrat, vous êtes prévenu, avec le motif.
 
 Chaque facture préparée attend votre validation avant tout envoi. Vous seul pouvez **Annuler l'échéance**, avec un motif : elle n'est plus rappelée ni recréée. Naia ne coupe rien chez une marque : il demande au Support de le faire.
 
+## Contrats du personnel {#contrats-personnel}
+
+Sur **Personnel > Contrats**, vous validez chaque contrat et chaque avenant avant son envoi (**Valider le contrat**, avec un motif) : vous validez la rémunération et les termes, et acceptez qu'un texte à l'état de projet parte ainsi à la signature. Vous signez ensuite pour edPage avec un code, et vous seule ou seul pouvez **Mettre fin au contrat**. Un suppléant de la Direction ne voit pas ces contrats. Vous ne validez, ne signez pour edPage ni ne terminez votre propre contrat. La préparation est décrite dans le [guide Ressources humaines](./ressources-humaines#contrats).
+
 ## Importer des clients
 
 **Clients et contrats > Clients** (écran « Importer des clients ») reprend ce qui précède Naia, en cinq étapes : clients, projets, factures, renouvellements SEDVER et documents, chacune depuis un fichier CSV. L'administrateur et vous pouvez le faire ; l'import est enregistré au nom de celui qui le lance, et pour les documents c'est la validation de la Direction. Le mode d'emploi complet (simulation, rapport, règles de chaque étape) est dans [le guide de l'administrateur](./administrateur#importer-des-clients).

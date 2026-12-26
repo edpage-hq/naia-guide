@@ -482,6 +482,10 @@ When a client refuses a contract, you are told, with the reason.
 
 Each prepared invoice waits for your validation before anything is sent. Only you can **Cancel the due date**, with a reason: it is no longer reminded nor created again. Naia cuts nothing at a brand: it asks Support to do it.
 
+## Staff contracts {#staff-contracts}
+
+On **Staff > Contracts**, you validate each contract and amendment before it is sent (**Validate the contract**, with a reason): you validate the pay and the terms, and accept that a draft text is sent for signature as it is. You then sign for edPage with a code, and only you can **End the contract**. A delegate of the Direction does not see these contracts. You never validate, sign for edPage nor end your own contract. Preparing one is described in the [Human resources guide](./ressources-humaines#contracts).
+
 ## Import clients
 
 **Clients and contracts > Clients** ("Import clients" screen) brings in what predates Naia, in five steps: clients, projects, invoices, SEDVER renewals and documents, each from a CSV file. The administrator and you can run it; the import is recorded under the name of whoever launches it, and for documents it is the Direction's validation. The full instructions (simulation, report, rules of each step) are in [the administrator's guide](./administrateur#import-clients).

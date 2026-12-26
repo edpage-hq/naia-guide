@@ -39,6 +39,25 @@ In **Staff > Personnel**, **Staff** tab, two figures (**People in post**, **Dead
 
 Each file opening and each document read is recorded in the audit log. Once the **Retention over** mention shows (5 years after departure by default), you can click **Purge the file**, at the top of the file: documents and personal data are erased, identity and dates kept.
 
+### Staff contracts {#contracts}
+
+The **Staff > Contracts** page lists the contracts prepared in Naia: number, person, type, start, end and status, with filters by type, status and **Ending soon**. A file shows them too, in the **File** tab. Only the Direction, finance and you read them, and each person their own; a Unit manager and the administrator see nothing of them.
+
+Before preparing a contract, complete the file. Depending on the type of contract: position, Unit, dates, salary or indemnity, date and place of birth, nationality, kind and number of the identity document, address, phone. A services contract only concerns a person with a staff file; that file holds no salary, as they are paid by mission order. The external contractors of a project and their missions stay managed in projects.
+
+1. **Prepare a contract**, choose the person then the type, among those their file allows (permanent, fixed term, services, study internship or qualification internship).
+2. Check what comes from the file, enter the rest (place, service, category, bonuses, on-call, tutor, missions…), then **Prepare the document**. The missing fields of the file are listed; nothing is created while some are missing.
+3. The document is a **Draft**, numbered (CTR, CPR or CST), with the confidentiality engagement (ECD) attached. The Direction **validates** it.
+4. **Send for signature**: the person and the Direction sign in Naia with a code received by e-mail. A study internship agreement, or a qualification internship with a placement organisation, is signed on paper: **Archive the signed copy** (PDF and signature date). You can also archive the paper copy of another contract that was sent, as long as nobody signed it by code.
+
+Read the notices on the page before having it signed: the job description of a permanent or fixed-term contract is attached by hand, and Naia does not check the minimum indemnity of a qualification internship. The texts are drafts, not validated by the legal counsel.
+
+If the file changes (salary, dates, position, Unit, identity…), an unsigned document becomes **To draw up again** and the validation falls: **Leave without follow-up**, then prepare a new one.
+
+A **Signed** contract no longer changes. **Prepare an amendment** completes it; a fixed term is renewed once, before its term. The status becomes **Ended** when the end date or the person's departure has passed. The Direction can also **End the contract**.
+
+Contracts deposited earlier stay in the **Documents** tab: they get no number and no status. Nobody prepares their own contract.
+
 ### Leaves and absences
 
 The **Staff > Leave** sub-menu has three pages:
@@ -82,6 +101,8 @@ The **My HR file** page (**Staff** menu) gives you, and you only, access to:
 
 - your file and your documents;
 - your **payslips** and their payments.
+
+The **My contracts** page (**Staff > Contracts**) shows the contracts sent to you from Naia. To sign, open the contract, read it, ask for the code, enter it and sign; you can also refuse it with a reason. The signed copy is downloaded on the same page: it is not sent by e-mail.
 
 The **My leave** page (**Staff > Leave**) shows your balance and your requests, with a form to make a new one. You can cancel a request while it's pending.
 

@@ -218,6 +218,10 @@ Un contrat signé ne change plus : **Générer l’avenant** (votre texte et sa 
 
 La génération est refusée si la grille n'a pas tous les prix du bon de commande, si une ligne n'est pas à son prix catalogue (promotion), ou si un prix ou un taux diffère de ce que le modèle écrit. Le paiement en deux fois n'existe que pour ERA, quand il est ouvert.
 
+## Contrats du personnel {#contrats-personnel}
+
+Les finances préparent, envoient et archivent les contrats du personnel sur **Personnel > Contrats**, et lisent la rémunération qu'ils portent. La Direction les valide avant l'envoi. Voir le [guide Ressources humaines](./ressources-humaines#contrats).
+
 ## Échéances des clients {#echeances}
 
 **Clients et contrats > Échéances et rappels** liste la maintenance, les abonnements ELEIS cloud, les gratuités, les renouvellements SEDVER et les tranches. Filtrez par type, période, statut, marque, ou **À facturer**. Chaque montant est celui de la seule échéance.

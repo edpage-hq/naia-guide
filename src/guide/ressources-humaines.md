@@ -39,6 +39,25 @@ Dans **Personnel > Personnel**, onglet **Personnel**, deux chiffres (**Personnes
 
 Chaque ouverture de dossier et chaque lecture de pièce sont inscrites au journal d'audit. Une fois la mention **Conservation échue** affichée (5 ans après le départ par défaut), vous pouvez cliquer sur **Purger le dossier**, en haut du dossier : les pièces et les données personnelles sont effacées, l'identité et les dates gardées.
 
+### Contrats du personnel {#contrats}
+
+La page **Personnel > Contrats** liste les contrats préparés dans Naia : numéro, personne, type, début, fin et statut, avec des filtres par type, statut et **Fin proche**. Un dossier les montre aussi, dans l'onglet **Dossier**. Seuls la Direction, les finances et vous les lisez, ainsi que la personne pour les siens ; un responsable d'Unité et l'administrateur n'en voient rien.
+
+Avant de préparer un contrat, complétez le dossier. Selon le type de contrat : poste, Unité, dates, salaire ou indemnité, date et lieu de naissance, nationalité, nature et numéro de la pièce d'identité, adresse, téléphone. Un contrat de prestation ne concerne qu'une personne qui a un dossier du personnel ; son dossier ne porte pas de salaire, car elle est payée par bon de mission. Les prestataires externes d'un projet et leurs missions restent gérés dans les projets.
+
+1. **Préparer un contrat**, choisissez la personne puis le type, parmi ceux que permet son dossier (CDI, CDD, prestation, stage-études ou stage de qualification).
+2. Vérifiez les informations tirées du dossier, saisissez le reste (lieu, service, catégorie, primes, astreinte, tuteur, missions…), puis **Préparer le document**. Les champs manquants du dossier sont listés ; rien n'est créé tant qu'il en manque.
+3. Le document est en **Brouillon**, numéroté (CTR, CPR ou CST), avec l'engagement de confidentialité (ECD) joint. La Direction le **valide**.
+4. **Envoyer à signer** : la personne et la Direction signent dans Naia avec un code reçu par e-mail. Une convention de stage-études, ou de stage de qualification avec un organisme de placement, se signe sur papier : **Archiver la copie signée** (PDF et date de signature). Vous pouvez aussi archiver la copie papier d'un autre contrat envoyé, tant que personne ne l'a signé par code.
+
+Lisez les avis affichés sur la page avant de faire signer : la fiche de poste d'un CDI ou d'un CDD se joint à la main, et Naia ne contrôle pas le minimum d'indemnité d'un stage de qualification. Les textes sont à l'état de projet, non validés par le conseil juridique.
+
+Si le dossier change (salaire, dates, poste, Unité, identité…), un document non signé passe à **À refaire** et la validation tombe : **Classer sans suite**, puis préparez-en un nouveau.
+
+Un contrat **Signé** ne change plus. **Préparer un avenant** le complète ; un CDD se renouvelle une fois, avant son terme. Le statut passe à **Terminé** quand la date de fin ou le départ de la personne est passé. La Direction peut aussi **Mettre fin au contrat**.
+
+Les contrats déposés auparavant restent dans l'onglet **Pièces** : ils ne reçoivent ni numéro ni statut. Personne ne prépare son propre contrat.
+
 ### Congés et absences
 
 Le sous-menu **Personnel > Congés** a trois pages :
@@ -82,6 +101,8 @@ La page **Mon dossier RH** (menu **Personnel**) vous donne accès, et à vous se
 
 - à votre dossier et à vos pièces ;
 - à vos **bulletins de paie** et à leurs paiements.
+
+La page **Mes contrats** (**Personnel > Contrats**) montre les contrats qui vous ont été envoyés depuis Naia. Pour signer, ouvrez le contrat, lisez-le, demandez le code, saisissez-le et signez ; vous pouvez aussi le refuser avec un motif. La copie signée se télécharge sur la même page : elle n'est pas envoyée par e-mail.
 
 La page **Mes congés** (**Personnel > Congés**) montre votre solde et vos demandes, avec un formulaire pour en faire une nouvelle. Vous pouvez annuler une demande tant qu'elle est en attente.
 

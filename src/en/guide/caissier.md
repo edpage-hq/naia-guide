@@ -218,6 +218,10 @@ A signed contract no longer changes: **Draw up an amendment** (your text and its
 
 Generation is refused when the price grid lacks a price of the order form, when a line is not at its catalogue price (promotion), or when a price or rate differs from what the model writes. Payment in two instalments exists for ERA only, when it is open.
 
+## Staff contracts {#staff-contracts}
+
+Finance prepares, sends and archives the staff contracts on **Staff > Contracts**, and reads the pay they carry. The Direction validates them before they are sent. See the [Human resources guide](./ressources-humaines#contracts).
+
 ## Client due dates {#echeances}
 
 **Clients and contracts > Due dates and reminders** lists maintenance, ELEIS cloud subscriptions, free accesses, SEDVER renewals and installments. Filter by type, period, status, brand, or **To invoice**. Each amount is that of the due date shown only.
