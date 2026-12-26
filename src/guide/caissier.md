@@ -73,6 +73,7 @@ Dans **Finances > Dépenses et paiements > Dépenses**, vous voyez toutes les de
 Les **Ordres de paiement** (`OPA-AAAA-XXX`, **Finances > Dépenses et paiements > Ordres de paiement**) réunissent tout ce qui est à payer : dépenses, commissions, salaires, prestataires et remboursements. Les anciens ordres gardent leur numéro `OP`. Filtrez par **Statut**, **Objet** et date « payable ».
 
 - Les ordres de commission, de prestataire et de salaire sont créés seuls et restent en pause pendant le délai de contrôle. L'ordre d'une dépense, que vous préparez, attend la validation de la Direction. Celui d'un remboursement suit son approbation, puis la pause.
+- Le jour de l'échéance d'une mission de prestataire livrée et pas encore payée, vous recevez l'avis **Paiement prestataire à faire**. **Projets > Prestataires externes** liste les missions et leurs échéances. La mission passe « Payée » quand son ordre est payé ; tant que la facture n'est pas déposée et validée, il n'y a pas d'ordre.
 - Un ordre **Validé, à payer** se paie avec **Payer**, à partir de sa date « payable le », une seule fois. Quand l'ordre porte un mode, c'est ce mode. Le mode préféré du bénéficiaire et ses coordonnées s'affichent.
 - Pour une dépense ou un remboursement par virement ou mobile money, saisissez la **Référence du paiement** et joignez la **Pièce du paiement** : les deux sont obligatoires.
 - **Ordre de paiement (PDF)** donne l'ordre à signer.

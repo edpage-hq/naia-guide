@@ -93,9 +93,21 @@ Projects delivered before handovers started have neither a handover nor a warran
 - An overdue invoice is flagged to you for information. Only an overdue payment reported by the cashier can lead to the project being blocked, on the decision of Management or the administrator: you can neither block nor unblock a project.
 - On a project **blocked for non-payment**, tasks already started can finish, but no one can start a new task or validate a milestone until it's unblocked. You can still plan, talk and upload documents.
 
+### External contractors and missions {#contractors}
+
+**Projects > External contractors** has three pages: **Missions**, **Contractors** and **To regularize**.
+
+- **Register a contractor** (**Contractors** page) opens the invitation of an account, if you have the right to invite. A contractor's file shows their contact details, framework contract, confidentiality agreement and missions; **Send the contracts** sends them.
+- **Entrust a mission**: choose the contractor, the project (yours), the milestone or the whole project, the title and the pay. Their framework contract must be signed and their onboarding training validated. Adding a contractor from a project's **Team** tab also creates a mission.
+- On the mission page: **Send the mission sheet**, then, once signed, **Start the mission** (you or the contractor) and **Mark as delivered**. The delivery sets the payment due date and closes the contractor's access to the project through this mission. **Take up the mission again** undoes a delivery while no invoice is validated. **Cancel the mission** asks for a reason.
+- **Set the amount** corrects the total while no invoice is deposited. A lump sum written on a sent sheet is not changed.
+- You only give a task to a contractor with a mission under way on the project (or one assigned there earlier).
+- The Direction or the administrator can **Suspend**, **Reactivate** or **End the collaboration**. A suspended or ended contractor reaches no project.
+- **To regularize** lists the contractors and missions under way that lack something (mission, contract, signed sheet, amount), with what to do. Nothing is cut off for them.
+
 ### Contractor invoices
 
-When an external contractor uploads their invoice (**Billing** tab, **Contractor payments** section), check it and validate it. Validation creates a payment order in the Cash module; the invoice switches to "paid" on its own once the cashier has paid the order. The partner can withdraw their invoice until it's validated; after that, it's the payment order that gets cancelled.
+When an external contractor uploads their invoice (mission page, or the project's **Billing** tab, **Contractor payments** section), check it and validate it. A mission invoice is only validated once the mission is delivered. Validation creates a payment order in the Cash module; the invoice switches to "paid" on its own once the cashier has paid the order. The partner can withdraw their invoice until it's validated; after that, it's the payment order that gets cancelled.
 
 ### Reports, signatures and contractor contracts
 
@@ -105,7 +117,7 @@ When an external contractor uploads their invoice (**Billing** tab, **Contractor
 - The client validates the framing note, the functional specification, the content proposal and the mock-ups by signing with a code. The other documents are validated in Naia (**Validate** button) by you or the administrator. The technical specification and the developer guide are internal by default: the client does not see them unless you open them when issuing.
 - On an issued test plan, **Create the test report from this plan** prepares the RP-02 report with the test cases.
 - Project documents are numbered PF (pro forma), AVT (amendment), ATT (certificate, created when the project closes); new projects are PRJ-YYYY-NNN. Numbers already issued are kept.
-- Before adding an external contractor to a project, they must have signed the **framework contract (CT-01)** and the **confidentiality agreement (CT-02)**: the **Team** tab offers to send them. To give them tasks, send their **mission sheet (CT-03)** (scope, dates, expenses, conditions) and wait for their signature. The refusal message always names the missing document.
+- Before adding an external contractor to a project, they must have signed the **framework contract (CT-01)** and the **confidentiality agreement (CT-02)**: the **Team** tab offers to send them. Then send the **mission sheet (CT-03)** (scope, dates, expenses, conditions): their mission does not start until they sign it. The refusal message always names the missing document.
 
 ### Deposit and classify a document
 

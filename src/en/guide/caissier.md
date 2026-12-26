@@ -73,6 +73,7 @@ In **Finance > Expenses and payments > Expenses**, you see every request. The **
 **Payment orders** (`OPA-YYYY-XXX`, **Finance > Expenses and payments > Payment orders**) gather everything to pay: expenses, commissions, salaries, contractors and refunds. Older orders keep their `OP` number. Filter by **Status**, **Subject** and "payable" date.
 
 - Commission, contractor and salary orders are created on their own and stay paused for the control delay. The order of an expense, which you prepare, waits for Management to validate it. That of a refund follows its approval, then the pause.
+- On the due date of a contractor mission delivered and not yet paid, you receive the **Contractor payment to make** notice. **Projects > External contractors** lists the missions and their due dates. The mission becomes "Paid" when its order is paid; until the invoice is deposited and validated, there is no order.
 - An order **Validated, to pay** is paid with **Pay**, from its "payable on" date, once only. When the order carries a method, that is the method. The beneficiary's preferred method and details are shown.
 - For an expense or a refund paid by bank transfer or mobile money, enter the **Payment reference** and attach the **Proof of payment**: both are required.
 - **Payment order (PDF)** gives the order to sign.

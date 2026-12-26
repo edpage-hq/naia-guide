@@ -138,6 +138,8 @@ Vous voyez les tickets de la file **NEXTBOXX** : questions pédagogiques et déc
 
 Ouvrez le relais, vérifiez les étapes, les points connus et le contact, puis **Accepter**, ou **Renvoyer** avec un motif. La page montre aussi les tickets liés au projet. Après l'acceptation, vous êtes prévenu des demandes de renfort envoyées au développement sur ce projet.
 
+Les prestataires externes du projet ne voient ni le relais ni la garantie ; l'accès que leur donnait leur mission cesse à sa livraison.
+
 ## Commandes
 
 **Projets > Commandes** : vous consultez les commandes des clients, leur montant, leur statut et leur projet. Vous ne pouvez ni en créer, ni en valider.

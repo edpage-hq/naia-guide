@@ -37,6 +37,8 @@ At the top of a project's page: its reference, status and amount. Below, tabs gr
 - **Documents**: the project documents, your signatures, the reports and the shared files. **Messages**: messaging.
 - **Billing**: your invoices, your payments and, if there is one, the amendment.
 
+When edPage group brings an external contractor onto your project, they see your name, never your contact details, amounts or invoices.
+
 At each non-billable milestone reached, your project manager can leave a **report**, visible from the **Milestones** tab. Some milestones also include a **demo link** to a working version of the project at that stage.
 
 ## Documents and deliverables

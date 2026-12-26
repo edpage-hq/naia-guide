@@ -93,9 +93,21 @@ Les projets livrés avant la mise en service du relais n'ont ni relais ni garant
 - Une facture en retard vous est signalée à titre d'information. Seul un retard de paiement signalé par le caissier peut mener au blocage du projet, sur décision de la Direction ou de l'administrateur : vous ne pouvez ni bloquer ni débloquer un projet.
 - Sur un projet **bloqué pour impayé**, les tâches déjà démarrées peuvent se terminer, mais personne ne peut démarrer de nouvelle tâche ni valider de jalon avant le déblocage. Vous pouvez toujours planifier, échanger et déposer des documents.
 
+### Prestataires externes et missions {#prestataires}
+
+**Projets > Prestataires externes** réunit trois pages : **Missions**, **Prestataires** et **À régulariser**.
+
+- **Enregistrer un prestataire** (page **Prestataires**) ouvre l'invitation d'un compte, si vous avez le droit d'inviter. La fiche d'un prestataire montre ses coordonnées, son contrat-cadre, son engagement de confidentialité et ses missions ; **Envoyer les contrats** les lui adresse.
+- **Confier une mission** : choisissez le prestataire, le projet (les vôtres), le jalon ou tout le projet, l'intitulé et la rémunération. Il faut son contrat-cadre signé et sa formation d'intégration validée. Ajouter un prestataire depuis l'onglet **Équipe** d'un projet crée aussi une mission.
+- Sur la page de la mission : **Envoyer la fiche de mission**, puis, une fois signée, **Démarrer la mission** (vous ou le prestataire) et **Marquer livrée**. La livraison fixe l'échéance de paiement et ferme au prestataire l'accès au projet par cette mission. **Reprendre la mission** annule une livraison tant qu'aucune facture n'est validée. **Annuler la mission** demande un motif.
+- **Fixer le montant** corrige le montant total tant qu'aucune facture n'est déposée. Un forfait écrit sur une fiche envoyée ne se change pas.
+- Vous ne confiez une tâche à un prestataire que s'il a une mission en cours sur le projet (ou s'il y était affecté auparavant).
+- La Direction ou l'administrateur peut **Suspendre**, **Réactiver** ou **Terminer la collaboration**. Un prestataire suspendu ou terminé n'accède plus à aucun projet.
+- **À régulariser** liste les prestataires et les missions en cours à qui il manque quelque chose (mission, contrat, fiche signée, montant), avec quoi faire. Rien n'est coupé pour eux.
+
 ### Factures des prestataires
 
-Quand un prestataire dépose sa facture (onglet **Facturation**, section **Paiements des prestataires**), vérifiez-la puis validez-la. La validation crée un ordre de paiement dans la Caisse ; la facture passe « payée » d'elle-même quand le caissier a payé l'ordre. Le partenaire peut retirer sa facture tant qu'elle n'est pas validée ; après, c'est l'ordre de paiement qui s'annule.
+Quand un prestataire dépose sa facture (page de la mission, ou onglet **Facturation** du projet, section **Paiements des prestataires**), vérifiez-la puis validez-la. La facture d'une mission ne se valide qu'une fois la mission livrée. La validation crée un ordre de paiement dans la Caisse ; la facture passe « payée » d'elle-même quand le caissier a payé l'ordre. Le partenaire peut retirer sa facture tant qu'elle n'est pas validée ; après, c'est l'ordre de paiement qui s'annule.
 
 ### Rapports, signatures et contrats des prestataires
 
@@ -105,7 +117,7 @@ Quand un prestataire dépose sa facture (onglet **Facturation**, section **Paiem
 - Sur un plan de test émis, **Créer le rapport de recette depuis ce plan** prépare le rapport RP-02 avec les cas de test.
 - Les documents de projet sont numérotés PF (pro forma), AVT (avenant), ATT (attestation, créée à la clôture du projet) ; les nouveaux projets sont PRJ-AAAA-NNN. Les numéros déjà émis sont conservés.
 - Un document edPage-ICO émis a aussi sa ligne parmi les **documents du projet** (numéro et modèle, mention « edPage-ICO », sans fichier copié). Un fichier rangé sous ce numéro s'y rattache ; les documents repris de l'archive sont internes jusqu'à ce que la Direction les diffuse.
-- Avant d'ajouter un prestataire externe à un projet, il doit avoir signé le **contrat-cadre (CT-01)** et la **convention de confidentialité (CT-02)** : l'onglet **Équipe** propose de les envoyer. Pour lui confier des tâches, envoyez-lui sa **fiche de mission (CT-03)** (périmètre, dates, frais, conditions) et attendez sa signature. Le message de refus nomme toujours le document manquant.
+- Avant d'ajouter un prestataire externe à un projet, il doit avoir signé le **contrat-cadre (CT-01)** et la **convention de confidentialité (CT-02)** : l'onglet **Équipe** propose de les envoyer. Envoyez-lui ensuite la **fiche de mission (CT-03)** (périmètre, dates, frais, conditions) : sa mission ne démarre pas sans sa signature. Le message de refus nomme toujours le document manquant.
 
 ### Déposer et classer un document
 

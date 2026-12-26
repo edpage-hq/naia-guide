@@ -37,6 +37,8 @@ En haut de la fiche d'un projet : sa référence, son statut et son montant. Des
 - **Documents** : les documents du projet, vos signatures, les rapports et les fichiers partagés. **Messages** : la messagerie.
 - **Facturation** : vos factures, vos paiements et, s'il y en a un, l'avenant.
 
+Quand edPage group fait intervenir un prestataire externe sur votre projet, il voit votre nom, jamais vos coordonnées, vos montants ni vos factures.
+
 À chaque jalon non facturable atteint, votre chef de projet peut laisser un **compte rendu**, visible depuis l'onglet **Jalons**. Certains jalons incluent aussi un **lien de démo** vers une version fonctionnelle du projet à cette étape.
 
 ## Documents et livrables

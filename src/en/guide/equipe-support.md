@@ -138,6 +138,8 @@ You see the tickets of the **NEXTBOXX** queue: teaching questions and admission 
 
 Open the handover, check the steps, the known points and the contact, then **Accept**, or **Return** with a reason. The page also lists the tickets of the project. Once it is accepted, you are told about the development requests sent for this project.
 
+The project's external contractors see neither the handover nor the warranty; the access their mission gave them ends when it is delivered.
+
 ## Orders
 
 **Projects > Orders**: you see the clients' orders, their amount, status and project. You can neither create nor validate one.
