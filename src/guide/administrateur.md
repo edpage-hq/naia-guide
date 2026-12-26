@@ -78,7 +78,7 @@ Ces écrans sont répartis dans les menus :
 - **Paramétrage et accès > Paramètres généraux > Devises** ;
 - **Paramétrage et accès > Paramètres généraux > Réglages** : les réglages du back-office, rangés par onglet (voir [Réglages du back-office](#reglages-du-back-office)) ; <!-- markdownlint-disable-line MD051 -->
 - **Paramétrage et accès > Paramètres généraux > Papier à en-tête** : le texte du pied de page de tous les documents émis. Chaque modification crée une nouvelle version datée ; un document garde la version en vigueur à son émission ;
-- **Documents > Modèles** (modèles juridiques) : contrat du commercial indépendant, convention d'apport, charte du partenaire d'influence, conventions des produits. Une version publiée ne se modifie jamais : publiez-en une nouvelle, avec un motif. Les signataires concernés la signent alors de nouveau ;
+- **Documents > Modèles**, page **Bibliothèque juridique** (modèles juridiques) : contrat du commercial indépendant, convention d'apport, charte du partenaire d'influence, conventions des produits. Une version publiée ne se modifie jamais : publiez-en une nouvelle, avec un motif. Les signataires concernés la signent alors de nouveau ;
 - **Projets > Projets > Soumissions** (soumissions des pôles) : voir ci-dessous ;
 - **Paramétrage et accès > Plateformes > Échanges** : l'état des plateformes et les messages échangés avec elles (voir [Échanges avec les plateformes](#echanges-plateformes)) ;
 - **Paramétrage et accès > Plateformes > Produits WHMCS** : la correspondance entre les produits WHMCS et les offres de la grille. Un produit inconnu attend d'être classé ici ;
@@ -463,6 +463,35 @@ Documents d'avant 2026 : Naia lit la date du document (vous pouvez la corriger d
 **Documents > Registre de codification > Fiches de référence** (documents hors Naia) : les fiches de référence des documents que Naia ne stocke pas (guides, formations, références, communication, concours, séances, événements). Une fiche donne le **code** (ex. edPage-ADC-SE-12), le **titre**, la **version**, la **série** (COM, CO, SE, EV, CI, AA, PI, JUR, INT, REF), l'**emplacement** du document et sa **confidentialité** ; elle ne contient aucun fichier. Cherchez par code ou titre, créez une fiche (le code doit être unique et de la série choisie) ou ouvrez-en une pour la modifier : en bas de la fiche, l'**historique** montre qui a changé quoi, et quand.
 
 Vous voyez et validez tous les documents reçus, et vous pouvez diffuser au client comme la Direction.
+
+## Rechercher un document, consulter les modèles et les procédures {#documents-recherche}
+
+Ces trois écrans du menu **Documents** sont ouverts aux comptes internes d'edPage. Les clients, les prestataires, le réseau et les revendeurs ne les voient pas : leurs documents restent dans leur propre espace.
+
+### Recherche
+
+**Documents > Archives > Recherche** réunit les documents que vous pouvez déjà ouvrir ailleurs dans Naia, et rien de plus : un document qui vous est fermé n'apparaît pas, titre compris. Cherchez par numéro, titre, client ou projet, et filtrez par type, objet, étape, confidentialité, statut ou année. Un filtre qui n'aurait qu'un seul choix n'est pas affiché. Cliquez sur le titre pour ouvrir le document. La Direction a en plus **Exporter (Excel)**, qui reprend la liste filtrée ; l'export est noté au journal.
+
+Ne sont pas dans la recherche : les justificatifs et les pièces jointes, les bulletins de paie, les pièces du dossier d'une personne, les attestations et supports de formation, les certificats de travail, les exports et les fichiers reçus qui ne sont pas encore classés (ils restent dans **Documents reçus**).
+
+### Tous les modèles
+
+**Documents > Modèles > Tous les modèles** liste les modèles à partir desquels Naia produit des documents, avec leur domaine, leur version et leur état :
+
+- **En vigueur** : Naia produit avec ce modèle ;
+- **Non publié** : aucune version n'est publiée, rien ne peut être produit ;
+- **Désactivé** : un modèle Word ou un type de projet désactivé. Un type désactivé ne peut plus être choisi ; un projet issu d'une commande déjà convenue garde ses phases et ses jalons ;
+- **Remplacé** : une version plus ancienne, affichée seulement si vous choisissez cet état.
+
+La page ne modifie rien : quand vous en avez le droit, le titre mène à la page qui gère le modèle. Les modèles du personnel ne sont montrés qu'à la Direction, à la Finance et à l'administrateur, les modèles Word qu'à la Direction.
+
+### Procédures
+
+**Documents > Manuel de procédures** affiche le manuel de procédures (REF-23), en lecture : code, titre, responsable, déclencheur, recherche par mot, puis une fiche avec les étapes, la preuve et le délai, et la version du manuel. Tant que le fichier du manuel n'a pas été importé, la page est vide.
+
+La Direction seule importe une version : sous **Importer une version du manuel**, **Télécharger la première ligne à remplir** donne les colonnes. Choisissez le fichier (CSV ou Excel, 1 Mo au plus), saisissez la **Version du manuel**, cliquez **Voir l'aperçu**, puis **Enregistrer cette version**. Une seule ligne en erreur refuse tout le fichier, et chaque erreur indique sa ligne. Les anciennes versions restent lisibles (**Lire cette version**). Le texte est affiché tel quel : un lien ou une image écrits dans le fichier ne sont pas suivis.
+
+Quand une procédure cite un sous-menu (par son numéro, par exemple 7.3), son code s'affiche en haut des pages de ce sous-menu, et sa fiche propose **Ouvrir** l'écran. Ces liens n'apparaissent qu'à qui a accès à l'écran.
 
 ## Blocage pour impayé et sécurité
 

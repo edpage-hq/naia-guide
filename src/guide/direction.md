@@ -553,6 +553,10 @@ La fiche du départ a une **Passation** : ce que la personne portait encore (tic
 
 Ce qui vous revient : avec l'administrateur, vous êtes seul à cliquer **Diffuser au client** sur un document rangé de niveau **client** ou **public**. Le client reçoit un e-mail avec un lien vers Naia, jamais le fichier en pièce jointe. Un document **interne** n'est jamais diffusé.
 
+## Retrouver un document, les modèles et le manuel
+
+**Documents > Archives > Recherche**, **Documents > Modèles > Tous les modèles** et **Documents > Manuel de procédures** sont décrits dans [le guide de l'administrateur](./administrateur#documents-recherche). Seule la Direction peut **Exporter (Excel)** la recherche et **importer une version du manuel**.
+
 ## Séries de documents
 
 Le registre **Séries** (**Documents > Registre de codification > Séries**, en lecture seule) liste les séries de documents et les préfixes de numéros du groupe, avec leur niveau de confidentialité (public, client, interne ou restreint) et le prochain numéro de l'année.

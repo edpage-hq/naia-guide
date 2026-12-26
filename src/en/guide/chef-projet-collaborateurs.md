@@ -121,6 +121,8 @@ When an external contractor uploads their invoice (mission page, or the project'
 
 ### Deposit and classify a document
 
+**Documents > Archives > Search** finds the documents you can already open, **Documents > Templates** lists the models and **Documents > Procedure manual** shows the manual ([details](./administrateur#documents-search)).
+
 **Documents > Archives** (**Deposit**, **Received documents**) files the documents received: Naia reads the file and proposes the project, the series, the issue number, the folder and the confidentiality; you correct and **validate**. You see what you deposited and what is proposed or filed on your projects, and you only file on your own projects. A version older than the one already filed needs an explicit confirmation. **Sharing with the client** is done by the Direction or the administrator: until a document is shared, the client does not see it (your project's **Documents** page says "Not shared yet"). Documents deposited from the project page stay in your hands: a deliverable or a report is visible to the client so they can approve it, the other types are internal.
 
 **Documents > Codification register** holds the off-Naia documents: the list of reference sheets of the documents Naia does not store (communication, competitions, sessions, events): search by code, create and edit (traced). When reading a file, Naia **warns** you (without blocking) if a communication document contains "edPage group", the RCCM or the NIF, or if an internal document lacks the word "Confidentiel". A document dated before 2026 gets an **ANT-YYYY-NNN** number at the validation; check the **Document date** Naia read.

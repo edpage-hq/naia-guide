@@ -78,7 +78,7 @@ These screens are spread over the menus:
 - **Settings and access > General settings > Currencies**;
 - **Settings and access > General settings > Settings**: the back-office values, grouped by tab (see [Back-office settings](#back-office-settings));
 - **Settings and access > General settings > Letterhead**: the footer text of every issued document. Each change creates a new dated version; a document keeps the version in force when it was issued;
-- **Documents > Templates** (legal templates): the independent sales agent contract, referrer agreement, influence partner charter, product agreements. A published version is never edited: publish a new one, with a reason. The signatories concerned then sign it again;
+- **Documents > Templates**, **Legal library** page (legal templates): the independent sales agent contract, referrer agreement, influence partner charter, product agreements. A published version is never edited: publish a new one, with a reason. The signatories concerned then sign it again;
 - **Projects > Projects > Submissions** (pole submissions): see below;
 - **Settings and access > Platforms > Exchanges**: the state of the platforms and the messages exchanged with them (see [Exchanges with the platforms](#platform-exchanges));
 - **Settings and access > Platforms > WHMCS products**: the mapping between WHMCS products and the grid's offers. An unknown product waits to be sorted here;
@@ -463,6 +463,35 @@ Documents from before 2026: Naia reads the document date (you can correct it in 
 **Documents > Codification register > Reference sheets** (off-Naia documents): the reference sheets of the documents Naia does not store (guides, trainings, references, communication, competitions, sessions, events). A sheet gives the **code** (e.g. edPage-ADC-SE-12), **title**, **version**, **series** (COM, CO, SE, EV, CI, AA, PI, JUR, INT, REF), the document's **location** and its **confidentiality**; it holds no file. Search by code or title, create a sheet (the code must be unique and of the chosen series) or open one to edit it: at the bottom of the sheet, the **history** shows who changed what, and when.
 
 You see and validate every document received, and you can share with the client like the Direction.
+
+## Search a document, consult templates and procedures {#documents-search}
+
+These three screens of the **Documents** menu are open to edPage's internal accounts. Clients, contractors, the network and resellers do not see them: their documents stay in their own area.
+
+### Search
+
+**Documents > Archives > Search** gathers the documents you can already open elsewhere in Naia, and nothing more: a document that is closed to you does not appear, not even its title. Search by number, title, client or project, and filter by type, subject, stage, confidentiality level, status or year. A filter with a single choice is not shown. Click the title to open the document. The Direction also has **Export (Excel)**, which takes the filtered list; the export is recorded in the log.
+
+Not in the search: proofs and attachments, payslips, the pieces of a staff file, training attestations and materials, work certificates, exports, and files received but not classified yet (they stay in **Received documents**).
+
+### All models
+
+**Documents > Templates > All models** lists the models Naia produces documents from, with their area, version and state:
+
+- **In force**: Naia produces with this model;
+- **Not published**: no version is published, nothing can be produced;
+- **Deactivated**: a deactivated Word model or project type. A deactivated type can no longer be chosen; a project from an order already agreed keeps its phases and milestones;
+- **Replaced**: an older version, shown only when you choose this state.
+
+The page changes nothing: when you have the right, the title leads to the page that handles the model. Staff models are shown only to the Direction, Finance and the administrator, Word models only to the Direction.
+
+### Procedures
+
+**Documents > Procedure manual** shows the procedure manual (REF-23), read only: code, title, owner, trigger, a word search, then a sheet with the steps, the evidence and deadline, and the manual version. Until the file of the manual is imported, the page is empty.
+
+Only the Direction imports a version: under **Import a version of the manual**, **Download the first line to fill in** gives the columns. Choose the file (CSV or Excel, 1 MB at most), enter the **Manual version**, click **Preview**, then **Save this version**. A single line in error refuses the whole file, and each error names its line. Older versions stay readable (**Read this version**). The text is shown as it is: a link or an image written in the file is not followed.
+
+When a procedure names a sub-menu (by its number, for instance 7.3), its code shows at the top of that sub-menu's pages, and its sheet offers to **Open** the screen. These links only appear to whoever has access to the screen.
 
 ## Blocking for non-payment and security
 

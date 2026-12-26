@@ -553,6 +553,10 @@ The departure page has a **Handover**: what the person still carried (tickets, p
 
 What is yours: with the administrator, you alone click **Share with the client** on a filed document of **client** or **public** level. The client receives an e-mail with a link to Naia, never the file as an attachment. An **internal** document is never shared.
 
+## Find a document, the models and the manual
+
+**Documents > Archives > Search**, **Documents > Templates > All models** and **Documents > Procedure manual** are described in [the administrator's guide](./administrateur#documents-search). Only the Direction can **Export (Excel)** the search and **import a version of the manual**.
+
 ## Document series
 
 The **Series** register (**Documents > Codification register > Series**, read-only) lists the group's document series and number prefixes, with their confidentiality level (public, client, internal or restricted) and the next number of the year.
