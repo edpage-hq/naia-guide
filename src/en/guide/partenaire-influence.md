@@ -104,6 +104,8 @@ A commission line can be in one of these states:
 At the second fraud found by Management on your code, it's suspended automatically.
 :::
 
+**Export**, at the top of the **My commissions** page, downloads your lines as an Excel file, with the filters you chose. The file gives the client's name, never their contact details.
+
 ### Commissions validated by Management {#validated-commissions}
 
 From a date set by Management, each new commission paid on collection is prepared by Administration (finance) and then validated by Management before you are paid. Commissions created before that date do not change.

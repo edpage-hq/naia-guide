@@ -85,6 +85,7 @@ La commission se paie selon l'un de deux régimes. Une **date de bascule**, fix�
 - Si le client **conteste par écrit** son paiement, les lignes et ordres correspondants sont **suspendus** jusqu'à la décision de la Caisse ou de la Direction. Une contestation postérieure au paiement ne change rien.
 - Une ligne peut aussi être **Contestée** : vous avez contesté son paiement et la Direction doit décider (voir ci-dessous).
 - La page a trois onglets : **Lignes**, **Relevés** (fiches et relevés mensuels) et **Contestations**. Elle s'ouvre sur ce qui vous attend, par exemple une fiche à valider.
+- **Exporter**, en haut de la page, télécharge vos lignes dans un fichier Excel, avec les filtres choisis. Le fichier donne le nom du client, jamais ses coordonnées.
 - Chaque mois, Naia établit votre **relevé** (« Relevés mensuels », dans **Réseau commercial > Mes commissions**) : la liste des lignes du mois écoulé avec leur état, les reprises et le net. C'est un **document** : il n'y a **rien à valider**.
 - Vous pouvez **contester un paiement** depuis la ligne payée (bouton « Contester ce paiement », à côté de son reçu), avec un motif, **dans les 5 jours ouvrés après la date du reçu** ; le dernier jour compte, le bouton disparaît ensuite. Votre référent et la Direction sont avertis, et la Direction vous répond avec un motif **sous 10 jours ouvrés** : paiement maintenu, complément à verser (une nouvelle ligne, payée comme les autres) ou trop-perçu à reprendre (déduit de votre prochain ordre). La ligne payée n'est jamais modifiée.
 

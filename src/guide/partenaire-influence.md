@@ -104,6 +104,8 @@ Une ligne de commission peut porter l'un de ces états :
 À la deuxième fraude constatée par la Direction sur votre code, il est suspendu automatiquement.
 :::
 
+**Exporter**, en haut de la page **Mes commissions**, télécharge vos lignes dans un fichier Excel, avec les filtres choisis. Le fichier donne le nom du client, jamais ses coordonnées.
+
 ### Commissions validées par la Direction {#commissions-validees}
 
 À partir d'une date fixée par la Direction, chaque nouvelle commission payée à l'encaissement est préparée par l'Administration (finances) puis validée par la Direction avant de vous être payée. Les commissions créées avant cette date ne changent pas.

@@ -415,6 +415,8 @@ Under **Support and operations > Access**, you can **Add an access** and **Remov
 
 **Clients and contracts > Clients** shows one record per client, whether they ordered a project or bought a brand. Every brand customer has a record from the moment they are saved: the one their e-mail address designates, otherwise a new one. The list filters by type, client type, status (Prospect, Client, Without maintenance, Inactive), country and brand, and searches by name, number (CLI-00001) or domain.
 
+The **Documents** tab of a record gathers the documents of the client and of their projects, in their latest version. Everyone sees only those their account can already open. Restricted documents (identity papers, articles of association) are not listed there.
+
 - **View** opens the record: Identity, Contacts, Attachment, Projects, Purchases by brand, Invoices and balance, Due dates, Installations, Tickets and satisfaction, History. A tab your role may not see does not appear.
 - **New organization** and **Edit**: Management, the finance Administration, Sales and marketing, and you. The other profiles read.
 - **Archive** and **Reactivate** are for Management only, as is **Export to Excel**. Archiving deletes nothing.

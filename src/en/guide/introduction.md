@@ -179,6 +179,11 @@ A refusal needs a reason. You can cancel your request while it is pending; an ap
 
 **If you are a Unit manager**, the requests to decide are on your **Home** page and on **My leave**. You also follow the [arrivals and departures](./direction#arrivals-departures) of the people of your Unit, on **Staff > Arrivals and departures**: you open an arrival, mark the steps done and click **Close**. Management records the departures.
 
+On **My leave**, you can also:
+
+- **Enter a leave for my team**: choose the person, the type and the dates, then **Record the request**. It is recorded as "Pending": approve or refuse it next. You cannot enter your own leave this way, nor another Unit manager's;
+- read **Leaves of my Unit**: choose a status or a period. The list shows each person's balance.
+
 ## General terms and your documents
 
 At your first sign-in, and whenever a new version is published, Naia asks you to accept the **general terms**: read them, tick the box, then confirm. You can find them at any time in your account menu.

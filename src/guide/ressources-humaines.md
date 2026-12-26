@@ -63,7 +63,7 @@ Les contrats déposés auparavant restent dans l'onglet **Pièces** : ils ne re�
 Le sous-menu **Personnel > Congés** a trois pages :
 
 - **Types et jours fériés** : définissez les types de congés (jours par an, payé ou non, décompté du solde ou non) et les jours fériés.
-- **Demandes et calendrier** : les demandes et le calendrier des absences des deux mois à venir. Une demande est décidée par le [responsable de l'Unité](./introduction#conges-unite) ; vous la lisez. Vous pouvez encore décider les demandes faites avant la décision par Unité, et annuler un congé validé de cette époque. Un congé validé par la nouvelle voie, seule la Direction l'annule.
+- **Demandes et calendrier** : les demandes et le calendrier des absences des deux mois à venir. Une demande est décidée par le [responsable de l'Unité](./introduction#conges-unite) ; vous la lisez. Vous pouvez encore décider les demandes faites avant la décision par Unité, et annuler un congé validé de cette époque. Un congé validé par la nouvelle voie, seule la Direction l'annule. Filtrez par **Unité**, par **statut** ou par **période** : la page devient une liste avec le solde de chaque personne. **Réinitialiser** rend l'affichage habituel.
 - **Mes congés** : vos propres congés (voir la [partie B](#partie-b-salarie)).
 
 À savoir :

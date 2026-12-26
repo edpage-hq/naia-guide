@@ -163,6 +163,8 @@ If you're an edPage group employee, the **Staff** menu (**My HR file** and **My 
 
 **Clients and contracts > Clients**: you read a client's record and those of its projects you may open. You do not change it.
 
+The **Documents** tab of a record gathers the documents of the client and of their projects, in their latest version. Everyone sees only those their account can already open. Restricted documents (identity papers, articles of association) are not listed there.
+
 ## Client contracts {#contracts}
 
 **Clients and contracts > Contracts and appendices**: you see a client's contracts, their status and their dates, without the amounts or the text.

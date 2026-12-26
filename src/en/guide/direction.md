@@ -176,6 +176,7 @@ Its figure **Commissions paid in the month, on time** covers the commissions pai
 - **Thresholds of payment orders and payroll charges**: same tab, one amount per type (commission, expert, payroll, taxes and charges). **Change**, at once or from a date, with a reason.
 - **Payment orders**: **Finance > Expenses and payments > Payment orders**, **Validate**. You validate every expense order, whatever the amount, except those you prepared. You can also suspend or cancel an order, with a reason.
 - **Suppliers**: **Finance > Expenses and payments > Suppliers**. **Add a supplier** (**Records** tab) and **Enter an invoice** (**Invoices** tab): reference, subject, due date, currency, amount and, for a foreign currency, the rate in FCFA. **Cancel the invoice** as long as its payment is not requested. An account number already entered is not shown to you again; enter a new one to replace it.
+- **Contractors**: **Finance > Expenses and payments > Contractors** shows, for each mission, the agreed amount, what is **paid** and what is **still owed**, with a total per contractor. Filter by contractor, by project or on **Still owed**. Only a paid invoice counts as paid; a cancelled payment goes back to what is owed. An amount not fixed yet shows **To be set** and is left out of the totals. This screen is read only: payments still go through **Payment orders**.
 - **Alert before a supplier invoice falls due**: **Finance > Finance settings**, **Expenses** tab, in days. While it is 0, no alert is sent.
 - **Refunds**: approve or refuse them, including those of a client credit.
 - **SEDVER direct clients**: create them, with a reason (SEDVER: website hosting; see the [glossary](./glossaire)).
@@ -507,6 +508,8 @@ When Kura refunds or cancels an installment, you get a **Payment received cancel
 ## Client records and merging {#merge-records}
 
 **Clients and contracts > Clients** shows one record per client (see [the administrator guide](./administrateur#client-records)). You create, edit, **Archive** or **Reactivate** a record, and **Export to Excel** the list shown.
+
+The **Documents** tab of a record gathers the documents of the client and of their projects, in their latest version. Everyone sees only those their account can already open. Restricted documents (identity papers, articles of association) are not listed there.
 
 The **Duplicates** tab lists the records that share a name, e-mail, telephone number or domain. Nothing is merged on its own. To merge (you and the finance Administration):
 
