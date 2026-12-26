@@ -167,6 +167,16 @@ Le responsable d'Unité les prépare dans **Finances > Budgets** et ne voit que 
 - **Budget d’activité** : choisissez la **Ligne du budget annuel** (il faut un budget annuel validé), les dates et le **Responsable**. Avec les autres activités validées, il ne peut pas dépasser cette ligne. Après une révision du budget annuel, il reprend la même ligne (poste et mois) de la version en vigueur ; si elle n'existe plus, choisissez-en une autre avant la validation. Son réalisé n'est pas suivi.
 - **PDF** imprime le budget avec la place des signatures.
 
+## Les congés de votre Unité {#conges-unite}
+
+Vous demandez un congé sur **Personnel > Congés**, page **Mes congés**. La demande est décidée par le responsable de votre Unité. La Direction décide à sa place pour le congé d'un responsable d'Unité, ou quand l'Unité n'a pas de responsable actif. Si le responsable est lui-même en congé validé ce jour-là, la Direction est prévenue aussi et peut décider. Personne ne décide de son propre congé. Une demande faite avant la décision par Unité garde son décideur (responsable hiérarchique, Ressources humaines ou Direction).
+
+Un refus demande un motif. Vous pouvez annuler votre demande tant qu'elle est en attente ; un congé validé, seule la Direction l'annule.
+
+**Absences de mon Unité**, sur la même page, montre le nom et les dates des absences validées des deux prochains mois, sans le type, le motif ni le solde. Le responsable de l'Unité y voit aussi les demandes en attente.
+
+**Si vous êtes responsable d'Unité**, les demandes à décider sont sur votre page **Accueil** et sur **Mes congés**. Vous suivez aussi les [arrivées et les départs](./direction#arrivees-departs) des personnes de votre Unité, sur **Personnel > Arrivées et départs** : vous ouvrez une arrivée, marquez les étapes faites et cliquez sur **Clore**. La Direction enregistre les départs.
+
 ## Conditions générales et vos documents
 
 À votre première connexion, et chaque fois qu'une nouvelle version est publiée, Naia vous demande d'accepter les **conditions générales** : lisez-les, cochez la case puis validez. Vous les retrouvez à tout moment dans le menu de votre compte.

@@ -57,6 +57,8 @@ Under **Settings and access > Users and roles**:
 - **What does not change**: the sensitive settings row (10.4) cannot be edited, and the Direction always keeps control of users and roles (10.1).
 - **For now, the grid blocks nobody**: access stays as described in this guide. Naia only notes the cases where the grid would answer differently, so that they can be fixed before it is switched on.
 
+A departure recorded in [Arrivals and departures](./direction#arrivals-departures) suspends the account and removes its roles. If Management cancels a departure already carried out, reactivate the account, then ask again for the roles listed on the departure page.
+
 ## Brand list {#brand-list}
 
 **Settings and access > Brands > Brand list** shows the brands of the group: order, name, code, type, management (Naia or Kura), number of offers, activation and approval.
@@ -293,6 +295,8 @@ The reminder and follow-up days are set by Management, in **Finance > Finance se
 | -------------------- | ------- | ------------------------------------------------------------------------------------------ |
 | Staff deadline alert | 30 days | Days before the end of a trial or of a fixed-term contract when the HR manager is alerted. |
 | Staff file retention | 5 years | How long a file is kept after the departure, to validate by a lawyer.                      |
+| Steps of an arrival  | empty   | Labels separated by ";". Empty: the built-in steps. To go back to them, type ";".          |
+| Steps of a departure | empty   | Same rule. A procedure already open keeps its steps.                                       |
 
 ### Payroll
 

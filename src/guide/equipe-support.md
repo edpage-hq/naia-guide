@@ -168,6 +168,8 @@ Une école **Sans date** n’a pas de date de mise en ligne dans Naia : notez-la
 
 Quand une personne partie garde un accès, le Support et la Direction sont alertés le jour même.
 
+Quand une arrivée est ouverte, vous recevez l'avis **Arrivée à préparer** avec le nom de la personne : préparez ses accès et son matériel, puis inscrivez les accès ici.
+
 ## Recours sur un refus de remise
 
 La Direction décide. Accordé, la remise s’applique à la proposition encore en brouillon.

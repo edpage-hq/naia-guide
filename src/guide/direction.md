@@ -486,6 +486,20 @@ Chaque facture préparée attend votre validation avant tout envoi. Vous seul po
 
 Sur **Personnel > Contrats**, vous validez chaque contrat et chaque avenant avant son envoi (**Valider le contrat**, avec un motif) : vous validez la rémunération et les termes, et acceptez qu'un texte à l'état de projet parte ainsi à la signature. Vous signez ensuite pour edPage avec un code, et vous seule ou seul pouvez **Mettre fin au contrat**. Un suppléant de la Direction ne voit pas ces contrats. Vous ne validez, ne signez pour edPage ni ne terminez votre propre contrat. La préparation est décrite dans le [guide Ressources humaines](./ressources-humaines#contrats).
 
+## Arrivées et départs {#arrivees-departs}
+
+**Personnel > Arrivées et départs** liste les procédures, avec des filtres par procédure et par statut. La Direction les voit toutes ; un responsable d'Unité voit celles des personnes de son Unité, sauf celles des responsables d'Unité. Personne ne suit sa propre procédure.
+
+**Ouvrir une arrivée** : choisissez la personne et la **Date d'arrivée**. Le Support et le responsable de l'Unité reçoivent la demande d'accès et de matériel dans Naia, avec le seul nom de la personne. Marquez les étapes faites, puis **Clore** : c'est possible quand toutes le sont.
+
+**Enregistrer un départ** (Direction titulaire seulement, jamais le sien) : choisissez la personne et la **Date de départ**. Rien ne change avant cette date. À la date, heure de Lomé, Naia suspend le compte, retire ses rôles, ferme ses sessions, ses jetons et ses appareils de confiance, et met fin aux suppléances qu'elle avait reçues. Le compte n'est pas supprimé. Une date du jour ou passée agit tout de suite. Le dernier compte Direction ou administrateur actif ne peut pas partir. Si des accès restent dans l'[inventaire](./equipe-support#acces), le Support et la Direction sont alertés.
+
+La fiche du départ a une **Passation** : ce que la personne portait encore (tickets, projets, tâches, congés à décider, Unité, astreintes, budgets, activités, pistes…), selon ce que vos droits permettent de voir. Naia ne réattribue rien. La clôture demande toutes les étapes faites et aucun accès ouvert dans l'inventaire.
+
+**À décider**, en haut de la liste, montre à la Direction les comptes encore actifs dont le dossier porte un départ ou une fin de contrat dépassée. Naia n'a rien fait sur eux : cliquez sur **Ouvrir le départ** ou corrigez le dossier.
+
+**Départ annulé ou enregistré par erreur** : **Annuler la procédure**, avec un motif. Avant la date, rien n'avait changé. Après, le compte reste suspendu et sans rôle : l'administrateur le réactive, puis redemande les rôles listés sur la fiche, que vous validez.
+
 ## Importer des clients
 
 **Clients et contrats > Clients** (écran « Importer des clients ») reprend ce qui précède Naia, en cinq étapes : clients, projets, factures, renouvellements SEDVER et documents, chacune depuis un fichier CSV. L'administrateur et vous pouvez le faire ; l'import est enregistré au nom de celui qui le lance, et pour les documents c'est la validation de la Direction. Le mode d'emploi complet (simulation, rapport, règles de chaque étape) est dans [le guide de l'administrateur](./administrateur#importer-des-clients).

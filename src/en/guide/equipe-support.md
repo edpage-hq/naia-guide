@@ -168,6 +168,8 @@ A school with **No date** has no go-live date in Naia: record it in **Due dates 
 
 When a departed person keeps an access, Support and the Direction are alerted the same day.
 
+When an arrival is opened, you receive the notice **Arrival to prepare** with the person's name: prepare their accesses and equipment, then record the accesses here.
+
 ## Appeal against a refused discount
 
 Management decides. If granted, the discount applies to the proposal still in draft.

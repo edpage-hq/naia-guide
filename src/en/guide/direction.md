@@ -486,6 +486,20 @@ Each prepared invoice waits for your validation before anything is sent. Only yo
 
 On **Staff > Contracts**, you validate each contract and amendment before it is sent (**Validate the contract**, with a reason): you validate the pay and the terms, and accept that a draft text is sent for signature as it is. You then sign for edPage with a code, and only you can **End the contract**. A delegate of the Direction does not see these contracts. You never validate, sign for edPage nor end your own contract. Preparing one is described in the [Human resources guide](./ressources-humaines#contracts).
 
+## Arrivals and departures {#arrivals-departures}
+
+**Staff > Arrivals and departures** lists the procedures, with filters by procedure and by status. Management sees them all; a Unit manager sees those of the people of their Unit, except those of Unit managers. Nobody follows their own procedure.
+
+**Open an arrival**: choose the person and the **Arrival date**. Support and the Unit manager receive the request for accesses and equipment in Naia, with the person's name only. Mark the steps done, then **Close**: possible once they all are.
+
+**Record a departure** (permanent members of Management only, never their own): choose the person and the **Departure date**. Nothing changes before that date. On the date, Lomé time, Naia suspends the account, removes its roles, closes its sessions, tokens and trusted devices, and ends the delegations it had received. The account is not deleted. Today's date or a past one acts at once. The last active Management or administrator account cannot leave. If accesses remain in the [inventory](./equipe-support#access), Support and Management are alerted.
+
+The departure page has a **Handover**: what the person still carried (tickets, projects, tasks, leave to decide, Unit, on-call, budgets, activities, leads…), as far as your rights let you see. Naia reassigns nothing. Closing needs every step done and no open access in the inventory.
+
+**To decide**, above the list, shows Management the accounts still active whose file carries a departure or a passed end of contract. Naia has done nothing on them: click **Open the departure** or correct the file.
+
+**Departure cancelled or recorded by mistake**: **Cancel the procedure**, with a reason. Before the date, nothing had changed. After it, the account stays suspended and without roles: the administrator reactivates it, then asks again for the roles listed on the page, which you validate.
+
 ## Import clients
 
 **Clients and contracts > Clients** ("Import clients" screen) brings in what predates Naia, in five steps: clients, projects, invoices, SEDVER renewals and documents, each from a CSV file. The administrator and you can run it; the import is recorded under the name of whoever launches it, and for documents it is the Direction's validation. The full instructions (simulation, report, rules of each step) are in [the administrator's guide](./administrateur#import-clients).

@@ -167,6 +167,16 @@ The Unit manager prepares them in **Finance > Budgets** and only sees those of t
 - **Activity budget**: choose the **Annual budget line** (a validated annual budget is needed), the dates and the **Person in charge**. With the other validated activities, it cannot exceed that line. After the annual budget is revised, it takes the same line (post and month) of the version in force; if that line is gone, choose another before validation. Its actual figures are not tracked.
 - **PDF** prints the budget with room to sign.
 
+## Your Unit's leave {#unit-leave}
+
+You ask for leave on **Staff > Leave**, **My leave** page. The request is decided by the manager of your Unit. Management decides instead for the leave of a Unit manager, or when the Unit has no active manager. If the manager is on approved leave that day, Management is told too and can decide. Nobody decides their own leave. A request made before decisions by Unit keeps its decider (line manager, Human resources or Management).
+
+A refusal needs a reason. You can cancel your request while it is pending; an approved leave is cancelled by Management only.
+
+**Who is away in my Unit**, on the same page, shows the name and dates of the approved absences of the next two months, without the type, the reason or the balance. The Unit manager also sees the pending requests there.
+
+**If you are a Unit manager**, the requests to decide are on your **Home** page and on **My leave**. You also follow the [arrivals and departures](./direction#arrivals-departures) of the people of your Unit, on **Staff > Arrivals and departures**: you open an arrival, mark the steps done and click **Close**. Management records the departures.
+
 ## General terms and your documents
 
 At your first sign-in, and whenever a new version is published, Naia asks you to accept the **general terms**: read them, tick the box, then confirm. You can find them at any time in your account menu.

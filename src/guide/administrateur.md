@@ -57,6 +57,8 @@ Dans **Paramétrage et accès > Utilisateurs et rôles** :
 - **Ce qui ne change pas** : la ligne des paramètres sensibles (10.4) n'est pas modifiable, et la Direction garde toujours la main sur les utilisateurs et rôles (10.1).
 - **Pour l'instant, la grille ne bloque personne** : les accès restent ceux décrits dans ce guide. Naia note seulement les cas où la grille répondrait autrement, pour les corriger avant de la mettre en service.
 
+Un départ enregistré dans [Arrivées et départs](./direction#arrivees-departs) suspend le compte et retire ses rôles. Si la Direction annule un départ déjà exécuté, réactivez le compte puis redemandez les rôles listés sur la fiche du départ.
+
 ## Liste des marques {#liste-des-marques}
 
 **Paramétrage et accès > Marques > Liste des marques** montre les marques du groupe : ordre, nom, code, type, gestion (Naia ou Kura), nombre d'offres, activation et validation.
@@ -293,6 +295,8 @@ Les jours des rappels et des relances sont réglés par la Direction, dans **Fin
 | -------------------------------------- | -------- | --------------------------------------------------------------------------------------------------------- |
 | Alerte d'échéance du personnel         | 30 jours | Jours avant une fin de période d'essai ou de contrat à durée déterminée où le gestionnaire RH est alerté. |
 | Conservation des dossiers du personnel | 5 ans    | Durée de conservation après le départ, à faire valider par un juriste.                                    |
+| Étapes d'une arrivée                   | vide     | Libellés séparés par « ; ». Vide : les étapes prévues. Pour y revenir, saisir « ; ».                      |
+| Étapes d'un départ                     | vide     | Même règle. Une procédure déjà ouverte garde ses étapes.                                                  |
 
 ### Paie
 

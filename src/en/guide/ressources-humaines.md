@@ -14,11 +14,11 @@ First sign-in (code sent by e-mail, general terms, document to sign): see the [i
 
 Open **Home**. The HR manager sees, under **My tasks**:
 
-- **Leave requests to decide**: the pending requests (other than your own);
+- **Leave requests to decide**: the requests made before decisions by Unit, which you can still decide (other than your own);
 - **Draft payrolls**: the payroll batches you haven't yet sent to Management;
 - **Reinforcement needs to staff**: the reinforcements asked for by project managers.
 
-An employee who is a line manager sees **My team's leave requests**, the requests of their reports to decide.
+**My team's leave requests** shows the requests to decide to whoever is in charge of them: the [Unit manager](./introduction#unit-leave), Management, or, for an older request, the line manager.
 
 Also watch your notifications: new reinforcement need, new leave request, payroll batch sent back by Management, end of a trial period or fixed-term contract coming up (30 days before, by default).
 
@@ -35,7 +35,7 @@ In **Staff > Personnel**, **Staff** tab, two figures (**People in post**, **Dead
 - open a file for an internal account (never for a client, an external contractor or a sales actor): position, Unit, contract, line manager, salary, payment details;
 - attach documents in the **Documents** tab: contract, ID, diploma, medical… They're stored encrypted and readable by you, Management and the employee concerned;
 - the end of a trial period or a fixed-term contract is flagged to you 30 days before (by default); the list then shows a deadline badge;
-- when an employee leaves, enter their **leaving date**: the list shows **Left on** followed by the date, and **Retention over** once the retention period has passed.
+- when an employee leaves, Management records their [departure](./direction#arrivals-departures); the departure date of the file cannot be changed while that departure is in progress. A departure date typed directly on the file suspends no account: Management sees it under **To decide**. The list shows **Left on** followed by the date, and **Retention over** once the retention period has passed.
 
 Each file opening and each document read is recorded in the audit log. Once the **Retention over** mention shows (5 years after departure by default), you can click **Purge the file**, at the top of the file: documents and personal data are erased, identity and dates kept.
 
@@ -63,7 +63,7 @@ Contracts deposited earlier stay in the **Documents** tab: they get no number an
 The **Staff > Leave** sub-menu has three pages:
 
 - **Types and holidays**: define leave types (days per year, paid or not, counted against the balance or not) and public holidays.
-- **Requests and calendar**: the requests and the calendar of absences for the next two months. A request is validated by the employee's line manager; failing that, by you or Management. You can cancel a leave already validated.
+- **Requests and calendar**: the requests and the calendar of absences for the next two months. A request is decided by the [Unit manager](./introduction#unit-leave); you read it. You can still decide the requests made before decisions by Unit, and cancel an approved leave of that time. A leave approved by the new route is cancelled by Management only.
 - **My leave**: your own leaves (see [Part B](#part-b-employee)).
 
 Good to know:
@@ -104,6 +104,6 @@ The **My HR file** page (**Staff** menu) gives you, and you only, access to:
 
 The **My contracts** page (**Staff > Contracts**) shows the contracts sent to you from Naia. To sign, open the contract, read it, ask for the code, enter it and sign; you can also refuse it with a reason. The signed copy is downloaded on the same page: it is not sent by e-mail.
 
-The **My leave** page (**Staff > Leave**) shows your balance and your requests, with a form to make a new one. You can cancel a request while it's pending.
+The **My leave** page (**Staff > Leave**) shows your balance and your requests, with a form to make a new one. You can cancel a request while it's pending; you cannot cancel an approved leave. Who decides, and what your colleagues see: [Your Unit's leave](./introduction#unit-leave).
 
-If you're a line manager, your team's leaves to decide appear on your **Home** page; you decide them on the **My leave** page.
+If an older request comes to you as line manager, it appears on your **Home** page; you decide it on the **My leave** page.

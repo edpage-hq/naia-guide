@@ -14,11 +14,11 @@ Première connexion (code reçu par e-mail, conditions générales, document à 
 
 Ouvrez **Accueil**. Le gestionnaire RH y voit, dans **Mes tâches** :
 
-- **Congés à décider** : les demandes en attente (hors les vôtres) ;
+- **Congés à décider** : les demandes faites avant la décision par Unité, que vous pouvez encore décider (hors les vôtres) ;
 - **Paies en brouillon** : les lots de paie que vous n'avez pas encore envoyés à la Direction ;
 - **Besoins de renfort à pourvoir** : les renforts demandés par les chefs de projet.
 
-Un salarié responsable hiérarchique y voit **Congés de mon équipe**, les demandes de ses subordonnés à décider.
+**Congés de mon équipe** montre les demandes à décider à la personne qui en est chargée : le [responsable d'Unité](./introduction#conges-unite), la Direction, ou, pour une demande plus ancienne, le responsable hiérarchique.
 
 Surveillez aussi les notifications : nouveau besoin de renfort, nouvelle demande de congé, lot de paie renvoyé par la Direction, fin de période d'essai ou de CDD à venir (30 jours avant, par défaut).
 
@@ -35,7 +35,7 @@ Dans **Personnel > Personnel**, onglet **Personnel**, deux chiffres (**Personnes
 - ouvrez un dossier pour un compte interne (jamais pour un client, un prestataire externe ou un acteur commercial) : poste, Unité, contrat, responsable hiérarchique, salaire, coordonnées de paiement ;
 - joignez les pièces dans l'onglet **Pièces** : contrat, identité, diplôme, médical… Elles sont stockées chiffrées et lisibles par vous, la Direction et le salarié concerné ;
 - la fin d'une période d'essai ou d'un CDD vous est signalée 30 jours avant (par défaut) ; la liste affiche alors un badge d'échéance ;
-- quand un salarié part, renseignez sa **date de départ** : la liste affiche **Parti le** suivi de la date, et **Conservation échue** une fois la durée de conservation passée.
+- quand un salarié part, la Direction enregistre son [départ](./direction#arrivees-departs) ; la date de départ du dossier ne se change pas tant que ce départ est en cours. Une date de départ saisie directement au dossier ne suspend aucun compte : la Direction la voit dans **À décider**. La liste affiche **Parti le** suivi de la date, et **Conservation échue** une fois la durée de conservation passée.
 
 Chaque ouverture de dossier et chaque lecture de pièce sont inscrites au journal d'audit. Une fois la mention **Conservation échue** affichée (5 ans après le départ par défaut), vous pouvez cliquer sur **Purger le dossier**, en haut du dossier : les pièces et les données personnelles sont effacées, l'identité et les dates gardées.
 
@@ -63,7 +63,7 @@ Les contrats déposés auparavant restent dans l'onglet **Pièces** : ils ne re�
 Le sous-menu **Personnel > Congés** a trois pages :
 
 - **Types et jours fériés** : définissez les types de congés (jours par an, payé ou non, décompté du solde ou non) et les jours fériés.
-- **Demandes et calendrier** : les demandes et le calendrier des absences des deux mois à venir. Une demande est validée par le responsable hiérarchique du salarié ; à défaut, par vous ou la Direction. Vous pouvez annuler un congé déjà validé.
+- **Demandes et calendrier** : les demandes et le calendrier des absences des deux mois à venir. Une demande est décidée par le [responsable de l'Unité](./introduction#conges-unite) ; vous la lisez. Vous pouvez encore décider les demandes faites avant la décision par Unité, et annuler un congé validé de cette époque. Un congé validé par la nouvelle voie, seule la Direction l'annule.
 - **Mes congés** : vos propres congés (voir la [partie B](#partie-b-salarie)).
 
 À savoir :
@@ -104,6 +104,6 @@ La page **Mon dossier RH** (menu **Personnel**) vous donne accès, et à vous se
 
 La page **Mes contrats** (**Personnel > Contrats**) montre les contrats qui vous ont été envoyés depuis Naia. Pour signer, ouvrez le contrat, lisez-le, demandez le code, saisissez-le et signez ; vous pouvez aussi le refuser avec un motif. La copie signée se télécharge sur la même page : elle n'est pas envoyée par e-mail.
 
-La page **Mes congés** (**Personnel > Congés**) montre votre solde et vos demandes, avec un formulaire pour en faire une nouvelle. Vous pouvez annuler une demande tant qu'elle est en attente.
+La page **Mes congés** (**Personnel > Congés**) montre votre solde et vos demandes, avec un formulaire pour en faire une nouvelle. Vous pouvez annuler une demande tant qu'elle est en attente ; un congé validé, vous ne l'annulez pas. Qui décide, et ce que vos collègues voient : [Les congés de votre Unité](./introduction#conges-unite).
 
-Si vous êtes responsable hiérarchique, les congés de votre équipe à décider apparaissent sur votre page **Accueil** ; vous les décidez sur la page **Mes congés**.
+Si une demande plus ancienne vous revient comme responsable hiérarchique, elle apparaît sur votre page **Accueil** ; vous la décidez sur la page **Mes congés**.
