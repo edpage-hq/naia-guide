@@ -255,6 +255,9 @@ The reminder and follow-up days are set by Management, in **Finance > Finance se
 | End of the business day                         | 17:30                     | Lomé time (HH:MM) at which they stop; it must come after the start.                                                                                                                                                                                                                  |
 | Alert before breach                             | 75 %                      | Share of the time used up when the agent is alerted; on breach, the ticket is escalated to the Direction.                                                                                                                                                                            |
 | Remote access durations offered to the customer | 1,2,4,8,24 hours          | Durations, in hours, offered to a customer allowing a remote intervention. 1 to 8 values separated by commas, from 1 to 168, in ascending order (e.g. 1,2,4,8,24).                                                                                                                   |
+| Time limit to record the backups                | 10:00                     | Lomé time from which a backup not recorded on a working day is alerted.                                                                                                                                                                                                              |
+| First satisfaction questionnaire                | 3 months                  | Delay after a school goes live.                                                                                                                                                                                                                                                      |
+| Score that asks for a call                      | 7 out of 10               | Under this score, the head of Support calls the school.                                                                                                                                                                                                                              |
 
 ### Training
 
@@ -378,6 +381,10 @@ SEDVER is edPage's website hosting activity. **Settings and access > Platforms >
 The message texts and the account in charge of the "Hébergement SEDVER" projects are edited by Management alone (**Settings and access > Platforms > SEDVER messages**); you read them. The detail of the cycle (three-month alert, validation, reminders, resellers) is in [the Management guide](./direction#sedver-renewals).
 
 **Settings and access > Platforms > Kura and Sève** is read-only for you, as for Management (see [Kura and Sève](./direction#kura-and-seve)); messages exchanged with Kura are resent from **Settings and access > Platforms > Exchanges**.
+
+## Access inventory
+
+Under **Support and operations > Access**, you can **Add an access** and **Remove** one. The quarterly review belongs to Engineering, and to you only when there is nobody in Engineering. Write no password, key or token. See the [Support team guide](./equipe-support#access).
 
 ## Client records {#client-records}
 

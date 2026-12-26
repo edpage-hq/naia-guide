@@ -133,6 +133,41 @@ Answer with one of these three: **Acknowledge** (**Night alerts** tab), **Take i
 
 Without acknowledgement after **30 minutes** (the administrator can change the delay), the deputy is alerted, then, after the same delay, the head of Support, or else the Direction. A person on leave or without an active account is passed over, and the screen says so. The resellers’ tickets (TKN) do not go through on-call duty.
 
+## Backups {#backups}
+
+**Support and operations > Backups** has two tabs: **Today’s backups** and **Restore tests**. Support agents record; the Direction reads.
+
+Every morning, **Record today’s backups**: **Night backup** and **Backblaze backup copy**, each **Succeeded** or **Failed**, with **Observations**. There is one line per date; **Correct** changes it and **Record another morning** adds a forgotten one.
+
+- A **failure** opens a **P2** ticket, once for that morning. It stays open even if you correct the line: close it from the tickets.
+- On a working day with no entry at **10:00** (Lomé time, adjustable), Support is alerted.
+
+Run at least one **restore test** a month: **Record a test** (date, establishment tested, duration in minutes, result, notes). The page gives the summary of the quarter. After a whole month without a test, the Direction is alerted.
+
+These alerts start after your first entry.
+
+## Schools satisfaction {#satisfaction}
+
+**Support and operations > Satisfaction** lists the ERA and ELEIS schools of edPage, with their go-live, planned sending, score and status: **To send**, **No answer**, **Answered**, **Upcoming** or **No date**. The questionnaire is due **3 months** after the go-live, then every year after the last sending.
+
+1. Send the questionnaire yourself (WhatsApp): **Naia sends nothing to the school**.
+2. **Mark as sent**, with the sending date.
+3. When the school answers, **Record the answer**: the score out of 10, the date and a comment.
+
+Under **7**, the head of Support has to call the school: it shows under **Calls to make** and in their tasks. After the call, **Record the call**. The page gives the average of the quarter. This score is not the 1 to 5 rating of a ticket.
+
+A school with **No date** has no go-live date in Naia: record it in **Due dates and reminders**. The client record has a **Satisfaction questionnaires** tab.
+
+## Access {#access}
+
+**Support and operations > Access** tells who has access to what. **Never write a password, a key or a token there**: Naia refuses a text that looks like one. Only say where the secret is kept.
+
+- **Add an access**: the person, the system or tool, the level, the date and an optional note.
+- **Remove**: first remove the access in the system, then record the date in Naia.
+- **Mark as reviewed**: the quarterly review is done by Engineering.
+
+When a departed person keeps an access, Support and the Direction are alerted the same day.
+
 ## Appeal against a refused discount
 
 Management decides. If granted, the discount applies to the proposal still in draft.

@@ -143,6 +143,8 @@ Quand un ticket est un **incident sur des données**, vous êtes alerté dans Na
 
 **Astreinte.** **Support et opérations > Astreinte** vous montre, en consultation, le **Planning** et les **Alertes de nuit**. Vous recevez l’avertissement d’une semaine sans personne, et l’alerte d’un P1 quand personne n’est planifié ou quand le responsable Support manque. Voir le [guide Équipe support](./equipe-support#astreinte).
 
+**Registres.** Sous **Support et opérations**, vous consultez **Sauvegardes** (et les tests de restauration), **Satisfaction** et **Accès**. Vous êtes alerté après un mois sans test de restauration, et quand une personne partie garde un accès. Voir le [guide Équipe support](./equipe-support#sauvegardes).
+
 ## Caisse : arrêtés et soldes d'ouverture {#caisse}
 
 - **Arrêtés** : sur la page **Caisse**, **Arrêtés à valider** liste les comptages. Ouvrez le numéro **ARC** pour lire le billetage et l'écart, puis **Valider l'arrêté** (le compte est verrouillé jusqu'au comptage et l'arrêté ne change plus) ou renvoyez le comptage avec un motif. Naia demande de confirmer, en rappelant l'écart et le verrouillage.

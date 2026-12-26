@@ -137,6 +137,10 @@ Le menu **Support et opérations** vous montre les tickets que le Support a esca
 
 Un **P1** ne se clôt pas sans **compte rendu d’incident**, dû 5 jours ouvrés après la résolution : **Déposer le compte rendu**.
 
+## Inventaire des accès {#acces}
+
+**Support et opérations > Accès** liste qui a accès à quoi. Vous pouvez **Ajouter un accès** et **Retirer** un accès. Chaque trimestre, l’Ingénierie vérifie que chaque accès reste justifié : **Marquer revu**. Un rappel arrive dans Naia au début du trimestre. **N’écrivez aucun mot de passe, clé ni jeton** : Naia refuse un texte qui y ressemble. Voir le [guide Équipe support](./equipe-support#acces).
+
 ## Partie B — Collaborateurs / Consultants
 
 Le parcours est le même quel que soit votre métier (Consultant en transformation numérique, Développeur, Architecte SI, Expert Cloud & Infrastructures, Expert Cybersécurité, Expert IA & Données, Formateur) : seul le livrable attendu change.

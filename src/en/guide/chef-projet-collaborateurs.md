@@ -137,6 +137,10 @@ The **Support and operations** menu shows you the tickets Support has escalated 
 
 A **P1** does not close without an **incident report**, due 5 business days after the resolution: **File the incident report**.
 
+## Access inventory {#access}
+
+**Support and operations > Access** lists who has access to what. You can **Add an access** and **Remove** one. Every quarter, Engineering checks that each access is still justified: **Mark as reviewed**. A reminder arrives in Naia at the start of the quarter. **Write no password, key or token**: Naia refuses a text that looks like one. See the [Support team guide](./equipe-support#access).
+
 ## Part B — Collaborators / Consultants
 
 The flow is the same whatever your job (Digital transformation consultant, Developer, IS architect, Cloud & infrastructure expert, Cybersecurity expert, AI & data expert, Trainer): only the expected deliverable changes.

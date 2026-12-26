@@ -133,6 +133,41 @@ Répondez par l’un de ces trois gestes : **Accuser réception** (onglet **Aler
 
 Sans accusé après **30 minutes** (délai réglable par l’administrateur), le suppléant est alerté, puis, après le même délai, le responsable Support, à défaut la Direction. Une personne en congé ou sans compte actif est sautée, et l’écran le dit. Les tickets des revendeurs (TKN) ne passent pas par l’astreinte.
 
+## Sauvegardes {#sauvegardes}
+
+**Support et opérations > Sauvegardes** a deux onglets : **Sauvegardes du jour** et **Tests de restauration**. Les agents support saisissent ; la Direction consulte.
+
+Chaque matin, **Saisir les sauvegardes du jour** : **Sauvegarde de la nuit**, **Copie de secours Backblaze**, chacune **Réussie** ou **En échec**, et des **Observations**. Il y a une ligne par date ; **Corriger** la modifie et **Saisir un autre matin** en ajoute une oubliée.
+
+- Un **échec** ouvre un ticket **P2**, une seule fois pour ce matin. Il reste ouvert même si vous corrigez la ligne : fermez-le depuis les tickets.
+- Un jour ouvré sans saisie à **10 h** (heure de Lomé, réglable), le Support reçoit une alerte.
+
+Faites au moins un **test de restauration** par mois : **Enregistrer un test** (date, établissement testé, durée en minutes, résultat, notes). La page donne le bilan du trimestre. Après un mois complet sans test, la Direction est alertée.
+
+Ces alertes commencent après votre première saisie.
+
+## Satisfaction des écoles {#satisfaction}
+
+**Support et opérations > Satisfaction** liste les écoles ERA et ELEIS d’edPage, avec leur mise en ligne, l’envoi prévu, la note et le statut : **À envoyer**, **Sans réponse**, **Répondu**, **À venir** ou **Sans date**. Le questionnaire est dû **3 mois** après la mise en ligne, puis chaque année après le dernier envoi.
+
+1. Envoyez le questionnaire vous-même (WhatsApp) : **Naia n’envoie rien à l’école**.
+2. **Marquer envoyé**, avec la date d’envoi.
+3. À la réponse, **Saisir la réponse** : la note sur 10, la date et un commentaire.
+
+Sous **7**, le responsable Support doit appeler l’école : elle apparaît dans **Appels à passer** et dans ses tâches. Après l’appel, **Noter l’appel**. La page donne la moyenne du trimestre. Cette note n’est pas la note de 1 à 5 d’un ticket.
+
+Une école **Sans date** n’a pas de date de mise en ligne dans Naia : notez-la dans **Échéances et rappels**. La fiche client a un onglet **Questionnaires de satisfaction**.
+
+## Accès {#acces}
+
+**Support et opérations > Accès** dit qui a accès à quoi. **N’y écrivez jamais de mot de passe, de clé ni de jeton** : Naia refuse un texte qui y ressemble. Indiquez seulement où le secret est conservé.
+
+- **Ajouter un accès** : la personne, le système ou outil, le niveau, la date et une note facultative.
+- **Retirer** : retirez d’abord l’accès dans le système, puis notez la date dans Naia.
+- **Marquer revu** : la revue trimestrielle est faite par l’Ingénierie.
+
+Quand une personne partie garde un accès, le Support et la Direction sont alertés le jour même.
+
 ## Recours sur un refus de remise
 
 La Direction décide. Accordé, la remise s’applique à la proposition encore en brouillon.

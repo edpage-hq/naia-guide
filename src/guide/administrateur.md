@@ -255,6 +255,9 @@ Les jours des rappels et des relances sont réglés par la Direction, dans **Fin
 | Fin de la journée ouvrée                      | 17:30                    | Heure de Lomé (HH:MM) à laquelle ils s'arrêtent ; elle doit suivre le début.                                                                                                                                                                                                                                |
 | Alerte avant dépassement                      | 75 %                     | Part du délai écoulée à laquelle l'agent est alerté ; au dépassement, le ticket est escaladé à la Direction.                                                                                                                                                                                                |
 | Durées d'accès à distance proposées au client | 1,2,4,8,24 heures        | Durées, en heures, proposées au client qui autorise une intervention à distance. De 1 à 8 valeurs séparées par des virgules, de 1 à 168, par ordre croissant (par exemple 1,2,4,8,24).                                                                                                                      |
+| Heure limite de saisie des sauvegardes        | 10:00                    | Heure de Lomé à partir de laquelle une sauvegarde non saisie un jour ouvré est alertée.                                                                                                                                                                                                                     |
+| Premier questionnaire de satisfaction         | 3 mois                   | Délai après la mise en ligne d'une école.                                                                                                                                                                                                                                                                   |
+| Note qui demande un appel                     | 7 sur 10                 | Sous cette note, le responsable Support appelle l'école.                                                                                                                                                                                                                                                    |
 
 ### Formation
 
@@ -378,6 +381,10 @@ La **Direction** valide les factures de renouvellement SEDVER ; vous les lisez (
 Les textes des messages et le compte responsable des projets « Hébergement SEDVER » sont modifiés par la Direction seule (**Paramétrage et accès > Plateformes > Messages SEDVER**) ; vous les lisez. Le détail du cycle (alerte à trois mois, validation, rappels, revendeurs) est dans [le guide de la Direction](./direction#renouvellements-sedver).
 
 **Paramétrage et accès > Plateformes > Kura et Sève** est en lecture pour vous comme pour la Direction (voir [Kura et Sève](./direction#kura-et-seve)) ; les messages échangés avec Kura se renvoient depuis **Paramétrage et accès > Plateformes > Échanges**.
+
+## Inventaire des accès
+
+Sous **Support et opérations > Accès**, vous pouvez **Ajouter un accès** et **Retirer** un accès. La revue trimestrielle revient à l’Ingénierie, et à vous seulement s’il n’y a personne en Ingénierie. N’écrivez aucun mot de passe, clé ni jeton. Voir le [guide Équipe support](./equipe-support#acces).
 
 ## Fiches clients {#fiches-clients}
 

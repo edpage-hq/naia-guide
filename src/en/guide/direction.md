@@ -143,6 +143,8 @@ When a ticket is an **incident on data**, you are alerted in Naia and by e-mail.
 
 **On-call duty.** **Support and operations > On-call duty** shows you, read only, the **On-call schedule** and the **Night alerts**. You are warned of a week with nobody, and alerted of a P1 when nobody is planned or there is no head of Support. See the [Support team guide](./equipe-support#on-call).
 
+**Registers.** Under **Support and operations**, you read **Backups** (and the restore tests), **Satisfaction** and **Access**. You are alerted after a month without a restore test, and when a departed person keeps an access. See the [Support team guide](./equipe-support#backups).
+
 ## Cash desk: closings and opening balances {#cash}
 
 - **Closings**: on the **Cash desk** page, **Closings to validate** lists the counts. Open the **ARC** number to read the cash count and the gap, then **Validate the closing** (the account is locked up to the count and the closing no longer changes) or send the count back with a reason. Naia asks you to confirm, recalling the gap and the lock.
