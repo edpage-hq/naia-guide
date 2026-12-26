@@ -30,14 +30,33 @@ Two-factor authentication is mandatory for you (see [Account security](./introdu
 
 ### Staff files
 
-In **Staff > Personnel**, **Staff** tab:
+In **Staff > Personnel**, **Staff** tab, two figures (**People in post**, **Deadlines to watch**) come before the list of files. A file has the tabs **File** (employment, pay, personal details), **Documents**, **Leave** and, for the HR manager, **Payroll**; the **Edit** and **Work certificate (PDF)** buttons are at the top. From this page and these tabs:
 
 - open a file for an internal account (never for a client, an external contractor or a sales actor): position, Unit, contract, line manager, salary, payment details;
-- attach documents: contract, ID, diploma, medical… They're stored encrypted and readable by you, Management and the employee concerned;
+- attach documents in the **Documents** tab: contract, ID, diploma, medical… They're stored encrypted and readable by you, Management and the employee concerned;
 - the end of a trial period or a fixed-term contract is flagged to you 30 days before (by default); the list then shows a deadline badge;
 - when an employee leaves, enter their **leaving date**: the list shows **Left on** followed by the date, and **Retention over** once the retention period has passed.
 
-Each file opening and each document read is recorded in the audit log. Once the **Retention over** mention shows (5 years after departure by default), you can click **Purge the file**: documents and personal data are erased, identity and dates kept.
+Each file opening and each document read is recorded in the audit log. Once the **Retention over** mention shows (5 years after departure by default), you can click **Purge the file**, at the top of the file: documents and personal data are erased, identity and dates kept.
+
+### Staff contracts {#contracts}
+
+The **Staff > Contracts** page lists the contracts prepared in Naia: number, person, type, start, end and status, with filters by type, status and **Ending soon**. A file shows them too, in the **File** tab. Only the Direction, finance and you read them, and each person their own; a Unit manager and the administrator see nothing of them.
+
+Before preparing a contract, complete the file. Depending on the type of contract: position, Unit, dates, salary or indemnity, date and place of birth, nationality, kind and number of the identity document, address, phone. A services contract only concerns a person with a staff file; that file holds no salary, as they are paid by mission order. The external contractors of a project and their missions stay managed in projects.
+
+1. **Prepare a contract**, choose the person then the type, among those their file allows (permanent, fixed term, services, study internship or qualification internship).
+2. Check what comes from the file, enter the rest (place, service, category, bonuses, on-call, tutor, missions…), then **Prepare the document**. The missing fields of the file are listed; nothing is created while some are missing.
+3. The document is a **Draft**, numbered (CTR, CPR or CST), with the confidentiality engagement (ECD) attached. The Direction **validates** it.
+4. **Send for signature**: the person and the Direction sign in Naia with a code received by e-mail. A study internship agreement, or a qualification internship with a placement organisation, is signed on paper: **Archive the signed copy** (PDF and signature date). You can also archive the paper copy of another contract that was sent, as long as nobody signed it by code.
+
+Read the notices on the page before having it signed: the job description of a permanent or fixed-term contract is attached by hand, and Naia does not check the minimum indemnity of a qualification internship. The texts are drafts, not validated by the legal counsel.
+
+If the file changes (salary, dates, position, Unit, identity…), an unsigned document becomes **To draw up again** and the validation falls: **Leave without follow-up**, then prepare a new one.
+
+A **Signed** contract no longer changes. **Prepare an amendment** completes it; a fixed term is renewed once, before its term. The status becomes **Ended** when the end date or the person's departure has passed. The Direction can also **End the contract**.
+
+Contracts deposited earlier stay in the **Documents** tab: they get no number and no status. Nobody prepares their own contract.
 
 ### Leaves and absences
 
@@ -50,7 +69,7 @@ The **Staff > Leave** sub-menu has three pages:
 Good to know:
 
 - Leave is counted in business days, without weekends or public holidays.
-- On an employee's file, the **Leaves and absences** section shows their balances. You can **enter a leave on their behalf** (request form) and **set their opening balance** there: choose the leave type and the year, enter the **Opening balance** in days, then **Set balance**. Do it for an employee who joins with days already earned.
+- On an employee's file, the **Leave** tab, **Leaves and absences** section, shows their balances. You can **enter a leave on their behalf** (request form) and **set their opening balance** there: choose the leave type and the year, enter the **Opening balance** in days, then **Set balance**. Do it for an employee who joins with days already earned.
 
 ### Reinforcement needs
 
@@ -64,7 +83,7 @@ For an arrival or a departure, send an **account creation or removal request** t
 
 ### Payroll
 
-In **Staff > Payroll**, each month:
+In **Staff > Payroll**, the list of batches shows the period, reference, status, number of payslips and net pay. Open a batch to see its totals (**Net**, **Gross**, **Employee CNSS**, **Income tax**); its buttons are at the top of the page. Each month:
 
 1. **Open the month**: each employee in post with a base salary gets a payslip.
 2. **Enter the variables**: bonuses, overtime, deductions. Naia calculates gross pay, CNSS, IRPP and net pay, with the rates in force.
@@ -74,7 +93,7 @@ A batch goes through three states: **Being prepared** (you complete it), **To va
 
 On validation, payslips (`BUL-AAAA-XXX`) are issued on the letterhead, each payslip gets its payment order in the Cash module, and social charges and IRPP become expenses to pay the following month.
 
-Naia also produces the returns to file in Excel (monthly CNSS and IRPP, annual statement) and the **work certificate** (PDF), available on the employee's file. E-filing happens outside Naia. For an employee who joins mid-year, enter their **opening payroll totals** on their file: choose the year, enter the totals, then **Save the totals**.
+Naia also produces the returns to file in Excel (monthly CNSS and IRPP, annual statement) and the **work certificate** (PDF), available at the top of the employee's file. E-filing happens outside Naia. For an employee who joins mid-year, enter their **opening payroll totals** in the **Payroll** tab of their file: choose the year, enter the totals, then **Save the totals**.
 
 ## Part B — Employee {#part-b-employee}
 
@@ -82,6 +101,8 @@ The **My HR file** page (**Staff** menu) gives you, and you only, access to:
 
 - your file and your documents;
 - your **payslips** and their payments.
+
+The **My contracts** page (**Staff > Contracts**) shows the contracts sent to you from Naia. To sign, open the contract, read it, ask for the code, enter it and sign; you can also refuse it with a reason. The signed copy is downloaded on the same page: it is not sent by e-mail.
 
 The **My leave** page (**Staff > Leave**) shows your balance and your requests, with a form to make a new one. You can cancel a request while it's pending.
 

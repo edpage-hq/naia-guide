@@ -30,14 +30,33 @@ La double authentification est obligatoire pour vous (voir [Sécurité du compte
 
 ### Dossiers du personnel
 
-Dans **Personnel > Personnel**, onglet **Personnel** :
+Dans **Personnel > Personnel**, onglet **Personnel**, deux chiffres (**Personnes en poste**, **Échéances à suivre**) précèdent la liste des dossiers. Un dossier a les onglets **Dossier** (emploi, rémunération, informations personnelles), **Pièces**, **Congés** et, pour le gestionnaire RH, **Paie** ; les boutons **Modifier** et **Attestation de travail (PDF)** sont en haut. Depuis cette page et ces onglets :
 
 - ouvrez un dossier pour un compte interne (jamais pour un client, un prestataire externe ou un acteur commercial) : poste, Unité, contrat, responsable hiérarchique, salaire, coordonnées de paiement ;
-- joignez les pièces : contrat, identité, diplôme, médical… Elles sont stockées chiffrées et lisibles par vous, la Direction et le salarié concerné ;
+- joignez les pièces dans l'onglet **Pièces** : contrat, identité, diplôme, médical… Elles sont stockées chiffrées et lisibles par vous, la Direction et le salarié concerné ;
 - la fin d'une période d'essai ou d'un CDD vous est signalée 30 jours avant (par défaut) ; la liste affiche alors un badge d'échéance ;
 - quand un salarié part, renseignez sa **date de départ** : la liste affiche **Parti le** suivi de la date, et **Conservation échue** une fois la durée de conservation passée.
 
-Chaque ouverture de dossier et chaque lecture de pièce sont inscrites au journal d'audit. Une fois la mention **Conservation échue** affichée (5 ans après le départ par défaut), vous pouvez cliquer sur **Purger le dossier** : les pièces et les données personnelles sont effacées, l'identité et les dates gardées.
+Chaque ouverture de dossier et chaque lecture de pièce sont inscrites au journal d'audit. Une fois la mention **Conservation échue** affichée (5 ans après le départ par défaut), vous pouvez cliquer sur **Purger le dossier**, en haut du dossier : les pièces et les données personnelles sont effacées, l'identité et les dates gardées.
+
+### Contrats du personnel {#contrats}
+
+La page **Personnel > Contrats** liste les contrats préparés dans Naia : numéro, personne, type, début, fin et statut, avec des filtres par type, statut et **Fin proche**. Un dossier les montre aussi, dans l'onglet **Dossier**. Seuls la Direction, les finances et vous les lisez, ainsi que la personne pour les siens ; un responsable d'Unité et l'administrateur n'en voient rien.
+
+Avant de préparer un contrat, complétez le dossier. Selon le type de contrat : poste, Unité, dates, salaire ou indemnité, date et lieu de naissance, nationalité, nature et numéro de la pièce d'identité, adresse, téléphone. Un contrat de prestation ne concerne qu'une personne qui a un dossier du personnel ; son dossier ne porte pas de salaire, car elle est payée par bon de mission. Les prestataires externes d'un projet et leurs missions restent gérés dans les projets.
+
+1. **Préparer un contrat**, choisissez la personne puis le type, parmi ceux que permet son dossier (CDI, CDD, prestation, stage-études ou stage de qualification).
+2. Vérifiez les informations tirées du dossier, saisissez le reste (lieu, service, catégorie, primes, astreinte, tuteur, missions…), puis **Préparer le document**. Les champs manquants du dossier sont listés ; rien n'est créé tant qu'il en manque.
+3. Le document est en **Brouillon**, numéroté (CTR, CPR ou CST), avec l'engagement de confidentialité (ECD) joint. La Direction le **valide**.
+4. **Envoyer à signer** : la personne et la Direction signent dans Naia avec un code reçu par e-mail. Une convention de stage-études, ou de stage de qualification avec un organisme de placement, se signe sur papier : **Archiver la copie signée** (PDF et date de signature). Vous pouvez aussi archiver la copie papier d'un autre contrat envoyé, tant que personne ne l'a signé par code.
+
+Lisez les avis affichés sur la page avant de faire signer : la fiche de poste d'un CDI ou d'un CDD se joint à la main, et Naia ne contrôle pas le minimum d'indemnité d'un stage de qualification. Les textes sont à l'état de projet, non validés par le conseil juridique.
+
+Si le dossier change (salaire, dates, poste, Unité, identité…), un document non signé passe à **À refaire** et la validation tombe : **Classer sans suite**, puis préparez-en un nouveau.
+
+Un contrat **Signé** ne change plus. **Préparer un avenant** le complète ; un CDD se renouvelle une fois, avant son terme. Le statut passe à **Terminé** quand la date de fin ou le départ de la personne est passé. La Direction peut aussi **Mettre fin au contrat**.
+
+Les contrats déposés auparavant restent dans l'onglet **Pièces** : ils ne reçoivent ni numéro ni statut. Personne ne prépare son propre contrat.
 
 ### Congés et absences
 
@@ -50,7 +69,7 @@ Le sous-menu **Personnel > Congés** a trois pages :
 À savoir :
 
 - Le décompte se fait en jours ouvrés, sans les week-ends ni les jours fériés.
-- Sur le dossier d'un salarié, la section **Congés et absences** montre ses soldes. Vous pouvez y **saisir un congé à sa place** (formulaire de demande) et y **fixer son solde d'ouverture** : choisissez le type de congé et l'année, saisissez le **Solde d'ouverture** en jours, puis **Fixer le solde**. Faites-le pour un salarié qui arrive avec des jours déjà acquis.
+- Sur le dossier d'un salarié, l'onglet **Congés**, section **Congés et absences**, montre ses soldes. Vous pouvez y **saisir un congé à sa place** (formulaire de demande) et y **fixer son solde d'ouverture** : choisissez le type de congé et l'année, saisissez le **Solde d'ouverture** en jours, puis **Fixer le solde**. Faites-le pour un salarié qui arrive avec des jours déjà acquis.
 
 ### Besoins de renfort
 
@@ -64,7 +83,7 @@ Pour une arrivée ou un départ, envoyez une **demande de création ou de retrai
 
 ### Paie
 
-Dans **Personnel > Paie**, chaque mois :
+Dans **Personnel > Paie**, la liste des lots montre la période, la référence, l'état, le nombre de bulletins et le net. Ouvrez un lot pour voir ses totaux (**Net**, **Brut**, **CNSS salarié**, **IRPP**) ; ses boutons sont en haut de la page. Chaque mois :
 
 1. **Ouvrez le mois** : chaque salarié en poste qui a un salaire de base reçoit un bulletin.
 2. **Saisissez les variables** : primes, heures supplémentaires, retenues. Naia calcule le brut, la CNSS, l'IRPP et le net, avec les taux en vigueur.
@@ -74,7 +93,7 @@ Un lot passe par trois états : **En préparation** (vous le complétez), **À v
 
 À la validation, les bulletins (`BUL-AAAA-XXX`) sont émis sur le papier en-tête, chaque bulletin reçoit son ordre de paiement dans la Caisse, et les charges sociales et l'IRPP deviennent des dépenses à payer le mois suivant.
 
-Naia produit aussi les états à déclarer en Excel (CNSS et IRPP du mois, état annuel) et l'**attestation de travail** (PDF), disponible sur le dossier du salarié. La télédéclaration se fait hors de Naia. Pour un salarié qui arrive en cours d'année, saisissez ses **cumuls de paie d'ouverture** sur son dossier : choisissez l'année, saisissez les cumuls, puis **Enregistrer les cumuls**.
+Naia produit aussi les états à déclarer en Excel (CNSS et IRPP du mois, état annuel) et l'**attestation de travail** (PDF), disponible en haut du dossier du salarié. La télédéclaration se fait hors de Naia. Pour un salarié qui arrive en cours d'année, saisissez ses **cumuls de paie d'ouverture** dans l'onglet **Paie** de son dossier : choisissez l'année, saisissez les cumuls, puis **Enregistrer les cumuls**.
 
 ## Partie B — Employé {#partie-b-salarie}
 
@@ -82,6 +101,8 @@ La page **Mon dossier RH** (menu **Personnel**) vous donne accès, et à vous se
 
 - à votre dossier et à vos pièces ;
 - à vos **bulletins de paie** et à leurs paiements.
+
+La page **Mes contrats** (**Personnel > Contrats**) montre les contrats qui vous ont été envoyés depuis Naia. Pour signer, ouvrez le contrat, lisez-le, demandez le code, saisissez-le et signez ; vous pouvez aussi le refuser avec un motif. La copie signée se télécharge sur la même page : elle n'est pas envoyée par e-mail.
 
 La page **Mes congés** (**Personnel > Congés**) montre votre solde et vos demandes, avec un formulaire pour en faire une nouvelle. Vous pouvez annuler une demande tant qu'elle est en attente.
 
