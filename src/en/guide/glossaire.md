@@ -80,10 +80,10 @@ The abbreviations and business words you meet in Naia and in this guide. For you
 
 ## Support and deadlines
 
-| Term             | What it is                                                                                                                               |
-| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| **N1, N2, N3**   | A ticket's handling level. N2 is edPage group's level 2 support, open to resellers; an escalation to development moves the ticket to N3. |
-| **P1 to P4**     | Priority of a level 2 support ticket: P1 blocking, P2 major, P3 minor, P4 request.                                                       |
-| **Business day** | Monday to Friday, excluding public holidays. For support tickets, business hours run from 8:30 a.m. to 5:30 p.m. (Lomé time).            |
-| **J-7, J+15**    | 7 days before, 15 days after a date. Example: reminder 7 days before the balance date, suspension 15 days after.                         |
-| **RA, RP**       | Progress report and project report, in a client project.                                                                                 |
+| Term             | What it is                                                                                                                                                |
+| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **N1, N2**       | A ticket’s handling level. N1: Support; N2: Engineering and projects. Resellers have their own level 2 (N2) support, from edPage group.                   |
+| **P1 to P4**     | Priority of a ticket. Clients: P1 blockage or data, P2 anomaly, P3 question, P4 change. Resellers (level 2): P1 blocking, P2 major, P3 minor, P4 request. |
+| **Business day** | Monday to Friday, excluding public holidays. For support tickets, business hours run from 8:30 a.m. to 5:30 p.m. (Lomé time).                             |
+| **J-7, J+15**    | 7 days before, 15 days after a date. Example: reminder 7 days before the balance date, suspension 15 days after.                                          |
+| **RA, RP**       | Progress report and project report, in a client project.                                                                                                  |
