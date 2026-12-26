@@ -14,7 +14,7 @@ Ce guide concerne trois rôles, qui n'ont pas les mêmes écrans :
 | **Chargé de déploiement** | Les projets de mise en service, vos tâches, les installations ERA, pas les tickets | [Chargé de déploiement](#charge-de-deploiement)                          |
 | **Équipe NEXTBOXX**       | Uniquement la file des tickets NEXTBOXX                                            | [Tickets](#traiter-un-ticket)                                            |
 
-Les trois rôles peuvent se combiner sur un même compte : vous avez alors les écrans de chacun. Première connexion (code reçu par e-mail, conditions d'utilisation, document à signer) : voir l'[introduction](./introduction#premiere-connexion). Les sigles (ERA, ELEIS, NEXTBOXX, N1 à N3…) sont expliqués dans le [glossaire](./glossaire).
+Les trois rôles peuvent se combiner sur un même compte : vous avez alors les écrans de chacun. Première connexion (code reçu par e-mail, conditions d'utilisation, document à signer) : voir l'[introduction](./introduction#premiere-connexion). Les sigles (ERA, ELEIS, NEXTBOXX, N1, N2…) sont expliqués dans le [glossaire](./glossaire).
 
 ## Chaque jour
 
@@ -46,11 +46,11 @@ Les revendeurs agréés n'écrivent pas dans ces files : leurs demandes techniqu
 
 ## Traiter un ticket
 
-Dans **Support et opérations**, la liste montre les **Tickets ouverts**. Un filtre affiche les **Tickets clos** ou **Tous les tickets**, un autre choisit la file. Les tickets en **Délai dépassé** (échéance passée sans réponse) viennent en tête, puis les tickets **Critique**, puis les autres par échéance. Les tickets clos sont rangés par échéance. Le bouton **Nouveau ticket** enregistre une demande reçue par téléphone ou de vive voix.
+Dans **Support et opérations**, la liste montre les **Tickets ouverts**. Des filtres affichent les tickets clos ou tous les tickets, et choisissent la file, la priorité (ou **Priorité à choisir**), le niveau, les seuls tickets **En retard** ou ceux dont le **Compte rendu dû** ; la recherche porte sur le numéro, l’objet et le demandeur. Les tickets en retard viennent en tête, puis les **P1** et les tickets **Critique**, puis les autres par échéance. Le bouton **Nouveau ticket** enregistre une demande reçue par téléphone, WhatsApp, e-mail ou de vive voix : choisissez le **Canal d’entrée**, le **Type** (demande, anomalie, évolution, incident sur des données) et la **Priorité**. Un **incident sur des données** est toujours en P1.
 
-Sur la fiche d'un ticket, le panneau **Suivi** montre l'échéance, l'agent, le niveau, la gravité (quand le ticket en a une) et la catégorie. Il est à droite de la conversation sur ordinateur, au-dessus sur téléphone.
+Sur la fiche d’un ticket, le panneau **Suivi** montre la priorité, le type, l’échéance, l’agent, le niveau, la gravité (quand le ticket en a une) et la catégorie. Il est à droite de la conversation sur ordinateur, au-dessus sur téléphone.
 
-1. **Prenez-le en charge** : cliquez sur **Modifier le suivi**, puis choisissez l'agent, puis le statut, le niveau (N1 à N3) et la catégorie (incident, demande, question, bug produit, visite, pédagogique, recours sur un refus de remise). Le niveau (N1 à N3) situe le ticket dans le traitement ; l'escalade en développement le passe d'office en N3.
+1. **Prenez-le en charge** : cliquez sur **Prendre en charge** ; le ticket ouvert passe à **Pris en charge** et, s’il n’avait pas d’agent, vous est attribué. Si le ticket porte **Priorité à choisir** (demande venue du portail ou par e-mail), choisissez-la avec **Modifier le suivi** : son échéance en dépend, comptée depuis la création. **Modifier le suivi** change aussi l’agent, le statut, la priorité, le type et la catégorie (incident, demande, question, bug produit, visite, pédagogique, recours sur un refus de remise). Une priorité choisie se change, mais ne se retire pas. Le niveau (N1 ou N2) ne se change pas ici : voir [Escalade au N2](#escalade-n2).
 2. **Vérifiez le droit au support**, affiché sur le ticket. Il suit le paiement du client :
    - **Support complet** : licence et maintenance à jour, ou abonnement à jour ;
    - **En démo : support complet** ;
@@ -58,11 +58,28 @@ Sur la fiche d'un ticket, le panneau **Suivi** montre l'échéance, l'agent, le 
    - **Traité dans WHMCS** : les clients SEDVER sont servis dans WHMCS, sauf les clients directs ;
    - **Impayé : support suspendu** : une échéance de paiement du client est dépassée. Le support est suspendu tant qu'elle n'est pas réglée ; en cas de doute, demandez à la Direction.
 3. **Répondez** au client, ou ajoutez une **note interne** qu'il ne voit pas.
-4. **Résolvez** : le client peut noter la réponse de 1 à 5 dans son espace client.
+4. **Résolvez** : le demandeur est invité à confirmer. Il le fait dans son espace client (bouton **Confirmer la résolution**, ou une note de 1 à 5) ; il reçoit un e-mail si son adresse n’est pas celle de l’espace client. Sans réponse sous **3 jours ouvrés**, le ticket est clos automatiquement. Une réponse de sa part le rouvre. Sans aucune adresse connue, le ticket reste **Résolu** : clôturez-le vous-même.
 
 ### Délais {#delais}
 
-Les délais sont comptés en heures ouvrées : les jours ouvrés, hors jours fériés, de 8 h 30 à 17 h 30 (heure de Lomé). Un délai de 24 h vaut un jour ouvré : un ticket créé le mardi à 17 h 15 est dû le mercredi à 17 h 15, un ticket créé le dimanche, le lundi à 17 h 30. Selon la gravité (**Critique**, **Majeure** ou **Mineure**), 4 h, 24 h ou 72 h pour une licence ELEIS ; 5 jours ouvrés pour une visite d'évaluation ; 24 h pour le reste. Exception : la gravité critique se compte jour et nuit, les jours ouvrés. Vous êtes alerté avant le dépassement, la Direction au dépassement. Un ticket requalifié recalcule son délai.
+Les tickets de la file **Clients** ont une priorité, qui fixe l’engagement :
+
+| Priorité                               | Engagement                     | Comment il se compte           | Tenu quand le ticket est              |
+| -------------------------------------- | ------------------------------ | ------------------------------ | ------------------------------------- |
+| P1 · Bloqué, fuite ou perte de données | intervention sous 4 h          | jour et nuit, week-end compris | pris en charge, ou a reçu une réponse |
+| P2 · Gêne ou anomalie                  | correction sous 5 jours ouvrés | jours ouvrés                   | résolu                                |
+| P3 · Question d’usage                  | réponse sous 1 jour ouvré      | jours ouvrés                   | a reçu une réponse                    |
+| P4 · Demande d’évolution               | réponse sous 10 jours ouvrés   | jours ouvrés                   | a reçu une réponse                    |
+
+Les jours ouvrés excluent les jours fériés, et la journée va de 8 h 30 à 17 h 30 (heure de Lomé) : un P3 créé le mardi à 17 h 15 est dû le mercredi à 17 h 15. Un P1 créé à 22 h est dû à 2 h. L’administrateur règle ces délais.
+
+Au statut **En attente du demandeur**, le délai d’un P2, P3 ou P4 est suspendu, et reprend à sa réponse. Celui d’un P1 ne s’arrête jamais. Un ticket traité après son échéance porte **Traité hors délai**, même une fois clos.
+
+Les autres tickets gardent leur délai : 5 jours ouvrés pour une visite d’évaluation, un jour ouvré pour un ticket sans priorité et pour les files du réseau commercial et de NEXTBOXX. Pour une licence ELEIS, la gravité donne la priorité et son délai propre (4 h, 24 h ou 72 h) s’applique s’il est plus court. Vous êtes alerté avant le dépassement, la Direction au dépassement.
+
+### Client sans maintenance ni abonnement {#sans-maintenance}
+
+Quand Naia ne trouve ni maintenance, ni abonnement, ni garantie en cours, la fiche le signale. La demande est enregistrée quand même. Vérifiez, expliquez-le au demandeur, puis cliquez sur **Transmettre au Commercial**, une seule fois par ticket.
 
 ## Espace client
 
@@ -72,10 +89,31 @@ Depuis le ticket, **Envoyer au client le lien de son espace** lui adresse un **l
 
 **Planifier une visite**, sur la fiche du ticket, fixe la date ; ensuite rédigez son compte rendu et son chiffrage, frais de déplacement inclus.
 
-## Escalade et recours
+## Escalade au N2 {#escalade-n2}
 
-- **Escalader en développement** : un bug produit qui demande du développement devient, avec le bouton **Escalader**, une tâche du projet choisi, avec le badge **Support**. Le ticket passe en N3.
-- **Recours sur un refus de remise** : la Direction décide. Accordé, la remise s'applique à la proposition encore en brouillon.
+Le **N1** est le Support, le **N2** l’Ingénierie et projets. Sur la fiche, dans **Escalade**, cliquez sur **Escalader au N2** et remplissez le **rapport de traitement** : **Constat**, **Étapes essayées**, **Résultat**, **Hypothèse**, avec au besoin 5 pièces au plus (PDF, JPG ou PNG, 10 Mo chacune). Sans rapport, le ticket ne passe pas au N2. Pour un **P1**, le constat et les étapes suffisent : **Compléter le rapport** ensuite. Seul un ticket ouvert s’escalade.
+
+L’Ingénierie peut **Renvoyer au N1**, avec une note ; une nouvelle escalade demande un nouveau rapport. Le demandeur ne voit jamais le rapport, les notes ni leurs pièces.
+
+- **Escalader en développement** : une fois le ticket au N2, un bug produit devient, avec le bouton **Escalader**, une tâche du projet choisi, avec le badge **Support**.
+
+## Compte rendu d’un P1 {#compte-rendu}
+
+Un **P1** ne se clôt pas sans **compte rendu d’incident**. Cliquez sur **Déposer le compte rendu** : ce qui s’est passé, la cause, ce qui a été fait et, si vous le souhaitez, comment éviter que cela se reproduise. Il est dû **5 jours ouvrés** après la résolution ; passé ce délai, un rappel est envoyé une fois. Il se corrige jusqu’à la clôture.
+
+Si le demandeur confirme avant le dépôt, sa confirmation est enregistrée et le ticket se clôt dès que le compte rendu est déposé.
+
+## Incident sur des données {#incident-donnees}
+
+Dès qu’un ticket reçoit le type **incident sur des données**, Naia alerte la Direction. La fiche montre deux délais, comptés en heures réelles, nuits et week-ends compris : **Informer la Direction** (12 heures) et **Informer les clients concernés** (72 heures). Une fois l’information réellement faite, notez-la avec **Noter que la Direction est informée** ou **Noter que les clients sont informés** : cette note ne s’annule pas.
+
+**Naia n’envoie rien aux clients.** Ouvrez **Message préparé pour les clients concernés**, complétez les zones vides, faites-le valider par la Direction, puis envoyez-le vous-même.
+
+Si la fiche dit que Naia n’a alerté ni la Direction, ni personne, prévenez la Direction vous-même.
+
+## Recours sur un refus de remise
+
+La Direction décide. Accordé, la remise s’applique à la proposition encore en brouillon.
 
 ## Installations ERA
 
@@ -91,6 +129,12 @@ Chaque ligne donne l'établissement, son vendeur, la marque et la formule (le no
 - **Clé sur deux serveurs** : la même clé est vue sur deux serveurs. C'est anormal : signalez-le à l'administrateur ;
 - **Lecture seule** ou **Révoquée** : la licence ne fonctionne plus normalement ; regardez aussi l'état de la maintenance ;
 - maintenance **Incluse** (première année), **Facturée** (échéance affichée) ou **Suspendue** (impayée).
+
+Quand une clé permanente a été remise à un établissement, la ligne affiche **Clé permanente remise le…** à la place de la dernière vérification : n'attendez plus de vérification de sa part.
+
+### Noms de domaine
+
+L'onglet **Noms de domaine** (à côté du registre) indique au nom de qui le domaine de chaque établissement ERA est enregistré : l'établissement, le revendeur ou SEDVER. Avec **Renseigner le titulaire**, vous l'enregistrez pour une installation qui a un domaine. **À transférer** liste les domaines gérés par SEDVER, avec le contact de l'établissement ; il signale les établissements dont le titulaire n'est pas encore renseigné. Si le domaine d'une installation change, le titulaire est à renseigner de nouveau.
 
 ### Lire les paramètres d'accès d'un serveur
 
@@ -121,3 +165,31 @@ Vous n'avez pas accès aux tickets. Votre travail passe par les projets et le re
 ## Équipe NEXTBOXX
 
 Vous voyez les tickets de la file **NEXTBOXX** : questions pédagogiques et décisions d'admission. Le traitement d'un ticket est le même que pour l'agent support (voir [Traiter un ticket](#traiter-un-ticket)). Vous ne voyez ni les autres files, ni les installations.
+
+## Fiches clients
+
+**Clients et contrats > Clients** : vous consultez la fiche d'un client (contacts, rattachement, projets, échéances sans les montants, installations, tickets et satisfaction). Vous ne la modifiez pas.
+
+## Relais des projets livrés {#relais}
+
+**Projets > Projets > Relais vers le Support** liste les projets livrés. Ceux qui attendent votre réponse sont en tête et sur votre **Accueil**. Répond le responsable de l'unité Support et opérations ; s'il n'y en a pas, un agent support ou un chargé de déploiement.
+
+Ouvrez le relais, vérifiez les étapes, les points connus et le contact, puis **Accepter**, ou **Renvoyer** avec un motif. La page montre aussi les tickets liés au projet. Après l'acceptation, vous êtes prévenu des demandes de renfort envoyées au développement sur ce projet.
+
+Les prestataires externes du projet ne voient ni le relais ni la garantie ; l'accès que leur donnait leur mission cesse à sa livraison.
+
+## Commandes
+
+**Projets > Commandes** : vous consultez les commandes des clients, leur montant, leur statut et leur projet. Vous ne pouvez ni en créer, ni en valider.
+
+## Contrats des clients {#contrats}
+
+**Clients et contrats > Contrats et annexes** : vous voyez les contrats d'un client, leur statut et leurs dates, sans les montants ni le texte.
+
+## Échéances des clients {#echeances}
+
+**Clients et contrats > Échéances et rappels**, filtre **À faire par le Support** : **Passer en lecture seule** (abonnement ELEIS impayé depuis 15 jours), **Rétablir l'accès** (après paiement) et **Fermer l'accès gratuit** (gratuité non renouvelée). Faites-le sur le produit, puis cliquez sur **Noter que c'est fait** : Naia ne coupe ni ne rétablit rien lui-même.
+
+Vous pouvez aussi **Noter la mise en ligne** d'un contrat et **Enregistrer une gratuité**. Les montants ne vous sont pas affichés.
+
+Un abonnement facturé en retard ne passe en lecture seule que 15 jours après la date de paiement de sa facture.

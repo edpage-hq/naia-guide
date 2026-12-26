@@ -14,7 +14,7 @@ First sign-in (code sent by e-mail, general terms, signing your agreement): see 
 
 ## Every day
 
-Open **Home**: your code and its status, the clients you've brought, your commissions. Watch your notifications: commission sheet to validate (before the switchover date), new version of your agreement to sign.
+Open **Home**: your code and its status and its state for each brand (**My brands** link), the clients you've brought, your commissions. Watch your notifications: commission sheet to validate (before the switchover date), new version of your agreement to sign.
 
 Deadlines: a commission sheet is validated or contested within 5 business days (without an answer it's validated); a payment is contested within 5 business days of its receipt date (see [Your commissions](#your-commissions)). An agreement to sign again blocks the application until it's signed.
 
@@ -22,7 +22,7 @@ Your **Home** page shows your code and its status, the clients you've brought, y
 
 ## Joining the network
 
-1. Apply from the **Apply** link on the sign-in page ("Want to join the edPage network?"), choosing "Referrer".
+1. Apply from the "Join the edPage network" page (Naia's address followed by `/rejoindre`) or from the form of a brand's site, choosing "Referrer".
 2. If your application is accepted, you receive a personal link by e-mail, valid for 7 days. There you confirm your address with a code, read the referrer agreement to the end, enter your details and sign with a second code. You can change your code's name there.
 3. Once edPage group has countersigned the agreement, you create your account. Your code exists, but it's still **not active**.
 4. Take your training (about 1 hour) from **Sales network > My training** and pass its quiz (80% correct answers). Your code then becomes active.
@@ -42,10 +42,24 @@ You signed the **business referral agreement (AA-03)** when you applied. It sets
 
 ## Your code
 
-- A client who gives your code at their first sign-up or first quote is linked to you for good, on every product. A client has only one code.
+- A client who gives your code at their first sign-up or first quote is linked to you for good, on every brand. A client has only one code.
 - A client already linked to another code can't be linked to you. A code that is not active or suspended links no one.
 - If a client forgot your code, Management can link it within 7 days of their sign-up, provided you recorded a contact with that client. After that, it's no longer possible.
 - Your code gives the client no discount.
+
+Your code is active **brand by brand**: the common agreement and the brand's annex signed, then its training and quiz passed. The page **Sales network > My contracts and entrusted brands > My brands** shows the state of each brand and what is left to do; **Read and sign the annex** opens the annex, **Ask for the brand** sends your request. A sale earns you a commission only if your code was active for the brand at the date of the sale. ELEIS has no module or quiz: the brand cannot be active. A brand **To decide** carries on as before until the Direction decides.
+
+## My clients and sales
+
+**Sales network > My clients and sales** gathers the customers tied to your code.
+
+- The **Customers** tab gives one line per customer and per brand: name, city and country, **Collected**, **Status** and **My commission**. **Collected** is what the customer has paid, refunds deducted; **My commission** is the gross amount, take-backs deducted. You filter by brand, status or month; with a month, the amounts are those of that month.
+- The **NEXTBOXX learners** tab shows the name, programme and status (**Candidate**, **Admitted**, **Not admitted**, **Withdrawn**) of each learner tied to your code. A withdrawn or non-admitted learner leaves the list once no commission on them is left to pay.
+- **Export to Excel** downloads the list shown.
+
+Customers' telephones, e-mails and addresses are not on this page or in its exports. You never see the customers of another code.
+
+Once a document has been sent to you to sign, **My documents** also appears in **Sales network > My contracts and entrusted brands**.
 
 ## Your commissions
 
@@ -56,7 +70,7 @@ You signed the **business referral agreement (AA-03)** when you applied. It sets
 
 A commission is paid under one of two regimes. A **switchover date**, set by the administrator on the Direction's decision (setting "Per-payment commissions: switchover date"), separates them. Sheets already issued before that date run their course normally.
 
-**Before the switchover date (old regime).** On the 1st of each month, Naia draws up your **commission sheet** for the previous month, by product. From **Commissions**, validate or contest it within 5 business days; without an answer, it's deemed validated. A validated sheet is paid by the Cash module, with the method saved in your profile, and you receive its receipt.
+**Before the switchover date (old regime).** On the 1st of each month, Naia draws up your **commission sheet** for the previous month, by brand. From **Commissions**, validate or contest it within 5 business days; without an answer, it's deemed validated. A validated sheet is paid by the Cash module, with the method saved in your profile, and you receive its receipt.
 
 **From the switchover date.** A commission no longer waits for the monthly sheet: **each payment collected from your client creates its own commission line and its own payment order**.
 
@@ -72,6 +86,15 @@ A commission is paid under one of two regimes. A **switchover date**, set by the
 
 Since V3, you no longer earn anything on edPage group's projects and services. Commissions already calculated on older projects remain due and still appear in your history.
 
+### Commissions validated by Management {#validated-commissions}
+
+From a date set by Management, each new commission paid on collection is prepared by Administration (finance) and then validated by Management before you are paid. Commissions created before that date do not change.
+
+- You get a notice in Naia when the commission is created, with its “payable on” date.
+- Its state: **Pending**, **Prepared**, **Validated**, then **Paid**. It can also be **Suspended**, **Contested** or **Taken back**.
+- A commission that stays **Pending** shows its reason when it is held: code paused or not active, no signed contract, payment disputed in writing, country not validated, NEXTBOXX withdrawal period.
+- If Management refuses it, it goes back to **Pending**.
+
 ## Inviting a client
 
 If the administrator gave you the right, the **Invite** page appears in the **Settings and access** menu: it lets you invite a client to Naia and follow the activation of their access. It's the only type of account you can invite. Without that right, the page doesn't appear.
@@ -83,4 +106,6 @@ If the administrator gave you the right, the **Invite** page appears in the **Se
 
 ## New version of your agreement
 
-The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents**. The products entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.
+The network documents were republished on **5 December 2026**: they now cover **ERA** only, and other brands are added by amendment. If you signed an earlier version, Naia asks you to sign the new one the next time you sign in: read it to the end, request the code sent by e-mail and sign. Until you do, you cannot go on in the application. Your earlier version and its signature stay available in **My documents**. The brands entrusted to you do not change: they depend on what the Direction assigned to you, not on the text. These texts stay in "draft" version until the legal counsel has validated them.
+
+A version of **9 December 2026** separates the common agreement from one annex per brand. The Direction sends it for signature when it decides to: you find it in **My documents**, and you are not blocked meanwhile. These texts are also "draft" versions.
