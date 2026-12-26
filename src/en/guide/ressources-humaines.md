@@ -30,14 +30,14 @@ Two-factor authentication is mandatory for you (see [Account security](./introdu
 
 ### Staff files
 
-In **Staff > Personnel**, **Staff** tab:
+In **Staff > Personnel**, **Staff** tab, two figures (**People in post**, **Deadlines to watch**) come before the list of files. A file has the tabs **File** (employment, pay, personal details), **Documents**, **Leave** and, for the HR manager, **Payroll**; the **Edit** and **Work certificate (PDF)** buttons are at the top. From this page and these tabs:
 
 - open a file for an internal account (never for a client, an external contractor or a sales actor): position, Unit, contract, line manager, salary, payment details;
-- attach documents: contract, ID, diploma, medical… They're stored encrypted and readable by you, Management and the employee concerned;
+- attach documents in the **Documents** tab: contract, ID, diploma, medical… They're stored encrypted and readable by you, Management and the employee concerned;
 - the end of a trial period or a fixed-term contract is flagged to you 30 days before (by default); the list then shows a deadline badge;
 - when an employee leaves, enter their **leaving date**: the list shows **Left on** followed by the date, and **Retention over** once the retention period has passed.
 
-Each file opening and each document read is recorded in the audit log. Once the **Retention over** mention shows (5 years after departure by default), you can click **Purge the file**: documents and personal data are erased, identity and dates kept.
+Each file opening and each document read is recorded in the audit log. Once the **Retention over** mention shows (5 years after departure by default), you can click **Purge the file**, at the top of the file: documents and personal data are erased, identity and dates kept.
 
 ### Leaves and absences
 
@@ -50,7 +50,7 @@ The **Staff > Leave** sub-menu has three pages:
 Good to know:
 
 - Leave is counted in business days, without weekends or public holidays.
-- On an employee's file, the **Leaves and absences** section shows their balances. You can **enter a leave on their behalf** (request form) and **set their opening balance** there: choose the leave type and the year, enter the **Opening balance** in days, then **Set balance**. Do it for an employee who joins with days already earned.
+- On an employee's file, the **Leave** tab, **Leaves and absences** section, shows their balances. You can **enter a leave on their behalf** (request form) and **set their opening balance** there: choose the leave type and the year, enter the **Opening balance** in days, then **Set balance**. Do it for an employee who joins with days already earned.
 
 ### Reinforcement needs
 
@@ -64,7 +64,7 @@ For an arrival or a departure, send an **account creation or removal request** t
 
 ### Payroll
 
-In **Staff > Payroll**, each month:
+In **Staff > Payroll**, the list of batches shows the period, reference, status, number of payslips and net pay. Open a batch to see its totals (**Net**, **Gross**, **Employee CNSS**, **Income tax**); its buttons are at the top of the page. Each month:
 
 1. **Open the month**: each employee in post with a base salary gets a payslip.
 2. **Enter the variables**: bonuses, overtime, deductions. Naia calculates gross pay, CNSS, IRPP and net pay, with the rates in force.
@@ -74,7 +74,7 @@ A batch goes through three states: **Being prepared** (you complete it), **To va
 
 On validation, payslips (`BUL-AAAA-XXX`) are issued on the letterhead, each payslip gets its payment order in the Cash module, and social charges and IRPP become expenses to pay the following month.
 
-Naia also produces the returns to file in Excel (monthly CNSS and IRPP, annual statement) and the **work certificate** (PDF), available on the employee's file. E-filing happens outside Naia. For an employee who joins mid-year, enter their **opening payroll totals** on their file: choose the year, enter the totals, then **Save the totals**.
+Naia also produces the returns to file in Excel (monthly CNSS and IRPP, annual statement) and the **work certificate** (PDF), available at the top of the employee's file. E-filing happens outside Naia. For an employee who joins mid-year, enter their **opening payroll totals** in the **Payroll** tab of their file: choose the year, enter the totals, then **Save the totals**.
 
 ## Part B — Employee {#part-b-employee}
 
