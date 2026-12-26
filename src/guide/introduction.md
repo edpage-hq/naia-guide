@@ -60,6 +60,8 @@ Selon le rôle de métier et l'Unité, Naia affiche un **titre** dans la liste d
 | Responsable d'Unité et Agent support          | Support & Opérations (U3)                      | Responsable support & opérations   |
 | Responsable d'Unité, toute autre combinaison  | U1, U2 ou U3                                   | Responsable d'Unité (avec le code) |
 
+Le responsable d'Unité ouvre aussi **Accueil > Tableau de bord Direction > Onze indicateurs** : il y voit les indicateurs confiés à son Unité et reçoit une alerte quand l'un passe sous son seuil (voir [Onze indicateurs](./direction#onze-indicateurs)). Il marque l'alerte comme traitée avec l'action menée. La trésorerie et les encaissements ne lui sont montrés que s'il est aussi caissier.
+
 **Chef de projet** n'est pas un rôle : c'est la fonction d'une personne sur un projet donné. Le rôle qui permet de la tenir s'appelle **Ingénierie et projets**.
 
 Certains rôles ne peuvent pas être tenus par la même personne pour une même opération : par exemple, celui qui valide une dépense ne la paie pas. Naia vous l'indique quand une action vous est refusée pour cette raison.

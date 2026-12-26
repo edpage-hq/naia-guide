@@ -44,7 +44,7 @@ Naia tells you what needs you in three ways: the **To decide** list, notificatio
 
 **Every morning.** Open **Home > My board**, then **To decide** (oldest first), then your notifications. Look at the projects at risk. If you are away, set up a [delegation](#delegation).
 
-**Every month.** Read **Indicators** and the **monthly report**, the commissions **Overview** (lines to pay, suspended, contested), the payroll batch to validate, **Sales by brand** and, every quarter, the resellers' support indicators. Also review the SEDVER renewals of the next three months.
+**Every month.** Read the **Eleven indicators**, the **Detailed figures** and the **monthly report**, the commissions **Overview** (lines to pay, suspended, contested), the payroll batch to validate, **Sales by brand** and, every quarter, the resellers' support indicators. Also review the SEDVER renewals of the next three months.
 
 ## To decide
 
@@ -104,18 +104,49 @@ The [resellers' demos](./responsable-commercial.md#demos) are under **Sales & ma
 
 The **Direction** decides the invitations to presentation sessions like the sales manager (**Sales & marketing > Sales actions > Sessions**). Each session lists the schools assessed in the field, best score first, with the decision the grid proposes: you choose **Invited**, **Waiting** or **Not retained**, with a note, or **Apply the proposed decision** in one go. Every decision is in the audit log (who, when, before, after), and Naia warns when the invitations exceed the seats. **Export the invited schools** gives the Excel list of the invited schools. See [the sales manager's guide](./responsable-commercial.md#sessions).
 
-## Indicators
+## Eleven indicators {#eleven-indicators}
 
-**Indicators** shows, month by month:
+**Home > Direction dashboard > Eleven indicators** shows one card for each indicator of the 2027 steering plan: its value, period, status, trend and responsible Unit. Naia computes them every hour. Two filters: frequency and Unit.
+
+| No. | Indicator                                | Proposed alert                                      |
+| --- | ---------------------------------------- | --------------------------------------------------- |
+| 1   | Schools signed and NEXTBOXX learners     | 2 schools or 5 learners behind the objective        |
+| 2   | Active leads                             | fewer than 15                                       |
+| 3   | Active members                           | under half of the quarter's objective               |
+| 4   | Receipts against the budget              | under 80% of the month's budget                     |
+| 5   | Treasury                                 | negative or, after March, under 3 months of charges |
+| 6   | 40% balances overdue                     | a balance more than 15 days late                    |
+| 7   | Commissions paid within 3 working days   | under 95%                                           |
+| 8   | Go-live delay                            | more than 10 working days                           |
+| 9   | Tickets within their deadlines           | under 90%                                           |
+| 10  | School satisfaction                      | average under 7 out of 10                           |
+| 11  | N2 anomalies fixed within 5 working days | under 90%                                           |
+
+- **Open a card** to read the calculation, period, source, what is counted and the history. **Open the data** leads to the screen it comes from.
+- **Not available**: Naia has nothing to compute it from, and the reason is written. It is neither zero nor 100%. For example, the treasury needs a validated opening balance for every account, and the receipts a validated annual budget.
+- **Threshold not set**: the objective (indicators 1 and 3) or the reference charges (5) are not entered.
+- **Period in progress**: a period of events is judged 3 working days after its end, then its value no longer changes.
+
+**Your settings**, on the page of an indicator: **Change the settings** (thresholds and **Responsible Unit**) and, for indicators 1 and 3, **Set an objective** by period. When the feature starts, only indicators 8 (Support and operations) and 11 (Engineering) have a Unit. The go-live delay is measured only once **Start of the delay** is chosen.
+
+**Alert.** Under the threshold, you and the manager of the Unit are told once for the period (in Naia and by e-mail). The alert appears in **Home > My board**, group **Indicators in alert**, until **Mark as dealt with**, with the action taken. At the bottom of the list, **Agenda of the next meeting** gathers these indicators; **Export the agenda** gives the Excel file. **Export (Excel)**, at the top, gives the values of every period.
+
+A Unit manager sees the indicators of their Unit, without the amounts unless they keep the cash desk.
+
+## Detailed figures
+
+**Home > Direction dashboard > Detailed figures** shows, month by month:
 
 - receipts by brand, outflows and cash by desk;
 - unpaid items;
 - commissions to pay and to validate;
 - leads and conversion by sales agent;
-- tickets open, overdue and resolved, with satisfaction;
+- tickets open, overdue and resolved, with the satisfaction noted on tickets;
 - refused partner code discounts and appeals in progress.
 
 The page also shows the **at-risk projects**: those for which the cashier reported an overdue payment awaiting a decision, and those already blocked. If there are any, they are at the top of the page; otherwise the section is at the bottom.
+
+Its figure **Commissions paid in the month, on time** covers the commissions paid in the month; indicator 7, those due in the month.
 
 ## Monthly lead report
 
@@ -332,7 +363,7 @@ The **administrator** keeps the list of SEDVER clients' hostings (**Settings and
 
 - **Filters**: a month, a country, a sales channel (direct, contractor, referrer, influence partner, standard reseller, white-label reseller). "Reset" shows everything again.
 - **Brand network**: the independent contractors who carry the brand and the resellers approved for it, as they stand today (the month filter does not touch them).
-- **Sales**: one row per paid proposal, at its first payment, with its country and channel. For NEXTBOXX, one row per learner's file, with the installments read in Kura for the month, net of refunds.
+- **Sales**: the same as in [Results > Sales](#results), refunds deducted, with the resellers' paid orders. A NEXTBOXX file counts once, at its first paid installment.
 - **Subscriptions**: paid proposals with a monthly or yearly line, as long as their recurrences are not stopped; the monthly and yearly totals stay apart. NEXTBOXX is paid in installments, with no subscription.
 - **Licences**: the resellers' installations and the licences sold on proposals.
 

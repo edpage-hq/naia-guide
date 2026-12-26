@@ -44,7 +44,7 @@ Naia vous prévient de trois façons : la liste **À décider**, les notificatio
 
 **Chaque matin.** Ouvrez **Accueil > Mon tableau**, puis **À décider** (le plus ancien d'abord), puis vos notifications. Regardez les projets à risque. Si vous êtes absent, activez une [suppléance](#suppleance). <!-- markdownlint-disable-line MD051 -->
 
-**Chaque mois.** Lisez **Indicateurs** et le **bilan mensuel**, la **Vue d'ensemble** des commissions (lignes à payer, suspendues, contestées), le lot de paie à valider, **Ventes par marque** et, tous les trimestres, les indicateurs du support des revendeurs. Passez aussi en revue les renouvellements SEDVER des trois mois à venir.
+**Chaque mois.** Lisez les **Onze indicateurs**, les **Chiffres détaillés** et le **bilan mensuel**, la **Vue d'ensemble** des commissions (lignes à payer, suspendues, contestées), le lot de paie à valider, **Ventes par marque** et, tous les trimestres, les indicateurs du support des revendeurs. Passez aussi en revue les renouvellements SEDVER des trois mois à venir.
 
 ## À décider
 
@@ -104,18 +104,49 @@ Les [démos des revendeurs](./responsable-commercial.md#demos) sont sous **Vente
 
 La **Direction** décide des invitations aux séances de présentation comme le responsable commercial (**Ventes et marketing > Actions de vente > Séances**). Chaque séance liste les écoles évaluées sur le terrain, la meilleure note d'abord, avec la décision proposée par la grille : vous choisissez **Invitée**, **Attente** ou **Non retenue**, avec une note, ou **Appliquer la décision proposée** en une fois. Chaque décision est au journal d'audit (qui, quand, avant, après), et Naia prévient si les invitées dépassent les places. **Exporter les invitées** donne la liste Excel des écoles invitées. Voir [le guide du responsable commercial](./responsable-commercial.md#seances).
 
-## Indicateurs
+## Onze indicateurs {#onze-indicateurs}
 
-**Accueil > Tableau de bord Direction > Indicateurs** présente, mois par mois :
+**Accueil > Tableau de bord Direction > Onze indicateurs** montre une carte par indicateur du plan de pilotage 2027 : sa valeur, sa période, sa situation, sa tendance et l'Unité responsable. Naia les calcule toutes les heures. Deux filtres : la fréquence et l'Unité.
+
+| N°  | Indicateur                             | Alerte proposée                                      |
+| --- | -------------------------------------- | ---------------------------------------------------- |
+| 1   | Écoles signées et apprenants NEXTBOXX  | retard de 2 écoles ou de 5 apprenants sur l'objectif |
+| 2   | Pistes actives                         | moins de 15                                          |
+| 3   | Membres actifs                         | moins de la moitié de l'objectif du trimestre        |
+| 4   | Encaissements rapportés au budget      | moins de 80 % du budget du mois                      |
+| 5   | Trésorerie                             | négative ou, après mars, moins de 3 mois de charges  |
+| 6   | Soldes de 40 % en retard               | un solde en retard de plus de 15 jours               |
+| 7   | Commissions payées sous 3 jours ouvrés | moins de 95 %                                        |
+| 8   | Délai de mise en ligne                 | plus de 10 jours ouvrés                              |
+| 9   | Tickets dans les délais                | moins de 90 %                                        |
+| 10  | Satisfaction des écoles                | moyenne sous 7 sur 10                                |
+| 11  | Anomalies N2 sous 5 jours ouvrés       | moins de 90 %                                        |
+
+- **Ouvrir une carte** donne le calcul, la période, la source, ce qui est compté et l'historique. **Ouvrir les données** mène à l'écran d'origine.
+- **Non disponible** : Naia n'a pas de quoi calculer, et la raison est écrite. Ce n'est ni zéro ni 100 %. Par exemple, la trésorerie demande un solde d'ouverture validé pour chaque compte, et les encaissements un budget annuel validé.
+- **Seuil non réglé** : l'objectif (indicateurs 1 et 3) ou les charges de référence (5) ne sont pas saisis.
+- **Période en cours** : une période d'événements est jugée 3 jours ouvrés après sa fin, puis sa valeur ne change plus.
+
+**Vos réglages**, sur la page d'un indicateur : **Modifier les réglages** (seuils et **Unité responsable**) et, pour les indicateurs 1 et 3, **Régler un objectif** par période. À la mise en service, seuls les indicateurs 8 (Support et opérations) et 11 (Ingénierie) ont une Unité. Le délai de mise en ligne n'est mesuré qu'après le choix du **Départ du délai**.
+
+**Alerte.** Sous le seuil, vous et le responsable de l'Unité êtes prévenus une fois pour la période (dans Naia et par e-mail). L'alerte apparaît dans **Accueil > Mon tableau**, groupe **Indicateurs en alerte**, jusqu'à **Marquer comme traitée**, avec l'action menée. En bas de la liste, **Ordre du jour de la prochaine réunion** rassemble ces indicateurs ; **Exporter l’ordre du jour** en donne le fichier Excel. **Exporter (Excel)**, en haut, donne les valeurs de toutes les périodes.
+
+Un responsable d'Unité voit les indicateurs de son Unité, sans les montants s'il ne tient pas la Caisse.
+
+## Chiffres détaillés
+
+**Accueil > Tableau de bord Direction > Chiffres détaillés** présente, mois par mois :
 
 - les encaissements par marque, les sorties et la trésorerie par caisse ;
 - les impayés ;
 - les commissions à payer et à valider ;
 - les pistes et la conversion par commercial ;
-- les tickets ouverts, en dépassement et résolus, avec la satisfaction ;
+- les tickets ouverts, en dépassement et résolus, avec la satisfaction notée sur les tickets ;
 - les remises de code partenaire refusées et les recours en cours.
 
 La page montre aussi les **projets à risque** : ceux dont le caissier a signalé un retard de paiement en attente de décision, et ceux déjà bloqués. S'il y en a, ils sont en tête de la page ; sinon, la section est en bas.
+
+Son chiffre **Commissions payées dans le mois, à temps** porte sur les commissions payées dans le mois ; l'indicateur 7, sur celles arrivées à échéance dans le mois.
 
 ## Bilan mensuel des pistes
 
@@ -332,7 +363,7 @@ L'**administrateur** tient la liste des hébergements des clients de SEDVER (**P
 
 - **Filtres** : un mois, un pays, un canal de vente (direct, commercial, apporteur, partenaire d'influence, revendeur standard, revendeur en marque blanche). « Effacer » revient à tout voir.
 - **Réseau de la marque** : les commerciaux indépendants qui portent la marque et les revendeurs agréés pour elle, tels qu'ils sont aujourd'hui (le filtre du mois ne les touche pas).
-- **Ventes** : une ligne par proposition payée, à son premier règlement, avec son pays et son canal . Pour NEXTBOXX, une ligne par dossier d'apprenant, avec les tranches lues dans Kura du mois, nettes des remboursements.
+- **Ventes** : les mêmes que dans [Résultats > Ventes](#resultats), remboursements déduits, avec les commandes payées des revendeurs. Un dossier NEXTBOXX compte une fois, à sa première tranche payée.
 - **Abonnements** : les propositions payées qui ont une ligne mensuelle ou annuelle, tant que leurs récurrences ne sont pas arrêtées ; les totaux par mois et par an restent séparés. NEXTBOXX se paie par tranches, sans abonnement.
 - **Licences** : les installations des revendeurs et les licences vendues sur proposition.
 

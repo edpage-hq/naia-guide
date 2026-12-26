@@ -58,6 +58,8 @@ Depending on the trade role and the Unit, Naia shows a **title** in the list of 
 | Unit manager and Support agent            | Support & Operations (U3)                  | Head of Support & operations   |
 | Unit manager, any other combination       | U1, U2 or U3                               | Unit manager (with the code)   |
 
+A Unit manager also opens **Home > Direction dashboard > Eleven indicators**: they see the indicators given to their Unit and get an alert when one goes under its threshold (see [Eleven indicators](./direction#eleven-indicators)). They mark the alert as dealt with, with the action taken. The treasury and the receipts are shown to them only if they are also a cashier.
+
 **Project manager** is not a role: it is what a person is on a given project. The role that lets someone hold it is called **Engineering and projects**.
 
 External roles (client, external contractor, referrer, independent sales agent, influence partner, approved reseller) stay alone on their account.
