@@ -46,11 +46,11 @@ Approved resellers don't write in these queues: their technical requests go thro
 
 ## Handling a ticket
 
-In **Support and operations**, the list shows the **Open tickets**. One filter shows the **Closed tickets** or **All tickets**, another chooses the queue. Tickets **Past its deadline** (deadline passed with no answer) come first, then the **Critical** ones, then the others by deadline. Closed tickets are ordered by deadline. The **New ticket** button records a request received by phone or in person.
+In **Support and operations**, the list shows the **Open tickets**. Filters show the closed tickets or all tickets, and choose the queue, the priority (or **Priority to choose**), the level, or only the **Late** tickets; the search covers the number, the subject and the requester. Late tickets come first, then the **P1** and **Critical** ones, then the others by deadline. The **New ticket** button records a request received by phone, WhatsApp, e-mail or in person: choose the **Channel**, the **Type** (request, anomaly, change, incident on data) and the **Priority**. An **incident on data** is always a P1.
 
-On a ticket's page, the **Follow-up** panel shows the deadline, the agent, the level, the severity (when the ticket has one) and the category. It is on the right of the conversation on a computer, above it on a phone.
+On a ticket’s page, the **Follow-up** panel shows the priority, the type, the deadline, the agent, the level, the severity (when the ticket has one) and the category. It is on the right of the conversation on a computer, above it on a phone.
 
-1. **Take it on**: click **Edit the follow-up**, then choose the agent, then the status, the level (N1 to N3) and the category (incident, request, question, product bug, visit, teaching, appeal against a refused discount). The level (N1 to N3) places the ticket in the handling; escalating to development moves it to N3 automatically.
+1. **Take it on**: click **Take in charge**; an open ticket becomes **Taken in charge** and, if it had no agent, is assigned to you. If the ticket shows **Priority to choose** (a request from the portal or by e-mail), choose it with **Edit the follow-up**: its deadline depends on it, counted from the creation. **Edit the follow-up** also changes the agent, the status, the priority, the type, the level (N1 to N3) and the category (incident, request, question, product bug, visit, teaching, appeal against a refused discount). A chosen priority can be changed, not removed. The level places the ticket in the handling; escalating to development moves it to N3 automatically.
 2. **Check the support entitlement**, shown on the ticket. It follows the client's payment:
    - **Full support**: licence and maintenance up to date, or subscription up to date;
    - **In demo: full support**;
@@ -58,11 +58,28 @@ On a ticket's page, the **Follow-up** panel shows the deadline, the agent, the l
    - **Handled in WHMCS**: SEDVER clients are served in WHMCS, except direct clients;
    - **Unpaid: support suspended**: a payment due date of the client has passed. Support is suspended until it's paid; if in doubt, ask Management.
 3. **Reply** to the client, or add an **internal note** they don't see.
-4. **Resolve**: the client can rate the answer from 1 to 5 in their customer area.
+4. **Resolve**: the requester is asked to confirm. They do so in their customer area (**Confirm the resolution** button, or a rating from 1 to 5); they get an e-mail if their address is not the customer area’s. Without an answer within **3 business days**, the ticket is closed automatically. A reply from them reopens it. With no known address, the ticket stays **Resolved**: close it yourself.
 
 ### Deadlines
 
-Deadlines are counted in business hours: working days, excluding public holidays, from 8:30 a.m. to 5:30 p.m. (Lomé time). A 24 h deadline is one business day: a ticket opened on Tuesday at 5:15 p.m. is due on Wednesday at 5:15 p.m., a ticket opened on Sunday is due on Monday at 5:30 p.m. Depending on severity (**Critical**, **Major** or **Minor**), 4 h, 24 h or 72 h for an ELEIS licence; 5 business days for an evaluation visit; 24 h for the rest. Exception: critical severity is counted day and night, on working days. You're alerted before the deadline passes, Management when it does. A requalified ticket recalculates its deadline.
+Tickets of the **Clients** queue have a priority, which sets the commitment:
+
+| Priority                           | Commitment                        | How it is counted           | Kept when the ticket is      |
+| ---------------------------------- | --------------------------------- | --------------------------- | ---------------------------- |
+| P1 · Blocked, leak or loss of data | intervention within 4 h           | day and night, weekends too | taken in charge, or answered |
+| P2 · Trouble or anomaly            | correction within 5 business days | business days               | resolved                     |
+| P3 · Question of use               | answer within 1 business day      | business days               | answered                     |
+| P4 · Request for a change          | answer within 10 business days    | business days               | answered                     |
+
+Business days exclude public holidays, and the day runs from 8:30 a.m. to 5:30 p.m. (Lomé time): a P3 opened on Tuesday at 5:15 p.m. is due on Wednesday at 5:15 p.m. A P1 opened at 10 p.m. is due at 2 a.m. The administrator sets these delays.
+
+With the status **Waiting for the requester**, the delay of a P2, P3 or P4 is suspended, and resumes with their reply. A P1’s never stops. A ticket handled after its deadline shows **Handled late**, even once closed.
+
+Other tickets keep their delay: 5 business days for an evaluation visit, one business day for a ticket without a priority and for the commercial network and NEXTBOXX queues. For an ELEIS licence, the severity gives the priority, and its own delay (4 h, 24 h or 72 h) applies when it is shorter. You’re alerted before the deadline passes, Management when it does.
+
+### Client without maintenance or subscription
+
+When Naia finds no maintenance, subscription or warranty in force, the ticket says so. The request is recorded all the same. Check, explain it to the requester, then click **Pass on to Sales**, once per ticket.
 
 ## Customer area
 

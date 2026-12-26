@@ -128,6 +128,8 @@ En haut de la page **Formation**, **Marques sans formation complète** liste les
 
 ## Fiches clients
 
+Quand le support reçoit une demande d’un client sans maintenance ni abonnement, il peut vous la transmettre : vous en êtes averti dans les notifications, avec le client, l’objet et un contact à rappeler.
+
 **Clients et contrats > Clients** : une fiche par client, projets et marques réunis. Vous créez une fiche (**Nouvelle organisation**) et la modifiez. Chaque nouveau client d'une marque a déjà sa fiche : cherchez-la avant d'en créer une. Le premier code de rattachement enregistré reste celui du client. La fusion de deux fiches revient à la Direction et à l'Administration (finances).
 
 ## Contrats des clients

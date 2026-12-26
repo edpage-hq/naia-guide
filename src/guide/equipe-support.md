@@ -46,11 +46,11 @@ Les revendeurs agréés n'écrivent pas dans ces files : leurs demandes techniqu
 
 ## Traiter un ticket
 
-Dans **Support et opérations**, la liste montre les **Tickets ouverts**. Un filtre affiche les **Tickets clos** ou **Tous les tickets**, un autre choisit la file. Les tickets en **Délai dépassé** (échéance passée sans réponse) viennent en tête, puis les tickets **Critique**, puis les autres par échéance. Les tickets clos sont rangés par échéance. Le bouton **Nouveau ticket** enregistre une demande reçue par téléphone ou de vive voix.
+Dans **Support et opérations**, la liste montre les **Tickets ouverts**. Des filtres affichent les tickets clos ou tous les tickets, et choisissent la file, la priorité (ou **Priorité à choisir**), le niveau ou les seuls tickets **En retard** ; la recherche porte sur le numéro, l’objet et le demandeur. Les tickets en retard viennent en tête, puis les **P1** et les tickets **Critique**, puis les autres par échéance. Le bouton **Nouveau ticket** enregistre une demande reçue par téléphone, WhatsApp, e-mail ou de vive voix : choisissez le **Canal d’entrée**, le **Type** (demande, anomalie, évolution, incident sur des données) et la **Priorité**. Un **incident sur des données** est toujours en P1.
 
-Sur la fiche d'un ticket, le panneau **Suivi** montre l'échéance, l'agent, le niveau, la gravité (quand le ticket en a une) et la catégorie. Il est à droite de la conversation sur ordinateur, au-dessus sur téléphone.
+Sur la fiche d’un ticket, le panneau **Suivi** montre la priorité, le type, l’échéance, l’agent, le niveau, la gravité (quand le ticket en a une) et la catégorie. Il est à droite de la conversation sur ordinateur, au-dessus sur téléphone.
 
-1. **Prenez-le en charge** : cliquez sur **Modifier le suivi**, puis choisissez l'agent, puis le statut, le niveau (N1 à N3) et la catégorie (incident, demande, question, bug produit, visite, pédagogique, recours sur un refus de remise). Le niveau (N1 à N3) situe le ticket dans le traitement ; l'escalade en développement le passe d'office en N3.
+1. **Prenez-le en charge** : cliquez sur **Prendre en charge** ; le ticket ouvert passe à **Pris en charge** et, s’il n’avait pas d’agent, vous est attribué. Si le ticket porte **Priorité à choisir** (demande venue du portail ou par e-mail), choisissez-la avec **Modifier le suivi** : son échéance en dépend, comptée depuis la création. **Modifier le suivi** change aussi l’agent, le statut, la priorité, le type, le niveau (N1 à N3) et la catégorie (incident, demande, question, bug produit, visite, pédagogique, recours sur un refus de remise). Une priorité choisie se change, mais ne se retire pas. Le niveau situe le ticket dans le traitement ; l’escalade en développement le passe d’office en N3.
 2. **Vérifiez le droit au support**, affiché sur le ticket. Il suit le paiement du client :
    - **Support complet** : licence et maintenance à jour, ou abonnement à jour ;
    - **En démo : support complet** ;
@@ -58,11 +58,28 @@ Sur la fiche d'un ticket, le panneau **Suivi** montre l'échéance, l'agent, le 
    - **Traité dans WHMCS** : les clients SEDVER sont servis dans WHMCS, sauf les clients directs ;
    - **Impayé : support suspendu** : une échéance de paiement du client est dépassée. Le support est suspendu tant qu'elle n'est pas réglée ; en cas de doute, demandez à la Direction.
 3. **Répondez** au client, ou ajoutez une **note interne** qu'il ne voit pas.
-4. **Résolvez** : le client peut noter la réponse de 1 à 5 dans son espace client.
+4. **Résolvez** : le demandeur est invité à confirmer. Il le fait dans son espace client (bouton **Confirmer la résolution**, ou une note de 1 à 5) ; il reçoit un e-mail si son adresse n’est pas celle de l’espace client. Sans réponse sous **3 jours ouvrés**, le ticket est clos automatiquement. Une réponse de sa part le rouvre. Sans aucune adresse connue, le ticket reste **Résolu** : clôturez-le vous-même.
 
 ### Délais {#delais}
 
-Les délais sont comptés en heures ouvrées : les jours ouvrés, hors jours fériés, de 8 h 30 à 17 h 30 (heure de Lomé). Un délai de 24 h vaut un jour ouvré : un ticket créé le mardi à 17 h 15 est dû le mercredi à 17 h 15, un ticket créé le dimanche, le lundi à 17 h 30. Selon la gravité (**Critique**, **Majeure** ou **Mineure**), 4 h, 24 h ou 72 h pour une licence ELEIS ; 5 jours ouvrés pour une visite d'évaluation ; 24 h pour le reste. Exception : la gravité critique se compte jour et nuit, les jours ouvrés. Vous êtes alerté avant le dépassement, la Direction au dépassement. Un ticket requalifié recalcule son délai.
+Les tickets de la file **Clients** ont une priorité, qui fixe l’engagement :
+
+| Priorité                               | Engagement                     | Comment il se compte           | Tenu quand le ticket est              |
+| -------------------------------------- | ------------------------------ | ------------------------------ | ------------------------------------- |
+| P1 · Bloqué, fuite ou perte de données | intervention sous 4 h          | jour et nuit, week-end compris | pris en charge, ou a reçu une réponse |
+| P2 · Gêne ou anomalie                  | correction sous 5 jours ouvrés | jours ouvrés                   | résolu                                |
+| P3 · Question d’usage                  | réponse sous 1 jour ouvré      | jours ouvrés                   | a reçu une réponse                    |
+| P4 · Demande d’évolution               | réponse sous 10 jours ouvrés   | jours ouvrés                   | a reçu une réponse                    |
+
+Les jours ouvrés excluent les jours fériés, et la journée va de 8 h 30 à 17 h 30 (heure de Lomé) : un P3 créé le mardi à 17 h 15 est dû le mercredi à 17 h 15. Un P1 créé à 22 h est dû à 2 h. L’administrateur règle ces délais.
+
+Au statut **En attente du demandeur**, le délai d’un P2, P3 ou P4 est suspendu, et reprend à sa réponse. Celui d’un P1 ne s’arrête jamais. Un ticket traité après son échéance porte **Traité hors délai**, même une fois clos.
+
+Les autres tickets gardent leur délai : 5 jours ouvrés pour une visite d’évaluation, un jour ouvré pour un ticket sans priorité et pour les files du réseau commercial et de NEXTBOXX. Pour une licence ELEIS, la gravité donne la priorité et son délai propre (4 h, 24 h ou 72 h) s’applique s’il est plus court. Vous êtes alerté avant le dépassement, la Direction au dépassement.
+
+### Client sans maintenance ni abonnement {#sans-maintenance}
+
+Quand Naia ne trouve ni maintenance, ni abonnement, ni garantie en cours, la fiche le signale. La demande est enregistrée quand même. Vérifiez, expliquez-le au demandeur, puis cliquez sur **Transmettre au Commercial**, une seule fois par ticket.
 
 ## Espace client
 

@@ -110,4 +110,5 @@ If you bought ERA, ELEIS or a SEDVER service, you don't necessarily have a Naia 
 - **Physical infrastructure**: the infrastructure installed at your site (server, network…) appears on a line of its own on the proposal.
 - **Customer area**: the support team sends you a personal link to your edPage customer area. There you create and follow your requests, give or withdraw your consent to a remote intervention, find your proposals, their payment link and your receipts, and rate a resolved request.
 - **Support**: write to <support@edpage.net>. Each e-mail becomes a ticket, and your reply to a support e-mail adds to the same ticket.
+- **Resolved request**: confirm it in your customer area (**Confirm the resolution**, or a rating from 1 to 5), or write to us if the problem remains: the request is reopened. Without an answer within 3 business days, it is closed.
 - **Set-up training**: from your customer area, enrol your participants in the sessions planned for your organization, within the number of seats.

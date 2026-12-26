@@ -128,6 +128,8 @@ At the top of the **Training** page, **Brands without a complete training** list
 
 ## Client records
 
+When Support receives a request from a client without maintenance or subscription, it can pass it on to you: you are notified, with the client, the subject and a contact to call back.
+
 **Clients and contracts > Clients**: one record per client, projects and brands together. You create a record (**New organization**) and edit it. Every new brand customer already has one: look for it before creating another. The first attachment code recorded stays the client's. Merging two records belongs to Management and the finance Administration.
 
 ## Client contracts
