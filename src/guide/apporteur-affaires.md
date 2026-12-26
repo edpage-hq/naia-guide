@@ -14,7 +14,7 @@ Première connexion (code reçu par e-mail, conditions générales, signature de
 
 ## Chaque jour
 
-Ouvrez **Accueil** : votre code et son statut, les clients que vous avez apportés, vos commissions. Surveillez les notifications : fiche de commissions à valider (avant la date de bascule), nouvelle version de votre convention à signer.
+Ouvrez **Accueil** : votre code, son statut et son état pour chaque marque (lien **Mes marques**), les clients que vous avez apportés, vos commissions. Surveillez les notifications : fiche de commissions à valider (avant la date de bascule), nouvelle version de votre convention à signer.
 
 Les délais : une fiche de commissions se valide ou se conteste sous 5 jours ouvrés (sans réponse, elle est validée) ; un paiement se conteste sous 5 jours ouvrés après la date de son reçu (voir [Vos commissions](#vos-commissions)). Une convention à re-signer bloque l'application tant qu'elle n'est pas signée.
 
@@ -22,7 +22,7 @@ Votre page **Accueil** montre votre code et son statut, les clients que vous ave
 
 ## Rejoindre le réseau
 
-1. Déposez votre candidature depuis le lien **Déposer une candidature** de la page de connexion (« Envie de rejoindre le réseau edPage ? »), en choisissant « Apporteur d'affaires ».
+1. Déposez votre candidature depuis la page « Rejoindre le réseau edPage » (l'adresse de Naia suivie de `/rejoindre`) ou le formulaire du site d'une marque, en choisissant « Apporteur d'affaires ».
 2. Si elle est acceptée, vous recevez par e-mail un lien personnel, valable 7 jours. Vous y vérifiez votre adresse par un code, lisez la convention d'apport jusqu'en bas, saisissez vos informations et signez avec un second code. Vous pouvez y changer le nom de votre code.
 3. Une fois la convention contre-signée par edPage group, vous créez votre compte. Votre code existe, mais il est encore **inactif**.
 4. Suivez votre formation (environ 1 h) depuis **Réseau commercial > Ma formation** et réussissez son quiz (80 % de bonnes réponses). Votre code devient alors actif.
@@ -42,10 +42,28 @@ Vous avez signé la **convention d'apport d'affaires (AA-03)** à votre candidat
 
 ## Votre code
 
-- Un client qui donne votre code à sa première inscription ou à son premier devis vous est rattaché pour de bon, sur tous les produits. Un client n'a qu'un seul code.
+- Un client qui donne votre code à sa première inscription ou à son premier devis vous est rattaché pour de bon, sur toutes les marques. Un client n'a qu'un seul code.
 - Un client déjà rattaché à un autre code ne peut pas vous être rattaché. Un code inactif ou suspendu ne rattache personne.
 - Si un client a oublié votre code, la Direction peut le rattacher dans les 7 jours qui suivent son inscription, à condition qu'un contact avec ce client ait été enregistré par vous. Passé ce délai, ce n'est plus possible.
 - Votre code ne donne pas de remise au client.
+
+Votre code est actif **marque par marque** : la convention commune et l'annexe de la marque signées, puis sa formation et son quiz réussis. La page **Réseau commercial > Mes contrats et marques confiées > Mes marques** montre l'état de chaque marque et ce qui reste à faire ; **Lire et signer l'annexe** ouvre l'annexe, **Demander la marque** envoie votre demande. Une vente vous donne une commission seulement si votre code était actif pour la marque à la date de la vente. ELEIS n'a ni module ni quiz : la marque ne peut pas être active. Une marque **À trancher** continue comme avant jusqu'à la décision de la Direction.
+
+## Activités ouvertes {#activites}
+
+Votre accueil montre les activités de vente (séances, concours, événements…) ouvertes aux membres. Ouvrez-en une pour voir ses dates, son lieu et son objectif, puis **M'inscrire**. L'inscription se fait tant que l'activité n'est ni passée ni annulée. Si vous êtes invité à une activité publiée, ou si une activité à laquelle vous êtes inscrit est annulée, une notification vous le dit.
+
+## Mes clients et ventes
+
+**Réseau commercial > Mes clients et ventes** réunit les clients rattachés à votre code.
+
+- L'onglet **Clients** donne une ligne par client et par marque : nom, ville et pays, **Encaissé**, **Statut** et **Ma commission**. **Encaissé** est ce que le client a payé, remboursements déduits ; **Ma commission** est le montant brut, reprises déduites. Vous filtrez par marque, par statut ou par mois ; avec un mois, les montants sont ceux de ce mois.
+- L'onglet **Apprenants NEXTBOXX** montre le nom, la formation et le statut (**Candidat**, **Admis**, **Non admis**, **Rétracté**) de chaque apprenant rattaché à votre code. Un apprenant rétracté ou non admis quitte la liste quand plus aucune commission sur lui n'est à payer.
+- **Exporter en Excel** télécharge la liste affichée.
+
+Les téléphones, e-mails et adresses des clients ne sont pas dans cette page ni dans ses exports. Vous ne voyez jamais les clients d'un autre code.
+
+Dès qu'un document vous a été envoyé à signer, **Mes documents** figure aussi dans **Réseau commercial > Mes contrats et marques confiées**.
 
 ## Vos commissions
 
@@ -56,7 +74,7 @@ Vous avez signé la **convention d'apport d'affaires (AA-03)** à votre candidat
 
 La commission se paie selon l'un de deux régimes. Une **date de bascule**, fixée par l'administrateur sur décision de la Direction (réglage « Paiement des commissions à l'encaissement : date de bascule »), les sépare. Les fiches déjà émises avant cette date finissent leur cours normalement.
 
-**Avant la date de bascule (ancien régime).** Le 1er de chaque mois, Naia établit votre **fiche de commissions** du mois précédent, par produit. Depuis **Commissions**, validez-la ou contestez-la sous 5 jours ouvrés ; sans réponse, elle est considérée comme validée. Une fiche validée est payée par la Caisse, avec le mode enregistré dans votre profil, et vous recevez son reçu.
+**Avant la date de bascule (ancien régime).** Le 1er de chaque mois, Naia établit votre **fiche de commissions** du mois précédent, par marque. Depuis **Commissions**, validez-la ou contestez-la sous 5 jours ouvrés ; sans réponse, elle est considérée comme validée. Une fiche validée est payée par la Caisse, avec le mode enregistré dans votre profil, et vous recevez son reçu.
 
 **À partir de la date de bascule.** La commission n'attend plus la fiche mensuelle : **chaque encaissement de votre client crée une ligne de commission et un ordre de paiement distinct**.
 
@@ -72,6 +90,15 @@ La commission se paie selon l'un de deux régimes. Une **date de bascule**, fix�
 
 Depuis la V3, vous ne touchez plus rien sur les projets et services d'edPage group. Les commissions déjà calculées sur d'anciens projets restent dues et figurent toujours dans votre historique.
 
+### Commissions validées par la Direction {#commissions-validees}
+
+À partir d'une date fixée par la Direction, chaque nouvelle commission payée à l'encaissement est préparée par l'Administration (finances) puis validée par la Direction avant de vous être payée. Les commissions créées avant cette date ne changent pas.
+
+- Vous recevez un avis dans Naia à la création de la commission, avec la date « payable le ».
+- Son état : **En attente**, **Préparée**, **Validée**, puis **Payée**. Elle peut aussi être **Suspendue**, **Contestée** ou **Reprise**.
+- Une commission qui reste **En attente** affiche sa raison quand elle est retenue : code en pause ou non actif, aucun contrat signé, contestation écrite du paiement, pays non validé, délai de rétractation NEXTBOXX.
+- Si la Direction la refuse, elle revient **En attente**.
+
 ## Inviter un client
 
 Si l'administrateur vous en a donné le droit, la page **Inviter** apparaît dans le menu **Paramétrage et accès** : elle vous permet d'inviter un client sur Naia et de suivre l'activation de son accès. C'est le seul type de compte que vous pouvez inviter. Sans ce droit, la page n'apparaît pas.
@@ -83,4 +110,6 @@ Si l'administrateur vous en a donné le droit, la page **Inviter** apparaît dan
 
 ## Nouvelle version de votre convention
 
-Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous demande de signer la nouvelle à votre connexion suivante : lisez-la jusqu'en bas, demandez le code reçu par e-mail et signez. Tant que ce n'est pas fait, vous ne pouvez pas continuer dans l'application. Votre ancienne version et sa signature restent consultables dans **Mes documents**. Les produits qui vous sont confiés ne changent pas : ils dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
+Les textes du réseau ont été republiés le **5 décembre 2026** : ils ne couvrent plus qu'**ERA**, les autres marques s'ajoutant par avenant. Si vous aviez signé une version antérieure, Naia vous demande de signer la nouvelle à votre connexion suivante : lisez-la jusqu'en bas, demandez le code reçu par e-mail et signez. Tant que ce n'est pas fait, vous ne pouvez pas continuer dans l'application. Votre ancienne version et sa signature restent consultables dans **Mes documents**. Les marques qui vous sont confiées ne changent pas : elles dépendent de ce que la Direction vous a attribué, pas du texte. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
+
+Une version du **9 décembre 2026** sépare la convention commune et une annexe par marque. La Direction l'envoie à signer quand elle le décide : vous la trouvez dans **Mes documents**, vous n'êtes pas bloqué en attendant. Ces textes sont aussi en version « projet ».
