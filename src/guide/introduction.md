@@ -131,7 +131,7 @@ Toute personne qui travaille pour edPage group peut demander une dépense. Les c
 
 **Où.** **Accueil > Mes demandes de dépense**. Le responsable d'Unité, le caissier, l'administrateur et la Direction passent par **Finances > Dépenses et paiements > Dépenses**.
 
-**La demande.** Cliquez sur **Demander une dépense**, puis saisissez le bénéficiaire, le montant, l'objet et l'**Unité concernée** (la vôtre par défaut). Ajoutez si vous les avez la justification (**Précisions**), le **Poste du budget**, le **Jalon** et le justificatif. Elle reçoit un numéro `DDE-AAAA-XXX`.
+**La demande.** Cliquez sur **Demander une dépense**, puis saisissez le bénéficiaire, le montant, l'objet et l'**Unité concernée** (la vôtre par défaut). Ajoutez si vous les avez la justification (**Précisions**), le **Poste du budget**, le **Jalon** et le justificatif. Elle reçoit un numéro `DDE-AAAA-XXX`. Si la dépense sert une activité de vente validée ou terminée, nommez-la dans **Activité de vente** : son paiement compte dans le coût réel de l’activité.
 
 **Qui décide.**
 

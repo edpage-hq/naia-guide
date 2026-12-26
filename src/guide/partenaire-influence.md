@@ -64,6 +64,10 @@ Dans **Mes vidéos**, enregistrez chaque vidéo (lien et date de publication) : 
 
 Les vidéos doivent être publiées sur **au moins 2 canaux** par mois (YouTube, TikTok, Instagram…) : Naia déduit le canal du lien. Si vous restez **60 jours sans enregistrer de vidéo**, votre code est **mis en pause** : il n'est plus partageable (un client qui le saisit voit « Code non actif ») et vous en êtes prévenu ainsi que le responsable commercial. Il redevient actif dès votre prochaine vidéo enregistrée.
 
+## Activités ouvertes {#activites}
+
+Votre accueil montre les activités de vente (séances, concours, événements…) ouvertes aux membres. Ouvrez-en une pour voir ses dates, son lieu et son objectif, puis **M'inscrire**. L'inscription se fait tant que l'activité n'est ni passée ni annulée. Si vous êtes invité à une activité publiée, ou si une activité à laquelle vous êtes inscrit est annulée, une notification vous le dit.
+
 ## Mes clients et ventes
 
 **Réseau commercial > Mes clients et ventes** réunit les clients rattachés à votre code.

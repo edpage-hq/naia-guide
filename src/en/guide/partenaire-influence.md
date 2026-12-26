@@ -64,6 +64,10 @@ In **My videos**, record each video (link and publication date): it's the requir
 
 Videos must appear on **at least 2 channels** a month (YouTube, TikTok, Instagram…): Naia works out the channel from the link. If you go **60 days without recording a video**, your code is **paused**: it can no longer be shared (a client who enters it sees "Code not active") and both you and the sales manager are notified. It becomes active again with your next recorded video.
 
+## Open activities {#activities}
+
+Your home page shows the sales activities (sessions, contests, events…) open to members. Open one to see its dates, place and objective, then **Register**. You can register as long as the activity is neither past nor cancelled. If you are invited to a published activity, or an activity you registered to is cancelled, a notification tells you.
+
 ## My clients and sales
 
 **Sales network > My clients and sales** gathers the customers tied to your code.

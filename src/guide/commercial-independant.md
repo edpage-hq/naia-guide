@@ -110,6 +110,10 @@ Dans **Réseau commercial > Mon activité > Bilan mensuel**, Naia établit tout 
 
 Une piste compte pour vous à l'étape où vous l'avez fait passer, tant qu'elle était à vous : si elle est réattribuée ensuite, elle compte en « réattribuées », mais vos contacts et vos passages d'étape restent à votre actif.
 
+## Activités ouvertes {#activites}
+
+Votre accueil montre les activités de vente (séances, concours, événements…) ouvertes aux membres. Ouvrez-en une pour voir ses dates, son lieu et son objectif, puis **M'inscrire**. L'inscription se fait tant que l'activité n'est ni passée ni annulée. Si vous êtes invité à une activité publiée, ou si une activité à laquelle vous êtes inscrit est annulée, une notification vous le dit.
+
 ## Fiche terrain
 
 Quand une séance de présentation est prévue (par exemple la séance ERA du 30 janvier 2027), vous évaluez chaque école visitée avec la **fiche terrain**, depuis votre téléphone. Elle apparaît dans **Réseau commercial > Mes pistes** dès qu'une marque vous est confiée.

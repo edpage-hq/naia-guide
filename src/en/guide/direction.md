@@ -88,6 +88,12 @@ From the same list you can **suspend** (roles kept), **close** (roles withdrawn)
 - You must be a **permanent** member of the Direction: a delegate cannot approve. You never approve your own request.
 - **Disagreements**: for now the grid blocks nobody. The **Disagreements** tab lists the cases where it would answer differently from the application today (which roles, which screen, which right, how many times), with no name. Look at them: if the grid is wrong, the administrator prepares the fix; then **mark them as reviewed**. The grid is only switched on after that.
 
+## Sales activities {#activities}
+
+Every sales activity is submitted to you, whatever its amount: they appear in your decisions, group **Activities to validate**. On an activity's page (**Sales & marketing > Sales actions > Activities**), check the objective and the budget, then **Validate**. Validating commits the activity budget, and validates it if it was not yet; it is refused if the line of the annual budget is not enough. You do not validate an activity you created or submitted: another person of the Direction validates it. A delegation that does not cover expenses does not allow validating an activity whose budget is not validated yet.
+
+The rest (preparation, participants, publication, report) is described in [the sales manager's guide](./responsable-commercial.md#activities).
+
 ## Sessions
 
 The **Direction** decides the invitations to presentation sessions like the sales manager (**Sales & marketing > Sales actions > Sessions**). Each session lists the schools assessed in the field, best score first, with the decision the grid proposes: you choose **Invited**, **Waiting** or **Not retained**, with a note, or **Apply the proposed decision** in one go. Every decision is in the audit log (who, when, before, after), and Naia warns when the invitations exceed the seats. **Export the invited schools** gives the Excel list of the invited schools. See [the sales manager's guide](./responsable-commercial.md#sessions).

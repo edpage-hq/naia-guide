@@ -88,6 +88,12 @@ Depuis la même liste, vous pouvez **suspendre** (les rôles sont gardés), **cl
 - Il faut être membre **permanent** de la Direction : un suppléant ne valide pas. Vous ne validez jamais votre propre demande.
 - **Désaccords** : pour l'instant la grille ne bloque personne. L'onglet **Désaccords** liste les cas où elle répondrait autrement que l'application aujourd'hui (quels rôles, quel écran, quel droit, combien de fois), sans aucun nom. Regardez-les : si la grille a tort, l'administrateur prépare la correction ; puis **marquez-les examinés**. La grille ne sera mise en service qu'ensuite.
 
+## Activités de vente {#activites}
+
+Toutes les activités de vente vous sont soumises, quel que soit leur montant : elles apparaissent dans vos décisions, groupe **Activités à valider**. Sur la page d'une activité (**Ventes et marketing > Actions de vente > Activités**), vérifiez l'objectif et le budget, puis **Valider**. La validation engage le budget d'activité, et le valide s'il ne l'était pas encore ; elle est refusée si la ligne du budget annuel ne suffit pas. Vous ne validez pas une activité que vous avez créée ou soumise : une autre personne de la Direction la valide. Une délégation qui ne couvre pas les dépenses ne permet pas de valider une activité dont le budget n'est pas encore validé.
+
+Le reste (préparation, participants, publication, bilan) est décrit dans [le guide du responsable commercial](./responsable-commercial.md#activites).
+
 ## Séances
 
 La **Direction** décide des invitations aux séances de présentation comme le responsable commercial (**Ventes et marketing > Actions de vente > Séances**). Chaque séance liste les écoles évaluées sur le terrain, la meilleure note d'abord, avec la décision proposée par la grille : vous choisissez **Invitée**, **Attente** ou **Non retenue**, avec une note, ou **Appliquer la décision proposée** en une fois. Chaque décision est au journal d'audit (qui, quand, avant, après), et Naia prévient si les invitées dépassent les places. **Exporter les invitées** donne la liste Excel des écoles invitées. Voir [le guide du responsable commercial](./responsable-commercial.md#seances).

@@ -49,6 +49,10 @@ Vous avez signé la **convention d'apport d'affaires (AA-03)** à votre candidat
 
 Votre code est actif **marque par marque** : la convention commune et l'annexe de la marque signées, puis sa formation et son quiz réussis. La page **Réseau commercial > Mes contrats et marques confiées > Mes marques** montre l'état de chaque marque et ce qui reste à faire ; **Lire et signer l'annexe** ouvre l'annexe, **Demander la marque** envoie votre demande. Une vente vous donne une commission seulement si votre code était actif pour la marque à la date de la vente. ELEIS n'a ni module ni quiz : la marque ne peut pas être active. Une marque **À trancher** continue comme avant jusqu'à la décision de la Direction.
 
+## Activités ouvertes {#activites}
+
+Votre accueil montre les activités de vente (séances, concours, événements…) ouvertes aux membres. Ouvrez-en une pour voir ses dates, son lieu et son objectif, puis **M'inscrire**. L'inscription se fait tant que l'activité n'est ni passée ni annulée. Si vous êtes invité à une activité publiée, ou si une activité à laquelle vous êtes inscrit est annulée, une notification vous le dit.
+
 ## Mes clients et ventes
 
 **Réseau commercial > Mes clients et ventes** réunit les clients rattachés à votre code.

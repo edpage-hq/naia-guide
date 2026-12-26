@@ -131,7 +131,7 @@ Anyone working for edPage group can request an expense. External accounts (clien
 
 **Where.** **Home > My expense requests**. The Unit manager, the cashier, the administrator and Management use **Finance > Expenses and payments > Expenses**.
 
-**The request.** Click **Request an expense**, then enter the beneficiary, amount, purpose and the **Unit concerned** (yours by default). If you have them, add the justification (**Details**), the **Budget post**, the **Milestone** and the supporting document. It gets a `DDE-YYYY-XXX` number.
+**The request.** Click **Request an expense**, then enter the beneficiary, amount, purpose and the **Unit concerned** (yours by default). If you have them, add the justification (**Details**), the **Budget post**, the **Milestone** and the supporting document. It gets a `DDE-YYYY-XXX` number. If the expense serves a validated or completed sales activity, name it under **Sales activity**: its payment counts in the actual cost of the activity.
 
 **Who decides.**
 

@@ -45,6 +45,32 @@ For an offer with a **Free amount**, or whose price is entered at the sale (doma
 
 **Monthly report** (**Sales & marketing > Sales results**) gives, for each month gone by, the report of each brand (ERA, ELEIS, NEXTBOXX, SEDVER): the network's total, then each member. It is drawn up on its own on the 1st of the month at 6 a.m. and you are told when it is ready. Filter by month, brand and member; **Export to Excel** takes the view on screen. Reassigned and released leads are counted for the member who held them before. The months before this report went live are not fully rebuilt.
 
+## Sales activities {#activities}
+
+**Sales & marketing > Sales actions > Activities** lists the sessions, contests, events, interviews, offers, campaigns and other actions, with their type, brand, dates and status: **Draft**, **To validate**, **Validated**, **In progress**, **Report due**, **Completed** or **Cancelled**. Three filters: type, brand, status.
+
+### Preparing and getting it validated
+
+**New activity** saves a draft: type, brand, title, objective, audience, dates, place or channel, person in charge and budget. The budget is an activity budget (BDA), created and submitted under Finance, Budgets, on a line of the annual budget; the Direction or a Unit manager creates it. A budget serves one activity only.
+
+**Submit for validation** sends the activity to the Direction. The activity's page says under "Before submitting" what is missing: person in charge, dates to come, submitted budget. Changing a submitted activity puts it back in draft. Whoever created or submitted it does not validate it. Validating commits the budget; it is refused if the line of the annual budget is not enough.
+
+Sessions are created from the **Sessions** tab: their activity is created with them, as "Validated", with no validation to ask. The title, brand, date and place are changed on the session.
+
+### Participants and publication
+
+On a validated activity, **Invite** adds a network member or a free name. **Publish to members** shows it on the home page of the sales agents, influence partners and business introducers, who may register themselves; members already invited are then told. While it is not published, no member sees it or is told about it. **Withdraw from home page** is no longer possible once a member has registered. From the first day, mark each one **Present** or **Absent**.
+
+**Cancel the activity** asks for a reason and cannot be undone from the activity. Registered members are told. Cancelling the activity of a session also cancels the session. The budget of a validated activity stays committed after it is cancelled.
+
+### Results and report
+
+The page counts the leads and sales that have the activity as their origin. New leads created by the field sheets of a session are tied automatically; for the others, **Tie the lead** (a lead recorded since the activity began, of the same brand). A lead keeps its first origin.
+
+The **Actual cost** comes from the Cash desk: the payments of the expenses whose **Sales activity** field names the activity.
+
+From the last day, **Write the report** asks for the lessons and completes the activity. Sessions past before this follow-up are already "Completed"; **Add the lessons** remains possible. You can attach files (PDF, JPG or PNG, 10 MB at most).
+
 ## Sessions
 
 **Sales & marketing > Sales actions > Sessions** lists the presentation sessions by brand (ERA, ELEIS, NEXTBOXX). To create one, **New session**: brand, title, date, time, place and number of seats (25 by default). You can change it at any time with **Edit**, in the list or on its page (every change is logged), set it to "Held" or "Cancelled", and stop taking field sheets with **Accepts field sheets**.

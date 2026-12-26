@@ -45,6 +45,32 @@ Pour une offre à **Montant libre**, ou dont le prix est saisi à la vente (doma
 
 **Bilan mensuel** (**Ventes et marketing > Résultats**) donne, pour chaque mois écoulé, le bilan de chaque marque (ERA, ELEIS, NEXTBOXX, SEDVER) : le total du réseau, puis chaque membre. Il est établi tout seul le 1er du mois à 6 h et vous êtes prévenu quand il est prêt. Filtrez par mois, marque et membre ; **Exporter en Excel** reprend la vue affichée. Les pistes réattribuées et libérées y sont comptées pour le membre qui les détenait avant. Les mois d'avant la mise en service de ce bilan ne sont pas reconstitués en entier.
 
+## Activités de vente {#activites}
+
+**Ventes et marketing > Actions de vente > Activités** liste les séances, concours, événements, interviews, offres, campagnes et autres actions, avec leur type, leur marque, leurs dates et leur statut : **Brouillon**, **À valider**, **Validée**, **En cours**, **Bilan à faire**, **Terminée** ou **Annulée**. Trois filtres : type, marque, statut.
+
+### Préparer et faire valider
+
+**Nouvelle activité** enregistre un brouillon : type, marque, titre, objectif, public, dates, lieu ou canal, responsable et budget. Le budget est un budget d'activité (BDA), créé et soumis dans Finances, Budgets, sur une ligne du budget annuel ; il se crée par la Direction ou un responsable d'Unité. Un budget ne sert qu'à une activité.
+
+**Soumettre à validation** envoie l'activité à la Direction. La page de l'activité indique sous « Avant de soumettre » ce qui manque : responsable, dates à venir, budget soumis. Une modification d'une activité soumise la remet en brouillon. La personne qui l'a créée ou soumise ne la valide pas. La validation engage le budget ; elle est refusée si la ligne du budget annuel ne suffit pas.
+
+Les séances se créent depuis l'onglet **Séances** : leur activité est créée avec elles, au statut « Validée », sans validation à demander. Le titre, la marque, la date et le lieu se modifient sur la séance.
+
+### Participants et publication
+
+Sur une activité validée, **Inviter** ajoute un membre du réseau ou un nom libre. **Publier aux membres** l'affiche à l'accueil des commerciaux, partenaires d'influence et apporteurs, qui peuvent s'y inscrire eux-mêmes ; les membres déjà invités sont alors prévenus. Tant qu'elle n'est pas publiée, aucun membre ne la voit ni n'est prévenu. **Retirer de l'accueil** n'est plus possible dès qu'un membre est inscrit. À partir du premier jour, marquez chacun **Présent** ou **Absent**.
+
+**Annuler l'activité** demande un motif et ne se défait pas depuis l'activité. Les membres inscrits sont prévenus. Annuler l'activité d'une séance annule aussi la séance. Le budget d'une activité validée reste engagé après son annulation.
+
+### Résultats et bilan
+
+La page compte les pistes et les ventes dont l'activité est l'origine. Les nouvelles pistes créées par les fiches terrain d'une séance sont rattachées automatiquement ; pour les autres, **Rattacher la piste** (piste enregistrée depuis le début de l'activité, de la même marque). Une piste garde sa première origine.
+
+Le **Coût réel** vient de la Caisse : ce sont les paiements des dépenses dont le champ **Activité de vente** nomme l'activité.
+
+À partir du dernier jour, **Écrire le bilan** demande les leçons et termine l'activité. Les séances passées avant ce suivi sont déjà « Terminée » ; **Ajouter les leçons** reste possible. Vous pouvez joindre des fichiers (PDF, JPG ou PNG, 10 Mo au plus).
+
 ## Séances
 
 **Ventes et marketing > Actions de vente > Séances** liste les séances de présentation par marque (ERA, ELEIS, NEXTBOXX). Pour en créer une, **Nouvelle séance** : marque, titre, date, heure, lieu et nombre de places (25 par défaut). Vous pouvez la changer à tout moment avec **Modifier**, dans la liste ou sur sa page (chaque changement est journalisé), la passer à « Tenue » ou « Annulée », et fermer l'envoi de fiches terrain avec **Accepte les fiches terrain**.

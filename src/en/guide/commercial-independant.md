@@ -110,6 +110,10 @@ In **Sales network > My activity > Monthly report**, Naia draws up your report f
 
 A lead counts for you at the step you moved it to, while it was yours: if it is reassigned afterwards, it counts as « reassigned », but your contacts and your steps stay yours.
 
+## Open activities {#activities}
+
+Your home page shows the sales activities (sessions, contests, events…) open to members. Open one to see its dates, place and objective, then **Register**. You can register as long as the activity is neither past nor cancelled. If you are invited to a published activity, or an activity you registered to is cancelled, a notification tells you.
+
 ## Field sheet
 
 When a presentation session is planned (for example the ERA session of 30 January 2027), you assess each school you visit with the **field sheet**, from your phone. It appears under **Sales network > My leads** as soon as a brand is entrusted to you.

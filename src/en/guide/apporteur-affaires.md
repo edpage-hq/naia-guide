@@ -49,6 +49,10 @@ You signed the **business referral agreement (AA-03)** when you applied. It sets
 
 Your code is active **brand by brand**: the common agreement and the brand's annex signed, then its training and quiz passed. The page **Sales network > My contracts and entrusted brands > My brands** shows the state of each brand and what is left to do; **Read and sign the annex** opens the annex, **Ask for the brand** sends your request. A sale earns you a commission only if your code was active for the brand at the date of the sale. ELEIS has no module or quiz: the brand cannot be active. A brand **To decide** carries on as before until the Direction decides.
 
+## Open activities {#activities}
+
+Your home page shows the sales activities (sessions, contests, events…) open to members. Open one to see its dates, place and objective, then **Register**. You can register as long as the activity is neither past nor cancelled. If you are invited to a published activity, or an activity you registered to is cancelled, a notification tells you.
+
 ## My clients and sales
 
 **Sales network > My clients and sales** gathers the customers tied to your code.
