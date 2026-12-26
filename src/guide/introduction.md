@@ -88,7 +88,7 @@ Certains rôles doivent être validés par la Direction. Tant qu'aucun rôle n'e
 
 ### Se connecter ensuite
 
-Depuis la page de connexion, utilisez votre adresse e-mail et votre mot de passe, ou **Se connecter avec une clé d'accès** si vous en avez enregistré une, ou Google ou Apple si votre compte y est lié.
+Depuis la page de connexion, utilisez votre adresse e-mail et votre mot de passe, ou **Se connecter avec une clé d'accès** si vous en avez enregistré une, ou Google si votre compte y est lié.
 
 Si vous pensez devoir accéder à Naia sans avoir reçu d'invitation, contactez la personne qui aurait dû vous inviter, ou consultez la page [Besoin d'aide ?](./support).
 

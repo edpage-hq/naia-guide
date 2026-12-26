@@ -88,7 +88,7 @@ Some roles must be approved by the Direction. While no role is active, you can s
 
 ### Signing in afterwards
 
-From the sign-in page, use your e-mail address and password, or **Sign in with a passkey** if you saved one, or Google or Apple if your account is linked to them.
+From the sign-in page, use your e-mail address and password, or **Sign in with a passkey** if you saved one, or Google if your account is linked to it.
 
 If you think you should have access to Naia without having received an invitation, contact the person who should have invited you, or see [Need help?](./support).
 
