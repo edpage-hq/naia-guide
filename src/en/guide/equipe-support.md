@@ -111,6 +111,28 @@ As soon as a ticket gets the type **incident on data**, Naia alerts the Directio
 
 If the ticket says Naia alerted neither the Direction nor anyone, inform the Direction yourself.
 
+## On-call duty {#on-call}
+
+In the **Support and operations** menu, **On-call duty** has two tabs: **On-call schedule** and **Night alerts**. Support agents act; the Direction reads. The NEXTBOXX team and the deployment officer have no access.
+
+### Schedule
+
+A week runs from **Monday 8:30 to the next Monday 8:30**, Lomé time.
+
+1. **Plan**: choose who is **On call** and the **Deputy**, two different people.
+2. **Publish**, at least a week ahead: both are told. Later, publishing is still possible, with a warning.
+3. Once published, **Replace**: choose the place, the new person and the **Reason**. The person replaced and the newcomer are told; the replacement stays shown on the week. Before publication, use **Change**.
+
+A week with nobody is reported to the head of Support and the Direction as soon as it is less than 7 days away. So is a planned person who is on leave, has left or has no active account.
+
+### Alerts of a P1
+
+A **P1** ticket (opened, become P1 or reopened) alerts the person on call, **at any hour**, in the application and by e-mail. **WhatsApp is not connected**: keep your e-mail at hand at night.
+
+Answer with one of these three: **Acknowledge** (**Night alerts** tab), **Take in charge** (ticket page) or a reply to the requester. An internal note does not count. **Acknowledge** takes the ticket in charge in your name.
+
+Without acknowledgement after **30 minutes** (the administrator can change the delay), the deputy is alerted, then, after the same delay, the head of Support, or else the Direction. A person on leave or without an active account is passed over, and the screen says so. The resellers’ tickets (TKN) do not go through on-call duty.
+
 ## Appeal against a refused discount
 
 Management decides. If granted, the discount applies to the proposal still in draft.

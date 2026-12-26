@@ -141,6 +141,8 @@ La page montre aussi les **projets à risque** : ceux dont le caissier a signal�
 
 Quand un ticket est un **incident sur des données**, vous êtes alerté dans Naia et par e-mail. Vous devez en être informé sous **12 heures**, et les clients concernés sous **72 heures**, heures réelles ; un rappel part à l’approche de chaque délai et au dépassement. Le **message préparé pour les clients concernés** est à valider par vous : Naia ne l’envoie pas. Le compte rendu d’un **P1** vous est signalé s’il est en retard.
 
+**Astreinte.** **Support et opérations > Astreinte** vous montre, en consultation, le **Planning** et les **Alertes de nuit**. Vous recevez l’avertissement d’une semaine sans personne, et l’alerte d’un P1 quand personne n’est planifié ou quand le responsable Support manque. Voir le [guide Équipe support](./equipe-support#astreinte).
+
 ## Caisse : arrêtés et soldes d'ouverture {#caisse}
 
 - **Arrêtés** : sur la page **Caisse**, **Arrêtés à valider** liste les comptages. Ouvrez le numéro **ARC** pour lire le billetage et l'écart, puis **Valider l'arrêté** (le compte est verrouillé jusqu'au comptage et l'arrêté ne change plus) ou renvoyez le comptage avec un motif. Naia demande de confirmer, en rappelant l'écart et le verrouillage.

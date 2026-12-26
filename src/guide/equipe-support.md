@@ -111,6 +111,28 @@ Dès qu’un ticket reçoit le type **incident sur des données**, Naia alerte l
 
 Si la fiche dit que Naia n’a alerté ni la Direction, ni personne, prévenez la Direction vous-même.
 
+## Astreinte {#astreinte}
+
+Le menu **Support et opérations** ouvre l’**Astreinte**, avec deux onglets : **Planning** et **Alertes de nuit**. Les agents support agissent ; la Direction consulte. L’équipe NEXTBOXX et le chargé de déploiement n’y ont pas accès.
+
+### Planning
+
+Une semaine va du **lundi 8 h 30 au lundi suivant 8 h 30**, heure de Lomé.
+
+1. **Planifier** : choisissez la **Personne d’astreinte** et le **Suppléant**, deux personnes différentes.
+2. **Publier**, au moins une semaine à l’avance : les deux personnes sont prévenues. Plus tard, la publication reste possible, avec un avertissement.
+3. Après publication, **Remplacer** : choisissez la place, la nouvelle personne et le **Motif**. La personne remplacée et la nouvelle sont prévenues ; le remplacement reste affiché sur la semaine. Avant publication, utilisez **Modifier**.
+
+Une semaine sans personne est signalée au responsable et à la Direction dès qu’elle est à moins de 7 jours. Il en va de même d’une personne planifiée en congé, partie ou sans compte actif.
+
+### Alertes d’un P1
+
+Un ticket **P1** (créé, devenu P1 ou rouvert) alerte la personne d’astreinte, **à toute heure**, dans l’application et par e-mail. **WhatsApp n’est pas branché** : gardez vos e-mails accessibles la nuit.
+
+Répondez par l’un de ces trois gestes : **Accuser réception** (onglet **Alertes de nuit**), **Prendre en charge** (fiche du ticket) ou une réponse au demandeur. Une note interne ne compte pas. **Accuser réception** prend le ticket en charge à votre nom.
+
+Sans accusé après **30 minutes** (délai réglable par l’administrateur), le suppléant est alerté, puis, après le même délai, le responsable Support, à défaut la Direction. Une personne en congé ou sans compte actif est sautée, et l’écran le dit. Les tickets des revendeurs (TKN) ne passent pas par l’astreinte.
+
 ## Recours sur un refus de remise
 
 La Direction décide. Accordé, la remise s’applique à la proposition encore en brouillon.
