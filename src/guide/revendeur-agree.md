@@ -51,7 +51,7 @@ Vous signez un **contrat commun** (RV-02) une seule fois, puis une **annexe par 
 3. **Payer le droit d'entrée**, pour les logiciels seulement : 750 000 FCFA en formule standard, 1 000 000 FCFA en marque blanche (hors taxes, barème ERA). Il se paie **une seule fois** et vaut pour tous les logiciels. NEXTBOXX n'en demande aucun. Il est encaissé à la Caisse d'edPage group, qui vous envoie un **reçu** numéroté ;
 4. **Réussir la formation** de la marque. Pour ERA, la formation technique (préparation du serveur de l'établissement et paramétrage) ; pour NEXTBOXX, le module et son quiz (80 %). Le quiz n'est pas proposé en ligne aux revendeurs : edPage group vérifie votre réussite et l'enregistre. Tant que vous n'êtes pas agréé, votre interlocuteur chez edPage group est la personne qui vous a envoyé votre invitation ; à défaut, voyez la page [Besoin d'aide ?](./support).
 
-Quand tout est fait, la Direction ou l'administrateur vous **agrée** pour la marque. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
+Quand tout est fait, la Direction vous **agrée** pour la marque. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
 
 Une marque ouverte avant les annexes revendeur le reste : rien n'est bloqué en attendant que vous signiez son annexe.
 

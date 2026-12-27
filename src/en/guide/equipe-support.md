@@ -71,7 +71,7 @@ Tickets of the **Clients** queue have a priority, which sets the commitment:
 | P3 · Question of use               | answer within 1 business day      | business days               | answered                     |
 | P4 · Request for a change          | answer within 10 business days    | business days               | answered                     |
 
-Business days exclude public holidays, and the day runs from 8:30 a.m. to 5:30 p.m. (Lomé time): a P3 opened on Tuesday at 5:15 p.m. is due on Wednesday at 5:15 p.m. A P1 opened at 10 p.m. is due at 2 a.m. The administrator sets these delays.
+Business days exclude public holidays, and the day runs from 8:30 a.m. to 5:30 p.m. (Lomé time): a P3 opened on Tuesday at 5:15 p.m. is due on Wednesday at 5:15 p.m. A P1 opened at 10 p.m. is due at 2 a.m. These delays are settings: the administrator prepares them, Management validates them.
 
 With the status **Waiting for the requester**, the delay of a P2, P3 or P4 is suspended, and resumes with their reply. A P1’s never stops. A ticket handled after its deadline shows **Handled late**, even once closed.
 
@@ -131,7 +131,7 @@ A **P1** ticket (opened, become P1 or reopened) alerts the person on call, **at 
 
 Answer with one of these three: **Acknowledge** (**Night alerts** tab), **Take in charge** (ticket page) or a reply to the requester. An internal note does not count. **Acknowledge** takes the ticket in charge in your name.
 
-Without acknowledgement after **30 minutes** (the administrator can change the delay), the deputy is alerted, then, after the same delay, the head of Support, or else the Direction. A person on leave or without an active account is passed over, and the screen says so. The resellers’ tickets (TKN) do not go through on-call duty.
+Without acknowledgement after **30 minutes** (the delay can be changed in Settings), the deputy is alerted, then, after the same delay, the head of Support, or else the Direction. A person on leave or without an active account is passed over, and the screen says so. The resellers’ tickets (TKN) do not go through on-call duty.
 
 ## Backups {#backups}
 
@@ -211,7 +211,7 @@ Each reading is written to the journal, under your name. Only read these setting
 - File or replace the access settings: the reseller or the administrator provides them. If they're missing, the message **No access settings provided** shows: ask for them.
 - Change a reseller, their orders or their maintenance.
 
-Whom to ask: the **administrator** for a key, a server to register or change, a key on two servers; the **sales manager** or **Management** for a reseller or unpaid maintenance.
+Whom to ask: the **administrator** for a key, a server to register or change, a key on two servers; **Management** for a reseller or unpaid maintenance.
 
 ## Deployment officer
 

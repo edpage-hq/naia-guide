@@ -72,7 +72,7 @@ Dès qu'un document vous a été envoyé à signer, **Mes documents** figure aus
 
 ### Deux régimes de paiement
 
-La commission se paie selon l'un de deux régimes. Une **date de bascule**, fixée par l'administrateur sur décision de la Direction (réglage « Paiement des commissions à l'encaissement : date de bascule »), les sépare. Les fiches déjà émises avant cette date finissent leur cours normalement.
+La commission se paie selon l'un de deux régimes. Une **date de bascule**, choisie par la Direction (réglage « Paiement des commissions à l'encaissement : date de bascule »), les sépare. Les fiches déjà émises avant cette date finissent leur cours normalement.
 
 **Avant la date de bascule (ancien régime).** Le 1er de chaque mois, Naia établit votre **fiche de commissions** du mois précédent, par marque. Depuis **Commissions**, validez-la ou contestez-la sous 5 jours ouvrés ; sans réponse, elle est considérée comme validée. Une fiche validée est payée par la Caisse, avec le mode enregistré dans votre profil, et vous recevez son reçu.
 
@@ -91,7 +91,7 @@ La commission se paie selon l'un de deux régimes. Une **date de bascule**, fix�
 
 ### Projets que vous avez apportés {#projets-apportes}
 
-Quand la Direction ou l'administrateur vous désigne comme apporteur d'un projet, vous touchez une commission au taux fixé pour ce projet, sur ce que le client a réellement payé. Il vous faut un contrat d'apporteur d'affaires signé.
+Quand la Direction vous désigne comme apporteur d'un projet, vous touchez une commission au taux fixé pour ce projet, sur ce que le client a réellement payé. Il vous faut un contrat d'apporteur d'affaires signé.
 
 - La commission est calculée une fois l'**attestation de bonne fin** du projet signée par le client et par edPage, ou le **bon de livraison** pour les paiements de sa facture. Un paiement reçu ensuite donne sa commission aussitôt.
 - Elle est préparée par l'Administration (finances), validée par la Direction, puis payée sous **3 jours ouvrés** après son calcul.

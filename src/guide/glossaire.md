@@ -69,14 +69,14 @@ Les sigles et les mots du métier que vous croisez dans Naia et dans ce guide. P
 
 ## Commissions
 
-| Terme                     | Ce que c'est                                                                                                                                                                   |
-| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Date de bascule**       | Date fixée par l'administrateur sur décision de la Direction. Avant, les commissions se règlent par fiche mensuelle ; à partir de cette date, à chaque encaissement du client. |
-| **Fiche mensuelle**       | Ancien régime : le récapitulatif du mois, à valider ou contester sous 5 jours ouvrés.                                                                                          |
-| **Ligne de commission**   | Nouveau régime : une commission liée à un paiement réel du client, payée sous 3 jours ouvrés.                                                                                  |
-| **Relevé mensuel**        | Nouveau régime : le récapitulatif du mois, sans rien à valider.                                                                                                                |
-| **Retenue**               | Une commission mise en attente : validation légale du pays pas encore enregistrée, délai de rétractation NEXTBOXX en cours, ou attestation de fin de projet manquante.         |
-| **Suspendue / Contestée** | Une commission suspendue ne se paie pas tant qu'un blocage dure ; une commission contestée attend la décision de la Direction.                                                 |
+| Terme                     | Ce que c'est                                                                                                                                                           |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Date de bascule**       | Date choisie par la Direction. Avant, les commissions se règlent par fiche mensuelle ; à partir de cette date, à chaque encaissement du client.                        |
+| **Fiche mensuelle**       | Ancien régime : le récapitulatif du mois, à valider ou contester sous 5 jours ouvrés.                                                                                  |
+| **Ligne de commission**   | Nouveau régime : une commission liée à un paiement réel du client, payée sous 3 jours ouvrés.                                                                          |
+| **Relevé mensuel**        | Nouveau régime : le récapitulatif du mois, sans rien à valider.                                                                                                        |
+| **Retenue**               | Une commission mise en attente : validation légale du pays pas encore enregistrée, délai de rétractation NEXTBOXX en cours, ou attestation de fin de projet manquante. |
+| **Suspendue / Contestée** | Une commission suspendue ne se paie pas tant qu'un blocage dure ; une commission contestée attend la décision de la Direction.                                         |
 
 ## Support et délais
 

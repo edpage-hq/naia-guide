@@ -87,7 +87,7 @@ Once a document has been sent to you to sign, **My documents** also appears in *
 - **ELEIS** is not open to the network yet: under the new rules, an ELEIS sale sent while ELEIS was not open earns no commission, even if it opens later.
 - A client whose discount is refused earns you nothing. If the refusal comes afterwards (check or fraud found), what's left of your share on that client is taken back on your next statement.
 
-**Two payment regimes, depending on a switchover date.** The administrator sets the switchover date (setting "Per-payment commissions: switchover date"), on the Direction's decision.
+**Two payment regimes, depending on a switchover date.** The Direction chooses the switchover date (setting "Per-payment commissions: switchover date").
 
 - **Before that date** (old regime): on the 1st of each month, Naia draws up a commission **sheet** for the previous month. Validate or contest it within 5 business days; without an answer it is deemed validated, then paid.
 - **From that date**: each payment collected creates its **own commission line**, paid within 3 business days (Mobile Money or bank transfer) with a disbursement receipt. The **monthly statement** is then only a summary, with nothing to validate. You can **contest a payment** from its receipt within 5 business days; the Direction decides within 10 business days. These delays are the default values.

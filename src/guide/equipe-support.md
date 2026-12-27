@@ -71,7 +71,7 @@ Les tickets de la file **Clients** ont une priorité, qui fixe l’engagement :
 | P3 · Question d’usage                  | réponse sous 1 jour ouvré      | jours ouvrés                   | a reçu une réponse                    |
 | P4 · Demande d’évolution               | réponse sous 10 jours ouvrés   | jours ouvrés                   | a reçu une réponse                    |
 
-Les jours ouvrés excluent les jours fériés, et la journée va de 8 h 30 à 17 h 30 (heure de Lomé) : un P3 créé le mardi à 17 h 15 est dû le mercredi à 17 h 15. Un P1 créé à 22 h est dû à 2 h. L’administrateur règle ces délais.
+Les jours ouvrés excluent les jours fériés, et la journée va de 8 h 30 à 17 h 30 (heure de Lomé) : un P3 créé le mardi à 17 h 15 est dû le mercredi à 17 h 15. Un P1 créé à 22 h est dû à 2 h. Ces délais sont des réglages : l'administrateur les prépare, la Direction les valide.
 
 Au statut **En attente du demandeur**, le délai d’un P2, P3 ou P4 est suspendu, et reprend à sa réponse. Celui d’un P1 ne s’arrête jamais. Un ticket traité après son échéance porte **Traité hors délai**, même une fois clos.
 
@@ -131,7 +131,7 @@ Un ticket **P1** (créé, devenu P1 ou rouvert) alerte la personne d’astreinte
 
 Répondez par l’un de ces trois gestes : **Accuser réception** (onglet **Alertes de nuit**), **Prendre en charge** (fiche du ticket) ou une réponse au demandeur. Une note interne ne compte pas. **Accuser réception** prend le ticket en charge à votre nom.
 
-Sans accusé après **30 minutes** (délai réglable par l’administrateur), le suppléant est alerté, puis, après le même délai, le responsable Support, à défaut la Direction. Une personne en congé ou sans compte actif est sautée, et l’écran le dit. Les tickets des revendeurs (TKN) ne passent pas par l’astreinte.
+Sans accusé après **30 minutes** (délai réglable dans les Paramètres), le suppléant est alerté, puis, après le même délai, le responsable Support, à défaut la Direction. Une personne en congé ou sans compte actif est sautée, et l’écran le dit. Les tickets des revendeurs (TKN) ne passent pas par l’astreinte.
 
 ## Sauvegardes {#sauvegardes}
 
@@ -211,7 +211,7 @@ Chaque lecture est enregistrée au journal, à votre nom. Ne lisez ces paramètr
 - Déposer ou remplacer les paramètres d'accès : ils sont fournis par le revendeur ou par l'administrateur. S'ils manquent, le message **Aucun paramètre d'accès fourni** s'affiche : demandez-les.
 - Modifier un revendeur, ses commandes ou sa maintenance.
 
-À qui s'adresser : l'**administrateur** pour une clé, un serveur à enregistrer ou à changer, une clé sur deux serveurs ; le **responsable commercial** ou la **Direction** pour un revendeur ou une maintenance impayée.
+À qui s'adresser : l'**administrateur** pour une clé, un serveur à enregistrer ou à changer, une clé sur deux serveurs ; la **Direction** pour un revendeur ou une maintenance impayée.
 
 ## Chargé de déploiement {#charge-de-deploiement}
 

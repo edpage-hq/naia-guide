@@ -71,7 +71,7 @@ The abbreviations and business words you meet in Naia and in this guide. For you
 
 | Term                      | What it is                                                                                                                                                             |
 | ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Switchover date**       | Date set by the administrator on the Direction's decision. Before it, commissions are settled by monthly sheet; from it, at each collection from the client.           |
+| **Switchover date**       | Date chosen by the Direction. Before it, commissions are settled by monthly sheet; from it, at each collection from the client.                                        |
 | **Monthly sheet**         | Old regime: the month's summary, to validate or contest within 5 business days.                                                                                        |
 | **Commission line**       | New regime: a commission tied to a real client payment, paid within 3 business days.                                                                                   |
 | **Monthly statement**     | New regime: the month's summary, with nothing to validate.                                                                                                             |

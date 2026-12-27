@@ -4,35 +4,48 @@ layout: doc
 
 # Guide — Administrator
 
-Manage accounts, billing and settings, and validate Cash operations.
+Manage accounts, prepare rights and settings, and keep the brands, public prices and servers.
 
 The codes and acronyms on this page (ERA, SEDVER, BCA, RV-02, N2…) are explained in the [glossary](./glossaire). Your first sign-in is described in the [introduction](./introduction).
 
-As Administrator, you have access to almost the whole platform. Three things stay closed to you: HR files and payroll (HR manager and Management), the settings only Management sees (Unit manager ceiling, payment order thresholds, the brands' commission rates, partner-code discount rate, SEDVER payment details, SEDVER project manager) and the **decision** on a commission payment contest (only Management rules on it). Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)).
+As Administrator, you keep the accounts and the settings of Naia. You do not open projects, clients, Cash, invoices or sales: see [What you do not open](#who-to-ask). Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)).
 
 ## Every day
 
-You hold many roles: Naia warns you through the **Home** page, through notifications, and through what it does by itself every night.
+Naia warns you through the **Home** page, through notifications, and through what it does by itself every night.
 
-**On Home** ("My tasks" block). Each group shows the oldest items and their total:
+**On Home** ("My tasks" block), two groups, with the oldest items and their total:
 
-- **Expenses to approve** (social charges and taxes prepared by the payroll) and **Register transfers to approve**: other people's operations, which you validate (never your own, unless you are the only administrator);
-- **Expenses to order or pay**, **Payment orders to settle** and **Bank transfers to confirm**: what Cash still has to do, like the cashier;
-- **Account requests** (sent by the HR manager) and **Submissions to approve** (sent by the poles);
+- **Account requests** (sent by the HR manager);
 - **Quote prices to set** (GED, modules).
 
 **What only arrives by notification.** Open your notifications every morning:
 
-- an **overdue** payment on a project: you decide whether to block it (see [Blocking for non-payment](#blocking-for-non-payment-and-security));
 - a SEDVER renewal moved to "Cut off" (cut-off to do by hand) or paid after the cut-off (service to restore);
-- licence alerts: "Key not verified" (only when "Daily verification enforced" is set to "Yes") and a key used on two servers;
-- a paid activation that is **late**.
+- "Key not verified" (only when "Daily verification enforced" is set to "Yes");
+- a WHMCS product to sort, a message of a platform in error or a failed WhatsApp sending;
+- a reconciliation gap;
+- a reseller's N2 ticket.
 
-**What Naia does by itself.** A database backup around 1:30 am; unpaid reminders, task deadline reminders and the preparation of SEDVER renewals around 8 am; the release of payment orders after their pause, every 5 minutes; the release of held commissions around 6 am; the monthly lead report on the 1st of the month.
+**What Naia does by itself.** A database backup around 1:30 am and the preparation of SEDVER renewals around 8 am.
 
-**Every morning.** Open **Home** and handle the Cash validations, then the account requests and the submissions. Read your notifications. If a message to or from a platform is in error, deal with it from **Settings and access > Platforms > Exchanges**.
+**Every morning.** Open **Home** and handle the account requests and the prices to set. Read your notifications. If a message to or from a platform is in error, deal with it from **Settings and access > Platforms > Exchanges**.
 
 **Every month.** Review the active accounts and their roles (suspend those no longer needed), the WHMCS products waiting to be sorted, messages in error, SEDVER hostings whose renewal date is near, and the recent history of **Settings**. Read the audit log (**Settings and access > Activity log**) if something surprised you.
+
+## What you do not open {#who-to-ask}
+
+| For                                                         | Ask                                                                                     |
+| ----------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| Projects, project requests, amendments, blocking a project  | [Management](./direction#projects-and-clients)                                          |
+| Client records, data takeover, client contracts, due dates  | [Management](./direction#merge-records)                                                 |
+| Quotes, invoices, credit notes, collections, payment orders | The [cashier](./caissier) prepares, [Management](./direction#sales-documents) validates |
+| Register transfers, expenses, payroll charges               | Management                                                                              |
+| Leads, codes, discounts, applications, commercial contracts | The [sales manager](./responsable-commercial) and Management                            |
+| A reseller's file, approval, orders, exclusivities          | [Management](./direction#approved-resellers); technical training: the training manager  |
+| Client tickets                                              | The [support team](./equipe-support)                                                    |
+
+HR files and payroll belong to the HR manager and Management. Your own expense requests are made in **Home > My expense requests**.
 
 ## Accounts and access
 
@@ -47,15 +60,17 @@ Under **Settings and access > Users and roles**:
 - Also create from **Users** the accounts of external experts the HR manager must be able to assign to a project.
 - **Invite**: a user only sees the **Invite** page (**Settings and access** menu) if you tick, on their account, "Can invite users (delegate account creation for their own team)". This is optional: without it, they ask for an account through an account request. An invitation can only give the roles planned for their role (for example an Engineering and projects account invites external contractors and collaborators).
 - **Account requests**: handle the creation or removal requests sent by the HR manager. Create the account (form or invitation), then mark the request handled; a removal **closes** the account and takes away its roles.
+- **New reseller** (**Users** menu): create the account of an approved reseller, outside Togo. Management then keeps its file.
 - For an independent sales agent or a referrer, choose the **brands entrusted** on their page (with the country and poles when creating). Under a reseller's exclusivity for that country, brand and poles, the creation is refused with a message. A brand is withdrawn after 15 days' notice; entrusting it again during the notice cancels the withdrawal.
 
 ## Access rights {#access-rights}
 
 **Settings and access > Users and roles > Rights** shows who may do what: one row per back-office screen, one column per profile. In each cell: **V** view all, **v** view one's own, **C** create, **c** create for oneself, **M** change, **m** change one's own, **A** approve, **X** export, **—** no right. A person with several roles gets the sum of their rights.
 
-- **Preparing a change**: click a cell, tick the rights you want and send. The change has **no effect** until the Direction approves it. It shows in the **To approve** tab. A second change on the same cell replaces the first; ticking the current rights again withdraws the request.
+- **Preparing a change**: in the **Grid** tab, click a cell to open **Change a right**, tick the rights you want and click **Send to the Direction**. The change has **no effect** until the Direction approves it. It shows in the **To approve** tab. A second change on the same cell replaces the first; ticking the current rights again withdraws the request.
 - **What does not change**: the sensitive settings row (10.4) cannot be edited, and the Direction always keeps control of users and roles (10.1).
-- **For now, the grid blocks nobody**: access stays as described in this guide. Naia only notes the cases where the grid would answer differently, so that they can be fixed before it is switched on.
+- **The grid decides** what each person sees and does. An approved change applies at once.
+- **The grid does not show everything**: Naia narrows some cells (for instance to one's own items) and adds to others. Each role's guide says what that role sees.
 
 A departure recorded in [Arrivals and departures](./direction#arrivals-departures) suspends the account and removes its roles. If Management cancels a departure already carried out, reactivate the account, then ask again for the roles listed on the departure page.
 
@@ -73,18 +88,16 @@ A departure recorded in [Arrivals and departures](./direction#arrivals-departure
 
 These screens are spread over the menus:
 
-- **Clients and contracts > Clients > Clients**: clients and external contractors;
 - **Settings and access > General settings > Project types**: each type's default phases, milestones and billing percentages, which pre-fill a new project;
 - **Settings and access > General settings > Currencies**;
 - **Settings and access > General settings > Settings**: the back-office values, grouped by tab (see [Back-office settings](#back-office-settings));
 - **Settings and access > General settings > Letterhead**: the footer text of every issued document. Each change creates a new dated version; a document keeps the version in force when it was issued;
 - **Documents > Templates**, **Legal library** page (legal templates): the independent sales agent contract, referrer agreement, influence partner charter, product agreements. A published version is never edited: publish a new one, with a reason. The signatories concerned then sign it again;
-- **Projects > Projects > Submissions** (pole submissions): see below;
 - **Settings and access > Platforms > Exchanges**: the state of the platforms and the messages exchanged with them (see [Exchanges with the platforms](#platform-exchanges));
 - **Settings and access > Platforms > WHMCS products**: the mapping between WHMCS products and the grid's offers. An unknown product waits to be sorted here;
 - **Documents > Codification register > Series**: the read-only register of document series and number prefixes (FAC for an invoice, ANT for a document from before 2026, CCI, CAA…). For each: what it stands for, an example, whether Naia manages it or it is only a reference card, its confidentiality level (public, client, internal or restricted) and the next number of the year, shown without being used up. The Direction can open it too. Documents from before 2026 carry an earlier reference `ANT-AAAA-NNN`.
 
-**Contractor objectives.** The objectives copied to each new independent contractor contract are set in **Settings and access > General settings > Contractor objectives** (administrator and Direction): one line per brand, month and indicator, with an optional reason; each change keeps its history. A month with no line has no target, only the monthly review, and months beyond the trial length are not copied. Contracts already opened keep their objectives: edit them contract by contract.
+**Contractor objectives.** The objectives copied to each new independent contractor contract are set in **Settings and access > General settings > Contractor objectives** (administrator and Direction): one line per brand, month and indicator, with an optional reason; each change keeps its history. A month with no line has no target, only the monthly review, and months beyond the trial length are not copied. Contracts already opened keep their objectives: edit them contract by contract. A change you enter waits for the Direction's approval.
 
 ## Notifications: texts and sendings {#notification-texts}
 
@@ -109,16 +122,26 @@ A notification tells you, at most once a day per platform, when a message is in 
 
 ## Back-office settings
 
-The **Settings** screen (**Settings and access > General settings > Settings**) is reserved for the administrator. Values are grouped by tab. A change takes effect immediately or at a future date, never in the past; you give a reason, and the old value stays in the history with its author. Screens and messages that mention a setting display the value in force.
+The **Settings** screen (**Settings and access > General settings > Settings**) is open to you and to the Direction. Values are grouped by tab. For a change, you give an effective date and a reason. The date is never in the past. The old value stays in the history, with its author. Screens and messages that mention a setting display the value in force.
 
-**Who decides.** Many settings commit the network and money: **Management** decides, and **you enter them** when asked. Do not change these values on your own. Two switches must **stay off until the ERA team confirms** its side is ready (already decided by Management):
+**Who validates.** You prepare a change. It waits for **Management** to validate it.
+
+- It is listed under **Changes waiting for the Direction**, marked **Waiting for validation**.
+- The value in force applies until the request is validated.
+- Management can **Validate** or **Refuse**, with a reason. A refused request stays in the history.
+- A new request on the same setting replaces the one waiting.
+- The change applies on its effective date, never before it is validated.
+
+You change these settings **alone**, with no validation: **Withholding on commissions**, **Share of who led to the payment (commission split)**, **New-country bonus**, **Default referrer rate**, **Minimum rate of a project referrer** and **Maximum rate of a project referrer**.
+
+Two switches must **stay off until the ERA team confirms** its side is ready (already decided by Management):
 
 - **Payment in two installments** (Payments tab): leave it on "No". While it is "No", the option is offered nowhere;
 - **Daily verification enforced** (Licences tab): leave it on "No". While it is "No", no key alert is sent and no installation is marked.
 
-The commission switchover date, "Per-payment commissions: switchover date" (Commissions tab), is also set on Management's decision: it stays empty until Management picks the date.
+The commission switchover date, "Per-payment commissions: switchover date" (Commissions tab), stays empty until Management picks the date.
 
-**What you do not see.** The Unit manager ceiling, the thresholds of payment orders and payroll charges, the partner-code discount rate, the SEDVER payment details and the SEDVER project manager are not in Settings: Management sets them from **Accounts, means and lists**, **Prices** and **SEDVER messages**. A few settings have their own screen, like the contractor objectives (see [Settings and registers](#settings-and-registers)). The brands' **commission rates**, with their durations, are reserved to Management: they are neither in Settings nor in your audit log, and you do not read them on other members' commissions or their PDF sheets. To have one changed, ask Management.
+**What you do not see.** The Unit manager ceiling, the thresholds of payment orders and payroll charges, the partner-code discount rate, the SEDVER payment details and the SEDVER project manager are not in Settings: Management sets them from **Accounts, means and lists**, **Prices** and **SEDVER messages**. A few settings have their own screen, like the contractor objectives (see [Settings and registers](#settings-and-registers)). The brands' **commission rates**, with their durations, are reserved to Management: they are neither in Settings nor in your audit log. To have one changed, ask Management.
 
 The defaults below are the former values. The signed contract texts (15 days' notice, the 70% / 30% split and the six-month trial of the contractor contract) keep their value: changing one of these settings means the Direction publishes a new template version. The SEDVER renewal message texts stay editable by the Direction: if the ladder changes, it adjusts the durations quoted in their text.
 
@@ -263,6 +286,7 @@ The reminder and follow-up days are set by Management, in **Finance > Finance se
 
 | Setting                                         | Default                   | Effect                                                                                                                                                                                                                                                                               |
 | ----------------------------------------------- | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Publication of the on-call schedule             | 1                         | Number of weeks before it starts by which a week of on-call duty must be published (1 to 4).                                                                                                                                                                                         |
 | Intervention on a P1                            | 4 hours                   | Delay to intervene on a P1 ticket, counted round the clock, weekends and public holidays included.                                                                                                                                                                                   |
 | Correction of a P2                              | 5 business days           | Delay to correct or work around a P2 ticket.                                                                                                                                                                                                                                         |
 | Answer to a P3                                  | 1 business day            | Delay of the first answer to a P3 ticket.                                                                                                                                                                                                                                            |
@@ -325,63 +349,21 @@ The reminder and follow-up days are set by Management, in **Finance > Finance se
 | -------------------------------- | ------- | -------------------------------------------------------------------------- |
 | Social charges and taxes due day | 15      | Day of the next month when the contributions and the withheld tax are due. |
 
-## Billing
+## Resellers and servers
 
-Under **Finance > Billing**:
+Management keeps the resellers' files: see [the Management guide](./direction#approved-resellers). This is your part.
 
-- **Quotes**, **Proforma invoices**, **Invoices**, **Delivery notes** and **Credit notes**: you prepare them, **Management validates them**. While a document is a draft, it has no number and you can edit or delete it. Validation gives it its number and freezes it: it is no longer edited nor deleted;
-- **Invoice model**: when entering an invoice, choose **Project**, **Licence**, **Subscription**, **SEDVER Web** or **SEDVER Connect**; it sets the layout of the PDF;
-- **Sending**: on a validated document, **Mark as sent** records that it went to the client. The client only sees an invoice once it is sent. Only a validated invoice takes a payment. A confirmed bank transfer or mobile money payment needs the transaction reference and its supporting document; **Confirm** on a pending payment asks for them if missing. What a confirmed payment brings beyond what is due becomes a [client credit](./caissier#collecting-a-payment);
-- **Answer to a quote**: on a validated quote, **Mark accepted** or **Mark refused**. Accepting creates the [order](./chef-projet-collaborateurs.md#commandes): attach the **Quote signed on paper** to create the project at once; without it, Engineering and projects or Management validates the order. To refuse a quote that has an order, Management cancels the order first;
-- **Next document**, with nothing typed again: from a quote linked to a project, **Create the pro forma** or **Create the invoice**; from a pro forma, **Convert to invoice**; from a validated invoice, **Generate delivery note**. The lines are copied to the invoice when its amount is that of the original document;
-- **Milestone invoices**: when the milestone is validated, the Cash module prepares the invoice as a draft. Once Management validates it, it goes to the client and the payment period starts;
-- **Correcting**: a validated invoice is corrected with a **credit note**, which only reduces what the client owes once Management has validated it. Management can also cancel a document with a reason; the number is kept;
-- **Client statements and reminders**: see what each client owes, generate a statement and suspend a client's reminders (see the [cashier guide](./caissier#statements-and-reminders));
-- **Delivery notes**: once the note is validated, send it with the certificate of completion to the client for signature;
-- **Project commissions** (**Finance > Commissions > Projects**): the referrers' commissions on projects (see [Preparing commissions](./caissier#preparing-commissions)). Name the referrer and their rate with the **Business referrer** button of the project page; they no longer change after the first commission. A commission from before this circuit is still paid by entering the amount paid.
+- **Create the account** of a reseller: **New reseller**, in the **Users** menu.
+- **Offers and prices**: **Settings and access > Brands > Offers and prices**, including the **Reseller price lists** tab and the licence catalogue. The reseller price is computed, never typed.
+- **Price on quote** (GED, ERA modules): **Settings and access > Brands > Prices on quote**.
 
-Also prepare the **amendment** document requested by a project manager, and follow its signature by the client.
+**Register of installations and access settings.** **Clients and contracts > Installations** lists **every** ERA installation, whoever sold it (edPage, the network or a reseller), with the seller, hosting, domain, last verification and status (status filter). You can **Fill in the server** (hosting mode, domain, access settings): the settings are encrypted and you **cannot read them back**, since only the Direction and the Support & Operations team read them, with an audit log line for each reading. The side service is called **server preparation of the institution**.
 
-## Cash
+**Signed licence keys.** In the register (**Clients and contracts > Installations**), **Hosting and key** column, only the administrator and Management see the licence key; **Register the server** and **Change server** are reserved for you. When the ERA team gives you its server's **domain** and **fingerprint**, use **Register the server**: Naia issues the signed key, you copy it (**Copy the key** button, viewable again later) and hand it to the ERA team. This applies to a direct sale as well as to a reseller that has no fingerprint yet. If the server or the address changes, **Change server** (reason required) issues a new key and revokes the old ones. ERA checks its key with Naia every day: with no check for 3 days, you and the reseller get the "Key not verified" alert; at 7 days the installation goes **Read only**, then back to **Active** at the next check. These alerts are only sent once **Daily verification required** is set to "Yes" (Settings > Licences). Leave it on "No" until the ERA team confirms the daily call is live.
 
-In the Cash module you have the same rights as the cashier (see the [Cashier guide](./caissier)), plus:
+**N2 support** (level-2 support takes over what the reseller cannot solve alone): **Support and operations > Resellers**. The list of open tickets puts first those late to be taken in charge, then follows priority. Open a ticket, **Take in charge** (at the top of the page), answer, then choose the status after sending. An **internal note** stays between you. For a white label institution, the reseller forwards the answer as it is: name neither edPage, nor Naia, nor a brand (Naia refuses to send it), and never contact the institution.
 
-- you validate or refuse the **social charges and taxes** prepared by the payroll and the **transfers between cash desks** (never your own, unless you're the only administrator). Other expenses are decided by the Unit manager or Management (see [Requesting an expense](./introduction#requesting-an-expense)); [closings](./caissier#transfers-and-closings) are validated by Management, and you do not see the opening balances;
-- you can suspend, resume or cancel a **payment order**, with a reason;
-- once Management has set the date of the commission validation, you can prepare commissions like the cashier: see [Preparing commissions](./caissier.md#preparing-commissions);
-- you [prepare the payment orders](./caissier#payment-orders) of approved expenses; Management validates them;
-- you stop a proposal's recurrences, with a reason;
-- you set the **price on quote** of an offer (GED, ERA modules) from **Settings and access > Brands > Prices on quote**.
-
-Whoever validates an operation doesn't pay it: Naia prevents it.
-
-Cash desks are created and deactivated by Management.
-
-## Sales
-
-These screens are under **Sales & marketing > Leads, prospects and discounts** (**Leads**, **Discounts**, **Prices**), under **Sales & marketing > Network management** (**Codes**, **Applications**, **Contracts**, **Publications**) and under **Finance > Commissions > Sales**.
-
-You see and work all **Leads**, assign them with a reason (**Assign** button at the top of the page; territory, split and tied code are in its **Assignment** tab), manage **Codes** (activation, suspension, reactivation, each time with a reason), keep the **Prices** (offers and public prices: one table per brand, with **New offer** and, on each offer, **New price**, **Edit** and **History**) and follow **Partner videos**, **Applications**, **Commercial contracts** and **Sales commissions**. **Discounts to decide** are readable, but the sales managers decide.
-
-## Approved resellers
-
-You keep **Sales & marketing > Reseller management** and **Settings and access > Brands > Offers and prices** (offers, prices, and the **Reseller price lists** tab) like the Direction (see [the Management guide](./direction.md#approved-resellers)), including the **licence catalogue** and the discounts (the reseller price is computed, never typed): creating a reseller (outside Togo), **Edit the file** (identity and contact), authorizing a brand, sending the reseller's contract (RV-02), approving. You also validate the reseller's **technical training** on its file (**Brands and prices** tab). An activation order form (**BCA**) carries **licence lines** (complete pole or unit licences) subject to the ordering rules; **Add licences** on an installation orders licences without a new key, and the **partner code** entered by the reseller gives the partner 15% when the order is paid (see [the Management guide](./direction.md#approved-resellers)). The **waiver** of the school licence type stays with the Direction. You also activate the **paid activation orders** (reseller's file, **Orders** tab, **Activate and create the key**), follow the **Clients and contracts > Installations** register and receive the alerts for late activations and for a key on two servers. You also record the **exclusivities** (exclusivity amendment RV-03) in the **Exclusivities** tab of the reseller's file and follow the maintenance schedule (**Installations and maintenance** tab); **lifting** an exclusivity or **moving** a white label brand under its minimum **to standard** stays with the Direction. When creating a commercial or a referrer, choose their **target poles**: creation is refused if an exclusive reseller covers that country, brand and poles. The "Approved reseller" role cannot be given from **Users**: it only exists by creating a reseller.
-
-**Register of installations and access settings.** **Clients and contracts > Installations** lists **every** ERA installation, whoever sold it (edPage, the network or a reseller), with the seller, hosting, domain, last verification and status (status filter). An activated direct ERA sale creates the customer's installation there. You can **Fill in the server** (hosting mode, domain, access settings): the settings are encrypted and you **cannot read them back**, since only the Direction and the Support & Operations team read them, with an audit log line for each reading. The side service is called **server preparation of the institution**.
-
-**Signed licence keys.** In the register (**Clients and contracts > Installations**), **Hosting and key** column, only the administrator and Management see the licence key; **Register the server** and **Change server** are reserved for the administrator. When the ERA team gives you its server's **domain** and **fingerprint**, use **Register the server**: Naia issues the signed key, you copy it (**Copy the key** button, viewable again later) and hand it to the ERA team. This applies to a direct sale as well as to a reseller that has no fingerprint yet. If the server or the address changes, **Change server** (reason required) issues a new key and revokes the old ones. ERA checks its key with Naia every day: with no check for 3 days, you and the reseller get the "Key not verified" alert; at 7 days the installation goes **Read only**, then back to **Active** at the next check. These alerts are only sent once **Daily verification required** is set to "Yes" (Settings > Licences). Leave it on "No" until the ERA team confirms the daily call is live.
-
-**White label and N2 support** (level-2 support takes over what the reseller cannot solve alone). You keep the white label follow-up on the reseller's file (brand elements received, version built and signed, acceptance test; see [the Direction guide](./direction.md#approved-resellers)) and you provide the **N2 support**: **Support and operations > Resellers**. The list of open tickets puts first those late to be taken in charge, then follows priority. Open a ticket, **Take in charge** (at the top of the page), answer, then choose the status after sending. An **internal note** stays between you. For a white label institution, the reseller forwards the answer as it is: name neither edPage, nor Naia, nor a brand (Naia refuses to send it), and never contact the institution.
-
-**Domain names and permanent keys.** In the **Domain names** tab of the installations register, you can **Record the holder** of an ERA institution's domain (institution, reseller or SEDVER) and read the domains **To transfer**. The **permanent keys** (issue list and register) are reserved to the Direction. An installation whose permanent key is on the register is no longer flagged "Key not verified" nor put to read only for that.
-
-## Pole submissions
-
-The **Projects > Projects > Submissions** page gathers the requests that need your intervention. For each one, **Process** opens a window:
-
-- **Project requests** (Commercial pole): pick the client (existing, or to create if new), appoint the project manager, adjust the name if needed, then click **Create the project**. The project is created with its reference and the project manager is notified.
-- **Development needs to sort** (Support and Commercial poles): a need sent without a known project waits here for you to pick the project. **Create the task** adds it to the project, with a badge showing its origin.
-- **Dismiss** removes an invalid submission; the audit log keeps a trace.
+**Domain names.** In the **Domain names** tab of the installations register, you can **Record the holder** of an ERA institution's domain (institution, reseller or SEDVER) and read the domains **To transfer**. The **permanent keys** are reserved to the Direction. An installation whose permanent key is on the register is no longer flagged "Key not verified" nor put to read only for that.
 
 ## SEDVER hostings
 
@@ -390,7 +372,7 @@ SEDVER is edPage's website hosting activity. **Settings and access > Platforms >
 - **A hosting's card**: domain, server, SSL certificate, backups, physical infrastructure, last invoice, and where the information comes from. The history below keeps the receptions and corrections, with the value before and after.
 - **Correct** a received value: for a hosting that came from SEDVER, a **Reason** is asked. The correction is written to the log (who, when, before, after). The source and the date of reception stay those of the last message received.
 - **Enter a hosting**: for a hosting SEDVER did not send (source "Entered by hand"). A client cannot have the same domain twice; a line can carry several domains, as the client is invoiced.
-- The **client's record** (**Clients and contracts > Clients > Clients**) lists its hostings and their renewal date. A client with hostings cannot be deleted.
+- The **client's record**, kept by Management, lists its hostings and their renewal date. A client with hostings cannot be deleted.
 - New hostings do not arrive on their own yet: WHMCS sends no domain or renewal date, a flow on SEDVER's side is needed (see the API). Until then, enter them by hand. The renewal cycle starts from the renewal date: see **SEDVER renewals** below.
 
 ## SEDVER renewals
@@ -404,37 +386,6 @@ The message texts and the account in charge of the "Hébergement SEDVER" project
 ## Access inventory
 
 Under **Support and operations > Access**, you can **Add an access** and **Remove** one. The quarterly review belongs to Engineering, and to you only when there is nobody in Engineering. Write no password, key or token. See the [Support team guide](./equipe-support#access).
-
-## Client records {#client-records}
-
-**Clients and contracts > Clients** shows one record per client, whether they ordered a project or bought a brand. Every brand customer has a record from the moment they are saved: the one their e-mail address designates, otherwise a new one. The list filters by type, client type, status (Prospect, Client, Without maintenance, Inactive), country and brand, and searches by name, number (CLI-00001) or domain.
-
-The **Documents** tab of a record gathers the documents of the client and of their projects, in their latest version. Everyone sees only those their account can already open. Restricted documents (identity papers, articles of association) are not listed there.
-
-- **View** opens the record: Identity, Contacts, Attachment, Projects, Purchases by brand, Invoices and balance, Due dates, Installations, Tickets and satisfaction, History. A tab your role may not see does not appear.
-- **New organization** and **Edit**: Management, the finance Administration, Sales and marketing, and you. The other profiles read.
-- **Archive** and **Reactivate** are for Management only, as is **Export to Excel**. Archiving deletes nothing.
-- The first attachment code recorded for a client stays theirs.
-- **Duplicates** and merging two records: Management and the finance Administration (see [the Management guide](./direction#merge-records)).
-
-## Import clients
-
-**Clients and contracts > Clients > Data takeover** brings in what predates Naia, in five steps: the **clients**, then the **projects**, the **invoices**, the **SEDVER renewals** and the **documents**, each from its own CSV file (semicolon, UTF-8, 2 MB at most). A step stays closed until the previous one has been imported (the renewals only need the clients).
-
-- **Simulate** runs the same processing as **Import**, then undoes it: the report says, row by row, what would be created, updated, left unchanged, skipped (with the reason) or refused (with the reason). Tick "Errors only" to see just the rows to fix, and **Download the report (CSV)** to keep it.
-- A file can be run again: nothing is created twice. A faulty row does not stop the others. A file missing a column is refused as a whole.
-- **Clients**: names are kept as they are. The deleted client (Renafat) is never created. To leave another client out, write its name in "Clients to leave out" (one per line); run a simulation first to see every row.
-- **Projects**: choose the **project manager** (an active account allowed to manage projects) who will be entered on all the reprised projects. They keep their number (`PRJ-2026-001`…), are **completed**, with no phase or milestone; the project list has an **Origin** filter (Naia, reprised). A reprised project shows a "Reprised project (before Naia)" banner and the list of its invoices from before Naia.
-- **Invoices**: kept as they are (`FAC-2026-001`… and `ANT-YYYY-NNN`), never modified, with no reminder or commission. Only `FAC-2026-007` is known to be paid.
-- **SEDVER renewals** (fourth step, after the clients): one hosting per row of `04_renouvellements_sedver.csv` (client, domain, amount, renewal one year after the invoice), with the source "Reprise (import)". The five alert dates of the file are only **checked**: a "Date gap" is reported, the row is imported anyway and nothing of the gap is stored. A hosting already there is never changed (a correction by hand is not overwritten); an unknown client is an error on its row.
-- **Documents** (fifth step, after the projects): the documents of the archive, from `05_documents.csv`, an optional `06_documents_emis.csv` and the **archive folder on the server** (a path: the folder is placed on the server, outside the public folder, before the import; the form does not upload it). Each « Retenu » row is filed on its project as an **internal** document: nothing is shared with the client. « Écarté » rows are reported with their reason, a missing file is a row error. Issued documents get their number (`CDC-2026-003`…) and the level « Client », but are left for the Direction to **share**. Running it again creates nothing twice (same content, same project). The import is recorded under your name: it is the Direction's validation.
-- A reprised client's record shows what is left "To complete", its relation and its domains.
-
-The counters restart after the last number imported: the next project will be `PRJ-2026-018`, the next invoice `FAC-2026-008`.
-
-The edPage-ICO documents issued in Naia (specifications, scoping note…) also appear among the **project documents**, with their number and model (an « edPage-ICO » mention), with no second file: the client already received them at the emission. A file filed under the number of such a document joins it instead of creating a second one.
-
-The clients file accepts four optional columns: `type_client`, `ville`, `pays` (two letters, TG for instance) and `representant`. They only fill what is empty.
 
 ## Deposit and classify a document
 
@@ -489,12 +440,10 @@ Only the Direction imports a version: under **Import a version of the manual**, 
 
 When a procedure names a sub-menu (by its number, for instance 7.3), its code shows at the top of that sub-menu's pages, and its sheet offers to **Open** the screen. These links only appear to whoever has access to the screen.
 
-## Blocking for non-payment and security
+## Security
 
-- When the cashier reports an **overdue** payment, you're alerted, like Management. From the project's page, decide to **Block the project** or **Don't block**. Once the payment is back up to date, **unblock the project**.
-- Blocking is a "soft" lock: tasks already started finish, but no one can start a new task or validate a milestone. Everything else stays possible, including paying. Only the project concerned is blocked.
-- The audit log (**Settings and access > Activity log**) traces the actions done on the platform.
+The audit log (**Settings and access > Activity log**) traces the actions done on the platform.
 
 ## First-level support
 
-Users' requests reach support (<support@edpage.net> and the Naia form), handled by the [support team](./equipe-support). You step in when the fix is yours: access, account wrongly suspended, invoice correction, unblocking a project. The detail of requests is in the [support team](./equipe-support) guide.
+Users' requests reach support (<support@edpage.net> and the Naia form), handled by the [support team](./equipe-support). You step in when the fix is yours: access or an account wrongly suspended. Correcting an invoice or unblocking a project belongs to Management. The detail of requests is in the [support team](./equipe-support) guide.

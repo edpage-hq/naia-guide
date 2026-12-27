@@ -124,7 +124,7 @@ When a presentation session is planned (for example the ERA session of 30 Januar
 
 Your **My sheets** list also shows, for the schools you follow, the **decision taken** by the sales manager once made (invited, waiting, not retained), never the one for another member's schools. For an invited school, tap **Confirm** when it has confirmed it is coming (**Cancel confirmation** undoes it).
 
-What the score means: six notes (size up to 2, need up to 3, equipment 1, influence 1, attendance at the session up to 2, follow-up 1). At **7 or more** (the default threshold, set by the administrator), the school is proposed for an invitation; at **5 or 6** (the default waiting-list threshold), for the waiting list; below that, it is not invited to this session. A single mandatory criterion at "No" (teaching establishment, active, decision maker identified, WhatsApp number verified) is enough not to invite it, whatever the score. The score and the decision are a **proposal**: the sales manager decides the invitations.
+What the score means: six notes (size up to 2, need up to 3, equipment 1, influence 1, attendance at the session up to 2, follow-up 1). At **7 or more** (the default threshold, set by edPage group), the school is proposed for an invitation; at **5 or 6** (the default waiting-list threshold), for the waiting list; below that, it is not invited to this session. A single mandatory criterion at "No" (teaching establishment, active, decision maker identified, WhatsApp number verified) is enough not to invite it, whatever the score. The score and the decision are a **proposal**: the sales manager decides the invitations.
 
 If the school is **already followed by another member**, no second lead is created: the sheet is passed on to the sales manager and you see it on sending, without access to the lead.
 
@@ -212,7 +212,7 @@ Once a document has been sent to you to sign, **My documents** also appears in *
 
 ### Two payment regimes
 
-A commission is paid under one of two regimes. A **switchover date**, set by the administrator on the Direction's decision (setting "Per-payment commissions: switchover date"), separates them. Sheets already issued before that date run their course normally.
+A commission is paid under one of two regimes. A **switchover date**, chosen by the Direction (setting "Per-payment commissions: switchover date"), separates them. Sheets already issued before that date run their course normally.
 
 **Before the switchover date (old regime).** On the 1st of each month, Naia draws up your **commission sheet** for the previous month, by brand. Validate or contest it within 5 business days; without an answer, it's deemed validated. A validated sheet is paid within 5 business days, with its receipt.
 

@@ -56,7 +56,7 @@ Your **Home** page and **Projects > Milestones and tasks** gather the assignment
 It is agreed for each mission: lump sum, percentage of a milestone or daily rate, with a total amount.
 
 1. Once the mission is **Delivered**, open it and click **Deposit the invoice**. The invoice is of the total amount of the mission, and there is only one per mission. If the amount due differs, ask the project manager to correct the mission.
-2. The project manager (or the administrator) validates it. This validation creates a payment order in edPage group's Cash module. Until it is validated, you can delete it.
+2. The project manager (or Management) validates it. This validation creates a payment order in edPage group's Cash module. Until it is validated, you can delete it.
 3. After a review period (48 h by default), the cashier pays you with the method saved in your profile.
 4. Your invoice switches to "Paid" on its own, and so does the mission. You receive a **payment receipt** by e-mail, which you can also download.
 
