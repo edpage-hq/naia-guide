@@ -8,7 +8,7 @@ layout: doc
 
 - **Project messaging**: from a project's page, it's the channel to prefer for any question about that project. Your message stays in context, with the rest of the team.
 - **edPage support**: for everything else (sign-in, product, invoice, payment…), write to <support@edpage.net>. Each e-mail becomes a ticket, and your replies to support e-mails add to the same ticket.
-- **My requests to edPage**: if you're a referrer, independent sales agent or influence partner, create and follow your requests from this section of your space. Your queue is handled separately, with an answer within one business day.
+- **My requests to edPage**: if you're a referrer, independent sales agent or influence partner, create and follow your requests from the **Support and operations** menu (**New request** button). Your queue is handled separately, with an answer within one business day.
 - **Customer area**: if you're a product client (ERA, ELEIS…), the personal link sent by support lets you create and follow your requests without an account.
 
 ## What we can help you solve
@@ -21,7 +21,7 @@ layout: doc
 | Technical issue   | Blocking error, page unreachable                                         |
 | Appeal            | Refused partner code discount that you think was justified               |
 
-Depending on the nature of your request, expect an answer within a few hours to one business day.
+The delay depends on the priority of your request: intervention within 4 hours for a blockage, a leak or a loss of data; correction within 5 business days for an anomaly; answer within one business day for a question of use, and within 10 business days for a request for a change. Once the request is resolved, confirm it: without an answer within 3 business days, it is closed. If the problem remains, reply before then: it is reopened.
 
 ## Sign-in code not received
 
