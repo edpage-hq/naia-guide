@@ -182,8 +182,8 @@ The codes quoted in the labels (EDI-, CI-08, BCA…) are explained in the [gloss
 | Window to contest a commission payment             | 5 working days  | Working days after the receipt date during which the member can contest a commission payment.                                                                                                                                       |
 | Window to decide a contest                         | 10 working days | Working days the Direction has to decide a member's contest; past that, a delay alert is sent.                                                                                                                                      |
 | Share of who led to the payment (commission split) | 70 %            | Share of the member who led the establishment up to the licence payment; the other participant gets the rest. Applies to splits recorded afterwards: a split already decided keeps its shares.                                      |
-| Minimum rate of a project referrer                 | 5 %             | Lower bound of the commission rate agreed in the business referral contract (contrat actuellement inutilisé). Cannot exceed the maximum rate.                                                                                       |
-| Maximum rate of a project referrer                 | 15 %            | Upper bound of the commission rate agreed in the business referral contract (contrat actuellement inutilisé). Cannot be below the minimum rate.                                                                                     |
+| Minimum rate of a project referrer                 | 5 %             | Lower bound of the commission rate agreed in the business referral contract. Cannot exceed the maximum rate.                                                                                                                        |
+| Maximum rate of a project referrer                 | 15 %            | Upper bound of the commission rate agreed in the business referral contract. Cannot be below the minimum rate.                                                                                                                      |
 | Commissioned months of a SEDVER service            | 12 months       | Months of a SEDVER service that earn a commission (annex C.6). No effect while the network does not sell SEDVER.                                                                                                                    |
 
 ### Payments
@@ -338,7 +338,7 @@ Under **Finance > Billing**:
 - **Correcting**: a validated invoice is corrected with a **credit note**, which only reduces what the client owes once Management has validated it. Management can also cancel a document with a reason; the number is kept;
 - **Client statements and reminders**: see what each client owes, generate a statement and suspend a client's reminders (see the [cashier guide](./caissier#statements-and-reminders));
 - **Delivery notes**: once the note is validated, send it with the certificate of completion to the client for signature;
-- **Project commissions** (**Finance > Commissions > Projects**): the former referrer commissions on projects, still to be paid. From now on, a referrer earns nothing on a project.
+- **Project commissions** (**Finance > Commissions > Projects**): the referrers' commissions on projects (see [Preparing commissions](./caissier#preparing-commissions)). Name the referrer and their rate with the **Business referrer** button of the project page; they no longer change after the first commission. A commission from before this circuit is still paid by entering the amount paid.
 
 Also prepare the **amendment** document requested by a project manager, and follow its signature by the client.
 

@@ -66,6 +66,16 @@ In **Finance > Expenses and payments > Expenses**, you see every request. The **
 - An advance paid from personal funds is repaid to the person who advanced it: preparing the order creates its refund document (`RMB`).
 - You do not pay an expense you decided, nor the repayment of your own advance.
 
+### A refused expense to pay back {#refused-expense-to-pay-back}
+
+When Management refuses an expense already paid with edPage's money, it names the person who pays it back. The **To pay back** tab gathers these amounts (`RGR-YYYY-XXX`).
+
+1. When the person hands you money, click **Record a sum**: amount, account receiving it, method and date.
+2. For the first sum, answer **Is this money going out already in the journal?** Answer **Yes, it is already there** if a closing recorded it as a discrepancy. Otherwise choose **No: write it now** and the **Account the money left**: Naia writes the money going out and coming in.
+3. Several sums are possible, never above what is left. Once all is returned, the amount becomes **Paid back**.
+
+You do not record your own sums. A mistake is corrected by the reverse entry, from the journal: the amount is owed again. These lines count neither as income nor as expense in the reports.
+
 **Attach a supporting document** adds a file, at the request, at payment or afterwards. None is replaced. A file already attached elsewhere is flagged: confirm to record it. An expense paid without a document is flagged.
 
 ## Payment orders
@@ -101,6 +111,8 @@ Once Management has set the date of the commission validation, lines created fro
 - Naia refuses the whole batch if one line cannot be prepared (code paused or not active, no signed contract, written dispute) or if it is your own commission.
 - An order refused by Management, or cancelled, sends the line back to **Pending**.
 - You are alerted if a line is not validated the day before it is due, and again if it is not paid when due.
+
+**Project commissions.** Same steps under **Finance > Commissions > Projects**, with no date to set: tick, **Prepare**, then pay once Management has validated. A line is blocked, with its reason, without a signed referral contract, if the client disputes the payment in writing, or if the project is not in FCFA.
 
 ## Milestone payment status {#milestone-status}
 

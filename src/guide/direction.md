@@ -172,6 +172,7 @@ Son chiffre **Commissions payées dans le mois, à temps** porte sur les commiss
 - **Envoyer les contrats et annexes** (en haut de **Codes**, vous seul) : chaque membre actif qui n'a pas signé le contrat commun du 9 décembre 2026 le reçoit, avec l'annexe de ses marques. Rien ne part sans ce clic, et personne n'est bloqué. Les textes sont en version « projet » : faites-les valider par le conseil juridique avant l'envoi.
 - **Tarifs** (page **Grille de prix**) : les prix viennent d'abord, une table par marque, avec **Nouvelle offre** et, sur chaque offre, **Modifier le prix**, **Modifier** et **Historique**. Vous seul saisissez une période promotionnelle (**Modifier le prix**, puis **Promotion (Direction)**). Voir [Offres et prix](#offres-et-prix). Vos réglages sont après les tables : le taux de la remise du code partenaire (**Modifier**) et les règles du partenaire d'influence.
 - **Demandes de dépense** : dans **Finances > Dépenses et paiements > Dépenses**, **Valider** ou **Refuser** (motif obligatoire). Vous décidez tout ce que le responsable d'Unité ne décide pas. Une demande que vous validez alors qu'elle est la vôtre porte la mention **Validée par son auteur** ; votre suppléant ne valide jamais la sienne. Voir [Demander une dépense](./introduction#demander-une-depense).
+- **Refuser une dépense déjà payée** avec l'argent d'edPage : indiquez **Qui rembourse ?** (par défaut, la personne qui l'a saisie). La somme est suivie dans l'onglet **À rembourser** jusqu'à son retour en caisse. Vous seul pouvez **Abandonner** le reste dû, avec un motif. Rien n'est à rembourser après une avance personnelle ou pour des frais bancaires.
 - **Plafond du responsable d'Unité** : **Finances > Paramètres**, onglet **Dépenses** (25 000 FCFA au départ).
 - **Seuils des ordres de paiement et des charges de la paie** : même onglet, un montant par type (commission, expert, paie, impôts et charges). **Modifier**, tout de suite ou à partir d'une date, avec un motif.
 - **Ordres de paiement** : **Finances > Dépenses et paiements > Ordres de paiement**, **Valider**. Vous validez tous les ordres de dépense, quel que soit le montant, sauf ceux que vous avez préparés. Vous pouvez aussi suspendre ou annuler un ordre, avec un motif.
@@ -403,6 +404,8 @@ Vous avez aussi la page **Relevés clients et relances** (voir le [guide du cais
 
 **La validation.** Vous êtes prévenu quand des lignes sont préparées. Dans **Finances > Commissions > Ventes**, filtre **Préparée**, cochez une ou plusieurs lignes puis **Valider** : la fenêtre montre chaque bénéficiaire, chaque montant et le total. Toute commission est à valider, quel que soit son montant.
 
+**Les projets.** Les commissions des apporteurs se valident de la même façon dans **Finances > Commissions > Projets**, sans date à régler. Vous désignez l'apporteur d'un projet et son taux avec le bouton **Apporteur d'affaires** de la page du projet.
+
 - **Refuser**, avec un motif, renvoie la ligne **En attente**.
 - Vous ne validez ni un ordre que vous avez préparé, ni votre propre commission.
 - Un suppléant ayant le domaine des dépenses peut valider et refuser.
@@ -481,7 +484,7 @@ Vous seul réglez les taux de commission, marque par marque et rôle par rôle :
 - **Ajouter une valeur** : **Nouvelle valeur**, puis la vente, le rôle, le **Taux (%)** de 0 à 50, la **Durée (mois)** quand elle est demandée, la **Date d'effet** (aujourd'hui ou plus tard) et le **Motif**, puis **Enregistrer**. Un taux vide arrête la commission à partir de la date d'effet. Deux valeurs ne peuvent pas avoir la même date pour la même vente et le même rôle.
 - **Base** (partenaire d'influence, licences) : **Prix facturé, après remise** ou **Prix avant la remise du code**. Le second ne vaut que pour les ventes envoyées à partir de la date d'effet des règles du partenaire.
 - **Valider** ou **Refuser** : la valeur n'a aucun effet avant sa validation. Si un autre membre permanent de la Direction existe, c'est à lui de décider de votre demande ; s'il n'y en a pas, vous la validez vous-même. Une suppléance ne décide pas. Une valeur validée après sa date d'effet s'applique à partir de la validation.
-- **Ce que change une nouvelle valeur** : les commissions calculées à partir de sa date, y compris sur les paiements encore à venir d'une vente déjà envoyée. Les lignes de commission déjà créées ne sont pas recalculées.
+- **Ce que change une nouvelle valeur** : les ventes faites à partir de sa date. Une vente déjà envoyée garde le taux du jour de son envoi pour tous ses paiements, même à venir. La prime de nouveau pays suit la même règle.
 - **Nouvelle marque** : elle n'a aucun taux et ne donne aucune commission tant que vous n'en avez pas validé.
 
 Les textes des conventions et des chartes citent leurs propres taux : ils ne suivent pas cette page.

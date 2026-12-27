@@ -154,7 +154,9 @@ Your Unit's requests are in **My tasks** and in **Expenses**. On each line: **Se
 
 For the Unit manager, the cashier, the administrator and Management only. In the request, tick **Already paid (entered afterwards)**, then enter the **Payment date** and **Paid from**. Attach the supporting document, or tick the declaration of loss with **Your position** and **How it was lost**. Without one of the two, Naia refuses.
 
-Enter it within 3 working days. Later it is still accepted, marked **Entered late**. Management decides. If you paid with **Personal funds**, the money is repaid to the person who advanced it.
+Enter it within 3 working days. Later it is still accepted, marked **Entered late**. Management decides. If you paid with **Personal funds**, the money is repaid to the person who advanced it. An expense paid with edPage's money cannot be cancelled while it waits for Management; once approved, only the administrator can cancel it, for instance a duplicate.
+
+**If Management refuses** an expense paid with edPage's money, the amount must come back to the cash desk. The person named is notified and finds the amount on their **Expenses** page: due, paid back and left. You hand the money to the cashier, in one or several times, who records each sum. Naia takes nothing from your salary.
 
 ## Your Unit's budgets {#unit-budgets}
 
@@ -171,7 +173,7 @@ The Unit manager prepares them in **Finance > Budgets** and only sees those of t
 
 ## Your Unit's leave {#unit-leave}
 
-You ask for leave on **Staff > Leave**, **My leave** page. The request is decided by the manager of your Unit. Management decides instead for the leave of a Unit manager, or when the Unit has no active manager. If the manager is on approved leave that day, Management is told too and can decide. Nobody decides their own leave. A request made before decisions by Unit keeps its decider (line manager, Human resources or Management).
+You ask for leave on **Staff > Leave**, **My leave** page. The request is decided by the manager of your Unit. Management decides instead for the leave of a Unit manager, or when the Unit has no active manager. If the manager is on approved leave that day, Management is told too and can decide. Nobody decides their own leave, except the only permanent member of Management. A request made before decisions by Unit keeps its decider (line manager, Human resources or Management).
 
 A refusal needs a reason. You can cancel your request while it is pending; an approved leave is cancelled by Management only.
 
