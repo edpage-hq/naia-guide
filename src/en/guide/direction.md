@@ -172,6 +172,7 @@ Its figure **Commissions paid in the month, on time** covers the commissions pai
 - **Send contracts and annexes** (top of **Codes**, you alone): each active member who has not signed the common contract of 9 December 2026 receives it, with the annex of their brands. Nothing is sent without this click, and nobody is blocked. The texts are "draft" versions: have them validated by the legal counsel before sending.
 - **Prices** (**Price grid** page): prices come first, one table per brand, with **New offer** and, on each offer, **Change the price**, **Edit** and **History**. Only you enter a promotional period (**Change the price**, then **Promotion (Direction)**). See [Offers and prices](#offers-and-prices). Your settings come after the tables: the partner code discount rate (**Edit**) and the influence partner rules.
 - **Expense requests**: in **Finance > Expenses and payments > Expenses**, **Validate** or **Reject** (reason required). You decide everything the Unit manager does not. A request of your own that you validate is marked **Validated by its author**; your deputy never validates their own. See [Requesting an expense](./introduction#requesting-an-expense).
+- **Refusing an expense already paid** with edPage's money: state **Who pays it back?** (by default, the person who entered it). The amount is followed in the **To pay back** tab until it returns to the cash desk. Only you can **Give up** what is left, with a reason. Nothing is to be paid back after a personal advance or for bank fees.
 - **Unit manager ceiling**: **Finance > Finance settings**, **Expenses** tab (25,000 FCFA to start with).
 - **Thresholds of payment orders and payroll charges**: same tab, one amount per type (commission, expert, payroll, taxes and charges). **Change**, at once or from a date, with a reason.
 - **Payment orders**: **Finance > Expenses and payments > Payment orders**, **Validate**. You validate every expense order, whatever the amount, except those you prepared. You can also suspend or cancel an order, with a reason.
@@ -403,6 +404,8 @@ You also have the **Client statements and reminders** page (see the [cashier gui
 
 **Validation.** You are told when lines are prepared. Under **Finance > Commissions > Sales**, filter **Prepared**, tick one or several lines then **Validate**: the window shows each beneficiary, each amount and the total. Every commission is validated, whatever its amount.
 
+**Projects.** Referrers' commissions are validated the same way under **Finance > Commissions > Projects**, with no date to set. You name a project's referrer and their rate with the **Business referrer** button of the project page.
+
 - **Refuse**, with a reason, sends the line back to **Pending**.
 - You validate neither an order you prepared, nor your own commission.
 - A deputy with the expenses area can validate and refuse.
@@ -481,7 +484,7 @@ Only you set the commission rates, brand by brand and role by role: **Settings a
 - **Add a value**: **New value**, then the sale, the role, the **Rate (%)** from 0 to 50, the **Duration (months)** when asked, the **Effective date** (today or later) and the **Reason**, then **Save**. An empty rate stops the commission from the effective date. Two values cannot have the same date for the same sale and role.
 - **Base** (influence partner, licences): **Price invoiced, after discount** or **Price before the code's discount**. The second applies only to sales sent from the effective date of the partner rules.
 - **Approve** or **Refuse**: a value has no effect before it is approved. If another permanent member of Management exists, they decide on your request; otherwise you approve it yourself. A deputy does not decide. A value approved after its effective date applies from the approval.
-- **What a new value changes**: the commissions worked out from its date, including on payments still to come of a sale already sent. Commission lines already written are not recalculated.
+- **What a new value changes**: the sales made from its date. A sale already sent keeps the rate of the day it was sent for all its payments, even those to come. The new-country bonus follows the same rule.
 - **New brand**: it has no rate and earns no commission until you have approved one.
 
 The texts of the agreements and charters state their own rates: they do not follow this page.

@@ -89,7 +89,17 @@ La commission se paie selon l'un de deux régimes. Une **date de bascule**, fix�
 - Chaque mois, Naia établit votre **relevé** (« Relevés mensuels », dans **Réseau commercial > Mes commissions**) : la liste des lignes du mois écoulé avec leur état, les reprises et le net. C'est un **document** : il n'y a **rien à valider**.
 - Vous pouvez **contester un paiement** depuis la ligne payée (bouton « Contester ce paiement », à côté de son reçu), avec un motif, **dans les 5 jours ouvrés après la date du reçu** ; le dernier jour compte, le bouton disparaît ensuite. Votre référent et la Direction sont avertis, et la Direction vous répond avec un motif **sous 10 jours ouvrés** : paiement maintenu, complément à verser (une nouvelle ligne, payée comme les autres) ou trop-perçu à reprendre (déduit de votre prochain ordre). La ligne payée n'est jamais modifiée.
 
-Depuis la V3, vous ne touchez plus rien sur les projets et services d'edPage group. Les commissions déjà calculées sur d'anciens projets restent dues et figurent toujours dans votre historique.
+### Projets que vous avez apportés {#projets-apportes}
+
+Quand la Direction ou l'administrateur vous désigne comme apporteur d'un projet, vous touchez une commission au taux fixé pour ce projet, sur ce que le client a réellement payé. Il vous faut un contrat d'apporteur d'affaires signé.
+
+- La commission est calculée une fois l'**attestation de bonne fin** du projet signée par le client et par edPage, ou le **bon de livraison** pour les paiements de sa facture. Un paiement reçu ensuite donne sa commission aussitôt.
+- Elle est préparée par l'Administration (finances), validée par la Direction, puis payée sous **3 jours ouvrés** après son calcul.
+- Suivez-la dans **Réseau commercial > Mes commissions**, bloc **Commissions sur les projets** : montant dû, retenue, net, versé et statut.
+- Un remboursement au client réduit la commission. Si elle est déjà payée, le trop-versé est repris sur votre commission de projet suivante.
+- Sur la page du projet, vous suivez l'avancement, sans les montants ni les coûts.
+
+Les commissions déjà calculées sur d'anciens projets restent dues et figurent dans le même bloc.
 
 ### Commissions validées par la Direction {#commissions-validees}
 

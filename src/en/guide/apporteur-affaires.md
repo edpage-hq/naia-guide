@@ -89,7 +89,17 @@ A commission is paid under one of two regimes. A **switchover date**, set by the
 - Each month Naia draws up your **statement** ("Monthly statements", in **Sales network > My commissions**): the lines of the past month with their state, the take-backs and the net. It is a **document**: there is **nothing to validate**.
 - You can **contest a payment** from the paid line ("Contest this payment" button, next to its receipt), with a reason, **within 5 working days of the receipt date**; the last day counts, and the button disappears afterwards. Your referent and the Direction are notified, and the Direction answers with a reason **within 10 working days**: payment stands, complement to pay (a new line, paid like the others) or overpayment to take back (deducted from your next order). The paid line itself is never changed.
 
-Since V3, you no longer earn anything on edPage group's projects and services. Commissions already calculated on older projects remain due and still appear in your history.
+### Projects you brought {#projects-you-brought}
+
+When Management or the administrator names you as the referrer of a project, you earn a commission at the rate set for that project, on what the client has actually paid. You need a signed business referral contract.
+
+- The commission is worked out once the client and edPage have both signed the project's **certificate of completion**, or the **delivery note** for the payments of its invoice. A payment received later earns its commission at once.
+- It is prepared by Administration (finance), validated by Management, then paid within **3 working days** of being worked out.
+- Follow it under **Sales network > My commissions**, block **Project commissions**: amount due, withholding, net, paid and status.
+- A refund to the client lowers the commission. If it is already paid, what was overpaid is taken from your next project commission.
+- On the project page, you follow the progress, without the amounts or the costs.
+
+Commissions already calculated on older projects remain due and appear in the same block.
 
 ### Commissions validated by Management {#validated-commissions}
 

@@ -66,6 +66,16 @@ Dans **Finances > Dépenses et paiements > Dépenses**, vous voyez toutes les de
 - Une avance payée avec des fonds personnels se paie à la personne qui a avancé : préparer l'ordre crée sa pièce de remboursement (`RMB`).
 - Vous ne payez pas une dépense que vous avez décidée, ni le remboursement de votre propre avance.
 
+### Une dépense refusée à rembourser {#depense-refusee-a-rembourser}
+
+Quand la Direction refuse une dépense déjà payée avec l'argent d'edPage, elle désigne la personne qui rembourse. L'onglet **À rembourser** réunit ces sommes (`RGR-AAAA-XXX`).
+
+1. Quand la personne vous rend de l'argent, cliquez sur **Enregistrer un versement** : montant, compte qui le reçoit, moyen et date.
+2. Au premier versement, répondez à **La sortie de cet argent figure-t-elle déjà au journal ?** Répondez **Oui, elle y figure déjà** si un arrêté l'a constatée comme écart. Sinon, choisissez **Non : l'écrire maintenant** et le **Compte d'où l'argent est sorti** : Naia écrit la sortie et l'entrée.
+3. Plusieurs versements sont possibles, jamais au-delà du reste dû. Une fois tout rendu, la somme passe à **Remboursée**.
+
+Vous n'enregistrez pas vos propres versements. Une erreur se corrige par l'écriture inverse, depuis le journal : le reste dû est rétabli. Ces lignes ne comptent ni comme recette ni comme dépense dans les états.
+
 **Joindre un justificatif** ajoute un fichier, à la demande, au paiement ou après. Aucun ne se remplace. Un fichier déjà joint ailleurs est signalé : confirmez pour l'enregistrer. Une dépense payée sans justificatif est signalée.
 
 ## Ordres de paiement
@@ -101,6 +111,8 @@ Quand la Direction a réglé la date de validation des commissions, les lignes c
 - Naia refuse tout le lot si une ligne ne peut pas être préparée (code en pause ou non actif, aucun contrat signé, contestation écrite) ou si c'est votre propre commission.
 - Un ordre refusé par la Direction, ou annulé, renvoie la ligne **En attente**.
 - Vous recevez une alerte si une ligne n'est pas validée la veille de son échéance, et une autre si elle n'est pas payée à l'échéance.
+
+**Commissions des projets.** Même geste dans **Finances > Commissions > Projets**, sans date à régler : cochez, **Préparer**, puis payez après la validation de la Direction. Une ligne est bloquée, avec sa raison, sans contrat d'apporteur signé, si le client conteste son paiement par écrit, ou si le projet n'est pas en FCFA.
 
 ## Statut de paiement des jalons {#statut-jalons}
 

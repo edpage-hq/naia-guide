@@ -154,7 +154,9 @@ Les demandes de votre Unité sont dans **Mes tâches** et dans **Dépenses**. Su
 
 Réservé au responsable d'Unité, au caissier, à l'administrateur et à la Direction. Dans la demande, cochez **Dépense déjà payée (régularisation)**, puis saisissez la **Date du paiement** et **Payée par**. Joignez le justificatif, ou cochez la déclaration de perte avec **Votre fonction** et les **Circonstances de la perte**. Sans l'un des deux, Naia refuse.
 
-Saisissez-la sous 3 jours ouvrés. Au-delà, elle reste possible, avec la mention **Saisie hors délai**. La Direction décide. Si vous avez payé avec des **Fonds personnels**, la somme est remboursée à la personne qui a avancé.
+Saisissez-la sous 3 jours ouvrés. Au-delà, elle reste possible, avec la mention **Saisie hors délai**. La Direction décide. Si vous avez payé avec des **Fonds personnels**, la somme est remboursée à la personne qui a avancé. Une dépense payée avec l'argent d'edPage ne s'annule pas tant qu'elle attend la Direction ; une fois validée, seul l'administrateur peut l'annuler, par exemple un doublon.
+
+**Si la Direction refuse** une dépense payée avec l'argent d'edPage, la somme doit revenir à la caisse. La personne désignée reçoit une notification et retrouve le montant sur sa page **Dépenses** : dû, déjà rendu et reste. Vous rendez l'argent au caissier, en une ou plusieurs fois ; il enregistre chaque versement. Rien n'est retenu sur votre salaire par Naia.
 
 ## Les budgets de votre Unité {#budgets-unite}
 
@@ -171,7 +173,7 @@ Le responsable d'Unité les prépare dans **Finances > Budgets** et ne voit que 
 
 ## Les congés de votre Unité {#conges-unite}
 
-Vous demandez un congé sur **Personnel > Congés**, page **Mes congés**. La demande est décidée par le responsable de votre Unité. La Direction décide à sa place pour le congé d'un responsable d'Unité, ou quand l'Unité n'a pas de responsable actif. Si le responsable est lui-même en congé validé ce jour-là, la Direction est prévenue aussi et peut décider. Personne ne décide de son propre congé. Une demande faite avant la décision par Unité garde son décideur (responsable hiérarchique, Ressources humaines ou Direction).
+Vous demandez un congé sur **Personnel > Congés**, page **Mes congés**. La demande est décidée par le responsable de votre Unité. La Direction décide à sa place pour le congé d'un responsable d'Unité, ou quand l'Unité n'a pas de responsable actif. Si le responsable est lui-même en congé validé ce jour-là, la Direction est prévenue aussi et peut décider. Personne ne décide de son propre congé, sauf le seul membre permanent de la Direction. Une demande faite avant la décision par Unité garde son décideur (responsable hiérarchique, Ressources humaines ou Direction).
 
 Un refus demande un motif. Vous pouvez annuler votre demande tant qu'elle est en attente ; un congé validé, seule la Direction l'annule.
 
