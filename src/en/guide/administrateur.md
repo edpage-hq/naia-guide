@@ -69,8 +69,8 @@ Under **Settings and access > Users and roles**:
 
 - **Preparing a change**: in the **Grid** tab, click a cell to open **Change a right**, tick the rights you want and click **Send to the Direction**. The change has **no effect** until the Direction approves it. It shows in the **To approve** tab. A second change on the same cell replaces the first; ticking the current rights again withdraws the request.
 - **What does not change**: the sensitive settings row (10.4) cannot be edited, and the Direction always keeps control of users and roles (10.1).
-- **The grid decides** what each person sees and does. An approved change applies at once.
-- **The grid does not show everything**: Naia narrows some cells (for instance to one's own items) and adds to others. Each role's guide says what that role sees.
+- **The grid decides** what each person sees and does: an approved change applies at once.
+- **Marked cells**: a **limited** cell gives at least one role less than its letters; a **topped up** cell gives at least one role rights on top, which are not changed here. Select the cell to see what each role gets, and why.
 
 A departure recorded in [Arrivals and departures](./direction#arrivals-departures) suspends the account and removes its roles. If Management cancels a departure already carried out, reactivate the account, then ask again for the roles listed on the departure page.
 

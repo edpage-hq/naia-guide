@@ -69,8 +69,8 @@ Dans **Paramétrage et accès > Utilisateurs et rôles** :
 
 - **Préparer un changement** : dans l'onglet **Grille**, ouvrez **Modifier un droit** en cliquant sur une case, cochez les droits voulus et cliquez sur **Envoyer à la Direction**. Le changement n'a **aucun effet** tant que la Direction ne l'a pas validé. Il est visible dans l'onglet **À valider**. Un second changement sur la même case remplace le premier ; recocher les droits en vigueur retire la demande.
 - **Ce qui ne change pas** : la ligne des paramètres sensibles (10.4) n'est pas modifiable, et la Direction garde toujours la main sur les utilisateurs et rôles (10.1).
-- **La grille décide** de ce que chacun voit et fait. Un changement validé s'applique aussitôt.
-- **La grille ne montre pas tout** : Naia réduit certaines cases (par exemple à ses propres éléments) et en complète d'autres. Les guides de chaque rôle disent ce que chacun voit.
+- **La grille décide** de ce que chacun voit et fait : un changement validé s'applique aussitôt.
+- **Cases marquées** : une case **limité** donne à au moins un rôle moins que ses lettres ; une case **complété** donne à au moins un rôle des droits en plus, qui ne se modifient pas ici. Choisissez la case pour voir ce que chaque rôle obtient, et pourquoi.
 
 Un départ enregistré dans [Arrivées et départs](./direction#arrivees-departs) suspend le compte et retire ses rôles. Si la Direction annule un départ déjà exécuté, réactivez le compte puis redemandez les rôles listés sur la fiche du départ.
 

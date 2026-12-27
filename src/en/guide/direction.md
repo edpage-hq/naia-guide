@@ -98,7 +98,8 @@ From the same list you can **suspend** (roles kept), **close** (roles withdrawn)
 
 - **Approving or refusing**: the **To approve** tab shows, for each cell, the rights before and after, and who asks. Nothing changes without your approval, which is written to the Audit log with the before and after.
 - You must be a **permanent** member of the Direction: a delegate cannot approve. You never approve your own request.
-- **The grid decides** what each person sees and does: an approved change applies at once. It does not show everything: Naia narrows some cells (for instance to one's own items) and adds to others.
+- **The grid decides** what each person sees and does: an approved change applies at once.
+- **Marked cells**: a **limited** cell gives at least one role less than its letters; a **topped up** cell gives at least one role rights on top, which are not changed here. Select the cell to see what each role gets, and why.
 - Waiting changes are not listed in **To decide**: open this screen.
 
 ## Sales activities {#activities}

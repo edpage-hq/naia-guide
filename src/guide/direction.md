@@ -98,7 +98,8 @@ Depuis la même liste, vous pouvez **suspendre** (les rôles sont gardés), **cl
 
 - **Valider ou refuser** : l'onglet **À valider** montre, pour chaque case, les droits d'avant et d'après, et qui les demande. Rien ne change sans votre validation, qui est inscrite au Journal avec l'avant et l'après.
 - Il faut être membre **permanent** de la Direction : un suppléant ne valide pas. Vous ne validez jamais votre propre demande.
-- **La grille décide** de ce que chacun voit et fait : un changement validé s'applique aussitôt. Elle ne montre pas tout : Naia réduit certaines cases (par exemple à ses propres éléments) et en complète d'autres.
+- **La grille décide** de ce que chacun voit et fait : un changement validé s'applique aussitôt.
+- **Cases marquées** : une case **limité** donne à au moins un rôle moins que ses lettres ; une case **complété** donne à au moins un rôle des droits en plus, qui ne se modifient pas ici. Choisissez la case pour voir ce que chaque rôle obtient, et pourquoi.
 - Les changements en attente ne figurent pas dans **À décider** : ouvrez cet écran.
 
 ## Activités de vente {#activites}
