@@ -95,7 +95,7 @@ When Management or the administrator names you as the referrer of a project, you
 
 - The commission is worked out once the client and edPage have both signed the project's **certificate of completion**, or the **delivery note** for the payments of its invoice. A payment received later earns its commission at once.
 - It is prepared by Administration (finance), validated by Management, then paid within **3 working days** of being worked out.
-- Follow it under **Sales network > My commissions**, block **Commissions on projects**: amount due, withholding, net, paid and status.
+- Follow it under **Sales network > My commissions**, block **Project commissions**: amount due, withholding, net, paid and status.
 - A refund to the client lowers the commission. If it is already paid, what was overpaid is taken from your next project commission.
 - On the project page, you follow the progress, without the amounts or the costs.
 
