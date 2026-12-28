@@ -113,6 +113,8 @@ You can:
 - prepare activation orders and quotes, send them or cancel them before payment;
 - keep the white label version, the dedicated-line quotes and the list of institutions of a terminated reseller.
 
+**A contract, annex or amendment you send.** After the reseller signs, Management counter-signs for edPage. Until then the file says the document awaits the signature of edPage, the brand cannot be approved and the exclusivity does not start. Your draft exclusivity holds the country, brand and poles; only Management can cancel it.
+
 Only Management approves (brand, lines, white label acceptance test, payment in two installments, waivers), signs for edPage, suspends or terminates, lifts an exclusivity, **activates an order** and **switches to white label**. The Cashier collects payments. Licence keys are not shown to you.
 
 **Website requests under an exclusivity.** A website request carrying an influence partner code (EDI-), in a country where a reseller holds a white label exclusivity, arrives as an unassigned lead with the list of members in place: open it and **Assign** it to one of them (only the members on the list are offered). With no member left the request goes to the reseller and you do not see it. A removed commercial, or one who is not on the list, can no longer be given a lead on these poles.

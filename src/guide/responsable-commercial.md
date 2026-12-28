@@ -113,6 +113,8 @@ Vous pouvez :
 - préparer les commandes d'activation et les devis, les envoyer ou les annuler avant paiement ;
 - tenir la version en marque blanche, les devis de lignes dédiées et la liste des établissements d'un revendeur résilié.
 
+**Contrat, annexe ou avenant que vous envoyez.** Après la signature du revendeur, la Direction contresigne pour edPage. Jusque-là, la fiche indique que le document attend la signature d'edPage, la marque ne se valide pas et l'exclusivité ne commence pas. Votre brouillon d'exclusivité réserve le pays, la marque et les pôles ; seule la Direction peut l'annuler.
+
 La Direction garde seule les validations (marque, lignes, recette de la marque blanche, paiement en deux tranches, dérogations), la signature d'edPage, la suspension et la résiliation, la levée d'une exclusivité, **l'activation d'une commande** et le **passage en marque blanche**. La Caisse encaisse. Les clés de licence ne vous sont pas montrées.
 
 **Demandes de sites sous exclusivité.** Une demande d'un site avec un code d'un partenaire d'influence (EDI-), dans un pays où un revendeur a une exclusivité en marque blanche, arrive en piste non attribuée avec la liste des membres en place : ouvrez-la et **Attribuer** à l'un d'eux (seuls les membres de la liste sont proposés). Sans membre en place, la demande va au revendeur et vous ne la voyez pas. Un commercial retiré ou absent de la liste ne peut plus recevoir de piste sur ces pôles.

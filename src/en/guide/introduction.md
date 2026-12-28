@@ -60,7 +60,7 @@ Depending on the trade role and the Unit, Naia shows a **title** in the list of 
 
 A Unit manager also opens **Home > Direction dashboard > Eleven indicators**: they see the indicators given to their Unit and get an alert when one goes under its threshold (see [Eleven indicators](./direction#eleven-indicators)). They mark the alert as dealt with, with the action taken. The treasury and the receipts are shown to them only if they are also a cashier.
 
-The Unit manager also reads the directory of all clients (**Clients and contracts > Clients**): the list and each record, without changing or exporting anything. A client's contracts, due dates, projects, invoices and tickets only show if another of their roles opens them.
+The Unit manager also reads the directory of all clients (**Clients and contracts > Clients**): the list and each record, without changing or exporting anything. A client's contracts, due dates, projects, invoices and tickets only show if another of their roles opens them. Searching by a hosting domain returns nothing for them.
 
 **Project manager** is not a role: it is what a person is on a given project. The role that lets someone hold it is called **Engineering and projects**.
 

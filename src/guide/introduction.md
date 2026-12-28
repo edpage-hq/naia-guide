@@ -62,7 +62,7 @@ Selon le rôle de métier et l'Unité, Naia affiche un **titre** dans la liste d
 
 Le responsable d'Unité ouvre aussi **Accueil > Tableau de bord Direction > Onze indicateurs** : il y voit les indicateurs confiés à son Unité et reçoit une alerte quand l'un passe sous son seuil (voir [Onze indicateurs](./direction#onze-indicateurs)). Il marque l'alerte comme traitée avec l'action menée. La trésorerie et les encaissements ne lui sont montrés que s'il est aussi caissier.
 
-Le responsable d'Unité lit aussi l'annuaire de tous les clients (**Clients et contrats > Clients**) : la liste et la fiche, sans rien modifier ni exporter. Les contrats, échéances, projets, factures et tickets d'un client n'y figurent que si un autre de ses rôles les lui ouvre.
+Le responsable d'Unité lit aussi l'annuaire de tous les clients (**Clients et contrats > Clients**) : la liste et la fiche, sans rien modifier ni exporter. Les contrats, échéances, projets, factures et tickets d'un client n'y figurent que si un autre de ses rôles les lui ouvre. La recherche par domaine d'hébergement ne lui répond pas.
 
 **Chef de projet** n'est pas un rôle : c'est la fonction d'une personne sur un projet donné. Le rôle qui permet de la tenir s'appelle **Ingénierie et projets**.
 

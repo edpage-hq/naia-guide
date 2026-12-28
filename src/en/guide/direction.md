@@ -314,6 +314,8 @@ From **Settings and access > Users and roles > Delegations**, appoint an interna
 
 **Daily licence verification.** Every ERA installation presents its signed key to Naia each day. With no check for 3 days, the "Key not verified" alert goes to the administrator and the reseller; at 7 days the installation is **Read only**, and returns to **Active** at the next check. A key copied to another server is refused and raises the "Duplicate key" alert. The delays (3 and 7 days) and the **Daily verification required** switch are set in **Settings and access > General settings > Settings**, Licences tab; it stays on "No" until ERA has put the daily call live, and no alert is sent meanwhile.
 
+**Documents sent by someone outside Management.** A contract, annex or exclusivity amendment sent by the sales manager, once signed by the reseller, waits for your signature: **Home > To decide**, **Conventions and reseller documents to counter-sign**, **Read the document** then **Counter-sign** (a deputy with the conventions area can too). The brand cannot be approved and the exclusivity does not start before. On the reseller's file, **Exclusivities** tab, **Cancel the exclusivity** frees the perimeter of an exclusivity not started yet.
+
 ### Permanent keys {#permanent-keys}
 
 A permanent key lets an institution keep using ERA without any check with edPage. It is meant for the case set in the contract (liquidation, or permanent closure with no buyer) and **cannot be withdrawn**. The key is made outside Naia, on an offline computer. **Naia keeps neither the key nor the private key**: never paste one in a reason nor attach one; Naia refuses what looks like one.
