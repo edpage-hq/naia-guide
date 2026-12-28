@@ -113,7 +113,7 @@ Vous pouvez :
 - préparer les commandes d'activation et les devis, les envoyer ou les annuler avant paiement ;
 - tenir la version en marque blanche, les devis de lignes dédiées et la liste des établissements d'un revendeur résilié.
 
-**Contrat, annexe ou avenant que vous envoyez.** Après la signature du revendeur, la Direction contresigne pour edPage. Jusque-là, la fiche indique que le document attend la signature d'edPage, la marque ne se valide pas et l'exclusivité ne commence pas. Votre brouillon d'exclusivité réserve le pays, la marque et les pôles ; seule la Direction peut l'annuler.
+**Contrat, annexe ou avenant que vous envoyez.** Après la signature du revendeur, la Direction contresigne pour edPage. Jusque-là, la fiche indique que le document attend la signature d'edPage, la marque ne se valide pas et l'exclusivité ne commence pas. Votre brouillon d'exclusivité réserve le pays, la marque et les pôles ; seule la Direction peut l'annuler. La Direction peut aussi refuser de signer : vous recevez le motif, et vous pouvez envoyer un nouveau document.
 
 La Direction garde seule les validations (marque, lignes, recette de la marque blanche, paiement en deux tranches, dérogations), la signature d'edPage, la suspension et la résiliation, la levée d'une exclusivité, **l'activation d'une commande** et le **passage en marque blanche**. La Caisse encaisse. Les clés de licence ne vous sont pas montrées.
 
