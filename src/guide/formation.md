@@ -8,10 +8,10 @@ Tenir le catalogue, les sessions et la validation des formations.
 
 Ce guide concerne le **gestionnaire formation** et le **formateur**, internes ou externes. Tous n'ont pas les mêmes droits dans **Formation** (**Ventes et marketing > Gestion du réseau**) :
 
-- **catalogue, sessions, inscriptions, présence et validation** : le gestionnaire formation, l'administrateur, la Direction et le responsable commercial ;
-- **mise en situation** d'un commercial indépendant : le gestionnaire formation, le responsable commercial et la Direction (pas l'administrateur) ;
+- **catalogue, sessions, inscriptions, présence et validation** : le gestionnaire formation, la Direction et le responsable commercial ;
+- **mise en situation** d'un commercial indépendant : le gestionnaire formation, le responsable commercial et la Direction ;
 - **import du quiz** et rattachement d'une banque de questions : l'administrateur et le gestionnaire formation ;
-- **formation technique des revendeurs** (CI-07) : l'administrateur et le gestionnaire formation.
+- **formation technique des revendeurs** (CI-07) : le gestionnaire formation.
 
 Les sigles (CI-07…) sont expliqués dans le [glossaire](./glossaire).
 
@@ -27,7 +27,7 @@ Les sigles (CI-07…) sont expliqués dans le [glossaire](./glossaire).
 
 ## Catalogue et sessions
 
-La page **Formation** a trois onglets : **À valider**, **Sessions** et **Catalogue**. Elle s'ouvre sur **À valider** quand des inscriptions attendent, sinon sur **Sessions**. En haut de la page, **Nouvelle formation** et, pour l'administrateur et le gestionnaire formation, **Quiz**.
+La page **Formation** a trois onglets : **À valider**, **Sessions** et **Catalogue**. Elle s'ouvre sur **À valider** quand des inscriptions attendent, sinon sur **Sessions**. En haut de la page, **Nouvelle formation** et, pour le gestionnaire formation, **Quiz**.
 
 - Chaque formation a un intitulé, un public (acteurs commerciaux, prestataires externes et experts, clients, employés…), une marque éventuelle, une durée et un mode.
 - Dans **Catalogue**, **Planifier une session** crée ses sessions : dates, lieu ou lien visio, formateur et nombre de places.
@@ -74,7 +74,7 @@ Les tentatives sont illimitées, avec un délai après un échec : réglage « D
 
 ## Formation technique des revendeurs
 
-Sur la fiche d'un revendeur agréé (**Ventes et marketing > Gestion des revendeurs**), onglet **Marques et prix**, l'administrateur ou le gestionnaire formation valide, pour chaque marque, la **formation technique** (préparation du serveur et paramétrage, appelée CI-07) : un bouton **Valider la formation** la date et la met au journal d'audit. C'est la troisième étape de l'agrément, avec le contrat signé et le droit d'entrée encaissé. Le revendeur n'a pas de page « Ma formation ».
+Sur la fiche d'un revendeur agréé (**Ventes et marketing > Gestion des revendeurs**), onglet **Marques et prix**, le gestionnaire formation valide, pour chaque marque, la **formation technique** (préparation du serveur et paramétrage, appelée CI-07) : un bouton **Valider la formation** la date et la met au journal d'audit. C'est la troisième étape de l'agrément, avec le contrat signé et le droit d'entrée encaissé. Le revendeur n'a pas de page « Ma formation ».
 
 ## Nouvelle version d'une formation
 

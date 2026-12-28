@@ -38,7 +38,7 @@ Ce guide est organisé par rôle. Chaque compte ne voit que ce qui le concerne :
 | **Agent support, chargé de déploiement, équipe NEXTBOXX** | Traite les tickets des clients, met en service les produits vendus, répond aux questions pédagogiques NEXTBOXX | [Guide Équipe support](./equipe-support)                                     |
 | **Gestionnaire RH, employé**                              | Tient les dossiers du personnel, les congés et la paie ; chaque employé voit son dossier                       | [Guide Ressources humaines](./ressources-humaines)                           |
 | **Gestionnaire formation, formateur**                     | Tient le catalogue, les sessions et la validation des formations                                               | [Guide Formation](./formation)                                               |
-| **Administrateur**                                        | Gère les comptes, la facturation, les paramètres et valide les opérations de la Caisse                         | [Guide Administrateur](./administrateur)                                     |
+| **Administrateur**                                        | Gère les comptes, prépare les droits et les réglages, tient les marques, les prix publics et les serveurs      | [Guide Administrateur](./administrateur)                                     |
 | **Direction**                                             | Décide de ce qui lui revient (« À décider ») et suit les indicateurs de toute l'activité                       | [Guide Direction](./direction)                                               |
 
 ### Plusieurs rôles sur un même compte
@@ -61,6 +61,8 @@ Selon le rôle de métier et l'Unité, Naia affiche un **titre** dans la liste d
 | Responsable d'Unité, toute autre combinaison  | U1, U2 ou U3                                   | Responsable d'Unité (avec le code) |
 
 Le responsable d'Unité ouvre aussi **Accueil > Tableau de bord Direction > Onze indicateurs** : il y voit les indicateurs confiés à son Unité et reçoit une alerte quand l'un passe sous son seuil (voir [Onze indicateurs](./direction#onze-indicateurs)). Il marque l'alerte comme traitée avec l'action menée. La trésorerie et les encaissements ne lui sont montrés que s'il est aussi caissier.
+
+Le responsable d'Unité lit aussi l'annuaire de tous les clients (**Clients et contrats > Clients**) : la liste et la fiche, sans rien modifier ni exporter. Les contrats, échéances, projets, factures et tickets d'un client n'y figurent que si un autre de ses rôles les lui ouvre. La recherche par domaine d'hébergement ne lui répond pas.
 
 **Chef de projet** n'est pas un rôle : c'est la fonction d'une personne sur un projet donné. Le rôle qui permet de la tenir s'appelle **Ingénierie et projets**.
 
@@ -131,7 +133,7 @@ Dans ce guide, **Menu > Sous-menu > Page** indique le chemin. Le sous-menu ou la
 
 Toute personne qui travaille pour edPage group peut demander une dépense. Les comptes externes (client, partenaire, revendeur agréé, commercial) et le responsable formation ne le peuvent pas.
 
-**Où.** **Accueil > Mes demandes de dépense**. Le responsable d'Unité, le caissier, l'administrateur et la Direction passent par **Finances > Dépenses et paiements > Dépenses**.
+**Où.** **Accueil > Mes demandes de dépense**. Le responsable d'Unité, le caissier et la Direction passent par **Finances > Dépenses et paiements > Dépenses**.
 
 **La demande.** Cliquez sur **Demander une dépense**, puis saisissez le bénéficiaire, le montant, l'objet et l'**Unité concernée** (la vôtre par défaut). Ajoutez si vous les avez la justification (**Précisions**), le **Poste du budget**, le **Jalon** et le justificatif. Elle reçoit un numéro `DDE-AAAA-XXX`. Si la dépense sert une activité de vente validée ou terminée, nommez-la dans **Activité de vente** : son paiement compte dans le coût réel de l’activité.
 
@@ -152,9 +154,9 @@ Les demandes de votre Unité sont dans **Mes tâches** et dans **Dépenses**. Su
 
 ### Une dépense déjà payée {#depense-deja-payee}
 
-Réservé au responsable d'Unité, au caissier, à l'administrateur et à la Direction. Dans la demande, cochez **Dépense déjà payée (régularisation)**, puis saisissez la **Date du paiement** et **Payée par**. Joignez le justificatif, ou cochez la déclaration de perte avec **Votre fonction** et les **Circonstances de la perte**. Sans l'un des deux, Naia refuse.
+Réservé au responsable d'Unité, au caissier et à la Direction. Dans la demande, cochez **Dépense déjà payée (régularisation)**, puis saisissez la **Date du paiement** et **Payée par**. Joignez le justificatif, ou cochez la déclaration de perte avec **Votre fonction** et les **Circonstances de la perte**. Sans l'un des deux, Naia refuse.
 
-Saisissez-la sous 3 jours ouvrés. Au-delà, elle reste possible, avec la mention **Saisie hors délai**. La Direction décide. Si vous avez payé avec des **Fonds personnels**, la somme est remboursée à la personne qui a avancé. Une dépense payée avec l'argent d'edPage ne s'annule pas tant qu'elle attend la Direction ; une fois validée, seul l'administrateur peut l'annuler, par exemple un doublon.
+Saisissez-la sous 3 jours ouvrés. Au-delà, elle reste possible, avec la mention **Saisie hors délai**. La Direction décide. Si vous avez payé avec des **Fonds personnels**, la somme est remboursée à la personne qui a avancé. Une dépense payée avec l'argent d'edPage ne s'annule pas tant qu'elle attend la Direction ; une fois validée, seule la Direction peut l'annuler, par exemple un doublon.
 
 **Si la Direction refuse** une dépense payée avec l'argent d'edPage, la somme doit revenir à la caisse. La personne désignée reçoit une notification et retrouve le montant sur sa page **Dépenses** : dû, déjà rendu et reste. Vous rendez l'argent au caissier, en une ou plusieurs fois ; il enregistre chaque versement. Rien n'est retenu sur votre salaire par Naia.
 

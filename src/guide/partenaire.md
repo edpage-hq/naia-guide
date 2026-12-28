@@ -56,7 +56,7 @@ Votre page **Accueil** et **Projets > Jalons et tâches** regroupent les mission
 Elle est convenue pour chaque mission : forfait, pourcentage d'un jalon ou tarif journalier, avec un montant total.
 
 1. Une fois la mission **Livrée**, ouvrez-la et cliquez sur **Déposer la facture**. La facture est du montant total de la mission, et il n'y en a qu'une par mission. Si le montant dû est différent, demandez au chef de projet de corriger la mission.
-2. Le chef de projet (ou l'administrateur) la valide. Cette validation crée un ordre de paiement dans la Caisse d'edPage group. Tant qu'elle n'est pas validée, vous pouvez la supprimer.
+2. Le chef de projet (ou la Direction) la valide. Cette validation crée un ordre de paiement dans la Caisse d'edPage group. Tant qu'elle n'est pas validée, vous pouvez la supprimer.
 3. Après un délai de contrôle (48 h par défaut), le caissier vous paie avec le mode enregistré dans votre profil.
 4. Votre facture passe « Payée » d'elle-même, et la mission aussi. Vous recevez un **reçu de paiement** par e-mail, que vous pouvez aussi télécharger.
 

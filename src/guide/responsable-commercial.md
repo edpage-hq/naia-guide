@@ -4,19 +4,17 @@ layout: doc
 
 # Guide — Responsable commercial
 
-Animer le réseau de vente : pistes, codes, remises, candidatures, contrats et commissions.
+Animer le réseau de vente : pistes, codes, remises, candidatures et contrats.
 
 La double authentification est obligatoire pour vous (voir [Sécurité du compte](./introduction#double-authentification)). Les sigles de cette page (ERA, ELEIS, NEXTBOXX, SEDVER, BCA…) sont expliqués dans le [glossaire](./glossaire). Votre première connexion (code reçu par e-mail, conditions d'utilisation) est décrite dans l'[introduction](./introduction).
 
 ## Chaque jour
 
-**Sur Accueil** (bloc « Mes tâches »), cinq groupes :
+**Sur Accueil** (bloc « Mes tâches »), trois groupes :
 
 - **Leads à attribuer** : les pistes sans commercial ;
 - **Candidatures à examiner** ;
-- **Remises à décider** (sans réponse de votre part, elles sont closes au 3e jour ouvré) ;
-- **Relevés de commissions contestés** : les fiches mensuelles de l'ancien régime contestées par leur bénéficiaire ; vous les tranchez ;
-- **Paiements de commissions contestés** : vous les voyez, mais **seule la Direction décide** d'une contestation de paiement.
+- **Remises à décider** (sans réponse de votre part, elles sont closes au 3e jour ouvré).
 
 **Ce qui n'arrive que par notification** : un délai dépassé par un commercial (premier contact, proposition, relance), une demande de participation sur une piste, un conflit sur une fiche terrain de séance, la décision à prendre 15 jours avant la fin d'un essai, l'échéance de maintenance d'un établissement de revendeur résilié, et le bilan mensuel des pistes quand il est prêt.
 
@@ -24,7 +22,7 @@ La double authentification est obligatoire pour vous (voir [Sécurité du compte
 
 **Chaque matin.** Ouvrez **Accueil** : attribuez les pistes, tranchez les remises, examinez les candidatures. Regardez la liste des pistes en retard et vos notifications.
 
-**Chaque mois.** Lisez le **Bilan mensuel** et les **Vidéos des partenaires**, passez en revue les contrats dont l'essai se termine, les commissions contestées et le suivi des revendeurs résiliés.
+**Chaque mois.** Lisez le **Bilan mensuel** et les **Vidéos des partenaires**, passez en revue les contrats dont l'essai se termine et le suivi des revendeurs résiliés.
 
 ## Pistes
 
@@ -104,7 +102,20 @@ Ces écrans sont dans **Ventes et marketing > Gestion du réseau**.
 
 ## Revendeurs
 
-**Ventes et marketing > Gestion des revendeurs** se lit : la liste des revendeurs agréés hors du Togo et leur fiche. La fiche présente l'identité et le contact du revendeur, puis quatre onglets : **Marques et prix**, **Commandes**, **Installations et maintenance** et **Exclusivités**. Quand un revendeur détient l'exclusivité d'un pays, d'une marque et d'un pôle, la validation d'une candidature qui les vise est refusée ; l'autre pôle reste ouvert. La création, la modification de la fiche, le contrat, l'agrément et les barèmes sont tenus par l'administrateur et la Direction. Le registre **Installations** (menu **Clients et contrats**) liste les établissements équipés par les revendeurs, sans leurs clés de licence. Le code `EDR-` d'un revendeur n'est jamais dans la liste des **Codes**, et une vente d'un revendeur ne donne aucune commission à un commercial, un apporteur ou un partenaire d'influence, même si l'établissement leur était rattaché.
+**Ventes et marketing > Gestion des revendeurs** est à vous pour la préparation : la liste des revendeurs agréés hors du Togo et leur fiche. La fiche présente l'identité et le contact du revendeur, puis quatre onglets : **Marques et prix**, **Commandes**, **Installations et maintenance** et **Exclusivités**. Quand un revendeur détient l'exclusivité d'un pays, d'une marque et d'un pôle, la validation d'une candidature qui les vise est refusée ; l'autre pôle reste ouvert. L'administrateur peut aussi créer le compte d'un revendeur, et tient les barèmes. Le registre **Installations** (menu **Clients et contrats**) liste les établissements équipés par les revendeurs, sans leurs clés de licence. Le code `EDR-` d'un revendeur n'est jamais dans la liste des **Codes**, et une vente d'un revendeur ne donne aucune commission à un commercial, un apporteur ou un partenaire d'influence, même si l'établissement leur était rattaché.
+
+Vous pouvez :
+
+- créer un revendeur (**Nouveau revendeur**), ce qui crée son compte et l'invite ;
+- modifier son identité et ajouter une marque à sa fiche ;
+- envoyer le contrat et les annexes à signer ;
+- enregistrer une exclusivité : la Direction confirme la liste des membres en place avant l'envoi de l'avenant ;
+- préparer les commandes d'activation et les devis, les envoyer ou les annuler avant paiement ;
+- tenir la version en marque blanche, les devis de lignes dédiées et la liste des établissements d'un revendeur résilié.
+
+**Contrat, annexe ou avenant que vous envoyez.** Après la signature du revendeur, la Direction contresigne pour edPage. Jusque-là, la fiche indique que le document attend la signature d'edPage, la marque ne se valide pas et l'exclusivité ne commence pas. Votre brouillon d'exclusivité réserve le pays, la marque et les pôles ; seule la Direction peut l'annuler. La Direction peut aussi refuser de signer : vous recevez le motif, et vous pouvez envoyer un nouveau document.
+
+La Direction garde seule les validations (marque, lignes, recette de la marque blanche, paiement en deux tranches, dérogations), la signature d'edPage, la suspension et la résiliation, la levée d'une exclusivité, **l'activation d'une commande** et le **passage en marque blanche**. La Caisse encaisse. Les clés de licence ne vous sont pas montrées.
 
 **Demandes de sites sous exclusivité.** Une demande d'un site avec un code d'un partenaire d'influence (EDI-), dans un pays où un revendeur a une exclusivité en marque blanche, arrive en piste non attribuée avec la liste des membres en place : ouvrez-la et **Attribuer** à l'un d'eux (seuls les membres de la liste sont proposés). Sans membre en place, la demande va au revendeur et vous ne la voyez pas. Un commercial retiré ou absent de la liste ne peut plus recevoir de piste sur ces pôles.
 
@@ -145,14 +156,9 @@ Ces deux écrans sont dans **Ventes et marketing > Gestion du réseau**.
 - **Passer en apporteur d'affaires** : en haut de la page du contrat d'un commercial, ce bouton le fait devenir apporteur, avec un motif. Il garde son numéro (`ED-…` devient `EDA-…`), ses clients et ses pistes ; son contrat de commercial est clos et un contrat d'apporteur démarre le même jour. Ses marques lui sont retirées : réattribuez ses pistes si besoin. Naia envoie au membre l'avenant et la convention d'apport, qu'il signe d'un seul code : le changement s'applique quand les deux sont signés, et un refus vous est signalé. Vous pouvez aussi enregistrer un changement déjà signé hors de Naia. Le sens inverse passe par une nouvelle formation et un nouveau contrat.
 - **Notifier un membre** : sur la page du contrat, onglet **Documents et habilitations**, la section **Documents** liste les documents du membre et leur état. **Notifier** prépare un brouillon (bilan de période d'essai, préavis, mise en demeure, résiliation immédiate, retrait d'une marque ou d'un pays, suspension du code d'un partenaire d'influence) à partir d'un document signé ; la Direction l'envoie. Il n'a pas d'effet automatique sur le contrat.
 
-## Commissions ventes
+## Commissions
 
-**Commissions ventes** (menu **Finances**) montre les commissions de tous les bénéficiaires. Deux régimes se suivent. La **date de bascule** est fixée par la Direction et saisie par l'administrateur : avant elle, et tant qu'elle n'est pas fixée, l'ancien régime s'applique.
-
-- **Ancien régime : fiches mensuelles.** Le bénéficiaire valide sa fiche ou la conteste sous 5 jours. Quand il la conteste (état « Contestée »), c'est vous qui tranchez (**Trancher et valider**). Les fiches déjà émises vont à leur terme après la bascule.
-- **Nouveau régime : une ligne par encaissement.** Chaque paiement du client crée une ligne de commission, payée 3 jours ouvrés plus tard. Une ligne a un état : **À payer**, **Retenue** (trois raisons : validation juridique du pays en attente, délai de rétractation NEXTBOXX, attestation de fin de projet), **Suspendue** (contestation écrite de l'établissement), **Payée**, **Contestée** ou **Annulée**. Le bénéficiaire n'a plus de fiche à valider : il reçoit un **relevé mensuel**, document sans validation.
-- À partir de la date de validation des commissions réglée par la Direction, les nouvelles lignes portent les états **En attente**, **Préparée**, **Validée** et **Payée** : l'Administration (finances) les prépare, la Direction les valide. Vous les consultez sans agir.
-- **Contestation d'un paiement par un membre** : elle apparaît dans la section « Contestations de paiement » et sur votre page **Accueil**, mais **la Direction décide** (paiement maintenu, complément ou trop-perçu).
+Vous n'ouvrez pas les commissions des membres. La Direction tranche les fiches et les paiements contestés.
 
 ### Règles du partenaire d'influence et ELEIS
 

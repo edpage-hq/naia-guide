@@ -29,17 +29,17 @@ This guide is organized by role. Each account only sees what concerns it: each p
 
 ### edPage group team
 
-| Role                                                 | What they do on Naia                                                                   | Guide                                                                          |
-| ---------------------------------------------------- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| **Engineering and projects**                         | Runs one or more projects end to end                                                   | [Engineering and projects & Collaborators guide](./chef-projet-collaborateurs) |
-| **Collaborator**                                     | Carries out technical assignments (development, consulting, cybersecurity…)            | [Engineering and projects & Collaborators guide](./chef-projet-collaborateurs) |
-| **Sales manager**                                    | Runs the sales network: leads, discounts, applications, contracts, commissions         | [Sales manager guide](./responsable-commercial)                                |
-| **Cashier**                                          | Keeps the Cash module: receipts, payments, closings                                    | [Cashier guide](./caissier)                                                    |
-| **Support agent, deployment officer, NEXTBOXX team** | Handles client tickets, sets up the products sold, answers NEXTBOXX teaching questions | [Support team guide](./equipe-support)                                         |
-| **HR manager, employee**                             | Keeps staff files, leaves and payroll; each employee sees their own file               | [Human resources guide](./ressources-humaines)                                 |
-| **Training manager, trainer**                        | Keeps the training catalogue, sessions and validations                                 | [Training guide](./formation)                                                  |
-| **Administrator**                                    | Manages accounts, billing and settings, and validates Cash operations                  | [Administrator guide](./administrateur)                                        |
-| **Management**                                       | Decides what is theirs to decide ("To decide") and follows indicators for all work     | [Management guide](./direction)                                                |
+| Role                                                 | What they do on Naia                                                                    | Guide                                                                          |
+| ---------------------------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| **Engineering and projects**                         | Runs one or more projects end to end                                                    | [Engineering and projects & Collaborators guide](./chef-projet-collaborateurs) |
+| **Collaborator**                                     | Carries out technical assignments (development, consulting, cybersecurity…)             | [Engineering and projects & Collaborators guide](./chef-projet-collaborateurs) |
+| **Sales manager**                                    | Runs the sales network: leads, discounts, applications, contracts, commissions          | [Sales manager guide](./responsable-commercial)                                |
+| **Cashier**                                          | Keeps the Cash module: receipts, payments, closings                                     | [Cashier guide](./caissier)                                                    |
+| **Support agent, deployment officer, NEXTBOXX team** | Handles client tickets, sets up the products sold, answers NEXTBOXX teaching questions  | [Support team guide](./equipe-support)                                         |
+| **HR manager, employee**                             | Keeps staff files, leaves and payroll; each employee sees their own file                | [Human resources guide](./ressources-humaines)                                 |
+| **Training manager, trainer**                        | Keeps the training catalogue, sessions and validations                                  | [Training guide](./formation)                                                  |
+| **Administrator**                                    | Manages accounts, prepares rights and settings, keeps brands, public prices and servers | [Administrator guide](./administrateur)                                        |
+| **Management**                                       | Decides what is theirs to decide ("To decide") and follows indicators for all work      | [Management guide](./direction)                                                |
 
 ### Several roles on one account
 
@@ -59,6 +59,8 @@ Depending on the trade role and the Unit, Naia shows a **title** in the list of 
 | Unit manager, any other combination       | U1, U2 or U3                               | Unit manager (with the code)   |
 
 A Unit manager also opens **Home > Direction dashboard > Eleven indicators**: they see the indicators given to their Unit and get an alert when one goes under its threshold (see [Eleven indicators](./direction#eleven-indicators)). They mark the alert as dealt with, with the action taken. The treasury and the receipts are shown to them only if they are also a cashier.
+
+The Unit manager also reads the directory of all clients (**Clients and contracts > Clients**): the list and each record, without changing or exporting anything. A client's contracts, due dates, projects, invoices and tickets only show if another of their roles opens them. Searching by a hosting domain returns nothing for them.
 
 **Project manager** is not a role: it is what a person is on a given project. The role that lets someone hold it is called **Engineering and projects**.
 
@@ -131,7 +133,7 @@ In this guide, **Menu > Sub-menu > Page** gives the path. The sub-menu or the pa
 
 Anyone working for edPage group can request an expense. External accounts (client, partner, authorised reseller, sales agent) and the training manager cannot.
 
-**Where.** **Home > My expense requests**. The Unit manager, the cashier, the administrator and Management use **Finance > Expenses and payments > Expenses**.
+**Where.** **Home > My expense requests**. The Unit manager, the cashier and Management use **Finance > Expenses and payments > Expenses**.
 
 **The request.** Click **Request an expense**, then enter the beneficiary, amount, purpose and the **Unit concerned** (yours by default). If you have them, add the justification (**Details**), the **Budget post**, the **Milestone** and the supporting document. It gets a `DDE-YYYY-XXX` number. If the expense serves a validated or completed sales activity, name it under **Sales activity**: its payment counts in the actual cost of the activity.
 
@@ -152,9 +154,9 @@ Your Unit's requests are in **My tasks** and in **Expenses**. On each line: **Se
 
 ### An expense already paid {#expense-already-paid}
 
-For the Unit manager, the cashier, the administrator and Management only. In the request, tick **Already paid (entered afterwards)**, then enter the **Payment date** and **Paid from**. Attach the supporting document, or tick the declaration of loss with **Your position** and **How it was lost**. Without one of the two, Naia refuses.
+For the Unit manager, the cashier and Management only. In the request, tick **Already paid (entered afterwards)**, then enter the **Payment date** and **Paid from**. Attach the supporting document, or tick the declaration of loss with **Your position** and **How it was lost**. Without one of the two, Naia refuses.
 
-Enter it within 3 working days. Later it is still accepted, marked **Entered late**. Management decides. If you paid with **Personal funds**, the money is repaid to the person who advanced it. An expense paid with edPage's money cannot be cancelled while it waits for Management; once approved, only the administrator can cancel it, for instance a duplicate.
+Enter it within 3 working days. Later it is still accepted, marked **Entered late**. Management decides. If you paid with **Personal funds**, the money is repaid to the person who advanced it. An expense paid with edPage's money cannot be cancelled while it waits for Management; once approved, only Management can cancel it, for instance a duplicate.
 
 **If Management refuses** an expense paid with edPage's money, the amount must come back to the cash desk. The person named is notified and finds the amount on their **Expenses** page: due, paid back and left. You hand the money to the cashier, in one or several times, who records each sum. Naia takes nothing from your salary.
 

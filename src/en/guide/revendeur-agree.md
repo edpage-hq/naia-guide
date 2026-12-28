@@ -51,7 +51,9 @@ You sign a **common contract** (RV-02) once, then **one annex per brand**: RV-05
 3. **Pay the entry fee**, for software only: 750,000 FCFA for the standard formula, 1,000,000 FCFA for white label (excluding tax, ERA price list). It is paid **only once** and holds for all software. NEXTBOXX asks for none. It is collected at edPage group's Caisse, which sends you a numbered **receipt**;
 4. **Pass the brand's training.** For ERA, the technical training (preparing the institution's server, and set-up); for NEXTBOXX, the module and its quiz (80 %). Resellers are not offered the quiz online: edPage group checks that you passed and records it. Until you are approved, your contact at edPage group is the person who sent your invitation; otherwise see [Need help?](./support).
 
-When all of this is done, the Direction or the administrator **approves** you for the brand. These texts stay a "draft" version until the legal counsel has validated them.
+After you sign, a document may show **Awaiting the signature of edPage**: it binds edPage only once counter-signed, and the sealed copy is then sent to you. An exclusivity starts only then. If edPage does not sign it, the document shows **Refused by edPage** and a new one will be sent to you.
+
+When all of this is done, the Direction **approves** you for the brand. These texts stay a "draft" version until the legal counsel has validated them.
 
 A brand opened before the reseller annexes stays open: nothing is blocked while its annex is not signed.
 

@@ -4,19 +4,17 @@ layout: doc
 
 # Guide — Sales manager
 
-Run the sales network: leads, codes, discounts, applications, contracts and commissions.
+Run the sales network: leads, codes, discounts, applications and contracts.
 
 Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)). The acronyms on this page (ERA, ELEIS, NEXTBOXX, SEDVER, BCA…) are explained in the [glossary](./glossaire). Your first sign-in (code received by e-mail, terms of use) is described in the [introduction](./introduction).
 
 ## Every day
 
-**On Home** ("My tasks" block), five groups:
+**On Home** ("My tasks" block), three groups:
 
 - **Leads to assign**: leads with no sales agent;
 - **Applications to review**;
-- **Discounts to decide** (left unanswered, they close on the 3rd working day);
-- **Contested commission statements**: the old-regime monthly sheets contested by their beneficiary; you settle them;
-- **Contested commission payments**: you see them, but **only Management decides** on a payment contest.
+- **Discounts to decide** (left unanswered, they close on the 3rd working day).
 
 **What only arrives by notification**: a deadline missed by a sales agent (first contact, proposal, follow-up), a participation request on a lead, a conflict on a session field sheet, the decision to take 15 days before a trial ends, the maintenance due date of a terminated reseller's establishment, and the monthly lead report when it is ready.
 
@@ -24,7 +22,7 @@ Two-factor authentication is mandatory for you (see [Account security](./introdu
 
 **Every morning.** Open **Home**: assign the leads, rule on the discounts, review the applications. Look at the list of late leads and your notifications.
 
-**Every month.** Read the **Monthly report** and the **Partner videos**, review the contracts whose trial is ending, the contested commissions and the follow-up of terminated resellers.
+**Every month.** Read the **Monthly report** and the **Partner videos**, review the contracts whose trial is ending and the follow-up of terminated resellers.
 
 ## Leads
 
@@ -104,7 +102,20 @@ These screens are under **Sales & marketing > Network management**.
 
 ## Resellers
 
-**Sales & marketing > Reseller management** is read-only for you: the list of approved resellers outside Togo and their file. The file shows the reseller's identity and contact, then four tabs: **Brands and prices**, **Orders**, **Installations and maintenance** and **Exclusivities**. When a reseller holds an exclusivity for a country, brand and pole, validating an application aimed at them is refused; the other pole stays open. Creating them, editing their file, the contract, the approval and the price lists are kept by the administrator and the Direction. The **Installations** register (**Clients and contracts** menu) lists the institutions equipped by the resellers, without their licence keys. A reseller's `EDR-` code is never in the **Codes** list, and a reseller's sale earns no commission for a sales agent, a referrer or an influence partner, even if the school was attached to them.
+**Sales & marketing > Reseller management** is yours for preparation: the list of approved resellers outside Togo and their file. The file shows the reseller's identity and contact, then four tabs: **Brands and prices**, **Orders**, **Installations and maintenance** and **Exclusivities**. When a reseller holds an exclusivity for a country, brand and pole, validating an application aimed at them is refused; the other pole stays open. The administrator can also create a reseller's account, and keeps the price lists. The **Installations** register (**Clients and contracts** menu) lists the institutions equipped by the resellers, without their licence keys. A reseller's `EDR-` code is never in the **Codes** list, and a reseller's sale earns no commission for a sales agent, a referrer or an influence partner, even if the school was attached to them.
+
+You can:
+
+- create a reseller (**New reseller**), which creates their account and invites them;
+- change their identity and add a brand to their file;
+- send the contract and annexes for signature;
+- record an exclusivity: Management confirms the list of members in place before the amendment is sent;
+- prepare activation orders and quotes, send them or cancel them before payment;
+- keep the white label version, the dedicated-line quotes and the list of institutions of a terminated reseller.
+
+**A contract, annex or amendment you send.** After the reseller signs, Management counter-signs for edPage. Until then the file says the document awaits the signature of edPage, the brand cannot be approved and the exclusivity does not start. Your draft exclusivity holds the country, brand and poles; only Management can cancel it. Management may also refuse to sign: you receive the reason, and you can send a new document.
+
+Only Management approves (brand, lines, white label acceptance test, payment in two installments, waivers), signs for edPage, suspends or terminates, lifts an exclusivity, **activates an order** and **switches to white label**. The Cashier collects payments. Licence keys are not shown to you.
 
 **Website requests under an exclusivity.** A website request carrying an influence partner code (EDI-), in a country where a reseller holds a white label exclusivity, arrives as an unassigned lead with the list of members in place: open it and **Assign** it to one of them (only the members on the list are offered). With no member left the request goes to the reseller and you do not see it. A removed commercial, or one who is not on the list, can no longer be given a lead on these poles.
 
@@ -145,14 +156,9 @@ Both screens are under **Sales & marketing > Network management**.
 - **Make a referrer**: at the top of a sales agent's contract page, this button makes them a referrer, with a reason. They keep their number (`ED-…` becomes `EDA-…`), their clients and their leads; their sales agent contract is closed and a referrer contract starts the same day. Their brands are withdrawn: reassign their leads if needed. Naia sends the member the amendment and the referral agreement, which they sign with a single code: the change applies once both are signed, and a refusal is reported to you. You can also record a change already signed outside Naia. The other way round takes a new training and a new contract.
 - **Notify a member**: on the contract page, **Documents and authorisations** tab, the **Documents** section lists the member's documents and their status. **Notify** prepares a draft (trial review, notice, formal notice, immediate termination, brand or country withdrawal, suspension of an influence partner's code) from a signed document; the Direction sends it. It has no automatic effect on the contract.
 
-## Sales commissions
+## Commissions
 
-**Sales commissions** (**Finance** menu) shows all beneficiaries' commissions. Two regimes follow one another. The **switchover date** is set by Management and entered by the administrator: before it, and while it is not set, the old regime applies.
-
-- **Old regime: monthly sheets.** The beneficiary validates the sheet or contests it within 5 days. When they contest it ("Contested"), you settle it (**Settle and validate**). Sheets already issued run their course after the switchover.
-- **New regime: one line per payment.** Each client payment creates a commission line, paid 3 working days later. A line has a status: **To pay**, **Held** (three reasons: country legal validation pending, NEXTBOXX withdrawal period, project completion certificate), **Suspended** (written dispute from the institution), **Paid**, **Contested** or **Cancelled**. The beneficiary no longer has a sheet to validate: they receive a **monthly statement**, a document with no validation.
-- From the date of the commission validation set by Management, new lines carry the states **Pending**, **Prepared**, **Validated** and **Paid**: Administration (finance) prepares them, Management validates them. You read them without acting.
-- **A member contesting a payment**: it shows in the "Payment contests" section and on your home page, but **Management decides** (payment stands, complement or overpayment).
+You do not open the members' commissions. The Direction decides contested statements and payments.
 
 ### Influence partner rules and ELEIS
 

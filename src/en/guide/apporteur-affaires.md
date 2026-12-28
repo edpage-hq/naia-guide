@@ -72,7 +72,7 @@ Once a document has been sent to you to sign, **My documents** also appears in *
 
 ### Two payment regimes
 
-A commission is paid under one of two regimes. A **switchover date**, set by the administrator on the Direction's decision (setting "Per-payment commissions: switchover date"), separates them. Sheets already issued before that date run their course normally.
+A commission is paid under one of two regimes. A **switchover date**, chosen by the Direction (setting "Per-payment commissions: switchover date"), separates them. Sheets already issued before that date run their course normally.
 
 **Before the switchover date (old regime).** On the 1st of each month, Naia draws up your **commission sheet** for the previous month, by brand. From **Commissions**, validate or contest it within 5 business days; without an answer, it's deemed validated. A validated sheet is paid by the Cash module, with the method saved in your profile, and you receive its receipt.
 
@@ -91,7 +91,7 @@ A commission is paid under one of two regimes. A **switchover date**, set by the
 
 ### Projects you brought {#projects-you-brought}
 
-When Management or the administrator names you as the referrer of a project, you earn a commission at the rate set for that project, on what the client has actually paid. You need a signed business referral contract.
+When Management names you as the referrer of a project, you earn a commission at the rate set for that project, on what the client has actually paid. You need a signed business referral contract.
 
 - The commission is worked out once the client and edPage have both signed the project's **certificate of completion**, or the **delivery note** for the payments of its invoice. A payment received later earns its commission at once.
 - It is prepared by Administration (finance), validated by Management, then paid within **3 working days** of being worked out.

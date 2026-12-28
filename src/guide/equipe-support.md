@@ -42,7 +42,9 @@ Les tickets sont rangés en **files** :
 - **Réseau commercial** : commerciaux indépendants, apporteurs et partenaires d'influence, avec une réponse sous un jour ouvré ;
 - **NEXTBOXX** : questions pédagogiques et décisions d'admission, routées à l'équipe NEXTBOXX.
 
-Les revendeurs agréés n'écrivent pas dans ces files : leurs demandes techniques passent par leur propre espace, et c'est l'administrateur qui les traite.
+Les revendeurs agréés n'écrivent pas dans ces files : leurs demandes techniques passent par leur propre espace (tickets `TKN`). L'agent support et l'administrateur les traitent.
+
+**Tickets des revendeurs (agent support).** **Support et opérations > Revendeurs** : ouvrez un ticket, **Prendre en charge**, répondez, puis choisissez le statut après envoi. Une **note interne** n'est pas montrée au revendeur. Vous êtes alerté d'un nouveau ticket et d'un P1 non pris en charge à son délai. Pour un établissement en marque blanche, ne nommez ni edPage, ni Naia, ni une marque (Naia refuse l'envoi), et ne contactez jamais l'établissement. Le chargé de déploiement et l'équipe NEXTBOXX n'ont pas cette liste.
 
 ## Traiter un ticket
 
@@ -71,7 +73,7 @@ Les tickets de la file **Clients** ont une priorité, qui fixe l’engagement :
 | P3 · Question d’usage                  | réponse sous 1 jour ouvré      | jours ouvrés                   | a reçu une réponse                    |
 | P4 · Demande d’évolution               | réponse sous 10 jours ouvrés   | jours ouvrés                   | a reçu une réponse                    |
 
-Les jours ouvrés excluent les jours fériés, et la journée va de 8 h 30 à 17 h 30 (heure de Lomé) : un P3 créé le mardi à 17 h 15 est dû le mercredi à 17 h 15. Un P1 créé à 22 h est dû à 2 h. L’administrateur règle ces délais.
+Les jours ouvrés excluent les jours fériés, et la journée va de 8 h 30 à 17 h 30 (heure de Lomé) : un P3 créé le mardi à 17 h 15 est dû le mercredi à 17 h 15. Un P1 créé à 22 h est dû à 2 h. Ces délais sont des réglages : l'administrateur les prépare, la Direction les valide.
 
 Au statut **En attente du demandeur**, le délai d’un P2, P3 ou P4 est suspendu, et reprend à sa réponse. Celui d’un P1 ne s’arrête jamais. Un ticket traité après son échéance porte **Traité hors délai**, même une fois clos.
 
@@ -131,7 +133,7 @@ Un ticket **P1** (créé, devenu P1 ou rouvert) alerte la personne d’astreinte
 
 Répondez par l’un de ces trois gestes : **Accuser réception** (onglet **Alertes de nuit**), **Prendre en charge** (fiche du ticket) ou une réponse au demandeur. Une note interne ne compte pas. **Accuser réception** prend le ticket en charge à votre nom.
 
-Sans accusé après **30 minutes** (délai réglable par l’administrateur), le suppléant est alerté, puis, après le même délai, le responsable Support, à défaut la Direction. Une personne en congé ou sans compte actif est sautée, et l’écran le dit. Les tickets des revendeurs (TKN) ne passent pas par l’astreinte.
+Sans accusé après **30 minutes** (délai réglable dans les Paramètres), le suppléant est alerté, puis, après le même délai, le responsable Support, à défaut la Direction. Une personne en congé ou sans compte actif est sautée, et l’écran le dit. Les tickets des revendeurs (TKN) ne passent pas par l’astreinte.
 
 ## Sauvegardes {#sauvegardes}
 
@@ -185,7 +187,7 @@ Chaque ligne donne l'établissement, son vendeur, la marque et la formule (le no
 À repérer :
 
 - **Serveur non déclaré** : l'installation n'a pas encore de serveur enregistré ;
-- **Clé sur deux serveurs** : la même clé est vue sur deux serveurs. C'est anormal : signalez-le à l'administrateur ;
+- **Clé sur deux serveurs** : la même clé est vue sur deux serveurs. C'est anormal : l'administrateur et la Direction sont prévenus comme vous ; voyez avec l'administrateur ;
 - **Lecture seule** ou **Révoquée** : la licence ne fonctionne plus normalement ; regardez aussi l'état de la maintenance ;
 - maintenance **Incluse** (première année), **Facturée** (échéance affichée) ou **Suspendue** (impayée).
 
@@ -211,7 +213,7 @@ Chaque lecture est enregistrée au journal, à votre nom. Ne lisez ces paramètr
 - Déposer ou remplacer les paramètres d'accès : ils sont fournis par le revendeur ou par l'administrateur. S'ils manquent, le message **Aucun paramètre d'accès fourni** s'affiche : demandez-les.
 - Modifier un revendeur, ses commandes ou sa maintenance.
 
-À qui s'adresser : l'**administrateur** pour une clé, un serveur à enregistrer ou à changer, une clé sur deux serveurs ; le **responsable commercial** ou la **Direction** pour un revendeur ou une maintenance impayée.
+À qui s'adresser : l'**administrateur** pour une clé, un serveur à enregistrer ou à changer, une clé sur deux serveurs ; la **Direction** pour un revendeur ou une maintenance impayée.
 
 ## Chargé de déploiement {#charge-de-deploiement}
 

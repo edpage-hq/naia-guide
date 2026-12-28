@@ -124,7 +124,7 @@ Quand une séance de présentation est prévue (par exemple la séance ERA du 30
 
 Votre liste **Mes fiches** montre aussi, pour les écoles que vous suivez, la **décision retenue** par le responsable commercial une fois prise (invitée, attente, non retenue), jamais celle des écoles d'un autre membre. Pour une école invitée, touchez **Confirmer** quand elle vous a confirmé sa venue (**Annuler la confirmation** revient en arrière).
 
-Ce que signifie le score : six notes (taille jusqu'à 2, besoin jusqu'à 3, équipement 1, influence 1, présence à la séance jusqu'à 2, suivi 1). À **7 ou plus** (seuil par défaut, réglé par l'administrateur), l'école est proposée pour une invitation ; à **5 ou 6** (seuil de liste d'attente par défaut), pour la liste d'attente ; en dessous, elle n'est pas invitée à cette séance. Un seul critère obligatoire à « Non » (établissement d'enseignement, en activité, décideur identifié, numéro WhatsApp vérifié) suffit pour ne pas l'inviter, quel que soit le score. Le score et la décision sont une **proposition** : c'est le responsable commercial qui décide des invitations.
+Ce que signifie le score : six notes (taille jusqu'à 2, besoin jusqu'à 3, équipement 1, influence 1, présence à la séance jusqu'à 2, suivi 1). À **7 ou plus** (seuil par défaut, réglé par edPage group), l'école est proposée pour une invitation ; à **5 ou 6** (seuil de liste d'attente par défaut), pour la liste d'attente ; en dessous, elle n'est pas invitée à cette séance. Un seul critère obligatoire à « Non » (établissement d'enseignement, en activité, décideur identifié, numéro WhatsApp vérifié) suffit pour ne pas l'inviter, quel que soit le score. Le score et la décision sont une **proposition** : c'est le responsable commercial qui décide des invitations.
 
 Si l'école est **déjà suivie par un autre membre**, aucune seconde piste n'est créée : la fiche est transmise au responsable commercial et vous le voyez à l'envoi, sans accès à la piste.
 
@@ -212,7 +212,7 @@ Dès qu'un document vous a été envoyé à signer, **Mes documents** figure aus
 
 ### Deux régimes de paiement
 
-La commission se paie selon l'un de deux régimes. Une **date de bascule**, fixée par l'administrateur sur décision de la Direction (réglage « Paiement des commissions à l'encaissement : date de bascule »), les sépare. Les fiches déjà émises avant cette date finissent leur cours normalement.
+La commission se paie selon l'un de deux régimes. Une **date de bascule**, choisie par la Direction (réglage « Paiement des commissions à l'encaissement : date de bascule »), les sépare. Les fiches déjà émises avant cette date finissent leur cours normalement.
 
 **Avant la date de bascule (ancien régime).** Le 1er de chaque mois, Naia établit votre **fiche de commissions** du mois précédent, par marque. Validez-la ou contestez-la sous 5 jours ouvrés ; sans réponse, elle est considérée comme validée. Une fiche validée est payée sous 5 jours ouvrés, avec son reçu.
 

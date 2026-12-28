@@ -42,7 +42,9 @@ Tickets are sorted into **queues**:
 - **Commercial network**: independent sales agents, referrers and influence partners, with an answer within 24 business hours;
 - **NEXTBOXX**: teaching questions and admission decisions, routed to the NEXTBOXX team.
 
-Approved resellers don't write in these queues: their technical requests go through their own space, and the administrator handles them.
+Approved resellers don't write in these queues: their technical requests go through their own space (`TKN` tickets). The support agent and the administrator handle them.
+
+**Reseller tickets (support agent).** **Support and operations > Resellers**: open a ticket, **Take in charge**, answer, then choose the status after sending. An **internal note** is not shown to the reseller. You are alerted of a new ticket and of a P1 not taken in charge by its delay. For a white label institution, name neither edPage, nor Naia, nor a brand (Naia refuses to send it), and never contact the institution. Deployment officers and the NEXTBOXX team do not have this list.
 
 ## Handling a ticket
 
@@ -71,7 +73,7 @@ Tickets of the **Clients** queue have a priority, which sets the commitment:
 | P3 · Question of use               | answer within 1 business day      | business days               | answered                     |
 | P4 · Request for a change          | answer within 10 business days    | business days               | answered                     |
 
-Business days exclude public holidays, and the day runs from 8:30 a.m. to 5:30 p.m. (Lomé time): a P3 opened on Tuesday at 5:15 p.m. is due on Wednesday at 5:15 p.m. A P1 opened at 10 p.m. is due at 2 a.m. The administrator sets these delays.
+Business days exclude public holidays, and the day runs from 8:30 a.m. to 5:30 p.m. (Lomé time): a P3 opened on Tuesday at 5:15 p.m. is due on Wednesday at 5:15 p.m. A P1 opened at 10 p.m. is due at 2 a.m. These delays are settings: the administrator prepares them, Management validates them.
 
 With the status **Waiting for the requester**, the delay of a P2, P3 or P4 is suspended, and resumes with their reply. A P1’s never stops. A ticket handled after its deadline shows **Handled late**, even once closed.
 
@@ -131,7 +133,7 @@ A **P1** ticket (opened, become P1 or reopened) alerts the person on call, **at 
 
 Answer with one of these three: **Acknowledge** (**Night alerts** tab), **Take in charge** (ticket page) or a reply to the requester. An internal note does not count. **Acknowledge** takes the ticket in charge in your name.
 
-Without acknowledgement after **30 minutes** (the administrator can change the delay), the deputy is alerted, then, after the same delay, the head of Support, or else the Direction. A person on leave or without an active account is passed over, and the screen says so. The resellers’ tickets (TKN) do not go through on-call duty.
+Without acknowledgement after **30 minutes** (the delay can be changed in Settings), the deputy is alerted, then, after the same delay, the head of Support, or else the Direction. A person on leave or without an active account is passed over, and the screen says so. The resellers’ tickets (TKN) do not go through on-call duty.
 
 ## Backups {#backups}
 
@@ -185,7 +187,7 @@ Each row gives the institution, its seller, the brand and formula (the reseller'
 What to look for:
 
 - **Server not declared**: the installation has no registered server yet;
-- **Key on two servers**: the same key is seen on two servers. That's abnormal: report it to the administrator;
+- **Key on two servers**: the same key is seen on two servers. That's abnormal: the administrator and Management are warned as you are; see it with the administrator;
 - **Read only** or **Revoked**: the licence no longer works normally; also check the maintenance state;
 - maintenance **Included** (first year), **Billed** (due date shown) or **Suspended** (unpaid).
 
@@ -211,7 +213,7 @@ Each reading is written to the journal, under your name. Only read these setting
 - File or replace the access settings: the reseller or the administrator provides them. If they're missing, the message **No access settings provided** shows: ask for them.
 - Change a reseller, their orders or their maintenance.
 
-Whom to ask: the **administrator** for a key, a server to register or change, a key on two servers; the **sales manager** or **Management** for a reseller or unpaid maintenance.
+Whom to ask: the **administrator** for a key, a server to register or change, a key on two servers; **Management** for a reseller or unpaid maintenance.
 
 ## Deployment officer
 

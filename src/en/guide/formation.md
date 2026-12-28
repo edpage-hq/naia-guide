@@ -8,10 +8,10 @@ Keep the training catalogue, sessions and validations.
 
 This guide is for the **training manager** and the **trainer**, internal or external. Not everyone has the same rights in **Training**:
 
-- **catalogue, sessions, enrolments, attendance and validation**: the training manager, the administrator, Management and the sales manager;
-- **role-play** of an independent sales agent: the training manager, the sales manager and Management (not the administrator);
+- **catalogue, sessions, enrolments, attendance and validation**: the training manager, Management and the sales manager;
+- **role-play** of an independent sales agent: the training manager, the sales manager and Management;
 - **quiz import** and attaching a question bank: the administrator and the training manager;
-- **resellers' technical training** (CI-07): the administrator and the training manager.
+- **resellers' technical training** (CI-07): the training manager.
 
 The codes (CI-07…) are explained in the [glossary](./glossaire).
 
@@ -27,7 +27,7 @@ The codes (CI-07…) are explained in the [glossary](./glossaire).
 
 ## Catalogue and sessions
 
-The **Training** page has three tabs: **To validate**, **Sessions** and **Catalogue**. It opens on **To validate** when enrolments are waiting, otherwise on **Sessions**. At the top of the page, **New course** and, for the administrator and the training manager, **Quiz**.
+The **Training** page has three tabs: **To validate**, **Sessions** and **Catalogue**. It opens on **To validate** when enrolments are waiting, otherwise on **Sessions**. At the top of the page, **New course** and, for the training manager, **Quiz**.
 
 - Each training has a title, an audience (sales actors, external contractors and experts, clients, employees…), an optional brand, a duration and a format.
 - In **Catalogue**, **Plan a session** creates its sessions: dates, place or video link, trainer and number of seats.
@@ -74,7 +74,7 @@ Attempts are unlimited, with a wait after a fail: setting "Wait between two quiz
 
 ## Resellers' technical training
 
-On an approved reseller's file (**Sales & marketing > Reseller management**), **Brands and prices** tab, the administrator or the training manager validates, for each brand, the **technical training** (server preparation and set-up, called CI-07): a **Validate the training** button dates it and writes it to the audit log. It is the third step of the approval, with the contract signed and the entry fee collected. The reseller has no "My training" page.
+On an approved reseller's file (**Sales & marketing > Reseller management**), **Brands and prices** tab, the training manager validates, for each brand, the **technical training** (server preparation and set-up, called CI-07): a **Validate the training** button dates it and writes it to the audit log. It is the third step of the approval, with the contract signed and the entry fee collected. The reseller has no "My training" page.
 
 ## New version of a training
 
