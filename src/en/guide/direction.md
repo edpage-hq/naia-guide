@@ -184,7 +184,7 @@ Its figure **Commissions paid in the month, on time** covers the commissions pai
 - **Influence partner rules**: in **Sales & marketing > Leads, prospects and discounts > Prices**, at the bottom of the page, under **Influence partner rules**, click **Edit** and enter the **effective date** (empty: nothing changes). The effective date must be after today; once reached, it can no longer be changed or emptied, while the other settings still can. Tell the influence partners. Commissions already created are not recalculated.
 - **Codes brand by brand**: in **Codes**, **Brands to decide** lists the cases left to you (a brand in use without being entrusted, ELEIS, or a code kept active without an annex). Nothing is cut or activated until you decide. Open a case, or the **Brands** button of a row, then **Add the brand**, **Pause**, **Resume** or **Close the brand**, with a reason.
 - **Send contracts and annexes** (top of **Codes**, you alone): each active member who has not signed the common contract of 9 December 2026 receives it, with the annex of their brands. Nothing is sent without this click, and nobody is blocked. The texts are "draft" versions: have them validated by the legal counsel before sending.
-- **Prices** (**Price grid** page): prices come first, one table per brand, with each offer's **History**. The administrator keeps the offers and public prices; only you enter a promotional period (**Change the price**, then **Promotion (Direction)**). See [Offers and prices](#offers-and-prices). Your settings come after the tables: the partner code discount rate (**Edit**) and the influence partner rules.
+- **Prices** (**Price grid** page): prices come first, one table per brand, with each offer's **History**. The administrator keeps the offers and public prices; only you enter a promotional period (**Change the price**, then **Promotion (Direction)**). See [Offers and prices](#offers-and-prices). After the tables come the partner code discount rate (**Change in the general settings**) and your influence partner rules.
 - **Expense requests**: in **Finance > Expenses and payments > Expenses**, **Validate** or **Reject** (reason required). You decide everything the Unit manager does not. A request of your own that you validate is marked **Validated by its author**; your deputy never validates their own. See [Requesting an expense](./introduction#requesting-an-expense).
 - **Refusing an expense already paid** with edPage's money: state **Who pays it back?** (by default, the person who entered it). The amount is followed in the **To pay back** tab until it returns to the cash desk. Only you can **Give up** what is left, with a reason. Nothing is to be paid back after a personal advance or for bank fees.
 - **Unit manager ceiling**: **Finance > Finance settings**, **Expenses** tab (25,000 FCFA to start with).
@@ -231,7 +231,9 @@ The **Settings** screen (**Settings and access > General settings > Settings**) 
 
 **Changing a value yourself.** Your change applies with no other approval, on the chosen effective date (never in the past), with a reason. The history keeps the old value.
 
-**Without your approval.** The administrator changes these alone: **Withholding on commissions**, **Share of who led to the payment (commission split)**, **New-country bonus**, **Default referrer rate**, **Minimum rate of a project referrer** and **Maximum rate of a project referrer**. The partner-code discount rate remains yours.
+**Without your approval.** The administrator changes these alone: **Withholding on commissions**, **Share of who led to the payment (commission split)**, **New-country bonus**, **Default referrer rate**, **Minimum rate of a project referrer** and **Maximum rate of a project referrer**.
+
+The **partner code discount rate** is changed directly, by you or by the administrator, with a reason and an effective date, without approval.
 
 Points to watch:
 
@@ -240,7 +242,7 @@ Points to watch:
 - **Daily licence verification** (Licences tab): "Daily verification enforced" stays on **No** until ERA has put the daily call into service; no alert goes out before. The alert and read-only delays are in the same tab.
 - **Other network delays and rates**: contractor trial length, quiz threshold and delays, contest windows, reseller delays, lead protection. All are listed, with their default value, in the [back-office settings](./administrateur#back-office-settings).
 
-**Set on other screens, by you** (they do not appear in Settings): the Unit manager ceiling and the thresholds of payment orders and payroll charges (**Accounts, means and lists**), the partner code discount rate (**Prices**), the payment details printed on the SEDVER renewal invoice and the account in charge of the "Hébergement SEDVER" projects (**SEDVER messages**).
+**Set on other screens, by you** (they do not appear in Settings): the Unit manager ceiling and the thresholds of payment orders and payroll charges (**Accounts, means and lists**), the payment details printed on the SEDVER renewal invoice and the account in charge of the "Hébergement SEDVER" projects (**SEDVER messages**).
 
 ## Notification texts
 
@@ -306,7 +308,7 @@ From **Settings and access > Users and roles > Delegations**, appoint an interna
 
 ## Approved resellers
 
-**Sales & marketing > Reseller management** lists the approved resellers, outside Togo, by country, brand and status. You create a reseller (**New reseller**: company name, country, signatory; Togo is refused), then, on its file:
+**Sales & marketing > Reseller management** lists the approved resellers, outside Togo, by country, brand and status. You create a reseller (**New reseller**: company name, country, signatory; Togo is refused); the [sales manager](./responsable-commercial#resellers) also prepares files, contracts, orders and quotes, and only you approve, activate and suspend. Then, on its file:
 
 **Register of installations and reading access settings.** **Clients and contracts > Installations** is the single register of ERA installations: seller (edPage, network, reseller), hosting, domain, last verification, status. The access settings of an institution's server (host, username, secret) are provided by the reseller, the contractor outside Togo or the administrator, who cannot read them back. You read them, like the support agents and deployment officers (Support & Operations team), with **Read the access settings**: one institution at a time, and every reading is written to the audit log (never their content). The same line appears under **Institution > Licence** on the customer's lead.
 
@@ -369,7 +371,7 @@ The administrator keeps the reseller prices, which you read in **Settings and ac
 
 **Dedicated lines.** **Dedicated lines** (the reseller's file, **Installations and maintenance** tab) keeps the quotes for setting up in the name of an institution and for SMS or WhatsApp packs: **New quote**, then **Quote accepted: attach** to attach the line to the installation (or **Cancel the quote**). Billing follows the quote, outside Naia. The **Switch to the reseller's brand** type is for an institution activated in standard: when the quote is accepted, it moves to white label (only if the acceptance test of the reseller's version is recorded).
 
-**N2 support.** **Support and operations > Resellers** lists the resellers' N2 tickets (`TKN-YYYY-NNN`). The administrator answers them; you read them. Three figures at the top (**Late to be taken**, **Open P1**, **Not taken yet**) count all open tickets. The list of open tickets puts first those late to be taken in charge, then follows priority (P1 to P4). Below the list, the **indicators of the quarter**: tickets by priority, delays kept to take them in charge and to solve them. The delays (P1 2 h, P2 4 h, P3 1 day, P4 2 working days; solution P1 1 day, P2 2 days; a working day is 9 h, counted in working hours from 8:30 to 17:30 Lomé time, a range set in the Support tab) are set in **Settings > Resellers**. A P1 not taken in charge by its delay alerts you, once. A ticket for an institution whose maintenance is cut off is refused with its reason.
+**N2 support.** **Support and operations > Resellers** lists the resellers' N2 tickets (`TKN-YYYY-NNN`). The administrator and the support agent answer them; you read them. Three figures at the top (**Late to be taken**, **Open P1**, **Not taken yet**) count all open tickets. The list of open tickets puts first those late to be taken in charge, then follows priority (P1 to P4). Below the list, the **indicators of the quarter**: tickets by priority, delays kept to take them in charge and to solve them. The delays (P1 2 h, P2 4 h, P3 1 day, P4 2 working days; solution P1 1 day, P2 2 days; a working day is 9 h, counted in working hours from 8:30 to 17:30 Lomé time, a range set in the Support tab) are set in **Settings > Resellers**. A P1 not taken in charge by its delay alerts you, once. A ticket for an institution whose maintenance is cut off is refused with its reason.
 
 ### Terminating a reseller
 

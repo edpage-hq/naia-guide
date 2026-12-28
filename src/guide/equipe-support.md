@@ -42,7 +42,9 @@ Les tickets sont rangés en **files** :
 - **Réseau commercial** : commerciaux indépendants, apporteurs et partenaires d'influence, avec une réponse sous un jour ouvré ;
 - **NEXTBOXX** : questions pédagogiques et décisions d'admission, routées à l'équipe NEXTBOXX.
 
-Les revendeurs agréés n'écrivent pas dans ces files : leurs demandes techniques passent par leur propre espace, et c'est l'administrateur qui les traite.
+Les revendeurs agréés n'écrivent pas dans ces files : leurs demandes techniques passent par leur propre espace (tickets `TKN`). L'agent support et l'administrateur les traitent.
+
+**Tickets des revendeurs (agent support).** **Support et opérations > Revendeurs** : ouvrez un ticket, **Prendre en charge**, répondez, puis choisissez le statut après envoi. Une **note interne** n'est pas montrée au revendeur. Vous êtes alerté d'un nouveau ticket et d'un P1 non pris en charge à son délai. Pour un établissement en marque blanche, ne nommez ni edPage, ni Naia, ni une marque (Naia refuse l'envoi), et ne contactez jamais l'établissement. Le chargé de déploiement et l'équipe NEXTBOXX n'ont pas cette liste.
 
 ## Traiter un ticket
 
@@ -185,7 +187,7 @@ Chaque ligne donne l'établissement, son vendeur, la marque et la formule (le no
 À repérer :
 
 - **Serveur non déclaré** : l'installation n'a pas encore de serveur enregistré ;
-- **Clé sur deux serveurs** : la même clé est vue sur deux serveurs. C'est anormal : signalez-le à l'administrateur ;
+- **Clé sur deux serveurs** : la même clé est vue sur deux serveurs. C'est anormal : l'administrateur et la Direction sont prévenus comme vous ; voyez avec l'administrateur ;
 - **Lecture seule** ou **Révoquée** : la licence ne fonctionne plus normalement ; regardez aussi l'état de la maintenance ;
 - maintenance **Incluse** (première année), **Facturée** (échéance affichée) ou **Suspendue** (impayée).
 

@@ -102,7 +102,18 @@ Ces écrans sont dans **Ventes et marketing > Gestion du réseau**.
 
 ## Revendeurs
 
-**Ventes et marketing > Gestion des revendeurs** se lit : la liste des revendeurs agréés hors du Togo et leur fiche. La fiche présente l'identité et le contact du revendeur, puis quatre onglets : **Marques et prix**, **Commandes**, **Installations et maintenance** et **Exclusivités**. Quand un revendeur détient l'exclusivité d'un pays, d'une marque et d'un pôle, la validation d'une candidature qui les vise est refusée ; l'autre pôle reste ouvert. La Direction tient la fiche, le contrat et l'agrément ; l'administrateur crée le compte et tient les barèmes. Le registre **Installations** (menu **Clients et contrats**) liste les établissements équipés par les revendeurs, sans leurs clés de licence. Le code `EDR-` d'un revendeur n'est jamais dans la liste des **Codes**, et une vente d'un revendeur ne donne aucune commission à un commercial, un apporteur ou un partenaire d'influence, même si l'établissement leur était rattaché.
+**Ventes et marketing > Gestion des revendeurs** est à vous pour la préparation : la liste des revendeurs agréés hors du Togo et leur fiche. La fiche présente l'identité et le contact du revendeur, puis quatre onglets : **Marques et prix**, **Commandes**, **Installations et maintenance** et **Exclusivités**. Quand un revendeur détient l'exclusivité d'un pays, d'une marque et d'un pôle, la validation d'une candidature qui les vise est refusée ; l'autre pôle reste ouvert. L'administrateur peut aussi créer le compte d'un revendeur, et tient les barèmes. Le registre **Installations** (menu **Clients et contrats**) liste les établissements équipés par les revendeurs, sans leurs clés de licence. Le code `EDR-` d'un revendeur n'est jamais dans la liste des **Codes**, et une vente d'un revendeur ne donne aucune commission à un commercial, un apporteur ou un partenaire d'influence, même si l'établissement leur était rattaché.
+
+Vous pouvez :
+
+- créer un revendeur (**Nouveau revendeur**), ce qui crée son compte et l'invite ;
+- modifier son identité et ajouter une marque à sa fiche ;
+- envoyer le contrat et les annexes à signer ;
+- enregistrer une exclusivité : la Direction confirme la liste des membres en place avant l'envoi de l'avenant ;
+- préparer les commandes d'activation et les devis, les envoyer ou les annuler avant paiement ;
+- tenir la version en marque blanche, les devis de lignes dédiées et la liste des établissements d'un revendeur résilié.
+
+La Direction garde seule les validations (marque, lignes, recette de la marque blanche, paiement en deux tranches, dérogations), la signature d'edPage, la suspension et la résiliation, la levée d'une exclusivité, **l'activation d'une commande** et le **passage en marque blanche**. La Caisse encaisse. Les clés de licence ne vous sont pas montrées.
 
 **Demandes de sites sous exclusivité.** Une demande d'un site avec un code d'un partenaire d'influence (EDI-), dans un pays où un revendeur a une exclusivité en marque blanche, arrive en piste non attribuée avec la liste des membres en place : ouvrez-la et **Attribuer** à l'un d'eux (seuls les membres de la liste sont proposés). Sans membre en place, la demande va au revendeur et vous ne la voyez pas. Un commercial retiré ou absent de la liste ne peut plus recevoir de piste sur ces pôles.
 

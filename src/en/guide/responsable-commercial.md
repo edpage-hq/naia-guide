@@ -102,7 +102,18 @@ These screens are under **Sales & marketing > Network management**.
 
 ## Resellers
 
-**Sales & marketing > Reseller management** is read-only for you: the list of approved resellers outside Togo and their file. The file shows the reseller's identity and contact, then four tabs: **Brands and prices**, **Orders**, **Installations and maintenance** and **Exclusivities**. When a reseller holds an exclusivity for a country, brand and pole, validating an application aimed at them is refused; the other pole stays open. The Direction keeps their file, contract and approval; the administrator creates the account and keeps the price lists. The **Installations** register (**Clients and contracts** menu) lists the institutions equipped by the resellers, without their licence keys. A reseller's `EDR-` code is never in the **Codes** list, and a reseller's sale earns no commission for a sales agent, a referrer or an influence partner, even if the school was attached to them.
+**Sales & marketing > Reseller management** is yours for preparation: the list of approved resellers outside Togo and their file. The file shows the reseller's identity and contact, then four tabs: **Brands and prices**, **Orders**, **Installations and maintenance** and **Exclusivities**. When a reseller holds an exclusivity for a country, brand and pole, validating an application aimed at them is refused; the other pole stays open. The administrator can also create a reseller's account, and keeps the price lists. The **Installations** register (**Clients and contracts** menu) lists the institutions equipped by the resellers, without their licence keys. A reseller's `EDR-` code is never in the **Codes** list, and a reseller's sale earns no commission for a sales agent, a referrer or an influence partner, even if the school was attached to them.
+
+You can:
+
+- create a reseller (**New reseller**), which creates their account and invites them;
+- change their identity and add a brand to their file;
+- send the contract and annexes for signature;
+- record an exclusivity: Management confirms the list of members in place before the amendment is sent;
+- prepare activation orders and quotes, send them or cancel them before payment;
+- keep the white label version, the dedicated-line quotes and the list of institutions of a terminated reseller.
+
+Only Management approves (brand, lines, white label acceptance test, payment in two installments, waivers), signs for edPage, suspends or terminates, lifts an exclusivity, **activates an order** and **switches to white label**. The Cashier collects payments. Licence keys are not shown to you.
 
 **Website requests under an exclusivity.** A website request carrying an influence partner code (EDI-), in a country where a reseller holds a white label exclusivity, arrives as an unassigned lead with the list of members in place: open it and **Assign** it to one of them (only the members on the list are offered). With no member left the request goes to the reseller and you do not see it. A removed commercial, or one who is not on the list, can no longer be given a lead on these poles.
 

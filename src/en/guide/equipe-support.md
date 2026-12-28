@@ -42,7 +42,9 @@ Tickets are sorted into **queues**:
 - **Commercial network**: independent sales agents, referrers and influence partners, with an answer within 24 business hours;
 - **NEXTBOXX**: teaching questions and admission decisions, routed to the NEXTBOXX team.
 
-Approved resellers don't write in these queues: their technical requests go through their own space, and the administrator handles them.
+Approved resellers don't write in these queues: their technical requests go through their own space (`TKN` tickets). The support agent and the administrator handle them.
+
+**Reseller tickets (support agent).** **Support and operations > Resellers**: open a ticket, **Take in charge**, answer, then choose the status after sending. An **internal note** is not shown to the reseller. You are alerted of a new ticket and of a P1 not taken in charge by its delay. For a white label institution, name neither edPage, nor Naia, nor a brand (Naia refuses to send it), and never contact the institution. Deployment officers and the NEXTBOXX team do not have this list.
 
 ## Handling a ticket
 
@@ -185,7 +187,7 @@ Each row gives the institution, its seller, the brand and formula (the reseller'
 What to look for:
 
 - **Server not declared**: the installation has no registered server yet;
-- **Key on two servers**: the same key is seen on two servers. That's abnormal: report it to the administrator;
+- **Key on two servers**: the same key is seen on two servers. That's abnormal: the administrator and Management are warned as you are; see it with the administrator;
 - **Read only** or **Revoked**: the licence no longer works normally; also check the maintenance state;
 - maintenance **Included** (first year), **Billed** (due date shown) or **Suspended** (unpaid).
 

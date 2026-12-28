@@ -35,15 +35,15 @@ Naia warns you through the **Home** page, through notifications, and through wha
 
 ## What you do not open {#who-to-ask}
 
-| For                                                         | Ask                                                                                     |
-| ----------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| Projects, project requests, amendments, blocking a project  | [Management](./direction#projects-and-clients)                                          |
-| Client records, data takeover, client contracts, due dates  | [Management](./direction#merge-records)                                                 |
-| Quotes, invoices, credit notes, collections, payment orders | The [cashier](./caissier) prepares, [Management](./direction#sales-documents) validates |
-| Register transfers, expenses, payroll charges               | Management                                                                              |
-| Leads, codes, discounts, applications, commercial contracts | The [sales manager](./responsable-commercial) and Management                            |
-| A reseller's file, approval, orders, exclusivities          | [Management](./direction#approved-resellers); technical training: the training manager  |
-| Client tickets                                              | The [support team](./equipe-support)                                                    |
+| For                                                         | Ask                                                                                                                                                                  |
+| ----------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Projects, project requests, amendments, blocking a project  | [Management](./direction#projects-and-clients)                                                                                                                       |
+| Client records, data takeover, client contracts, due dates  | [Management](./direction#merge-records)                                                                                                                              |
+| Quotes, invoices, credit notes, collections, payment orders | The [cashier](./caissier) prepares, [Management](./direction#sales-documents) validates                                                                              |
+| Register transfers, expenses, payroll charges               | Management                                                                                                                                                           |
+| Leads, codes, discounts, applications, commercial contracts | The [sales manager](./responsable-commercial) and Management                                                                                                         |
+| A reseller's file, approval, orders, exclusivities          | [Management](./direction#approved-resellers) and, for preparation, the [sales manager](./responsable-commercial#resellers); technical training: the training manager |
+| Client tickets                                              | The [support team](./equipe-support)                                                                                                                                 |
 
 HR files and payroll belong to the HR manager and Management. Your own expense requests are made in **Home > My expense requests**.
 
@@ -60,7 +60,7 @@ Under **Settings and access > Users and roles**:
 - Also create from **Users** the accounts of external experts the HR manager must be able to assign to a project.
 - **Invite**: a user only sees the **Invite** page (**Settings and access** menu) if you tick, on their account, "Can invite users (delegate account creation for their own team)". This is optional: without it, they ask for an account through an account request. An invitation can only give the roles planned for their role (for example an Engineering and projects account invites external contractors and collaborators).
 - **Account requests**: handle the creation or removal requests sent by the HR manager. Create the account (form or invitation), then mark the request handled; a removal **closes** the account and takes away its roles.
-- **New reseller** (**Users** menu): create the account of an approved reseller, outside Togo. Management then keeps its file.
+- **New reseller** (**Users** menu): create the account of an approved reseller, outside Togo. Management or the sales manager then keeps its file.
 - For an independent sales agent or a referrer, choose the **brands entrusted** on their page (with the country and poles when creating). Under a reseller's exclusivity for that country, brand and poles, the creation is refused with a message. A brand is withdrawn after 15 days' notice; entrusting it again during the notice cancels the withdrawal.
 
 ## Access rights {#access-rights}
@@ -134,6 +134,8 @@ The **Settings** screen (**Settings and access > General settings > Settings**) 
 
 You change these settings **alone**, with no validation: **Withholding on commissions**, **Share of who led to the payment (commission split)**, **New-country bonus**, **Default referrer rate**, **Minimum rate of a project referrer** and **Maximum rate of a project referrer**.
 
+The **partner code discount rate** (Commercial tab, 0 to 20%) is also changed without approval, by you or by Management, with a mandatory reason and an effective date.
+
 Two switches must **stay off until the ERA team confirms** its side is ready (already decided by Management):
 
 - **Payment in two installments** (Payments tab): leave it on "No". While it is "No", the option is offered nowhere;
@@ -141,7 +143,7 @@ Two switches must **stay off until the ERA team confirms** its side is ready (al
 
 The commission switchover date, "Per-payment commissions: switchover date" (Commissions tab), stays empty until Management picks the date.
 
-**What you do not see.** The Unit manager ceiling, the thresholds of payment orders and payroll charges, the partner-code discount rate, the SEDVER payment details and the SEDVER project manager are not in Settings: Management sets them from **Accounts, means and lists**, **Prices** and **SEDVER messages**. A few settings have their own screen, like the contractor objectives (see [Settings and registers](#settings-and-registers)). The brands' **commission rates**, with their durations, are reserved to Management: they are neither in Settings nor in your audit log. To have one changed, ask Management.
+**What you do not see.** The Unit manager ceiling, the thresholds of payment orders and payroll charges, the SEDVER payment details and the SEDVER project manager are not in Settings: Management sets them from **Accounts, means and lists** and **SEDVER messages**. A few settings have their own screen, like the contractor objectives (see [Settings and registers](#settings-and-registers)). The brands' **commission rates**, with their durations, are reserved to Management: they are neither in Settings nor in your audit log. To have one changed, ask Management.
 
 The defaults below are the former values. The signed contract texts (15 days' notice, the 70% / 30% split and the six-month trial of the contractor contract) keep their value: changing one of these settings means the Direction publishes a new template version. The SEDVER renewal message texts stay editable by the Direction: if the ladder changes, it adjusts the durations quoted in their text.
 
@@ -245,7 +247,7 @@ The codes quoted in the labels (EDI-, CI-08, BCA…) are explained in the [gloss
 | Prepaid purchase for exclusivity, white label   | 5 activations  | Activations paid when the amendment is signed (prepaid route).                                                                                                                                           |
 | Inactivity of a member in place (exclusivity)   | 12 months      | Months without a sale or a lead after which a member on an exclusivity's list is flagged to the Direction, which may remove them.                                                                        |
 | List of establishments of a terminated reseller | 15 days        | Days a reseller whose contract ended has to hand over the list of its establishments and their contacts.                                                                                                 |
-| Taking a P1 ticket in charge                    | 2 hours        | Working hours (within the working day, Lomé time) to take a blocking N2 ticket in charge; after that, the Direction and the administrator are alerted.                                                   |
+| Taking a P1 ticket in charge                    | 2 hours        | Working hours (within the working day, Lomé time) to take a blocking N2 ticket in charge; after that, the Direction, the administrator and Support are alerted.                                          |
 | Taking a P2 ticket in charge                    | 4 hours        | Working hours (within the working day, Lomé time) to take a major N2 ticket in charge.                                                                                                                   |
 | Taking a P3 ticket in charge                    | 9 hours        | Working hours (within the working day, Lomé time) to take a minor N2 ticket in charge. With the 8:30 to 17:30 day, 9 h = 1 working day and 18 h = 2 working days.                                        |
 | Taking a P4 ticket in charge                    | 18 hours       | Working hours (within the working day, Lomé time) to take an N2 request in charge. With the 8:30 to 17:30 day, 9 h = 1 working day and 18 h = 2 working days.                                            |
@@ -359,9 +361,9 @@ Management keeps the resellers' files: see [the Management guide](./direction#ap
 
 **Register of installations and access settings.** **Clients and contracts > Installations** lists **every** ERA installation, whoever sold it (edPage, the network or a reseller), with the seller, hosting, domain, last verification and status (status filter). You can **Fill in the server** (hosting mode, domain, access settings): the settings are encrypted and you **cannot read them back**, since only the Direction and the Support & Operations team read them, with an audit log line for each reading. The side service is called **server preparation of the institution**.
 
-**Signed licence keys.** In the register (**Clients and contracts > Installations**), **Hosting and key** column, only the administrator and Management see the licence key; **Register the server** and **Change server** are reserved for you. When the ERA team gives you its server's **domain** and **fingerprint**, use **Register the server**: Naia issues the signed key, you copy it (**Copy the key** button, viewable again later) and hand it to the ERA team. This applies to a direct sale as well as to a reseller that has no fingerprint yet. If the server or the address changes, **Change server** (reason required) issues a new key and revokes the old ones. ERA checks its key with Naia every day: with no check for 3 days, you and the reseller get the "Key not verified" alert; at 7 days the installation goes **Read only**, then back to **Active** at the next check. These alerts are only sent once **Daily verification required** is set to "Yes" (Settings > Licences). Leave it on "No" until the ERA team confirms the daily call is live.
+**Signed licence keys.** In the register (**Clients and contracts > Installations**), **Hosting and key** column, only the administrator and Management see the licence key; **Register the server** and **Change server** are reserved for you. When the ERA team gives you its server's **domain** and **fingerprint**, use **Register the server**: Naia issues the signed key, you copy it (**Copy the key** button, viewable again later) and hand it to the ERA team. This applies to a direct sale as well as to a reseller that has no fingerprint yet. If the server or the address changes, **Change server** (reason required) issues a new key and revokes the old ones. ERA checks its key with Naia every day: with no check for 3 days, you and the reseller get the "Key not verified" alert; at 7 days the installation goes **Read only**, then back to **Active** at the next check. These alerts are only sent once **Daily verification required** is set to "Yes" (Settings > Licences). Leave it on "No" until the ERA team confirms the daily call is live. The "Key on two servers" alert reaches you too, as it does Management and Support.
 
-**N2 support** (level-2 support takes over what the reseller cannot solve alone): **Support and operations > Resellers**. The list of open tickets puts first those late to be taken in charge, then follows priority. Open a ticket, **Take in charge** (at the top of the page), answer, then choose the status after sending. An **internal note** stays between you. For a white label institution, the reseller forwards the answer as it is: name neither edPage, nor Naia, nor a brand (Naia refuses to send it), and never contact the institution.
+**N2 support** (level-2 support takes over what the reseller cannot solve alone): **Support and operations > Resellers**. The support agent handles these tickets with you. The list of open tickets puts first those late to be taken in charge, then follows priority. Open a ticket, **Take in charge** (at the top of the page), answer, then choose the status after sending. An **internal note** stays between you. For a white label institution, the reseller forwards the answer as it is: name neither edPage, nor Naia, nor a brand (Naia refuses to send it), and never contact the institution.
 
 **Domain names.** In the **Domain names** tab of the installations register, you can **Record the holder** of an ERA institution's domain (institution, reseller or SEDVER) and read the domains **To transfer**. The **permanent keys** are reserved to the Direction. An installation whose permanent key is on the register is no longer flagged "Key not verified" nor put to read only for that.
 
