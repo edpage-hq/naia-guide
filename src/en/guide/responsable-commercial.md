@@ -4,19 +4,17 @@ layout: doc
 
 # Guide — Sales manager
 
-Run the sales network: leads, codes, discounts, applications, contracts and commissions.
+Run the sales network: leads, codes, discounts, applications and contracts.
 
 Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)). The acronyms on this page (ERA, ELEIS, NEXTBOXX, SEDVER, BCA…) are explained in the [glossary](./glossaire). Your first sign-in (code received by e-mail, terms of use) is described in the [introduction](./introduction).
 
 ## Every day
 
-**On Home** ("My tasks" block), five groups:
+**On Home** ("My tasks" block), three groups:
 
 - **Leads to assign**: leads with no sales agent;
 - **Applications to review**;
-- **Discounts to decide** (left unanswered, they close on the 3rd working day);
-- **Contested commission statements**: the old-regime monthly sheets contested by their beneficiary; you settle them;
-- **Contested commission payments**: you see them, but **only Management decides** on a payment contest.
+- **Discounts to decide** (left unanswered, they close on the 3rd working day).
 
 **What only arrives by notification**: a deadline missed by a sales agent (first contact, proposal, follow-up), a participation request on a lead, a conflict on a session field sheet, the decision to take 15 days before a trial ends, the maintenance due date of a terminated reseller's establishment, and the monthly lead report when it is ready.
 
@@ -24,7 +22,7 @@ Two-factor authentication is mandatory for you (see [Account security](./introdu
 
 **Every morning.** Open **Home**: assign the leads, rule on the discounts, review the applications. Look at the list of late leads and your notifications.
 
-**Every month.** Read the **Monthly report** and the **Partner videos**, review the contracts whose trial is ending, the contested commissions and the follow-up of terminated resellers.
+**Every month.** Read the **Monthly report** and the **Partner videos**, review the contracts whose trial is ending and the follow-up of terminated resellers.
 
 ## Leads
 
@@ -44,6 +42,38 @@ For an offer with a **Free amount**, or whose price is entered at the sale (doma
 ### Monthly report
 
 **Monthly report** (**Sales & marketing > Sales results**) gives, for each month gone by, the report of each brand (ERA, ELEIS, NEXTBOXX, SEDVER): the network's total, then each member. It is drawn up on its own on the 1st of the month at 6 a.m. and you are told when it is ready. Filter by month, brand and member; **Export to Excel** takes the view on screen. Reassigned and released leads are counted for the member who held them before. The months before this report went live are not fully rebuilt.
+
+## Sales results {#results}
+
+**Sales & marketing > Sales results > Sales** gives the **Sales amount** and the **Number of sales** of the chosen period (from 1 January to today if you choose nothing), then their detail **By brand**, **By member**, **By channel**, **By country** and **By month**, and the **List of sales**. Amounts are in FCFA. Filter by brand, member, channel and country. Only the Direction can export.
+
+A sale is a proposal with a confirmed payment, a NEXTBOXX learner's file with a paid installment, or a paid reseller order. It is counted once, at the date of its first payment. Refunds paid are taken off; a sale refunded in full is not counted. The **Not set** line gathers the sales without a brand (SEDVER), without a member (direct sale) or without a country. Project invoices and WHMCS hosting invoices are not counted.
+
+## Sales activities {#activities}
+
+**Sales & marketing > Sales actions > Activities** lists the sessions, contests, events, interviews, offers, campaigns and other actions, with their type, brand, dates and status: **Draft**, **To validate**, **Validated**, **In progress**, **Report due**, **Completed** or **Cancelled**. Three filters: type, brand, status.
+
+### Preparing and getting it validated
+
+**New activity** saves a draft: type, brand, title, objective, audience, dates, place or channel, person in charge and budget. The budget is an activity budget (BDA), created and submitted under Finance, Budgets, on a line of the annual budget; the Direction or a Unit manager creates it. A budget serves one activity only.
+
+**Submit for validation** sends the activity to the Direction. The activity's page says under "Before submitting" what is missing: person in charge, dates to come, submitted budget. Changing a submitted activity puts it back in draft. Whoever created or submitted it does not validate it. Validating commits the budget; it is refused if the line of the annual budget is not enough.
+
+Sessions are created from the **Sessions** tab: their activity is created with them, as "Validated", with no validation to ask. The title, brand, date and place are changed on the session.
+
+### Participants and publication
+
+On a validated activity, **Invite** adds a network member or a free name. **Publish to members** shows it on the home page of the sales agents, influence partners and business introducers, who may register themselves; members already invited are then told. While it is not published, no member sees it or is told about it. **Withdraw from home page** is no longer possible once a member has registered. From the first day, mark each one **Present** or **Absent**.
+
+**Cancel the activity** asks for a reason and cannot be undone from the activity. Registered members are told. Cancelling the activity of a session also cancels the session. The budget of a validated activity stays committed after it is cancelled.
+
+### Results and report
+
+The page counts the leads and sales that have the activity as their origin. New leads created by the field sheets of a session are tied automatically; for the others, **Tie the lead** (a lead recorded since the activity began, of the same brand). A lead keeps its first origin.
+
+The **Actual cost** comes from the Cash desk: the payments of the expenses whose **Sales activity** field names the activity.
+
+From the last day, **Write the report** asks for the lessons and completes the activity. Sessions past before this follow-up are already "Completed"; **Add the lessons** remains possible. You can attach files (PDF, JPG or PNG, 10 MB at most).
 
 ## Sessions
 
@@ -72,13 +102,36 @@ These screens are under **Sales & marketing > Network management**.
 
 ## Resellers
 
-**Sales & marketing > Reseller management** is read-only for you: the list of approved resellers outside Togo and their file. The file shows the reseller's identity and contact, then four tabs: **Brands and prices**, **Orders**, **Installations and maintenance** and **Exclusivities**. When a reseller holds an exclusivity for a country, brand and pole, validating an application aimed at them is refused; the other pole stays open. Creating them, the contract, the approval and the price lists are kept by the administrator and the Direction. The **Installations** register (**Clients and contracts** menu) lists the institutions equipped by the resellers, without their licence keys. A reseller's `EDR-` code is never in the **Codes** list, and a reseller's sale earns no commission for a sales agent, a referrer or an influence partner, even if the school was attached to them.
+**Sales & marketing > Reseller management** is yours for preparation: the list of approved resellers outside Togo and their file. The file shows the reseller's identity and contact, then four tabs: **Brands and prices**, **Orders**, **Installations and maintenance** and **Exclusivities**. When a reseller holds an exclusivity for a country, brand and pole, validating an application aimed at them is refused; the other pole stays open. The administrator can also create a reseller's account, and keeps the price lists. The **Installations** register (**Clients and contracts** menu) lists the institutions equipped by the resellers, without their licence keys. A reseller's `EDR-` code is never in the **Codes** list, and a reseller's sale earns no commission for a sales agent, a referrer or an influence partner, even if the school was attached to them.
+
+You can:
+
+- create a reseller (**New reseller**), which creates their account and invites them;
+- change their identity and add a brand to their file;
+- send the contract and annexes for signature;
+- record an exclusivity: Management confirms the list of members in place before the amendment is sent;
+- prepare activation orders and quotes, send them or cancel them before payment;
+- keep the white label version, the dedicated-line quotes and the list of institutions of a terminated reseller.
+
+**A contract, annex or amendment you send.** After the reseller signs, Management counter-signs for edPage. Until then the file says the document awaits the signature of edPage, the brand cannot be approved and the exclusivity does not start. Your draft exclusivity holds the country, brand and poles; only Management can cancel it. Management may also refuse to sign: you receive the reason, and you can send a new document.
+
+Only Management approves (brand, lines, white label acceptance test, payment in two installments, waivers), signs for edPage, suspends or terminates, lifts an exclusivity, **activates an order** and **switches to white label**. The Cashier collects payments. Licence keys are not shown to you.
 
 **Website requests under an exclusivity.** A website request carrying an influence partner code (EDI-), in a country where a reseller holds a white label exclusivity, arrives as an unassigned lead with the list of members in place: open it and **Assign** it to one of them (only the members on the list are offered). With no member left the request goes to the reseller and you do not see it. A removed commercial, or one who is not on the list, can no longer be given a lead on these poles.
 
 ### Terminated reseller: direct follow-up
 
 The establishments of a terminated reseller are followed by edPage. When their maintenance falls due, you receive an alert: propose the yearly maintenance to them (20 % of the catalogue price). When the establishment accepts, open the reseller's page, **Installations and maintenance** tab, and click **Maintenance renewal accepted**: for a white-label installation, this asks the ERA team to switch it to the edPage brand. **Write to the establishment** sends an e-mail to its contact and records it in the audit log.
+
+## Reseller demos {#demos}
+
+**Sales & marketing > Reseller management > Demos** lists the demo requests (a reseller's record shows their own, under their orders). You are notified of a new request.
+
+1. Create the trial account at the brand: Naia does not create it.
+2. **Record the trial account**: address, login and start date. Write no password and give it to the reseller outside Naia. The trial lasts 60 days, the first day included.
+3. Otherwise, **Refuse the request**, with a reason the reseller will read.
+
+The demo is **Created** before its first day, then **Running**, then **Ended** after its last day. You and the reseller are told once before the end. When an order of this institution, for this brand, is paid, **Attach the sale** makes the demo **Converted**.
 
 ## Requests from the brands' websites
 
@@ -103,14 +156,9 @@ Both screens are under **Sales & marketing > Network management**.
 - **Make a referrer**: at the top of a sales agent's contract page, this button makes them a referrer, with a reason. They keep their number (`ED-…` becomes `EDA-…`), their clients and their leads; their sales agent contract is closed and a referrer contract starts the same day. Their brands are withdrawn: reassign their leads if needed. Naia sends the member the amendment and the referral agreement, which they sign with a single code: the change applies once both are signed, and a refusal is reported to you. You can also record a change already signed outside Naia. The other way round takes a new training and a new contract.
 - **Notify a member**: on the contract page, **Documents and authorisations** tab, the **Documents** section lists the member's documents and their status. **Notify** prepares a draft (trial review, notice, formal notice, immediate termination, brand or country withdrawal, suspension of an influence partner's code) from a signed document; the Direction sends it. It has no automatic effect on the contract.
 
-## Sales commissions
+## Commissions
 
-**Sales commissions** (**Finance** menu) shows all beneficiaries' commissions. Two regimes follow one another. The **switchover date** is set by Management and entered by the administrator: before it, and while it is not set, the old regime applies.
-
-- **Old regime: monthly sheets.** The beneficiary validates the sheet or contests it within 5 days. When they contest it ("Contested"), you settle it (**Settle and validate**). Sheets already issued run their course after the switchover.
-- **New regime: one line per payment.** Each client payment creates a commission line, paid 3 working days later. A line has a status: **To pay**, **Held** (three reasons: country legal validation pending, NEXTBOXX withdrawal period, project completion certificate), **Suspended** (written dispute from the institution), **Paid**, **Contested** or **Cancelled**. The beneficiary no longer has a sheet to validate: they receive a **monthly statement**, a document with no validation.
-- From the date of the commission validation set by Management, new lines carry the states **Pending**, **Prepared**, **Validated** and **Paid**: Administration (finance) prepares them, Management validates them. You read them without acting.
-- **A member contesting a payment**: it shows in the "Payment contests" section and on your home page, but **Management decides** (payment stands, complement or overpayment).
+You do not open the members' commissions. The Direction decides contested statements and payments.
 
 ### Influence partner rules and ELEIS
 
@@ -128,11 +176,23 @@ At the top of the **Training** page, **Brands without a complete training** list
 
 ## Client records
 
+When Support receives a request from a client without maintenance or subscription, it can pass it on to you: you are notified, with the client, the subject and a contact to call back.
+
 **Clients and contracts > Clients**: one record per client, projects and brands together. You create a record (**New organization**) and edit it. Every new brand customer already has one: look for it before creating another. The first attachment code recorded stays the client's. Merging two records belongs to Management and the finance Administration.
 
 ## Client contracts
 
 **Clients and contracts > Contracts and appendices** and the **Contracts** tab of a record: you read the contracts, their amounts and their PDF. Administration (finance) draws them up and Management authorises them.
+
+## End of warranty and maintenance {#warranties}
+
+**Clients and contracts > Due dates and reminders > Project warranties** lists the projects under warranty. A month before the end, the project becomes **To propose**: it is on your **Home** page and you receive a notice. Propose the maintenance to the client, then **Record the answer**:
+
+- **They accept**: attach the signed maintenance contract, enter the yearly amount and the first due date. A due date is created, then every year. The answer no longer changes.
+- **They decline**: write the reason.
+- **Ask again**: choose the date; the project comes back that day.
+
+The cashier sees the same list and can record the answer.
 
 ## Client due dates {#echeances}
 

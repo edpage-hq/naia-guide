@@ -110,6 +110,10 @@ Dans **Réseau commercial > Mon activité > Bilan mensuel**, Naia établit tout 
 
 Une piste compte pour vous à l'étape où vous l'avez fait passer, tant qu'elle était à vous : si elle est réattribuée ensuite, elle compte en « réattribuées », mais vos contacts et vos passages d'étape restent à votre actif.
 
+## Activités ouvertes {#activites}
+
+Votre accueil montre les activités de vente (séances, concours, événements…) ouvertes aux membres. Ouvrez-en une pour voir ses dates, son lieu et son objectif, puis **M'inscrire**. L'inscription se fait tant que l'activité n'est ni passée ni annulée. Si vous êtes invité à une activité publiée, ou si une activité à laquelle vous êtes inscrit est annulée, une notification vous le dit.
+
 ## Fiche terrain
 
 Quand une séance de présentation est prévue (par exemple la séance ERA du 30 janvier 2027), vous évaluez chaque école visitée avec la **fiche terrain**, depuis votre téléphone. Elle apparaît dans **Réseau commercial > Mes pistes** dès qu'une marque vous est confiée.
@@ -120,7 +124,7 @@ Quand une séance de présentation est prévue (par exemple la séance ERA du 30
 
 Votre liste **Mes fiches** montre aussi, pour les écoles que vous suivez, la **décision retenue** par le responsable commercial une fois prise (invitée, attente, non retenue), jamais celle des écoles d'un autre membre. Pour une école invitée, touchez **Confirmer** quand elle vous a confirmé sa venue (**Annuler la confirmation** revient en arrière).
 
-Ce que signifie le score : six notes (taille jusqu'à 2, besoin jusqu'à 3, équipement 1, influence 1, présence à la séance jusqu'à 2, suivi 1). À **7 ou plus** (seuil par défaut, réglé par l'administrateur), l'école est proposée pour une invitation ; à **5 ou 6** (seuil de liste d'attente par défaut), pour la liste d'attente ; en dessous, elle n'est pas invitée à cette séance. Un seul critère obligatoire à « Non » (établissement d'enseignement, en activité, décideur identifié, numéro WhatsApp vérifié) suffit pour ne pas l'inviter, quel que soit le score. Le score et la décision sont une **proposition** : c'est le responsable commercial qui décide des invitations.
+Ce que signifie le score : six notes (taille jusqu'à 2, besoin jusqu'à 3, équipement 1, influence 1, présence à la séance jusqu'à 2, suivi 1). À **7 ou plus** (seuil par défaut, réglé par edPage group), l'école est proposée pour une invitation ; à **5 ou 6** (seuil de liste d'attente par défaut), pour la liste d'attente ; en dessous, elle n'est pas invitée à cette séance. Un seul critère obligatoire à « Non » (établissement d'enseignement, en activité, décideur identifié, numéro WhatsApp vérifié) suffit pour ne pas l'inviter, quel que soit le score. Le score et la décision sont une **proposition** : c'est le responsable commercial qui décide des invitations.
 
 Si l'école est **déjà suivie par un autre membre**, aucune seconde piste n'est créée : la fiche est transmise au responsable commercial et vous le voyez à l'envoi, sans accès à la piste.
 
@@ -208,7 +212,7 @@ Dès qu'un document vous a été envoyé à signer, **Mes documents** figure aus
 
 ### Deux régimes de paiement
 
-La commission se paie selon l'un de deux régimes. Une **date de bascule**, fixée par l'administrateur sur décision de la Direction (réglage « Paiement des commissions à l'encaissement : date de bascule »), les sépare. Les fiches déjà émises avant cette date finissent leur cours normalement.
+La commission se paie selon l'un de deux régimes. Une **date de bascule**, choisie par la Direction (réglage « Paiement des commissions à l'encaissement : date de bascule »), les sépare. Les fiches déjà émises avant cette date finissent leur cours normalement.
 
 **Avant la date de bascule (ancien régime).** Le 1er de chaque mois, Naia établit votre **fiche de commissions** du mois précédent, par marque. Validez-la ou contestez-la sous 5 jours ouvrés ; sans réponse, elle est considérée comme validée. Une fiche validée est payée sous 5 jours ouvrés, avec son reçu.
 
@@ -223,6 +227,8 @@ La commission se paie selon l'un de deux régimes. Une **date de bascule**, fix�
 - La page a trois onglets : **Lignes**, **Relevés** (fiches et relevés mensuels) et **Contestations**. Elle s'ouvre sur ce qui vous attend, par exemple une fiche à valider.
 - Chaque mois, Naia établit votre **relevé** (« Relevés mensuels », dans **Commissions**) : la liste des lignes du mois écoulé avec leur état, les reprises et le net. C'est un **document** : il n'y a **rien à valider**.
 - Vous pouvez **contester un paiement** depuis la ligne payée (bouton « Contester ce paiement », à côté de son reçu), avec un motif, **dans les 5 jours ouvrés après la date du reçu** ; le dernier jour compte, le bouton disparaît ensuite. Votre référent et la Direction sont avertis, et la Direction vous répond avec un motif **sous 10 jours ouvrés** : paiement maintenu, complément à verser (une nouvelle ligne, payée comme les autres) ou trop-perçu à reprendre (déduit de votre prochain ordre). La ligne payée n'est jamais modifiée.
+
+**Exporter**, en haut de la page **Mes commissions**, télécharge vos lignes dans un fichier Excel, avec les filtres choisis. Le fichier donne le nom du client, jamais ses coordonnées.
 
 ### Commissions validées par la Direction {#commissions-validees}
 

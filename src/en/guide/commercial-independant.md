@@ -110,6 +110,10 @@ In **Sales network > My activity > Monthly report**, Naia draws up your report f
 
 A lead counts for you at the step you moved it to, while it was yours: if it is reassigned afterwards, it counts as « reassigned », but your contacts and your steps stay yours.
 
+## Open activities {#activities}
+
+Your home page shows the sales activities (sessions, contests, events…) open to members. Open one to see its dates, place and objective, then **Register**. You can register as long as the activity is neither past nor cancelled. If you are invited to a published activity, or an activity you registered to is cancelled, a notification tells you.
+
 ## Field sheet
 
 When a presentation session is planned (for example the ERA session of 30 January 2027), you assess each school you visit with the **field sheet**, from your phone. It appears under **Sales network > My leads** as soon as a brand is entrusted to you.
@@ -120,7 +124,7 @@ When a presentation session is planned (for example the ERA session of 30 Januar
 
 Your **My sheets** list also shows, for the schools you follow, the **decision taken** by the sales manager once made (invited, waiting, not retained), never the one for another member's schools. For an invited school, tap **Confirm** when it has confirmed it is coming (**Cancel confirmation** undoes it).
 
-What the score means: six notes (size up to 2, need up to 3, equipment 1, influence 1, attendance at the session up to 2, follow-up 1). At **7 or more** (the default threshold, set by the administrator), the school is proposed for an invitation; at **5 or 6** (the default waiting-list threshold), for the waiting list; below that, it is not invited to this session. A single mandatory criterion at "No" (teaching establishment, active, decision maker identified, WhatsApp number verified) is enough not to invite it, whatever the score. The score and the decision are a **proposal**: the sales manager decides the invitations.
+What the score means: six notes (size up to 2, need up to 3, equipment 1, influence 1, attendance at the session up to 2, follow-up 1). At **7 or more** (the default threshold, set by edPage group), the school is proposed for an invitation; at **5 or 6** (the default waiting-list threshold), for the waiting list; below that, it is not invited to this session. A single mandatory criterion at "No" (teaching establishment, active, decision maker identified, WhatsApp number verified) is enough not to invite it, whatever the score. The score and the decision are a **proposal**: the sales manager decides the invitations.
 
 If the school is **already followed by another member**, no second lead is created: the sheet is passed on to the sales manager and you see it on sending, without access to the lead.
 
@@ -208,7 +212,7 @@ Once a document has been sent to you to sign, **My documents** also appears in *
 
 ### Two payment regimes
 
-A commission is paid under one of two regimes. A **switchover date**, set by the administrator on the Direction's decision (setting "Per-payment commissions: switchover date"), separates them. Sheets already issued before that date run their course normally.
+A commission is paid under one of two regimes. A **switchover date**, chosen by the Direction (setting "Per-payment commissions: switchover date"), separates them. Sheets already issued before that date run their course normally.
 
 **Before the switchover date (old regime).** On the 1st of each month, Naia draws up your **commission sheet** for the previous month, by brand. Validate or contest it within 5 business days; without an answer, it's deemed validated. A validated sheet is paid within 5 business days, with its receipt.
 
@@ -223,6 +227,8 @@ A commission is paid under one of two regimes. A **switchover date**, set by the
 - The page has three tabs: **Lines**, **Statements** (monthly sheets and statements) and **Disputes**. It opens on what awaits you, for example a sheet to validate.
 - Each month Naia draws up your **statement** ("Monthly statements", in **Commissions**): the lines of the past month with their state, the take-backs and the net. It is a **document**: there is **nothing to validate**.
 - You can **contest a payment** from the paid line ("Contest this payment" button, next to its receipt), with a reason, **within 5 working days of the receipt date**; the last day counts, and the button disappears afterwards. Your referent and the Direction are notified, and the Direction answers with a reason **within 10 working days**: payment stands, complement to pay (a new line, paid like the others) or overpayment to take back (deducted from your next order). The paid line itself is never changed.
+
+**Export**, at the top of the **My commissions** page, downloads your lines as an Excel file, with the filters you chose. The file gives the client's name, never their contact details.
 
 ### Commissions validated by Management {#validated-commissions}
 

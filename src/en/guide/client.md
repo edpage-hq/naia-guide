@@ -16,7 +16,7 @@ Open **Home**: look first at the **Documents to validate**, then at your billing
 
 The deadlines to know:
 
-- **Unpaid invoice**: you're reminded after the due date. If the delay persists, the Direction or the administrator can block your project: you keep access, but the project's progress is suspended until it's unblocked;
+- **Unpaid invoice**: you're reminded after the due date. If the delay persists, the Direction can block your project: you keep access, but the project's progress is suspended until it's unblocked;
 - **Quote**: a quote not signed after 30 days expires;
 - **Document to sign**: a document not signed in time expires, and you have to ask for a new one.
 
@@ -24,18 +24,20 @@ The deadlines to know:
 
 After signing in, the home page (**Home** menu) gathers:
 
-- your projects, by status (active, blocked for non-payment, completed), with direct access to their page;
+- your projects, by stage (framing, offer, in progress, delivered, closed, cancelled), and those blocked for non-payment, with direct access to their page;
 - your milestones reached and pending;
 - your upcoming billing due dates, with overdue invoices highlighted;
 - the documents waiting for your approval.
 
 ## Following a project's progress
 
-At the top of a project's page: its reference, status and amount. Below, tabs group the information:
+At the top of a project's page: its reference, status and amount. Below, tabs group the information (signing your quote opens the project):
 
-- **Milestones**: the project's phases and milestones, then a Gantt view of the whole. **Tasks**: the details of tasks in progress.
-- **Documents**: the project documents, your signatures, the reports and the shared files. **Team**: the people assigned to your project. **Messages**: messaging.
+- **Milestones**: the project's phases and milestones, then a Gantt view of the whole.
+- **Documents**: the project documents, your signatures, the reports and the shared files. **Messages**: messaging.
 - **Billing**: your invoices, your payments and, if there is one, the amendment.
+
+When edPage group brings an external contractor onto your project, they see your name, never your contact details, amounts or invoices.
 
 At each non-billable milestone reached, your project manager can leave a **report**, visible from the **Milestones** tab. Some milestones also include a **demo link** to a working version of the project at that stage.
 
@@ -55,7 +57,7 @@ Some documents need your signature, from your project's **Documents** tab (the a
 
 - the **delivery note**, when a deliverable or equipment is handed over;
 - the **certificate of completion**, when the project closes;
-- an **amendment**, if any, once the administrator has prepared it. The **Amendments** section only appears then;
+- an **amendment**, if any, once edPage group has prepared it. The **Amendments** section only appears then;
 - the **quote** and the **reports**: the **progress report** (RA) and the **project report** (RP).
 
 You sign with a code sent by e-mail: open the document, read it to the end, click **Get my signing code**, enter the code, then **Sign**. You can also **Refuse** with a reason. Once edPage has signed too, you receive the sealed PDF copy by e-mail. A signed progress report (RA) validates its milestone. A quote not signed after 30 days expires.
@@ -74,6 +76,8 @@ Maintenance is optional and paid in advance. Without it, your software keeps wor
 
 A past date without an invoice shows **Awaiting invoice**. You are late only after the payment date of the invoice.
 
+If you accept the maintenance proposed at the end of a project's warranty, its due date appears here every year.
+
 ## Billing and payment
 
 Each billable milestone validated by your project manager produces an invoice: the deposit at the first milestone, an interim invoice next, the balance at the last. Any equipment is invoiced in full before it's ordered.
@@ -87,7 +91,7 @@ From the **Billing** tab:
 - download the **receipt** for each confirmed payment. It's also sent to you by e-mail.
 
 ::: warning Unpaid invoice
-If a payment stays overdue, Management or the administrator can block your project until it's settled. You keep access to the project: you can still view, talk, sign and pay your invoices. Only the project's progress (starting new tasks, validating milestones) is paused until it's unblocked.
+If a payment stays overdue, Management can block your project until it's settled. You keep access to the project: you can still view, talk, sign and pay your invoices. Only the project's progress (starting new tasks, validating milestones) is paused until it's unblocked.
 :::
 
 ## Communication
@@ -106,4 +110,5 @@ If you bought ERA, ELEIS or a SEDVER service, you don't necessarily have a Naia 
 - **Physical infrastructure**: the infrastructure installed at your site (server, network…) appears on a line of its own on the proposal.
 - **Customer area**: the support team sends you a personal link to your edPage customer area. There you create and follow your requests, give or withdraw your consent to a remote intervention, find your proposals, their payment link and your receipts, and rate a resolved request.
 - **Support**: write to <support@edpage.net>. Each e-mail becomes a ticket, and your reply to a support e-mail adds to the same ticket.
+- **Resolved request**: confirm it in your customer area (**Confirm the resolution**, or a rating from 1 to 5), or write to us if the problem remains: the request is reopened. Without an answer within 3 business days, it is closed. After a serious blockage, edPage first writes an internal report: your confirmation is recorded and the request closes afterwards.
 - **Set-up training**: from your customer area, enrol your participants in the sessions planned for your organization, within the number of seats.

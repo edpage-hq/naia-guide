@@ -49,6 +49,10 @@ You signed the **business referral agreement (AA-03)** when you applied. It sets
 
 Your code is active **brand by brand**: the common agreement and the brand's annex signed, then its training and quiz passed. The page **Sales network > My contracts and entrusted brands > My brands** shows the state of each brand and what is left to do; **Read and sign the annex** opens the annex, **Ask for the brand** sends your request. A sale earns you a commission only if your code was active for the brand at the date of the sale. ELEIS has no module or quiz: the brand cannot be active. A brand **To decide** carries on as before until the Direction decides.
 
+## Open activities {#activities}
+
+Your home page shows the sales activities (sessions, contests, events…) open to members. Open one to see its dates, place and objective, then **Register**. You can register as long as the activity is neither past nor cancelled. If you are invited to a published activity, or an activity you registered to is cancelled, a notification tells you.
+
 ## My clients and sales
 
 **Sales network > My clients and sales** gathers the customers tied to your code.
@@ -68,7 +72,7 @@ Once a document has been sent to you to sign, **My documents** also appears in *
 
 ### Two payment regimes
 
-A commission is paid under one of two regimes. A **switchover date**, set by the administrator on the Direction's decision (setting "Per-payment commissions: switchover date"), separates them. Sheets already issued before that date run their course normally.
+A commission is paid under one of two regimes. A **switchover date**, chosen by the Direction (setting "Per-payment commissions: switchover date"), separates them. Sheets already issued before that date run their course normally.
 
 **Before the switchover date (old regime).** On the 1st of each month, Naia draws up your **commission sheet** for the previous month, by brand. From **Commissions**, validate or contest it within 5 business days; without an answer, it's deemed validated. A validated sheet is paid by the Cash module, with the method saved in your profile, and you receive its receipt.
 
@@ -81,10 +85,21 @@ A commission is paid under one of two regimes. A **switchover date**, set by the
 - If the client **disputes the payment in writing**, the matching lines and orders are **suspended** until the Cashier or the Direction settles it. A dispute made after payment changes nothing.
 - A line can also be **Contested**: you contested its payment and the Direction has to decide (see below).
 - The page has three tabs: **Lines**, **Statements** (monthly sheets and statements) and **Disputes**. It opens on what awaits you, for example a sheet to validate.
+- **Export**, at the top of the page, downloads your lines as an Excel file, with the filters you chose. The file gives the client's name, never their contact details.
 - Each month Naia draws up your **statement** ("Monthly statements", in **Sales network > My commissions**): the lines of the past month with their state, the take-backs and the net. It is a **document**: there is **nothing to validate**.
 - You can **contest a payment** from the paid line ("Contest this payment" button, next to its receipt), with a reason, **within 5 working days of the receipt date**; the last day counts, and the button disappears afterwards. Your referent and the Direction are notified, and the Direction answers with a reason **within 10 working days**: payment stands, complement to pay (a new line, paid like the others) or overpayment to take back (deducted from your next order). The paid line itself is never changed.
 
-Since V3, you no longer earn anything on edPage group's projects and services. Commissions already calculated on older projects remain due and still appear in your history.
+### Projects you brought {#projects-you-brought}
+
+When Management names you as the referrer of a project, you earn a commission at the rate set for that project, on what the client has actually paid. You need a signed business referral contract.
+
+- The commission is worked out once the client and edPage have both signed the project's **certificate of completion**, or the **delivery note** for the payments of its invoice. A payment received later earns its commission at once.
+- It is prepared by Administration (finance), validated by Management, then paid within **3 working days** of being worked out.
+- Follow it under **Sales network > My commissions**, block **Project commissions**: amount due, withholding, net, paid and status.
+- A refund to the client lowers the commission. If it is already paid, what was overpaid is taken from your next project commission.
+- On the project page, you follow the progress, without the amounts or the costs.
+
+Commissions already calculated on older projects remain due and appear in the same block.
 
 ### Commissions validated by Management {#validated-commissions}
 

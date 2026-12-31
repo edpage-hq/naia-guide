@@ -64,6 +64,10 @@ Dans **Mes vidéos**, enregistrez chaque vidéo (lien et date de publication) : 
 
 Les vidéos doivent être publiées sur **au moins 2 canaux** par mois (YouTube, TikTok, Instagram…) : Naia déduit le canal du lien. Si vous restez **60 jours sans enregistrer de vidéo**, votre code est **mis en pause** : il n'est plus partageable (un client qui le saisit voit « Code non actif ») et vous en êtes prévenu ainsi que le responsable commercial. Il redevient actif dès votre prochaine vidéo enregistrée.
 
+## Activités ouvertes {#activites}
+
+Votre accueil montre les activités de vente (séances, concours, événements…) ouvertes aux membres. Ouvrez-en une pour voir ses dates, son lieu et son objectif, puis **M'inscrire**. L'inscription se fait tant que l'activité n'est ni passée ni annulée. Si vous êtes invité à une activité publiée, ou si une activité à laquelle vous êtes inscrit est annulée, une notification vous le dit.
+
 ## Mes clients et ventes
 
 **Réseau commercial > Mes clients et ventes** réunit les clients rattachés à votre code.
@@ -83,7 +87,7 @@ Dès qu'un document vous a été envoyé à signer, **Mes documents** figure aus
 - **ELEIS** n'est pas encore ouvert au réseau : sous les nouvelles règles, une vente ELEIS envoyée alors qu'ELEIS n'était pas ouvert ne donne aucune commission, même s'il est ouvert ensuite.
 - Un client dont la remise est refusée ne vous rapporte rien. Si le refus intervient après coup (contrôle ou fraude constatée), ce qui reste de votre part sur ce client est repris sur votre relevé suivant.
 
-**Deux régimes de paiement, selon une date de bascule.** La date de bascule est fixée par l'administrateur (réglage « Paiement des commissions à l'encaissement : date de bascule »), sur décision de la Direction.
+**Deux régimes de paiement, selon une date de bascule.** La date de bascule est choisie par la Direction (réglage « Paiement des commissions à l'encaissement : date de bascule »).
 
 - **Avant cette date** (ancien régime) : le 1er de chaque mois, Naia établit une **fiche** de commissions pour le mois précédent. Validez-la ou contestez-la sous 5 jours ouvrés ; sans réponse, elle est considérée comme validée, puis payée.
 - **À partir de cette date** : chaque encaissement crée sa **propre ligne de commission**, payée sous 3 jours ouvrés (Mobile Money ou virement) avec un reçu de décaissement. Le **relevé mensuel** n'est plus qu'un récapitulatif, sans validation. Vous pouvez **contester un paiement** depuis son reçu sous 5 jours ouvrés ; la Direction décide sous 10 jours ouvrés. Ces délais sont les valeurs par défaut.
@@ -99,6 +103,8 @@ Une ligne de commission peut porter l'un de ces états :
 ::: warning Fraude
 À la deuxième fraude constatée par la Direction sur votre code, il est suspendu automatiquement.
 :::
+
+**Exporter**, en haut de la page **Mes commissions**, télécharge vos lignes dans un fichier Excel, avec les filtres choisis. Le fichier donne le nom du client, jamais ses coordonnées.
 
 ### Commissions validées par la Direction {#commissions-validees}
 

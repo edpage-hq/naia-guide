@@ -51,7 +51,9 @@ You sign a **common contract** (RV-02) once, then **one annex per brand**: RV-05
 3. **Pay the entry fee**, for software only: 750,000 FCFA for the standard formula, 1,000,000 FCFA for white label (excluding tax, ERA price list). It is paid **only once** and holds for all software. NEXTBOXX asks for none. It is collected at edPage group's Caisse, which sends you a numbered **receipt**;
 4. **Pass the brand's training.** For ERA, the technical training (preparing the institution's server, and set-up); for NEXTBOXX, the module and its quiz (80 %). Resellers are not offered the quiz online: edPage group checks that you passed and records it. Until you are approved, your contact at edPage group is the person who sent your invitation; otherwise see [Need help?](./support).
 
-When all of this is done, the Direction or the administrator **approves** you for the brand. These texts stay a "draft" version until the legal counsel has validated them.
+After you sign, a document may show **Awaiting the signature of edPage**: it binds edPage only once counter-signed, and the sealed copy is then sent to you. An exclusivity starts only then. If edPage does not sign it, the document shows **Refused by edPage** and a new one will be sent to you.
+
+When all of this is done, the Direction **approves** you for the brand. These texts stay a "draft" version until the legal counsel has validated them.
 
 A brand opened before the reseller annexes stays open: nothing is blocked while its annex is not signed.
 
@@ -102,6 +104,14 @@ Each installation shows its key, its **licences**, the **school licence type**, 
 **Server access settings.** On an installation's card, **Fill in the server** asks for the hosting mode (SEDVER turnkey or the institution's own server), ERA's address and, for the institution's own server, the host, protocol, username and access secret. These settings are **encrypted** and Naia **never** shows them back to you: only the Direction and the Support & Operations team read them, and every reading is written to the audit log. Entering new settings replaces the old ones. Do not send them by e-mail or in a ticket.
 
 **Licence key and daily verification.** Each installation's licence key is handed over when the order is activated; the ERA server presents it to Naia every day, with its fingerprint and address. You do not see the signed key: edPage (the administrator) registers it from the domain and fingerprint the ERA team provides. If a server changes address or machine, ask edPage to use "Change server": the old key is revoked. With no check for 3 days, you get the "Key not verified" alert; at 7 days the installation goes **Read only** until the next check (these alerts only go out once the administrator has switched on "Daily verification required", i.e. when ERA's daily call is in service; until then nothing is flagged).
+
+## Asking for a demo {#demos}
+
+**Sales network > My clients and sales**, **Demos** page: **Ask for a demo** for an institution (brand, name, country, contact and what to show), then **Send the request**. edPage creates the trial account by hand at the brand, for 60 days.
+
+You can only ask for a demo of an approved brand whose contract is signed. If you are suspended or the brand is not open, the page says why; a suspension for an unpaid balance closes the page. Only one demo is open at a time for an institution and a brand, and none for an institution someone else already follows.
+
+The page shows your demos only: **Requested**, **Created**, **Running**, **Ended**, **Converted** (the institution ordered) or **Refused**, with the reason. You are told when the account is ready; its address, login and dates are on the page. Naia keeps no password: edPage gives it to you directly. You are also told once before the trial ends.
 
 ## Paying in two installments
 

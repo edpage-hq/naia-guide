@@ -64,6 +64,10 @@ In **My videos**, record each video (link and publication date): it's the requir
 
 Videos must appear on **at least 2 channels** a month (YouTube, TikTok, Instagram…): Naia works out the channel from the link. If you go **60 days without recording a video**, your code is **paused**: it can no longer be shared (a client who enters it sees "Code not active") and both you and the sales manager are notified. It becomes active again with your next recorded video.
 
+## Open activities {#activities}
+
+Your home page shows the sales activities (sessions, contests, events…) open to members. Open one to see its dates, place and objective, then **Register**. You can register as long as the activity is neither past nor cancelled. If you are invited to a published activity, or an activity you registered to is cancelled, a notification tells you.
+
 ## My clients and sales
 
 **Sales network > My clients and sales** gathers the customers tied to your code.
@@ -83,7 +87,7 @@ Once a document has been sent to you to sign, **My documents** also appears in *
 - **ELEIS** is not open to the network yet: under the new rules, an ELEIS sale sent while ELEIS was not open earns no commission, even if it opens later.
 - A client whose discount is refused earns you nothing. If the refusal comes afterwards (check or fraud found), what's left of your share on that client is taken back on your next statement.
 
-**Two payment regimes, depending on a switchover date.** The administrator sets the switchover date (setting "Per-payment commissions: switchover date"), on the Direction's decision.
+**Two payment regimes, depending on a switchover date.** The Direction chooses the switchover date (setting "Per-payment commissions: switchover date").
 
 - **Before that date** (old regime): on the 1st of each month, Naia draws up a commission **sheet** for the previous month. Validate or contest it within 5 business days; without an answer it is deemed validated, then paid.
 - **From that date**: each payment collected creates its **own commission line**, paid within 3 business days (Mobile Money or bank transfer) with a disbursement receipt. The **monthly statement** is then only a summary, with nothing to validate. You can **contest a payment** from its receipt within 5 business days; the Direction decides within 10 business days. These delays are the default values.
@@ -99,6 +103,8 @@ A commission line can be in one of these states:
 ::: warning Fraud
 At the second fraud found by Management on your code, it's suspended automatically.
 :::
+
+**Export**, at the top of the **My commissions** page, downloads your lines as an Excel file, with the filters you chose. The file gives the client's name, never their contact details.
 
 ### Commissions validated by Management {#validated-commissions}
 

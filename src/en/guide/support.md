@@ -21,7 +21,7 @@ layout: doc
 | Technical issue   | Blocking error, page unreachable                                         |
 | Appeal            | Refused partner code discount that you think was justified               |
 
-Depending on the nature of your request, expect an answer within a few hours to one business day.
+The delay depends on the priority of your request: intervention within 4 hours for a blockage, a leak or a loss of data; correction within 5 business days for an anomaly; answer within one business day for a question of use, and within 10 business days for a request for a change. Once the request is resolved, confirm it: without an answer within 3 business days, it is closed. If the problem remains, reply before then: it is reopened.
 
 ## Sign-in code not received
 

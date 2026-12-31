@@ -16,7 +16,7 @@ Ouvrez **Accueil** : regardez d'abord les **Documents à valider**, puis vos éc
 
 Les délais à connaître :
 
-- **Facture impayée** : vous êtes relancé après l'échéance. Si le retard persiste, la Direction ou l'administrateur peut bloquer votre projet : vous gardez l'accès, mais la progression du projet est suspendue jusqu'au déblocage ;
+- **Facture impayée** : vous êtes relancé après l'échéance. Si le retard persiste, la Direction peut bloquer votre projet : vous gardez l'accès, mais la progression du projet est suspendue jusqu'au déblocage ;
 - **Devis** : un devis non signé au bout de 30 jours expire ;
 - **Document à signer** : un document non signé à temps expire, et il faut en demander un nouveau.
 
@@ -24,18 +24,20 @@ Les délais à connaître :
 
 Après connexion, la page d'accueil (menu **Accueil**) regroupe :
 
-- vos projets, par statut (actif, bloqué pour impayé, terminé), avec un accès direct à leur fiche ;
+- vos projets, par étape (cadrage, offre, en cours, livré, clôturé, annulé), et ceux bloqués pour impayé, avec un accès direct à leur fiche ;
 - vos jalons atteints et en attente ;
 - vos échéances de facturation à venir, avec les factures en retard mises en évidence ;
 - les documents qui attendent votre validation.
 
 ## Suivre l'avancement d'un projet
 
-En haut de la fiche d'un projet : sa référence, son statut et son montant. Dessous, des onglets regroupent les informations :
+En haut de la fiche d'un projet : sa référence, son statut et son montant. Dessous, des onglets regroupent les informations (la signature de votre devis ouvre le projet) :
 
-- **Jalons** : les phases du projet et leurs jalons, puis une vue Gantt de l'ensemble. **Tâches** : le détail des tâches en cours.
-- **Documents** : les documents du projet, vos signatures, les rapports et les fichiers partagés. **Équipe** : les personnes affectées à votre projet. **Messages** : la messagerie.
+- **Jalons** : les phases du projet et leurs jalons, puis une vue Gantt de l'ensemble.
+- **Documents** : les documents du projet, vos signatures, les rapports et les fichiers partagés. **Messages** : la messagerie.
 - **Facturation** : vos factures, vos paiements et, s'il y en a un, l'avenant.
+
+Quand edPage group fait intervenir un prestataire externe sur votre projet, il voit votre nom, jamais vos coordonnées, vos montants ni vos factures.
 
 À chaque jalon non facturable atteint, votre chef de projet peut laisser un **compte rendu**, visible depuis l'onglet **Jalons**. Certains jalons incluent aussi un **lien de démo** vers une version fonctionnelle du projet à cette étape.
 
@@ -55,7 +57,7 @@ Certains documents demandent votre signature, depuis l'onglet **Documents** de v
 
 - le **bon de livraison**, à la remise d'un livrable ou d'un équipement ;
 - l'**attestation de bonne fin d'exécution**, à la clôture du projet ;
-- un éventuel **avenant**, une fois qu'il a été préparé par l'administrateur. La section **Avenants** n'apparaît qu'à ce moment-là ;
+- un éventuel **avenant**, une fois qu'il a été préparé par edPage group. La section **Avenants** n'apparaît qu'à ce moment-là ;
 - le **devis** et les **rapports** : le **rapport d'avancement** (RA) et le **rapport de projet** (RP).
 
 Vous signez avec un code reçu par e-mail : ouvrez le document, lisez-le jusqu'au bout, cliquez sur **Recevoir mon code par e-mail**, saisissez le code puis **Signer**. Vous pouvez aussi **Refuser** en indiquant un motif. Quand edPage a aussi signé, vous recevez par e-mail l'exemplaire scellé en PDF. Un rapport d'avancement (RA) signé valide le jalon concerné. Un devis non signé au bout de 30 jours expire.
@@ -74,6 +76,8 @@ La maintenance est facultative et se paie d'avance. Sans elle, votre logiciel re
 
 Une date passée sans facture affiche **En attente de facture**. Vous n'êtes en retard qu'après la date de paiement de la facture.
 
+Si vous acceptez la maintenance proposée à la fin de la garantie d'un projet, son échéance apparaît ici chaque année.
+
 ## Facturation et paiement
 
 Chaque jalon facturable validé par votre chef de projet donne une facture : l'acompte au premier jalon, une facture intermédiaire ensuite, le solde au dernier. L'équipement éventuel est facturé en totalité avant sa commande.
@@ -87,7 +91,7 @@ Depuis l'onglet **Facturation** :
 - téléchargez le **reçu** de chaque paiement confirmé. Il vous est aussi envoyé par e-mail.
 
 ::: warning Facture impayée
-Si un paiement reste en retard, la Direction ou l'administrateur peut bloquer votre projet jusqu'à régularisation. Vous gardez l'accès au projet : vous pouvez toujours consulter, échanger, signer et régler vos factures. Seule la progression du projet (démarrage de nouvelles tâches, validation de jalons) est suspendue jusqu'au déblocage.
+Si un paiement reste en retard, la Direction peut bloquer votre projet jusqu'à régularisation. Vous gardez l'accès au projet : vous pouvez toujours consulter, échanger, signer et régler vos factures. Seule la progression du projet (démarrage de nouvelles tâches, validation de jalons) est suspendue jusqu'au déblocage.
 :::
 
 ## Communication
@@ -106,4 +110,5 @@ Si vous avez acheté ERA, ELEIS ou un service SEDVER, vous n'avez pas forcément
 - **Infrastructure physique** : l'infrastructure installée chez vous (serveur, réseau…) figure sur une ligne à part de la proposition.
 - **Espace client** : l'équipe support vous envoie un lien personnel vers votre espace client edPage. Vous y créez et suivez vos demandes, donnez ou retirez votre accord pour une intervention à distance, retrouvez vos propositions, leur lien de paiement et vos reçus, et notez une demande résolue.
 - **Support** : écrivez à <support@edpage.net>. Chaque e-mail devient un ticket, et votre réponse à un e-mail du support complète le même ticket.
+- **Demande résolue** : confirmez-le dans votre espace client (**Confirmer la résolution**, ou une note de 1 à 5), ou écrivez-nous si le problème persiste : la demande est rouverte. Sans réponse sous 3 jours ouvrés, elle est close. Après un blocage grave, edPage rédige d’abord un compte rendu interne : votre confirmation est enregistrée et la demande se clôt ensuite.
 - **Formation de mise en service** : depuis votre espace client, inscrivez vos participants aux sessions prévues pour votre établissement, dans la limite des places. Un participant dont vous indiquez l'adresse e-mail reçoit les informations de la session, puis ses changements ou son annulation.

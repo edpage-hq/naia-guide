@@ -6,7 +6,7 @@ layout: doc
 
 Tenir la Caisse : encaisser, émettre les reçus, payer, arrêter les comptes.
 
-La Caisse est le journal de trésorerie d'edPage group, en FCFA, réparti sur plusieurs caisses : espèces siège, mobile money, banque, NEXTBOXX (compte Kura) et SEDVER. Le caissier enregistre, l'administrateur valide, la Direction lit tout. La double authentification est obligatoire pour vous (voir [Sécurité du compte](./introduction#double-authentification)). Les sigles de cette page (BCA, Kura, WHMCS, SYSCOHADA…) sont expliqués dans le [glossaire](./glossaire).
+La Caisse est le journal de trésorerie d'edPage group, en FCFA, réparti sur plusieurs caisses : espèces siège, mobile money, banque, NEXTBOXX (compte Kura) et SEDVER. Le caissier enregistre, la Direction valide et lit tout. La double authentification est obligatoire pour vous (voir [Sécurité du compte](./introduction#double-authentification)). Les sigles de cette page (BCA, Kura, WHMCS, SYSCOHADA…) sont expliqués dans le [glossaire](./glossaire).
 
 ## Chaque jour
 
@@ -49,6 +49,19 @@ Chaque paiement identifié reçoit son **reçu** (`REC-AAAA-XXX`), envoyé en PD
 
 **Virements des clients** : un client qui déclare un virement joint sa preuve. Vérifiez-la sur le relevé ; si un virement en attente n'a pas de référence ou de justificatif, saisissez-les avant de valider. Puis validez (le reçu est émis dans la caisse Banque, ou celle que vous choisissez) ou refusez avec un motif, que le client voit.
 
+## Devis, factures et avoirs {#facturation}
+
+Dans **Finances > Facturation** :
+
+- **Devis**, **Factures pro forma**, **Factures**, **Bons de livraison** et **Avoirs** : vous les préparez, la **Direction les valide**. Un brouillon n'a pas de numéro et se modifie ou se supprime. La validation donne le numéro et fige la pièce. **Nouveau devis** et **Nouvelle facture** sont aussi dans les raccourcis.
+- **Envoyer** : sur une pièce validée, **Marquer comme envoyée** note l'envoi au client. Le client ne voit une facture qu'une fois envoyée. Seule une facture validée reçoit un paiement.
+- **Réponse à un devis** : sur un devis validé, **Marquer accepté** ou **Marquer refusé**.
+- **Pièce suivante**, sans rien ressaisir : **Créer la pro forma**, **Créer la facture**, **Convertir en facture** ou **Générer un bon de livraison**.
+- **Factures des jalons** : à la validation d'un jalon, Naia prépare la facture en brouillon.
+- **Corriger** : une facture validée se corrige par un **avoir**, validé par la Direction.
+
+Vous n'ouvrez pas les fiches des projets qui ne sont pas les vôtres. Pour un projet, adressez-vous à la Direction.
+
 ## Budgets {#budgets}
 
 Dans **Finances > Budgets**, vous consultez tous les budgets, leur réalisé et leur PDF, sans les modifier. Le réalisé vient de vos écritures : une dépense sans poste apparaît sur la ligne **Non affecté**.
@@ -58,13 +71,23 @@ Dans **Finances > Budgets**, vous consultez tous les budgets, leur réalisé et 
 Dans **Finances > Dépenses et paiements > Dépenses**, vous voyez toutes les demandes. Les filtres **Toutes les Unités**, dates et montants réduisent la liste.
 
 - Vous pouvez demander une dépense comme tout le monde (voir [Demander une dépense](./introduction#demander-une-depense)) ou saisir une [dépense déjà payée](./introduction#depense-deja-payee).
-- La demande suit le responsable d'Unité puis la Direction. Les charges sociales et impôts préparés par la paie restent validés par l'administrateur, puis par la Direction au-dessus du seuil.
+- La demande suit le responsable d'Unité puis la Direction. Les charges sociales et impôts préparés par la paie sont décidés par la Direction.
 - Une fois validée (onglet **À payer**), cliquez sur **Préparer l’ordre de paiement** : choisissez le **Mode** (espèces, virement ou mobile money ; Naia propose le moyen préféré du fournisseur ou de la personne à rembourser, et vous prévient si vous en choisissez un autre) et la date **Payable le**, puis **Préparer l’ordre**. La demande passe à **Ordonnée** ; la Direction valide l'ordre, que vous payez ensuite dans **Ordres de paiement**.
 - Les charges sociales et impôts préparés par la paie se paient directement avec **Payer**.
 - Une fois payée, la **Fiche de dépense** (`DEP-AAAA-XXX`) est disponible en PDF.
 - Pour une dépense déjà payée depuis la caisse, la banque ou le mobile money, la **Date** proposée au paiement de l'ordre est celle du paiement réel. Si la caisse est arrêtée après cette date, Naia le dit : datez après l'arrêté.
 - Une avance payée avec des fonds personnels se paie à la personne qui a avancé : préparer l'ordre crée sa pièce de remboursement (`RMB`).
 - Vous ne payez pas une dépense que vous avez décidée, ni le remboursement de votre propre avance.
+
+### Une dépense refusée à rembourser {#depense-refusee-a-rembourser}
+
+Quand la Direction refuse une dépense déjà payée avec l'argent d'edPage, elle désigne la personne qui rembourse. L'onglet **À rembourser** réunit ces sommes (`RGR-AAAA-XXX`).
+
+1. Quand la personne vous rend de l'argent, cliquez sur **Enregistrer un versement** : montant, compte qui le reçoit, moyen et date.
+2. Au premier versement, répondez à **La sortie de cet argent figure-t-elle déjà au journal ?** Répondez **Oui, elle y figure déjà** si un arrêté l'a constatée comme écart. Sinon, choisissez **Non : l'écrire maintenant** et le **Compte d'où l'argent est sorti** : Naia écrit la sortie et l'entrée.
+3. Plusieurs versements sont possibles, jamais au-delà du reste dû. Une fois tout rendu, la somme passe à **Remboursée**.
+
+Vous n'enregistrez pas vos propres versements. Une erreur se corrige par l'écriture inverse, depuis le journal : le reste dû est rétabli. Ces lignes ne comptent ni comme recette ni comme dépense dans les états.
 
 **Joindre un justificatif** ajoute un fichier, à la demande, au paiement ou après. Aucun ne se remplace. Un fichier déjà joint ailleurs est signalé : confirmez pour l'enregistrer. Une dépense payée sans justificatif est signalée.
 
@@ -73,10 +96,11 @@ Dans **Finances > Dépenses et paiements > Dépenses**, vous voyez toutes les de
 Les **Ordres de paiement** (`OPA-AAAA-XXX`, **Finances > Dépenses et paiements > Ordres de paiement**) réunissent tout ce qui est à payer : dépenses, commissions, salaires, prestataires et remboursements. Les anciens ordres gardent leur numéro `OP`. Filtrez par **Statut**, **Objet** et date « payable ».
 
 - Les ordres de commission, de prestataire et de salaire sont créés seuls et restent en pause pendant le délai de contrôle. L'ordre d'une dépense, que vous préparez, attend la validation de la Direction. Celui d'un remboursement suit son approbation, puis la pause.
+- Le jour de l'échéance d'une mission de prestataire livrée et pas encore payée, vous recevez l'avis **Paiement prestataire à faire**. **Projets > Prestataires externes** liste les missions et leurs échéances. La mission passe « Payée » quand son ordre est payé ; tant que la facture n'est pas déposée et validée, il n'y a pas d'ordre.
 - Un ordre **Validé, à payer** se paie avec **Payer**, à partir de sa date « payable le », une seule fois. Quand l'ordre porte un mode, c'est ce mode. Le mode préféré du bénéficiaire et ses coordonnées s'affichent.
 - Pour une dépense ou un remboursement par virement ou mobile money, saisissez la **Référence du paiement** et joignez la **Pièce du paiement** : les deux sont obligatoires.
 - **Ordre de paiement (PDF)** donne l'ordre à signer.
-- Si le compte ne contient pas assez, l'ordre attend et les administrateurs sont alertés.
+- Si le compte ne contient pas assez, l'ordre attend et la Direction est alertée.
 - Une écriture inverse sur le paiement rend l'ordre à nouveau à payer.
 
 ### Commissions payées à l'encaissement
@@ -101,14 +125,16 @@ Quand la Direction a réglé la date de validation des commissions, les lignes c
 - Un ordre refusé par la Direction, ou annulé, renvoie la ligne **En attente**.
 - Vous recevez une alerte si une ligne n'est pas validée la veille de son échéance, et une autre si elle n'est pas payée à l'échéance.
 
+**Commissions des projets.** Même geste dans **Finances > Commissions > Projets**, sans date à régler : cochez, **Préparer**, puis payez après la validation de la Direction. Une ligne est bloquée, avec sa raison, sans contrat d'apporteur signé, si le client conteste son paiement par écrit, ou si le projet n'est pas en FCFA.
+
 ## Statut de paiement des jalons {#statut-jalons}
 
 Quand un jalon facturable est validé sur un projet, vous êtes prévenu dans l'application et par e-mail. La page **Finances > Facturation > Impayés** liste, sous **Jalons facturables signalés**, les jalons à suivre avec le montant signalé. Pour chacun, choisissez le **Statut de paiement** (**À jour** ou **En retard**), puis **Enregistrer le statut**.
 
 - Un jalon reste dans la liste tant qu'il n'est pas **à jour** : vous pouvez signaler un retard, puis le retour à jour.
-- **En retard** prévient la Direction et l'administrateur, qui décident de bloquer ou non le projet. Rien n'est bloqué automatiquement.
+- **En retard** prévient la Direction, qui décide de bloquer ou non le projet. Rien n'est bloqué automatiquement.
 - Encaisser en entier la facture du jalon le passe à jour tout seul.
-- L'administrateur et la Direction voient la liste sans pouvoir la modifier.
+- La Direction voit la liste sans pouvoir la modifier.
 
 ## Licence payée en deux tranches
 
@@ -125,7 +151,7 @@ Quand la Direction a accepté les deux tranches d'un revendeur (BCA ou droit d'e
 
 ## Transferts et arrêtés {#transferts-et-arretes}
 
-- **Transfert entre caisses** : demandez-le (caisses de départ et d'arrivée, montant, motif et, si vous l'avez, **Référence bancaire ou mobile money**) ; un autre administrateur le valide. Vous pouvez annuler votre demande tant qu'elle n'est pas validée. Une fois validé, il reçoit son numéro : **APP** pour un approvisionnement vers une caisse en espèces, **VRB** pour un versement vers un autre compte. Cliquez sur le numéro pour le PDF. Un transfert n'est ni une recette ni une dépense.
+- **Transfert entre caisses** : demandez-le (caisses de départ et d'arrivée, montant, motif et, si vous l'avez, **Référence bancaire ou mobile money**) ; la Direction le valide. Vous pouvez annuler votre demande tant qu'elle n'est pas validée. Une fois validé, il reçoit son numéro : **APP** pour un approvisionnement vers une caisse en espèces, **VRB** pour un versement vers un autre compte. Cliquez sur le numéro pour le PDF. Un transfert n'est ni une recette ni une dépense.
 - **Arrêter la caisse** : pour une caisse en espèces, saisissez le **nombre de chaque coupure et pièce** (billetage) ; pour les autres comptes, le **Solde du relevé**. Naia compare au solde du journal ; un écart doit être expliqué. La Direction **valide l'arrêté** ou vous le renvoie avec un motif. Après validation, plus aucune ligne datée avant le comptage ne peut être écrite dans ce compte : une erreur se corrige par une écriture inverse, datée après. Le numéro **ARC** ouvre le PDF à signer.
 
 ## Journal d'un compte {#journal}
@@ -142,6 +168,8 @@ La page **Caisse** liste les **Sorties à enregistrer** : les ordres validés et
 
 - Sur une facture **À payer**, **Demander le paiement** crée la demande de dépense en FCFA. Elle suit la décision habituelle, puis son ordre. La facture devient **Payée** quand la dépense l'est.
 - **État des factures à payer (PDF)** donne la liste à payer et son total.
+
+**Finances > Dépenses et paiements > Prestataires** montre, par mission, le montant convenu, ce qui est **payé** et ce qui **reste dû**, avec un total par prestataire. Filtrez par prestataire, par projet ou sur **Reste dû**. Seule une facture payée compte comme payée ; un paiement annulé revient dans le reste dû. Un montant non fixé s'affiche **À fixer** et n'entre pas dans les totaux. Le paiement passe toujours par les **Ordres de paiement**. La Direction peut retenir une somme sur une facture validée : l'ordre ne porte plus que le reste. Si le montant change pendant que votre page est ouverte, Naia refuse le paiement et vous donne le nouveau montant.
 
 ## Déclaration de perte {#declaration-de-perte}
 
@@ -198,7 +226,7 @@ La Direction valide ensuite, une fois le mois terminé. Jusque-là, tout changem
 - **Finances > Facturation > Impayés** : tout ce qui est dû, avec les rappels envoyés. Naia envoie lui-même les rappels avant échéance et les relances après échéance, chaque jour à 8 h.
 - **Finances > États > États de caisse** : pour une période et une caisse (ou toutes), les soldes d'ouverture et de clôture, les entrées et sorties par nature et par mode, les recettes par marque et par client, les dépenses par type, les commissions à payer et les impayés. L'état s'exporte en PDF et en Excel, le journal en PDF, Excel et CSV, et, dans **Rapports**, les exports **Comptable SYSCOHADA (CSV)** et **Comptable SYSCOHADA (Excel)** servent au comptable.
 - **Finances > Caisse > NEXTBOXX** (Kura) : les tranches payées dans Kura, avec leur source : « Lue dans Kura » ou « Saisie manuelle ». Tant que la lecture de Kura n'est pas branchée (l'en-tête de la page le dit), saisissez chaque tranche à la main, avec la référence du reçu Kura ; une fois branchée, Naia lit Kura toutes les heures. Une tranche saisie à la main ne se contrepasse pas depuis le journal : elle se corrige ici, avec **Corriger** : « Remboursée dans Kura » (avec le montant remboursé) ou « Annulée dans Kura ». Une tranche lue dans Kura ne se corrige pas dans Naia, ni depuis le journal : Kura la corrige lui-même. Si Kura envoie une tranche déjà saisie à la main, avec la même référence de reçu, elle n'est comptée qu'une fois, au montant de Kura.
-- **Finances > Commissions** (commissions ventes), puis **Factures** et **Avoirs** dans **Finances > Facturation** : en lecture.
+- **Finances > Commissions** (commissions ventes) : en lecture.
 
 ## Fiches clients {#fiches-clients}
 
@@ -217,6 +245,10 @@ Un contrat signé ne change plus : **Générer l’avenant** (votre texte et sa 
 
 La génération est refusée si la grille n'a pas tous les prix du bon de commande, si une ligne n'est pas à son prix catalogue (promotion), ou si un prix ou un taux diffère de ce que le modèle écrit. Le paiement en deux fois n'existe que pour ERA, quand il est ouvert.
 
+## Contrats du personnel {#contrats-personnel}
+
+Les finances préparent, envoient et archivent les contrats du personnel sur **Personnel > Contrats**, et lisent la rémunération qu'ils portent. La Direction les valide avant l'envoi. Voir le [guide Ressources humaines](./ressources-humaines#contrats).
+
 ## Échéances des clients {#echeances}
 
 **Clients et contrats > Échéances et rappels** liste la maintenance, les abonnements ELEIS cloud, les gratuités, les renouvellements SEDVER et les tranches. Filtrez par type, période, statut, marque, ou **À facturer**. Chaque montant est celui de la seule échéance.
@@ -228,4 +260,4 @@ La génération est refusée si la grille n'a pas tous les prix du bon de comman
 
 Les montants d'un contrat signé sont ceux du bon de commande. Sans contrat, ils viennent du prix catalogue ; « Prix absent de la grille » empêche la facturation.
 
-Une date passée affiche **À facturer**, **Facture à valider**, puis **Facture à envoyer** une fois la facture validée : c'est l'administrateur qui l'envoie, comme les autres factures. **Échue** désigne ce que Naia ne facture pas lui-même (tranche, maintenance d'un revendeur, gratuité). Les retards se comptent depuis la date de paiement de la facture si elle est plus tardive que l'échéance.
+Une date passée affiche **À facturer**, **Facture à valider**, puis **Facture à envoyer** une fois la facture validée : vous l'envoyez, comme les autres factures. **Échue** désigne ce que Naia ne facture pas lui-même (tranche, maintenance d'un revendeur, gratuité). Les retards se comptent depuis la date de paiement de la facture si elle est plus tardive que l'échéance.

@@ -6,7 +6,7 @@ layout: doc
 
 Keep the Cash module: collect payments, issue receipts, pay, close.
 
-The Cash module is edPage group's cash journal, in FCFA, split across several cash desks: head-office cash, mobile money, bank, NEXTBOXX (Kura account) and SEDVER. The cashier records, the administrator validates, Management reads everything. Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)). The acronyms on this page (BCA, Kura, WHMCS, SYSCOHADA…) are explained in the [glossary](./glossaire).
+The Cash module is edPage group's cash journal, in FCFA, split across several cash desks: head-office cash, mobile money, bank, NEXTBOXX (Kura account) and SEDVER. The cashier records, Management validates and reads everything. Two-factor authentication is mandatory for you (see [Account security](./introduction#two-factor-authentication)). The acronyms on this page (BCA, Kura, WHMCS, SYSCOHADA…) are explained in the [glossary](./glossaire).
 
 ## Every day
 
@@ -49,6 +49,19 @@ Each identified payment gets its **receipt** (`REC-AAAA-XXX`), sent as a PDF to 
 
 **Client transfers**: a client who declares a transfer attaches its proof. Check it on the statement; if a pending transfer has no reference or supporting document, enter them before validating. Then validate (the receipt is issued in the Bank desk, or the one you choose) or refuse with a reason, which the client sees.
 
+## Quotes, invoices and credit notes {#billing}
+
+Under **Finance > Billing**:
+
+- **Quotes**, **Proforma invoices**, **Invoices**, **Delivery notes** and **Credit notes**: you prepare them, **Management validates them**. A draft has no number and can be edited or deleted. Validation gives the number and freezes the document. **New quote** and **New invoice** are also in the shortcuts.
+- **Sending**: on a validated document, **Mark as sent** records that it went to the client. The client only sees an invoice once it is sent. Only a validated invoice takes a payment.
+- **Answer to a quote**: on a validated quote, **Mark accepted** or **Mark refused**.
+- **Next document**, with nothing typed again: **Create the pro forma**, **Create the invoice**, **Convert to invoice** or **Generate delivery note**.
+- **Milestone invoices**: when a milestone is validated, Naia prepares the invoice as a draft.
+- **Correcting**: a validated invoice is corrected with a **credit note**, validated by Management.
+
+You do not open the pages of projects that are not yours. For a project, ask Management.
+
 ## Budgets {#budgets}
 
 In **Finance > Budgets**, you read every budget, its actual figures and its PDF, without changing them. Actual figures come from your entries: an expense with no post appears on the **Unassigned** line.
@@ -58,13 +71,23 @@ In **Finance > Budgets**, you read every budget, its actual figures and its PDF,
 In **Finance > Expenses and payments > Expenses**, you see every request. The **All Units**, date and amount filters narrow the list.
 
 - You can request an expense like anyone else (see [Requesting an expense](./introduction#requesting-an-expense)) or enter an [expense already paid](./introduction#expense-already-paid).
-- The request goes to the Unit manager, then to Management. Social charges and taxes prepared by the payroll are still approved by the administrator, then by Management above the threshold.
+- The request goes to the Unit manager, then to Management. Social charges and taxes prepared by the payroll are decided by Management.
 - Once approved (**To pay** tab), click **Prepare the payment order**: choose the **Method** (cash, bank transfer or mobile money; Naia suggests the one the supplier or the person to repay prefers, and tells you if you pick another) and the **Payable on** date, then **Prepare the order**. The request becomes **Ordered**; Management validates the order, which you then pay in **Payment orders**.
 - Social charges and taxes prepared by the payroll are paid directly with **Pay**.
 - Once paid, the **Expense sheet** (`DEP-YYYY-XXX`) is available as PDF.
 - For an expense already paid from the cash desk, the bank or mobile money, the **Date** proposed when paying the order is that of the real payment. If the desk is closed after that date, Naia says so: date it after the closing.
 - An advance paid from personal funds is repaid to the person who advanced it: preparing the order creates its refund document (`RMB`).
 - You do not pay an expense you decided, nor the repayment of your own advance.
+
+### A refused expense to pay back {#refused-expense-to-pay-back}
+
+When Management refuses an expense already paid with edPage's money, it names the person who pays it back. The **To pay back** tab gathers these amounts (`RGR-YYYY-XXX`).
+
+1. When the person hands you money, click **Record a sum**: amount, account receiving it, method and date.
+2. For the first sum, answer **Is this money going out already in the journal?** Answer **Yes, it is already there** if a closing recorded it as a discrepancy. Otherwise choose **No: write it now** and the **Account the money left**: Naia writes the money going out and coming in.
+3. Several sums are possible, never above what is left. Once all is returned, the amount becomes **Paid back**.
+
+You do not record your own sums. A mistake is corrected by the reverse entry, from the journal: the amount is owed again. These lines count neither as income nor as expense in the reports.
 
 **Attach a supporting document** adds a file, at the request, at payment or afterwards. None is replaced. A file already attached elsewhere is flagged: confirm to record it. An expense paid without a document is flagged.
 
@@ -73,10 +96,11 @@ In **Finance > Expenses and payments > Expenses**, you see every request. The **
 **Payment orders** (`OPA-YYYY-XXX`, **Finance > Expenses and payments > Payment orders**) gather everything to pay: expenses, commissions, salaries, contractors and refunds. Older orders keep their `OP` number. Filter by **Status**, **Subject** and "payable" date.
 
 - Commission, contractor and salary orders are created on their own and stay paused for the control delay. The order of an expense, which you prepare, waits for Management to validate it. That of a refund follows its approval, then the pause.
+- On the due date of a contractor mission delivered and not yet paid, you receive the **Contractor payment to make** notice. **Projects > External contractors** lists the missions and their due dates. The mission becomes "Paid" when its order is paid; until the invoice is deposited and validated, there is no order.
 - An order **Validated, to pay** is paid with **Pay**, from its "payable on" date, once only. When the order carries a method, that is the method. The beneficiary's preferred method and details are shown.
 - For an expense or a refund paid by bank transfer or mobile money, enter the **Payment reference** and attach the **Proof of payment**: both are required.
 - **Payment order (PDF)** gives the order to sign.
-- If the account does not hold enough, the order waits and the administrators are alerted.
+- If the account does not hold enough, the order waits and Management is alerted.
 - A reverse entry on the payment makes the order payable again.
 
 ### Commissions paid on collection
@@ -101,14 +125,16 @@ Once Management has set the date of the commission validation, lines created fro
 - An order refused by Management, or cancelled, sends the line back to **Pending**.
 - You are alerted if a line is not validated the day before it is due, and again if it is not paid when due.
 
+**Project commissions.** Same steps under **Finance > Commissions > Projects**, with no date to set: tick, **Prepare**, then pay once Management has validated. A line is blocked, with its reason, without a signed referral contract, if the client disputes the payment in writing, or if the project is not in FCFA.
+
 ## Milestone payment status {#milestone-status}
 
 When a billable milestone is validated on a project, you're notified in the app and by e-mail. The **Finance > Billing > Unpaid invoices** page lists, under **Signalled billable milestones**, the milestones to follow with their signalled amount. For each one, choose the **Payment status** (**Up to date** or **Overdue**), then **Save the status**.
 
 - A milestone stays in the list until it is **up to date**: you can report it overdue, then back up to date.
-- **Overdue** warns Management and the administrator, who decide whether to block the project. Nothing is blocked automatically.
+- **Overdue** warns Management, who decides whether to block the project. Nothing is blocked automatically.
 - Collecting the milestone's invoice in full marks it up to date by itself.
-- The administrator and Management see the list without being able to change it.
+- Management sees the list without being able to change it.
 
 ## Licence paid in two installments
 
@@ -125,7 +151,7 @@ When the Direction has accepted the two installments of a reseller (BCA or entry
 
 ## Transfers and closings {#transfers-and-closings}
 
-- **Transfer between cash desks**: request it (from and to desks, amount, reason and, if you have it, **Bank or mobile money reference**); another administrator validates it. You can cancel your request until it's validated. Once validated it gets its number: **APP** for a supply to a cash desk holding cash, **VRB** for a payment into another account. Click the number for the PDF. A transfer is neither income nor an expense.
+- **Transfer between cash desks**: request it (from and to desks, amount, reason and, if you have it, **Bank or mobile money reference**); Management validates it. You can cancel your request until it's validated. Once validated it gets its number: **APP** for a supply to a cash desk holding cash, **VRB** for a payment into another account. Click the number for the PDF. A transfer is neither income nor an expense.
 - **Close the account**: for a cash account, enter the **number of each note and coin** (cash count); for the other accounts, the **Statement balance**. Naia compares it with the journal's balance; a gap must be explained. Management **validates the closing** or sends it back to you with a reason. Once validated, no line dated before the count can be written in that account any more: an error is corrected by a reverse entry, dated after. The **ARC** number opens the PDF to sign.
 
 ## Journal of an account {#journal}
@@ -142,6 +168,8 @@ The **Cash desk** page lists the **Outflows to record**: validated orders and va
 
 - On an invoice **To pay**, **Request payment** creates the expense request in FCFA. It follows the usual decision, then its order. The invoice becomes **Paid** when the expense is.
 - **Statement of invoices to pay (PDF)** gives the list to pay and its total.
+
+**Finance > Expenses and payments > Contractors** shows, for each mission, the agreed amount, what is **paid** and what is **still owed**, with a total per contractor. Filter by contractor, by project or on **Still owed**. Only a paid invoice counts as paid; a cancelled payment goes back to what is owed. An amount not fixed yet shows **To be set** and is left out of the totals. Payments still go through **Payment orders**. Management may withhold an amount from a validated invoice: the order then carries the rest only. If the amount changes while your page is open, Naia refuses the payment and gives you the new amount.
 
 ## Declaration of loss {#declaration-of-loss}
 
@@ -198,7 +226,7 @@ The Direction then validates it, once the month is over. Until then, any change 
 - **Finance > Billing > Unpaid invoices**: everything owed, with the reminders sent. Naia sends reminders before the due date and follow-ups after it on its own, every day at 8 am.
 - **Finance > Financial statements** (cash statements): for a period and a desk (or all), opening and closing balances, inflows and outflows by nature and by method, income by brand and by client, expenses by type, commissions to pay and unpaid items. The statement exports to PDF and Excel, the journal to PDF, Excel and CSV, and, in **Reports**, the **SYSCOHADA accounting (CSV)** and **SYSCOHADA accounting (Excel)** exports are for the accountant.
 - **Finance > Cash desk > NEXTBOXX** (Kura): the instalments paid in Kura, with their source: "Read in Kura" or "Manual entry". Until the reading of Kura is connected (the page header says so), enter each instalment by hand, with the Kura receipt reference; once connected, Naia reads Kura every hour. An instalment entered by hand is not reversed from the journal: it is corrected here, with **Correct**: "Refunded in Kura" (with the refunded amount) or "Cancelled in Kura". An instalment read from Kura is not corrected in Naia, not even from the journal: Kura corrects it itself. If Kura sends an instalment already entered by hand, with the same receipt reference, it is counted once, at Kura's amount.
-- **Finance > Commissions** (sales commissions), then **Invoices** and **Credit notes** under **Finance > Billing**: read-only.
+- **Finance > Commissions** (sales commissions): read-only.
 
 ## Client records {#client-records}
 
@@ -217,6 +245,10 @@ A signed contract no longer changes: **Draw up an amendment** (your text and its
 
 Generation is refused when the price grid lacks a price of the order form, when a line is not at its catalogue price (promotion), or when a price or rate differs from what the model writes. Payment in two instalments exists for ERA only, when it is open.
 
+## Staff contracts {#staff-contracts}
+
+Finance prepares, sends and archives the staff contracts on **Staff > Contracts**, and reads the pay they carry. The Direction validates them before they are sent. See the [Human resources guide](./ressources-humaines#contracts).
+
 ## Client due dates {#echeances}
 
 **Clients and contracts > Due dates and reminders** lists maintenance, ELEIS cloud subscriptions, free accesses, SEDVER renewals and installments. Filter by type, period, status, brand, or **To invoice**. Each amount is that of the due date shown only.
@@ -228,4 +260,4 @@ Generation is refused when the price grid lacks a price of the order form, when 
 
 The amounts of a signed contract are those of the order form. Without a contract, they come from the catalogue price; “Price missing from the grid” prevents invoicing.
 
-A past date shows **To invoice**, **Invoice to validate**, then **Invoice to send** once the invoice is validated: the administrator sends it, like other invoices. **Past due** is for what Naia does not invoice itself (installment, a reseller's maintenance, free access). Delays are counted from the payment date of the invoice when it is later than the due date.
+A past date shows **To invoice**, **Invoice to validate**, then **Invoice to send** once the invoice is validated: you send it, like other invoices. **Past due** is for what Naia does not invoice itself (installment, a reseller's maintenance, free access). Delays are counted from the payment date of the invoice when it is later than the due date.

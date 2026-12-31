@@ -51,7 +51,9 @@ Vous signez un **contrat commun** (RV-02) une seule fois, puis une **annexe par 
 3. **Payer le droit d'entrée**, pour les logiciels seulement : 750 000 FCFA en formule standard, 1 000 000 FCFA en marque blanche (hors taxes, barème ERA). Il se paie **une seule fois** et vaut pour tous les logiciels. NEXTBOXX n'en demande aucun. Il est encaissé à la Caisse d'edPage group, qui vous envoie un **reçu** numéroté ;
 4. **Réussir la formation** de la marque. Pour ERA, la formation technique (préparation du serveur de l'établissement et paramétrage) ; pour NEXTBOXX, le module et son quiz (80 %). Le quiz n'est pas proposé en ligne aux revendeurs : edPage group vérifie votre réussite et l'enregistre. Tant que vous n'êtes pas agréé, votre interlocuteur chez edPage group est la personne qui vous a envoyé votre invitation ; à défaut, voyez la page [Besoin d'aide ?](./support).
 
-Quand tout est fait, la Direction ou l'administrateur vous **agrée** pour la marque. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
+Après votre signature, un document peut porter la mention **En attente de la signature d'edPage** : il ne vaut pour edPage qu'une fois contresigné, et la copie scellée vous est alors envoyée. Une exclusivité ne commence qu'à ce moment. Si edPage ne le signe pas, le document porte la mention **Refusé par edPage** et un nouveau document vous sera envoyé.
+
+Quand tout est fait, la Direction vous **agrée** pour la marque. Ces textes restent en version « projet » tant que le conseil juridique ne les a pas validés.
 
 Une marque ouverte avant les annexes revendeur le reste : rien n'est bloqué en attendant que vous signiez son annexe.
 
@@ -102,6 +104,14 @@ Chaque installation affiche sa clé, ses **licences**, le **type de licence scol
 **Paramètres d'accès du serveur.** Sur la carte d'une installation, **Renseigner le serveur** vous demande le mode d'hébergement (clé en main SEDVER ou serveur de l'établissement), l'adresse d'ERA et, pour un serveur de l'établissement, l'hôte, le protocole, l'identifiant et le secret d'accès. Ces paramètres sont **chiffrés** et Naia ne vous les réaffiche **jamais** : seules la Direction et l'équipe Support et Opérations les lisent, chaque lecture étant écrite au journal. Saisir de nouveaux paramètres remplace les précédents. Ne les envoyez ni par e-mail ni par ticket.
 
 **Clé de licence et vérification quotidienne.** La clé de licence de chaque installation est remise à l'activation de la commande ; le serveur ERA la présente chaque jour à Naia, avec son empreinte et son adresse. Vous ne voyez pas la clé signée : elle est enregistrée par edPage (l'administrateur) à partir du domaine et de l'empreinte que l'équipe ERA lui donne. Si un serveur change d'adresse ou de machine, demandez à edPage d'utiliser « Changer de serveur » : l'ancienne clé est révoquée. Sans vérification depuis 3 jours, vous recevez l'alerte « Clé non vérifiée » ; à 7 jours, l'installation passe en **Lecture seule** jusqu'à la vérification suivante (ces alertes ne partent qu'une fois que l'administrateur a activé « Vérification quotidienne exigée », c'est-à-dire quand l'appel quotidien d'ERA est en service ; d'ici là, rien n'est signalé).
+
+## Demander une démo {#demos}
+
+**Réseau commercial > Mes clients et ventes**, page **Démos** : **Demander une démo** pour un établissement (marque, nom, pays, contact et besoin à montrer), puis **Envoyer la demande**. edPage crée le compte d'essai à la main auprès de la marque, pour 60 jours.
+
+Vous ne pouvez demander une démo que pour une marque agréée dont le contrat est signé. Si vous êtes suspendu ou si la marque n'est pas ouverte, la page dit pourquoi ; une suspension pour un solde impayé ferme la page. Une seule démo est ouverte à la fois pour un établissement et une marque, et pas pour un établissement déjà suivi par un autre.
+
+La page montre vos seules démos : **Demandée**, **Créée**, **En cours**, **Terminée**, **Convertie** (l'établissement a commandé) ou **Refusée**, avec le motif. Quand le compte est prêt, vous êtes prévenu ; son adresse, son identifiant et ses dates sont sur la page. Naia n'enregistre aucun mot de passe : edPage vous le transmet directement. Vous êtes aussi prévenu une fois avant la fin de l'essai.
 
 ## Payer en deux tranches
 

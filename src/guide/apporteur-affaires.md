@@ -49,6 +49,10 @@ Vous avez signé la **convention d'apport d'affaires (AA-03)** à votre candidat
 
 Votre code est actif **marque par marque** : la convention commune et l'annexe de la marque signées, puis sa formation et son quiz réussis. La page **Réseau commercial > Mes contrats et marques confiées > Mes marques** montre l'état de chaque marque et ce qui reste à faire ; **Lire et signer l'annexe** ouvre l'annexe, **Demander la marque** envoie votre demande. Une vente vous donne une commission seulement si votre code était actif pour la marque à la date de la vente. ELEIS n'a ni module ni quiz : la marque ne peut pas être active. Une marque **À trancher** continue comme avant jusqu'à la décision de la Direction.
 
+## Activités ouvertes {#activites}
+
+Votre accueil montre les activités de vente (séances, concours, événements…) ouvertes aux membres. Ouvrez-en une pour voir ses dates, son lieu et son objectif, puis **M'inscrire**. L'inscription se fait tant que l'activité n'est ni passée ni annulée. Si vous êtes invité à une activité publiée, ou si une activité à laquelle vous êtes inscrit est annulée, une notification vous le dit.
+
 ## Mes clients et ventes
 
 **Réseau commercial > Mes clients et ventes** réunit les clients rattachés à votre code.
@@ -68,7 +72,7 @@ Dès qu'un document vous a été envoyé à signer, **Mes documents** figure aus
 
 ### Deux régimes de paiement
 
-La commission se paie selon l'un de deux régimes. Une **date de bascule**, fixée par l'administrateur sur décision de la Direction (réglage « Paiement des commissions à l'encaissement : date de bascule »), les sépare. Les fiches déjà émises avant cette date finissent leur cours normalement.
+La commission se paie selon l'un de deux régimes. Une **date de bascule**, choisie par la Direction (réglage « Paiement des commissions à l'encaissement : date de bascule »), les sépare. Les fiches déjà émises avant cette date finissent leur cours normalement.
 
 **Avant la date de bascule (ancien régime).** Le 1er de chaque mois, Naia établit votre **fiche de commissions** du mois précédent, par marque. Depuis **Commissions**, validez-la ou contestez-la sous 5 jours ouvrés ; sans réponse, elle est considérée comme validée. Une fiche validée est payée par la Caisse, avec le mode enregistré dans votre profil, et vous recevez son reçu.
 
@@ -81,10 +85,21 @@ La commission se paie selon l'un de deux régimes. Une **date de bascule**, fix�
 - Si le client **conteste par écrit** son paiement, les lignes et ordres correspondants sont **suspendus** jusqu'à la décision de la Caisse ou de la Direction. Une contestation postérieure au paiement ne change rien.
 - Une ligne peut aussi être **Contestée** : vous avez contesté son paiement et la Direction doit décider (voir ci-dessous).
 - La page a trois onglets : **Lignes**, **Relevés** (fiches et relevés mensuels) et **Contestations**. Elle s'ouvre sur ce qui vous attend, par exemple une fiche à valider.
+- **Exporter**, en haut de la page, télécharge vos lignes dans un fichier Excel, avec les filtres choisis. Le fichier donne le nom du client, jamais ses coordonnées.
 - Chaque mois, Naia établit votre **relevé** (« Relevés mensuels », dans **Réseau commercial > Mes commissions**) : la liste des lignes du mois écoulé avec leur état, les reprises et le net. C'est un **document** : il n'y a **rien à valider**.
 - Vous pouvez **contester un paiement** depuis la ligne payée (bouton « Contester ce paiement », à côté de son reçu), avec un motif, **dans les 5 jours ouvrés après la date du reçu** ; le dernier jour compte, le bouton disparaît ensuite. Votre référent et la Direction sont avertis, et la Direction vous répond avec un motif **sous 10 jours ouvrés** : paiement maintenu, complément à verser (une nouvelle ligne, payée comme les autres) ou trop-perçu à reprendre (déduit de votre prochain ordre). La ligne payée n'est jamais modifiée.
 
-Depuis la V3, vous ne touchez plus rien sur les projets et services d'edPage group. Les commissions déjà calculées sur d'anciens projets restent dues et figurent toujours dans votre historique.
+### Projets que vous avez apportés {#projets-apportes}
+
+Quand la Direction vous désigne comme apporteur d'un projet, vous touchez une commission au taux fixé pour ce projet, sur ce que le client a réellement payé. Il vous faut un contrat d'apporteur d'affaires signé.
+
+- La commission est calculée une fois l'**attestation de bonne fin** du projet signée par le client et par edPage, ou le **bon de livraison** pour les paiements de sa facture. Un paiement reçu ensuite donne sa commission aussitôt.
+- Elle est préparée par l'Administration (finances), validée par la Direction, puis payée sous **3 jours ouvrés** après son calcul.
+- Suivez-la dans **Réseau commercial > Mes commissions**, bloc **Commissions sur les projets** : montant dû, retenue, net, versé et statut.
+- Un remboursement au client réduit la commission. Si elle est déjà payée, le trop-versé est repris sur votre commission de projet suivante.
+- Sur la page du projet, vous suivez l'avancement, sans les montants ni les coûts.
+
+Les commissions déjà calculées sur d'anciens projets restent dues et figurent dans le même bloc.
 
 ### Commissions validées par la Direction {#commissions-validees}
 

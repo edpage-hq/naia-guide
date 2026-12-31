@@ -38,7 +38,7 @@ Ce guide est organisé par rôle. Chaque compte ne voit que ce qui le concerne :
 | **Agent support, chargé de déploiement, équipe NEXTBOXX** | Traite les tickets des clients, met en service les produits vendus, répond aux questions pédagogiques NEXTBOXX | [Guide Équipe support](./equipe-support)                                     |
 | **Gestionnaire RH, employé**                              | Tient les dossiers du personnel, les congés et la paie ; chaque employé voit son dossier                       | [Guide Ressources humaines](./ressources-humaines)                           |
 | **Gestionnaire formation, formateur**                     | Tient le catalogue, les sessions et la validation des formations                                               | [Guide Formation](./formation)                                               |
-| **Administrateur**                                        | Gère les comptes, la facturation, les paramètres et valide les opérations de la Caisse                         | [Guide Administrateur](./administrateur)                                     |
+| **Administrateur**                                        | Gère les comptes, prépare les droits et les réglages, tient les marques, les prix publics et les serveurs      | [Guide Administrateur](./administrateur)                                     |
 | **Direction**                                             | Décide de ce qui lui revient (« À décider ») et suit les indicateurs de toute l'activité                       | [Guide Direction](./direction)                                               |
 
 ### Plusieurs rôles sur un même compte
@@ -59,6 +59,10 @@ Selon le rôle de métier et l'Unité, Naia affiche un **titre** dans la liste d
 | Responsable d'Unité et Responsable commercial | Administration & Développement commercial (U2) | Responsable commercial & marketing |
 | Responsable d'Unité et Agent support          | Support & Opérations (U3)                      | Responsable support & opérations   |
 | Responsable d'Unité, toute autre combinaison  | U1, U2 ou U3                                   | Responsable d'Unité (avec le code) |
+
+Le responsable d'Unité ouvre aussi **Accueil > Tableau de bord Direction > Onze indicateurs** : il y voit les indicateurs confiés à son Unité et reçoit une alerte quand l'un passe sous son seuil (voir [Onze indicateurs](./direction#onze-indicateurs)). Il marque l'alerte comme traitée avec l'action menée. La trésorerie et les encaissements ne lui sont montrés que s'il est aussi caissier.
+
+Le responsable d'Unité lit aussi l'annuaire de tous les clients (**Clients et contrats > Clients**) : la liste et la fiche, sans rien modifier ni exporter. Les contrats, échéances, projets, factures et tickets d'un client n'y figurent que si un autre de ses rôles les lui ouvre. La recherche par domaine d'hébergement ne lui répond pas.
 
 **Chef de projet** n'est pas un rôle : c'est la fonction d'une personne sur un projet donné. Le rôle qui permet de la tenir s'appelle **Ingénierie et projets**.
 
@@ -86,7 +90,7 @@ Certains rôles doivent être validés par la Direction. Tant qu'aucun rôle n'e
 
 ### Se connecter ensuite
 
-Depuis la page de connexion, utilisez votre adresse e-mail et votre mot de passe, ou **Se connecter avec une clé d'accès** si vous en avez enregistré une, ou Google ou Apple si votre compte y est lié.
+Depuis la page de connexion, utilisez votre adresse e-mail et votre mot de passe, ou **Se connecter avec une clé d'accès** si vous en avez enregistré une, ou Google si votre compte y est lié.
 
 Si vous pensez devoir accéder à Naia sans avoir reçu d'invitation, contactez la personne qui aurait dû vous inviter, ou consultez la page [Besoin d'aide ?](./support).
 
@@ -129,9 +133,9 @@ Dans ce guide, **Menu > Sous-menu > Page** indique le chemin. Le sous-menu ou la
 
 Toute personne qui travaille pour edPage group peut demander une dépense. Les comptes externes (client, partenaire, revendeur agréé, commercial) et le responsable formation ne le peuvent pas.
 
-**Où.** **Accueil > Mes demandes de dépense**. Le responsable d'Unité, le caissier, l'administrateur et la Direction passent par **Finances > Dépenses et paiements > Dépenses**.
+**Où.** **Accueil > Mes demandes de dépense**. Le responsable d'Unité, le caissier et la Direction passent par **Finances > Dépenses et paiements > Dépenses**.
 
-**La demande.** Cliquez sur **Demander une dépense**, puis saisissez le bénéficiaire, le montant, l'objet et l'**Unité concernée** (la vôtre par défaut). Ajoutez si vous les avez la justification (**Précisions**), le **Poste du budget**, le **Jalon** et le justificatif. Elle reçoit un numéro `DDE-AAAA-XXX`.
+**La demande.** Cliquez sur **Demander une dépense**, puis saisissez le bénéficiaire, le montant, l'objet et l'**Unité concernée** (la vôtre par défaut). Ajoutez si vous les avez la justification (**Précisions**), le **Poste du budget**, le **Jalon** et le justificatif. Elle reçoit un numéro `DDE-AAAA-XXX`. Si la dépense sert une activité de vente validée ou terminée, nommez-la dans **Activité de vente** : son paiement compte dans le coût réel de l’activité.
 
 **Qui décide.**
 
@@ -150,9 +154,11 @@ Les demandes de votre Unité sont dans **Mes tâches** et dans **Dépenses**. Su
 
 ### Une dépense déjà payée {#depense-deja-payee}
 
-Réservé au responsable d'Unité, au caissier, à l'administrateur et à la Direction. Dans la demande, cochez **Dépense déjà payée (régularisation)**, puis saisissez la **Date du paiement** et **Payée par**. Joignez le justificatif, ou cochez la déclaration de perte avec **Votre fonction** et les **Circonstances de la perte**. Sans l'un des deux, Naia refuse.
+Réservé au responsable d'Unité, au caissier et à la Direction. Dans la demande, cochez **Dépense déjà payée (régularisation)**, puis saisissez la **Date du paiement** et **Payée par**. Joignez le justificatif, ou cochez la déclaration de perte avec **Votre fonction** et les **Circonstances de la perte**. Sans l'un des deux, Naia refuse.
 
-Saisissez-la sous 3 jours ouvrés. Au-delà, elle reste possible, avec la mention **Saisie hors délai**. La Direction décide. Si vous avez payé avec des **Fonds personnels**, la somme est remboursée à la personne qui a avancé.
+Saisissez-la sous 3 jours ouvrés. Au-delà, elle reste possible, avec la mention **Saisie hors délai**. La Direction décide. Si vous avez payé avec des **Fonds personnels**, la somme est remboursée à la personne qui a avancé. Une dépense payée avec l'argent d'edPage ne s'annule pas tant qu'elle attend la Direction ; une fois validée, seule la Direction peut l'annuler, par exemple un doublon.
+
+**Si la Direction refuse** une dépense payée avec l'argent d'edPage, la somme doit revenir à la caisse. La personne désignée reçoit une notification et retrouve le montant sur sa page **Dépenses** : dû, déjà rendu et reste. Vous rendez l'argent au caissier, en une ou plusieurs fois ; il enregistre chaque versement. Rien n'est retenu sur votre salaire par Naia.
 
 ## Les budgets de votre Unité {#budgets-unite}
 
@@ -166,6 +172,21 @@ Le responsable d'Unité les prépare dans **Finances > Budgets** et ne voit que 
 - À 80 % d'une ligne de dépense, puis au dépassement, vous et la Direction recevez une alerte. Les dépenses restent possibles.
 - **Budget d’activité** : choisissez la **Ligne du budget annuel** (il faut un budget annuel validé), les dates et le **Responsable**. Avec les autres activités validées, il ne peut pas dépasser cette ligne. Après une révision du budget annuel, il reprend la même ligne (poste et mois) de la version en vigueur ; si elle n'existe plus, choisissez-en une autre avant la validation. Son réalisé n'est pas suivi.
 - **PDF** imprime le budget avec la place des signatures.
+
+## Les congés de votre Unité {#conges-unite}
+
+Vous demandez un congé sur **Personnel > Congés**, page **Mes congés**. La demande est décidée par le responsable de votre Unité. La Direction décide à sa place pour le congé d'un responsable d'Unité, ou quand l'Unité n'a pas de responsable actif. Si le responsable est lui-même en congé validé ce jour-là, la Direction est prévenue aussi et peut décider. Personne ne décide de son propre congé, sauf le seul membre permanent de la Direction. Une demande faite avant la décision par Unité garde son décideur (responsable hiérarchique, Ressources humaines ou Direction).
+
+Un refus demande un motif. Vous pouvez annuler votre demande tant qu'elle est en attente ; un congé validé, seule la Direction l'annule.
+
+**Absences de mon Unité**, sur la même page, montre le nom et les dates des absences validées des deux prochains mois, sans le type, le motif ni le solde. Le responsable de l'Unité y voit aussi les demandes en attente.
+
+**Si vous êtes responsable d'Unité**, les demandes à décider sont sur votre page **Accueil** et sur **Mes congés**. Vous suivez aussi les [arrivées et les départs](./direction#arrivees-departs) des personnes de votre Unité, sur **Personnel > Arrivées et départs** : vous ouvrez une arrivée, marquez les étapes faites et cliquez sur **Clore**. La Direction enregistre les départs.
+
+Sur **Mes congés**, vous pouvez aussi :
+
+- **Saisir un congé pour mon équipe** : choisissez la personne, le type et les dates, puis **Enregistrer la demande**. Elle est enregistrée « En attente » : validez-la ou refusez-la ensuite. Vous ne pouvez pas saisir ainsi votre propre congé, ni celui d'un autre responsable d'Unité ;
+- lire les **Congés de mon Unité** : choisissez un statut ou une période. La liste montre le solde de chaque personne.
 
 ## Conditions générales et vos documents
 
@@ -209,6 +230,8 @@ La cloche montre vos dix dernières notifications. **Voir toutes les notificatio
 - la filtrer : non lues, sujet (projets, finances, support…), période (7, 30 ou 90 jours) ;
 - cliquer sur une notification pour ouvrir la page concernée. Si l'élément a été supprimé depuis, Naia vous le dit et vous laisse sur la liste ;
 - **Tout marquer comme lu**.
+
+**Une notification non ouverte est renvoyée.** Si vous n'ouvrez pas une notification affichée seulement dans Naia, elle vous arrive aussi par e-mail après 6 heures (ce délai se règle). L'alerte d'astreinte et les incidents sur des données n'attendent pas. Les codes de connexion et les messages de sécurité ne changent pas. Naia n'envoie aujourd'hui aucun message par WhatsApp.
 
 Chaque projet a aussi une messagerie intégrée pour échanger avec les autres intervenants sans quitter Naia.
 
